@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T08:13",
+ "built": "2026-11-28T17:43",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -24,6 +24,12 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
+  },
+  {
+   "ch": "UK| BBC ONE SOUTH EAST",
+   "src": "BBC ONE South · freeview.co.uk South",
+   "score": 85,
+   "auto": true
   },
   {
    "ch": "UK| TNT ULTIMATE 4K+ [LIVE-EVENT]",
@@ -84,6 +90,12 @@
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
    "auto": false
+  },
+  {
+   "ch": "UK| ITV 1 Granada FHD",
+   "src": "ITV1 HD · sky.com London",
+   "score": 88,
+   "auto": true
   },
   {
    "ch": "UK| ITV WALES",
@@ -495,7 +507,7 @@
   },
   {
    "ch": "US| ABC 8 TULSA OK (KTUL)",
-   "src": "KTUL-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTUL-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -537,7 +549,7 @@
   },
   {
    "ch": "US| ABC 18 BUTTE MT (KWYB)",
-   "src": "KWYB-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KWYB-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -705,7 +717,7 @@
   },
   {
    "ch": "US| ABC 9 ORLANDO FL (WFTV)",
-   "src": "WFTV-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WFTV-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -888,18 +900,6 @@
    "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
-  },
-  {
-   "ch": "US| ABC 10 (WPLG) MIAMI",
-   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 6 PHILADELPHIA PA (WPVI)",
-   "src": "WPVI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
   }
  ],
  "sharedIds": [
@@ -1021,13 +1021,6 @@
    ]
   },
   {
-   "tvgId": "UK| ITV 1",
-   "names": [
-    "UK| ITV YORKSHIRE EAST",
-    "UK| ITV YORKSHIRE WEST"
-   ]
-  },
-  {
    "tvgId": "US-PBS (KCTS) Seattle, WA",
    "names": [
     "US| PBS HD",
@@ -1067,24 +1060,9 @@
  ],
  "stale": [
   {
-   "ch": "TV| FOX SPORTS ᴿᴬᵂ",
-   "hoursAhead": 2,
-   "src": "epgshare01.online"
-  },
-  {
    "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
-   "hoursAhead": 17,
+   "hoursAhead": 8,
    "src": "directv.com"
-  },
-  {
-   "ch": "US| FOX SPORTS NORTH HD",
-   "hoursAhead": 2,
-   "src": "epgshare01.online"
-  },
-  {
-   "ch": "US| FOX SPORTS SOUTH HD",
-   "hoursAhead": 2,
-   "src": "epgshare01.online"
   }
  ],
  "gaps": [
@@ -1125,26 +1103,26 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1467,
-   "-0500": 33
+   "+0000": 1472,
+   "-0500": 30
   },
   "sky.com": {
-   "+0000": 366
+   "+0000": 377
   },
   "directv.com": {
-   "+0000": 263
+   "+0000": 267
   },
   "tvinsider.com": {
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 53
-  },
-  "virgintvgo.virginmedia.com": {
-   "+0000": 7
+   "+0000": 66
   },
   "player.ee.co.uk": {
-   "+0000": 4
+   "+0000": 11
+  },
+  "virgintvgo.virginmedia.com": {
+   "+0000": 16
   },
   "dazn.com": {
    "+0000": 9
@@ -1152,91 +1130,91 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sat 06:00 Breakfast",
-   "Sat 10:00 Saturday Kitchen",
-   "Sat 11:30 Simply Nigella",
-   "Sat 12:00 Bargain Hunt",
-   "Sat 12:45 The Football Interview",
-   "Sat 13:00 BBC Weekend News"
+   "Sat 17:35 BBC London",
+   "Sat 17:45 The Famous Finish Line",
+   "Sat 18:30 Strictly Come Dancing",
+   "Sat 20:25 Michael McIntyre&apos;s The Wheel",
+   "Sat 21:20 Honey",
+   "Sat 22:10 BBC Weekend News"
   ],
   "UK| ITV 1 <- ITV1 HD · sky.com": [
-   "Sat 06:55 Die Another Day",
-   "Sat 09:25 ITV News",
-   "Sat 09:30 New: James Martin&apos;s Saturday Morning",
-   "Sat 11:45 New: Clodagh: Cooking at Home",
-   "Sat 12:15 ITV News",
-   "Sat 12:30 Wales v Japan: Nations Championship"
+   "Sat 15:45 England v New Zealand: Nations Championship",
+   "Sat 19:00 It&apos;ll Be Alright on the Night",
+   "Sat 19:25 Celebrity Catchphrase",
+   "Sat 20:20 The 1% Club",
+   "Sat 21:20 New: I&apos;m a Celebrity... Get Me",
+   "Sat 22:25 New: Sorry, I Didn&apos;t Know"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sat 08:00 Sky Sports Breakfast",
-   "Sat 09:00 Sky Sports Breakfast",
-   "Sat 10:00 Premier League Weekend Live",
-   "Sat 11:30 Live EFL: Preston NE v Norwich",
-   "Sat 14:30 Live Qatar F1 GP: Practice 3",
-   "Sat 16:00 Soccer Saturday Live Scores"
+   "Sat 17:00 Live SNF: Ipswich v Aston Villa",
+   "Sat 20:30 Sky Sports Catch-Up",
+   "Sat 21:00 Sky Sports Catch-Up",
+   "Sat 22:00 Live NBA: Magic @ Wizards",
+   "Sun 00:30 Sky Sports News",
+   "Sun 01:00 Live DP World Tour Golf"
   ],
   "F1| SKY SPORTS F1 <- SkySpF1 UHD · sky.com": [
-   "Sat 07:00 Qatar F1 GP: Practice 2",
-   "Sat 08:15 The F1 Show: Qatar",
-   "Sat 09:15 Ferrari Challenge Europe Highlights",
-   "Sat 10:15 Kimi Antonelli - World Champion",
-   "Sat 10:25 Chasing The Dream",
-   "Sat 10:45 Qatar F1 GP: Practice 1"
+   "Sat 17:15 Live Qatar F1 GP: Qualifying",
+   "Sat 20:00 Live Ted&apos;s Quali Notebook: Qatar",
+   "Sat 20:30 Qatar F1 GP: Qualifying",
+   "Sat 22:30 Ted&apos;s Quali Notebook: Qatar",
+   "Sat 23:00 Qatar F2: Sprint",
+   "Sun 00:05 Kimi Antonelli - World Champion"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sat 07:39 Top Story With Tom Llamas",
-   "Sat 08:30 New York Live Tonight",
-   "Sat 09:00 1st Look",
-   "Sat 09:30 Natural Blood Pressure Management",
-   "Sat 10:00 Open House Outrageous",
-   "Sat 10:30 Open House NYC"
+   "Sat 17:30 Live: FIS Alpine Skiing",
+   "Sat 19:00 Live: College Football",
+   "Sat 23:00 News4 NY at 6 Weekend",
+   "Sat 23:30 NBC Nightly News With Tom Llamas",
+   "Sun 00:00 Live: Big Ten Countdown",
+   "Sun 00:30 Live: College Football"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sat 08:00 SportsCenter",
-   "Sat 09:00 SportsCenter",
-   "Sat 10:00 SportsCenter",
-   "Sat 11:00 SportsCenter",
-   "Sat 12:00 Live: SportsCenter",
-   "Sat 14:00 Live: College GameDay"
+   "Sat 17:00 Live: College Football",
+   "Sat 20:00 Live: College Football Scoreboard",
+   "Sat 20:30 Live: College Football",
+   "Sat 23:30 Live: College Football Scoreboard",
+   "Sun 00:00 Live: College Football",
+   "Sun 03:00 Live: College Football Scoreboard"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sat 08:00 CNN NewsNight With Abby Phillip",
-   "Sat 09:00 Laura Coates Live",
-   "Sat 10:00 CNN Newsroom Live",
-   "Sat 11:00 CNN Table for Five",
-   "Sat 12:00 Live: Smerconish",
-   "Sat 13:00 Live: Thanksgiving Weekend in America"
+   "Sat 17:00 Smerconish",
+   "Sat 18:00 CNN Newsroom With Fredricka Whitfield",
+   "Sat 19:00 CNN Newsroom With Fredricka Whitfield",
+   "Sat 20:00 CNN Newsroom With Fredricka Whitfield",
+   "Sat 21:00 CNN Newsroom",
+   "Sat 22:00 CNN Newsroom"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sat 08:05 Friends",
-   "Sat 08:35 The Big Bang Theory",
-   "Sat 09:05 The Big Bang Theory",
-   "Sat 09:35 Two and a Half Men",
-   "Sat 10:05 Scrabble",
-   "Sat 10:35 Trivial Pursuit"
+   "Sat 17:30 Holiday Gift Guide 2026",
+   "Sat 18:00 Consumer Confidential",
+   "Sat 18:30 Consumer Confidential",
+   "Sat 19:00 Jack Hanna&apos;s Into the Wild",
+   "Sat 19:30 Live: CW College Football Countdown",
+   "Sat 20:00 Live: College Football"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sat 07:50 Cheers",
-   "Sat 08:20 Cheers",
-   "Sat 08:50 Everybody Loves Raymond",
-   "Sat 09:15 Everybody Loves Raymond",
-   "Sat 09:45 Frasier",
-   "Sat 10:15 Frasier"
+   "Sat 16:50 The Great British Bake Off",
+   "Sat 18:10 Men in Black",
+   "Sat 20:00 Channel 4 News",
+   "Sat 20:30 Alpine Train at Christmas",
+   "Sat 21:30 New: Griff Across the Alps",
+   "Sat 22:30 F1 Qatar GP Qualifying Highlights"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Sat 07:45 Special Ops: Crime Squad UK",
-   "Sat 08:40 Train Rescue Down Under",
-   "Sat 09:40 Train Rescue Down Under",
-   "Sat 10:40 Top Gear: Africa Special",
-   "Sat 13:10 Would I Lie To You?",
-   "Sat 13:50 Would I Lie To You?"
+   "Sat 17:10 Would I Lie To You?",
+   "Sat 17:50 Would I Lie To You?",
+   "Sat 18:30 Jack Dee&apos;s Help Me Tiny Big Brain",
+   "Sat 19:10 Red Dwarf",
+   "Sat 19:45 Red Dwarf",
+   "Sat 20:20 Red Dwarf"
   ]
  },
  "doubleEscaped": 3,
  "counts": {
-  "weakMatches": 1195,
-  "sharedIds": 22,
-  "stale": 4,
+  "weakMatches": 1205,
+  "sharedIds": 21,
+  "stale": 1,
   "gaps": 4,
   "overlaps": 0,
   "badTimes": 2,

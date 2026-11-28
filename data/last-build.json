@@ -1,18 +1,18 @@
 {
- "built": "2026-11-28T08:13",
- "channels": 2404,
- "programmes": 188080,
- "noListings": 115,
- "withLogo": 1904,
- "xmlMB": 93.1,
- "gzMB": 13.5,
+ "built": "2026-11-28T17:43",
+ "channels": 2386,
+ "programmes": 183129,
+ "noListings": 51,
+ "withLogo": 1922,
+ "xmlMB": 90.5,
+ "gzMB": 12.6,
  "bySite": {
   "epgshare01.online": [
-   1512,
+   1514,
    4
   ],
   "sky.com": [
-   408,
+   419,
    0
   ],
   "tvinsider.com": [
@@ -20,28 +20,28 @@
    0
   ],
   "directv.com": [
-   263,
-   1
+   267,
+   0
   ],
   "freeview.co.uk": [
-   54,
-   2
+   67,
+   0
   ],
   "tv24.co.uk": [
    0,
-   73
+   30
   ],
   "mytelly.co.uk": [
    0,
-   34
-  ],
-  "virgintvgo.virginmedia.com": [
-   8,
-   1
+   16
   ],
   "player.ee.co.uk": [
-   4,
+   11,
    0
+  ],
+  "virgintvgo.virginmedia.com": [
+   17,
+   1
   ],
   "dazn.com": [
    9,
@@ -97,12 +97,12 @@
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "WVLR-DT = WVLR-DT.us_locals1",
-     "WVEB-LD = WVEB-LD.us_locals1",
-     "WPXQ-DT = WPXQ-DT.us_locals1",
-     "KURK-LD = KURK-LD.us_locals1",
-     "KFXV-DT = KFXV-DT.us_locals1",
-     "WGVU-DT = WGVU-DT.us_locals1"
+     "K28JL-D = K28JL-D.us_locals1",
+     "K17MY-D = K17MY-D.us_locals1",
+     "CJOH-DT = CJOH-DT.us_locals1",
+     "WGRZ-DT = WGRZ-DT.us_locals1",
+     "W15CO-D = W15CO-D.us_locals1",
+     "K30AF-D = K30AF-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 280
+    "programmes": 307
    },
    "IE1": {
-    "channels": 2,
-    "withListings": 2,
-    "programmes": 138
+    "channels": 3,
+    "withListings": 3,
+    "programmes": 256
    },
    "UK1": {
-    "channels": 34,
-    "withListings": 30,
-    "programmes": 2019
+    "channels": 36,
+    "withListings": 32,
+    "programmes": 1889
    },
    "US2": {
-    "channels": 226,
-    "withListings": 226,
-    "programmes": 18632
+    "channels": 225,
+    "withListings": 225,
+    "programmes": 16329
    },
    "US_LOCALS1": {
     "channels": 921,
     "withListings": 921,
-    "programmes": 83633
+    "programmes": 85828
    },
    "US_SPORTS1": {
     "channels": 22,
@@ -150,5 +150,5 @@
    }
   }
  },
- "logoFails": 76
+ "logoFails": 78
 }
