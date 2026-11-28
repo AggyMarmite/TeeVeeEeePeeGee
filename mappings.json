@@ -126,7 +126,7 @@
    "auto": true
   },
   "BBCOneScotland.uk": {
-   "src": "mytelly.co.uk|en|2/bbc-one-scotland",
+   "src": "virgintvgo.virginmedia.com|en|2249",
    "auto": true
   },
   "BBCOneSouthEast.uk": {
@@ -3578,10 +3578,6 @@
    "src": "epgshare01.online|en|US_LOCALS1#WSBK-DT.us_locals1",
    "auto": true
   },
-  "LocalTVTyneAndWear.uk": {
-   "src": "mytelly.co.uk|en|37/itv1-tyne-tees",
-   "auto": true
-  },
   "Logo.us": {
    "src": "epgshare01.online|en|US2#Logo.us2",
    "auto": true
@@ -6268,7 +6264,7 @@
    "auto": true
   },
   "name:TV| VICE ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US2#Vice.HD.us2",
+   "src": "epgshare01.online|en|US2#Vice.us2",
    "auto": true
   },
   "name:TV| WAYPOINT TV ᴿᴬᵂ": {
@@ -6419,16 +6415,12 @@
    "src": "sky.com|en|GB#2085",
    "auto": true
   },
-  "name:UK-BBCI| BBC ONE CHANNEL ISLANDS": {
-   "src": "tv24.co.uk|en|bbc-one-channel-islands-hd",
-   "auto": true
-  },
   "name:UK-BBCI| BBC ONE EAST": {
    "src": "sky.com|en|GB#3006",
    "auto": true
   },
   "name:UK-BBCI| BBC ONE EAST MIDLANDS": {
-   "src": "mytelly.co.uk|en|10/bbc-one-east-midlands",
+   "src": "sky.com|en|GB#3006",
    "auto": true
   },
   "name:UK-BBCI| BBC ONE EAST YORKSHIRE & LINCOLNSHIRE": {
@@ -6443,7 +6435,7 @@
    "auto": true
   },
   "name:UK-BBCI| BBC ONE SCOTLAND": {
-   "src": "mytelly.co.uk|en|2/bbc-one-scotland",
+   "src": "virgintvgo.virginmedia.com|en|2249",
    "auto": true
   },
   "name:UK-BBCI| BBC ONE SOUTH": {
@@ -6467,7 +6459,7 @@
    "auto": true
   },
   "name:UK-BBCI| BBC ONE WEST MIDLANDS": {
-   "src": "mytelly.co.uk|en|11/bbc-one-west-midlands",
+   "src": "freeview.co.uk|en|64320#4161",
    "auto": true
   },
   "name:UK-BBCI| BBC PARLIAMENT": {
@@ -6705,11 +6697,11 @@
    "auto": true
   },
   "name:UK-NOWTV| SKY ACTION FHD": {
-   "src": "epgshare01.online|en|UK1#Sky.Action.HD.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Action.uk",
    "auto": true
   },
   "name:UK-NOWTV| SKY ACTION HD": {
-   "src": "epgshare01.online|en|UK1#Sky.Action.HD.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Action.uk",
    "auto": true
   },
   "name:UK-NOWTV| SKY ATLANTIC FHD": {
@@ -6761,11 +6753,11 @@
    "auto": true
   },
   "name:UK-NOWTV| SKY GREATS FHD": {
-   "src": "epgshare01.online|en|UK1#Sky.Greats.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Greats.HD.uk",
    "auto": true
   },
   "name:UK-NOWTV| SKY GREATS HD": {
-   "src": "epgshare01.online|en|UK1#Sky.Greats.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Greats.HD.uk",
    "auto": true
   },
   "name:UK-NOWTV| SKY HISTORY FHD": {
@@ -7021,7 +7013,7 @@
    "auto": true
   },
   "name:UK| BBC ONE SCOTLAND HEVC": {
-   "src": "mytelly.co.uk|en|2/bbc-one-scotland",
+   "src": "virgintvgo.virginmedia.com|en|2249",
    "auto": true
   },
   "name:UK| BBC ONE SOUTH WEST": {
@@ -7041,7 +7033,7 @@
    "auto": true
   },
   "name:UK| BBC ONE WEST MIDLANDS": {
-   "src": "mytelly.co.uk|en|11/bbc-one-west-midlands",
+   "src": "freeview.co.uk|en|64320#4161",
    "auto": true
   },
   "name:UK| BBC ONE YK LI": {
@@ -7504,7 +7496,7 @@
    "src": "tv24.co.uk|en|rt-hd"
   },
   "name:UK| RTE 1 HEVC FHD": {
-   "src": "mytelly.co.uk|en|1856/rte-one-hd",
+   "src": "sky.com|en|GB#2816",
    "auto": true
   },
   "name:UK| RTE JR": {
@@ -7583,7 +7575,7 @@
    "auto": true
   },
   "name:UK| SKY PREMIERE +1": {
-   "src": "epgshare01.online|en|UK1#Sky.Premiere.uk",
+   "src": "epgshare01.online|en|UK1#SkyPremiereHD.uk",
    "offset": 1,
    "auto": true
   },
@@ -9135,7 +9127,7 @@
    "auto": true
   },
   "ukBBC1 East Midlands": {
-   "src": "mytelly.co.uk|en|10/bbc-one-east-midlands",
+   "src": "sky.com|en|GB#3006",
    "auto": true
   },
   "UpliftingEntertainment.us": {
@@ -9370,7 +9362,7 @@
    "auto": true
   },
   "ViceOnTV.us": {
-   "src": "epgshare01.online|en|US2#Vice.HD.us2",
+   "src": "epgshare01.online|en|US2#Vice.us2",
    "auto": true
   },
   "VirginMediaOne.ie": {
