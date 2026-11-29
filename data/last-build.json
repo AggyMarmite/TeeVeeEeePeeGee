@@ -1,51 +1,51 @@
 {
- "built": "2026-11-28T23:49",
- "channels": 2384,
- "programmes": 190076,
- "noListings": 41,
- "withLogo": 1935,
- "xmlMB": 94.3,
- "gzMB": 12.7,
+ "built": "2026-11-29T07:47",
+ "channels": 2404,
+ "programmes": 197915,
+ "noListings": 115,
+ "withLogo": 1931,
+ "xmlMB": 97.9,
+ "gzMB": 13,
  "bySite": {
   "epgshare01.online": [
-   1514,
-   4
+   1512,
+   9
   ],
   "sky.com": [
-   422,
-   0
+   410,
+   6
   ],
   "tvinsider.com": [
    31,
    0
   ],
   "directv.com": [
-   267,
-   0
+   266,
+   5
   ],
   "freeview.co.uk": [
-   69,
+   52,
    0
   ],
   "tv24.co.uk": [
    0,
-   29
-  ],
-  "virgintvgo.virginmedia.com": [
-   20,
-   1
-  ],
-  "player.ee.co.uk": [
-   11,
-   0
+   51
   ],
   "mytelly.co.uk": [
    0,
-   7
+   42
+  ],
+  "virgintvgo.virginmedia.com": [
+   12,
+   1
+  ],
+  "player.ee.co.uk": [
+   6,
+   0
   ],
   "dazn.com": [
-   9,
-   0
+   0,
+   1
   ]
  },
  "epgshare": {
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "Bravo Canada HD = Bravo.Canada.HD.ca2",
-     "ATN Colors = ATN.Colors.ca2",
-     "Hollywood Suite 2000s = Hollywood.Suite.2000s.ca2",
-     "CTV Edmonton = CTV.Edmonton.ca2",
-     "MCTV/CTV North Bay = MCTV/CTV.North.Bay.ca2",
-     "Global Durham = Global.Durham.ca2"
+     "Crave2 = Crave2.ca2",
+     "CNN HD = CNN.HD.ca2",
+     "Stingray RETRO HD = Stingray.RETRO.HD.ca2",
+     "NFL Network ALT - Canadian Feed = NFL.Network.ALT.-.Canadian.Feed.ca2",
+     "CIIT = CIIT.ca2",
+     "NBA LEAGUE PASS HD 0 = NBA.LEAGUE.PASS.HD.0.ca2"
     ]
    },
    "IE1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 311
+    "programmes": 301
    },
    "IE1": {
-    "channels": 3,
-    "withListings": 3,
-    "programmes": 259
+    "channels": 2,
+    "withListings": 2,
+    "programmes": 136
    },
    "UK1": {
-    "channels": 36,
-    "withListings": 32,
-    "programmes": 2415
+    "channels": 40,
+    "withListings": 31,
+    "programmes": 2184
    },
    "US2": {
     "channels": 225,
     "withListings": 225,
-    "programmes": 19333
+    "programmes": 18916
    },
    "US_LOCALS1": {
     "channels": 921,
     "withListings": 921,
-    "programmes": 87186
+    "programmes": 88956
    },
    "US_SPORTS1": {
     "channels": 22,
@@ -150,5 +150,5 @@
    }
   }
  },
- "logoFails": 63
+ "logoFails": 62
 }

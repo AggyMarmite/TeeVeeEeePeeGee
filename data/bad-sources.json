@@ -1,7 +1,7 @@
 {
  "dazn.com|es|es#1o8qrrfzjsf0r1gh6jmd74rbi2": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "directv.com|en|01ea1d5d-dd94-4db1-9eef-4a1f5979251b": {
   "reason": "notice",
@@ -13,23 +13,23 @@
  },
  "directv.com|en|23d4fb04-2b56-4a9e-9066-47022a5e164f": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "directv.com|en|2fa52b7a-1118-4922-9e38-662df44f5225": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
- "directv.com|en|4428ff9c-a80a-409f-8fa4-f5ed43a11891": {
+ "directv.com|en|ab074342-55eb-4db8-bbe4-f5b15b17e737": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
- "directv.com|en|47c10a14-e199-4bdf-82ef-78deb343d8d8": {
+ "directv.com|en|cfaf4c6b-fc72-4b3a-af5d-be8074adfbe1": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "directv.com|en|e68a9f77-7585-4b8a-a365-efffe5531d25": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "directv.com|en|fd7bb93b-6935-4eb7-bf9f-e7b7546f60b7": {
   "reason": "notice",
@@ -37,47 +37,39 @@
  },
  "epgshare01.online|en|UK1#CITV.uk": {
   "reason": "empty",
-  "since": "2026-11-26"
- },
- "epgshare01.online|en|UK1#Channel.5.uk": {
-  "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "epgshare01.online|en|UK1#Court.TV.uk": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "epgshare01.online|en|UK1#Gems.TV.uk": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "epgshare01.online|en|UK1#London.Live.uk": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "epgshare01.online|en|UK1#NBCNewsNowHD.uk": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "epgshare01.online|en|UK1#Nat.Geo+1.uk": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "epgshare01.online|en|UK1#PTV.Global.uk": {
   "reason": "empty",
-  "since": "2026-11-26"
- },
- "epgshare01.online|en|UK1#Sky.Crime+1.uk": {
-  "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "epgshare01.online|en|UK1#SkyPremiere+1.uk": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "epgshare01.online|en|UK1#WION.HD.uk": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "epgshare01.online|en|US2#Fox.Sports.4K.us2": {
   "reason": "empty",
@@ -95,10 +87,6 @@
   "reason": "empty",
   "since": "2026-11-28"
  },
- "mytelly.co.uk|en|1/bbc-one-northern-ireland": {
-  "reason": "empty",
-  "since": "2026-11-26"
- },
  "mytelly.co.uk|en|10/bbc-one-east-midlands": {
   "reason": "empty",
   "since": "2026-11-28"
@@ -109,7 +97,7 @@
  },
  "mytelly.co.uk|en|1076/eurosport-2": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|11/bbc-one-west-midlands": {
   "reason": "empty",
@@ -117,7 +105,7 @@
  },
  "mytelly.co.uk|en|12/bbc-one-yorkshire": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|129/discovery-science": {
   "reason": "empty",
@@ -129,7 +117,7 @@
  },
  "mytelly.co.uk|en|1355/sky-showcase-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|14/bbc-one-north-west": {
   "reason": "empty",
@@ -145,7 +133,7 @@
  },
  "mytelly.co.uk|en|1524/food-network-1": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|153/discovery-turbo": {
   "reason": "empty",
@@ -169,19 +157,15 @@
  },
  "mytelly.co.uk|en|1649/rte-jr": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|1653/cartoon-network-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|1654/itv1-meridian-hd": {
   "reason": "empty",
   "since": "2026-11-27"
- },
- "mytelly.co.uk|en|1655/itv1-granada-hd": {
-  "reason": "empty",
-  "since": "2026-11-26"
  },
  "mytelly.co.uk|en|1663/bbc-one-channel-islands": {
   "reason": "empty",
@@ -195,33 +179,17 @@
   "reason": "empty",
   "since": "2026-11-28"
  },
- "mytelly.co.uk|en|1745/eurosport-2-hd": {
-  "reason": "empty",
-  "since": "2026-11-26"
- },
  "mytelly.co.uk|en|1770/bbc-one-northern-ireland-hd": {
   "reason": "empty",
   "since": "2026-11-28"
- },
- "mytelly.co.uk|en|1776/bbc-one-scotland-hd": {
-  "reason": "empty",
-  "since": "2026-11-26"
  },
  "mytelly.co.uk|en|1856/rte-one-hd": {
   "reason": "empty",
   "since": "2026-11-28"
  },
- "mytelly.co.uk|en|1863/london-live": {
-  "reason": "empty",
-  "since": "2026-11-26"
- },
  "mytelly.co.uk|en|19/bbc-two-northern-ireland": {
   "reason": "empty",
   "since": "2026-11-28"
- },
- "mytelly.co.uk|en|1900/itvbe": {
-  "reason": "empty",
-  "since": "2026-11-26"
  },
  "mytelly.co.uk|en|1930/itvbe-hd": {
   "reason": "empty",
@@ -233,7 +201,7 @@
  },
  "mytelly.co.uk|en|1999/itv1-tyne-tees-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|2/bbc-one-scotland": {
   "reason": "empty",
@@ -245,15 +213,15 @@
  },
  "mytelly.co.uk|en|2156/bbc-two-northern-ireland-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|222/sky-showcase": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|2352/sky-max": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|2353/sky-max-hd": {
   "reason": "empty",
@@ -261,11 +229,11 @@
  },
  "mytelly.co.uk|en|2363/bbc-one-channel-islands-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|2365/bbc-one-east-midlands-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|2366/bbc-one-london-hd": {
   "reason": "empty",
@@ -273,35 +241,27 @@
  },
  "mytelly.co.uk|en|2367/bbc-one-north-east-cumbria-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|2368/bbc-one-north-west-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|2370/bbc-one-south-east-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|2372/bbc-one-south-west-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|2374/bbc-one-west-midlands-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
- },
- "mytelly.co.uk|en|2376/bbc-one-yorkshire-hd": {
-  "reason": "empty",
-  "since": "2026-11-26"
- },
- "mytelly.co.uk|en|275/eurosport-1": {
-  "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|35/itv1-granada": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|37/itv1-tyne-tees": {
   "reason": "empty",
@@ -309,15 +269,15 @@
  },
  "mytelly.co.uk|en|4/bbc-one": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|48/itv1-west-country": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|49/itv1-london": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|52/bbc-two-england": {
   "reason": "empty",
@@ -329,35 +289,23 @@
  },
  "mytelly.co.uk|en|713/bbc-one-london": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|919/sky-replay": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "sky.com|en|GB#1017": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "sky.com|en|GB#4330": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "sky.com|it|IT#150": {
   "reason": "empty",
-  "since": "2026-11-26"
- },
- "tv24.co.uk|en|bbc-1-northern-ireland-hd-vm-custom": {
-  "reason": "empty",
-  "since": "2026-11-26"
- },
- "tv24.co.uk|en|bbc-1-scotland-hd-vm-custom": {
-  "reason": "empty",
-  "since": "2026-11-26"
- },
- "tv24.co.uk|en|bbc-1-wales-hd-vm-custom": {
-  "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|bbc-one-channel-islands": {
   "reason": "empty",
@@ -437,7 +385,7 @@
  },
  "tv24.co.uk|en|bbc-two-wales-hd-1": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|bbc1": {
   "reason": "empty",
@@ -445,15 +393,15 @@
  },
  "tv24.co.uk|en|bbc1-northern-ireland": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|bbc1-scotland": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|bbc1-wales": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|bbc2-england": {
   "reason": "empty",
@@ -475,14 +423,6 @@
   "reason": "empty",
   "since": "2026-11-28"
  },
- "tv24.co.uk|en|cartoon-network-uk": {
-  "reason": "empty",
-  "since": "2026-11-26"
- },
- "tv24.co.uk|en|cartoon-network-uk-hd": {
-  "reason": "empty",
-  "since": "2026-11-26"
- },
  "tv24.co.uk|en|channel-4-midlands": {
   "reason": "empty",
   "since": "2026-11-28"
@@ -493,7 +433,7 @@
  },
  "tv24.co.uk|en|cnn": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|cnn-international-hd": {
   "reason": "empty",
@@ -529,23 +469,23 @@
  },
  "tv24.co.uk|en|earth-x-tv-europe": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|eurosport-1": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|eurosport-1-hd-1": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|eurosport-2": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|eurosport-2-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|food-network-1": {
   "reason": "empty",
@@ -553,11 +493,7 @@
  },
  "tv24.co.uk|en|free-sports": {
   "reason": "empty",
-  "since": "2026-11-26"
- },
- "tv24.co.uk|en|gems-tv": {
-  "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|hgtv": {
   "reason": "notice",
@@ -573,7 +509,7 @@
  },
  "tv24.co.uk|en|itv-be": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|itv-be-hd": {
   "reason": "empty",
@@ -589,11 +525,11 @@
  },
  "tv24.co.uk|en|itv-granada-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|itv-meridan-south-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|itv-meridian-north-hd": {
   "reason": "empty",
@@ -605,7 +541,7 @@
  },
  "tv24.co.uk|en|itv-yorkshire-east-hd": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|itv-yorkshire-west-hd": {
   "reason": "empty",
@@ -631,21 +567,17 @@
   "reason": "empty",
   "since": "2026-11-28"
  },
- "tv24.co.uk|en|itv1-tyne-tees-south": {
-  "reason": "empty",
-  "since": "2026-11-26"
- },
  "tv24.co.uk|en|itvbe-hd": {
   "reason": "empty",
   "since": "2026-11-28"
  },
  "tv24.co.uk|en|mtv-music": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|mtvive-hd-1-l": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|nick-junior": {
   "reason": "empty",
@@ -680,8 +612,8 @@
   "since": "2026-11-28"
  },
  "tv24.co.uk|en|sky-sport-news": {
-  "reason": "foreign",
-  "since": "2026-11-15"
+  "reason": "empty",
+  "since": "2026-11-29"
  },
  "tv24.co.uk|en|sky-sports-box-office-hd": {
   "reason": "empty",
@@ -735,20 +667,12 @@
   "reason": "empty",
   "since": "2026-11-28"
  },
- "virgintvgo.virginmedia.com|en|1548": {
-  "reason": "empty",
-  "since": "2026-11-26"
- },
  "virgintvgo.virginmedia.com|en|1595": {
   "reason": "empty",
   "since": "2026-11-27"
  },
- "virgintvgo.virginmedia.com|en|1767": {
-  "reason": "empty",
-  "since": "2026-11-26"
- },
  "virgintvgo.virginmedia.com|en|2141": {
   "reason": "empty",
-  "since": "2026-11-26"
+  "since": "2026-11-29"
  }
 }

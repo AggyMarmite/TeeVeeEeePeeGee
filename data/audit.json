@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T23:49",
+ "built": "2026-11-29T07:47",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -24,12 +24,6 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
-  },
-  {
-   "ch": "UK| BBC ONE SOUTH EAST",
-   "src": "BBC ONE South · freeview.co.uk South",
-   "score": 85,
-   "auto": true
   },
   {
    "ch": "UK| TNT ULTIMATE 4K+ [LIVE-EVENT]",
@@ -90,12 +84,6 @@
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
    "auto": false
-  },
-  {
-   "ch": "UK| ITV 1 Granada FHD",
-   "src": "ITV1 HD · sky.com London",
-   "score": 88,
-   "auto": true
   },
   {
    "ch": "UK| ITV WALES",
@@ -900,6 +888,18 @@
    "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
+  },
+  {
+   "ch": "US| ABC 10 (WPLG) MIAMI",
+   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 6 PHILADELPHIA PA (WPVI)",
+   "src": "WPVI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
   }
  ],
  "sharedIds": [
@@ -1021,6 +1021,13 @@
    ]
   },
   {
+   "tvgId": "UK| ITV 1",
+   "names": [
+    "UK| ITV YORKSHIRE EAST",
+    "UK| ITV YORKSHIRE WEST"
+   ]
+  },
+  {
    "tvgId": "US-PBS (KCTS) Seattle, WA",
    "names": [
     "US| PBS HD",
@@ -1058,19 +1065,8 @@
    ]
   }
  ],
- "stale": [
-  {
-   "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
-   "hoursAhead": 2,
-   "src": "directv.com"
-  }
- ],
+ "stale": [],
  "gaps": [
-  {
-   "ch": "US| CBS HD",
-   "hours": 7,
-   "src": "tvinsider.com"
-  },
   {
    "ch": "US| MAV TV",
    "hours": 5,
@@ -1083,7 +1079,7 @@
   },
   {
    "ch": "US| PBS HD",
-   "hours": 8,
+   "hours": 7,
    "src": "tvinsider.com"
   }
  ],
@@ -1118,119 +1114,116 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1472,
+   "+0000": 1470,
    "-0500": 30
   },
   "sky.com": {
-   "+0000": 380
+   "+0000": 368
   },
   "directv.com": {
-   "+0000": 267
+   "+0000": 266
   },
   "tvinsider.com": {
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 68
+   "+0000": 51
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 19
-  },
-  "player.ee.co.uk": {
    "+0000": 11
   },
-  "dazn.com": {
-   "+0000": 9
+  "player.ee.co.uk": {
+   "+0000": 6
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sat 23:30 The Lady in the Van",
-   "Sun 01:10 Weather for the Week Ahead",
-   "Sun 01:15 Joins BBC News",
    "Sun 06:00 BBC News",
    "Sun 07:55 Match of the Day",
-   "Sun 09:00 Sunday with Laura Kuenssberg"
+   "Sun 09:00 Sunday with Laura Kuenssberg",
+   "Sun 10:00 Politics London",
+   "Sun 10:30 Homes Under the Hammer",
+   "Sun 11:30 Bargain Hunt"
   ],
   "UK| ITV 1 <- ITV1 HD · sky.com": [
-   "Sat 23:10 English Football League Highlights",
-   "Sun 00:35 Shop on TV",
-   "Sun 03:00 Grantchester",
-   "Sun 03:50 Unwind with ITV",
-   "Sun 05:00 Deal or No Deal",
-   "Sun 06:00 James Martin&apos;s French Adventure"
+   "Sun 06:25 Wicked",
+   "Sun 09:25 ITV News",
+   "Sun 09:30 New: Love Your Weekend with Alan Titchmarsh",
+   "Sun 11:30 Cooking with the Stars",
+   "Sun 12:00 ITV News",
+   "Sun 12:15 Scotland v Argentina: Nations Championship"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sat 22:00 Live NBA: Magic @ Wizards",
-   "Sun 00:30 Sky Sports News",
-   "Sun 01:00 Live DP World Tour Golf",
-   "Sun 06:00 Sky Sports News",
    "Sun 07:00 Sky Sports Breakfast",
-   "Sun 08:00 Sky Sports Breakfast"
+   "Sun 08:00 Sky Sports Breakfast",
+   "Sun 09:00 Sunday Supplement",
+   "Sun 11:00 Super Sunday Matchday",
+   "Sun 11:30 Live EFL: Swansea City v Cardiff",
+   "Sun 14:00 Live PL: Sunderland v Spurs"
   ],
   "F1| SKY SPORTS F1 <- SkySpF1 UHD · sky.com": [
-   "Sat 23:15 Qatar F2: Sprint",
-   "Sun 00:25 Kimi Antonelli - World Champion",
-   "Sun 00:35 Qatar F1 GP: Practice 3",
-   "Sun 01:50 Qatar F1 GP: Qualifying",
-   "Sun 03:55 Nico Rosberg on Teammates",
-   "Sun 04:00 The Best of Barcelona 2026"
+   "Sun 07:00 Qatar F1 GP: Practice 3",
+   "Sun 08:15 Qatar F1 GP: Qualifying",
+   "Sun 10:15 Ted&apos;s Quali Notebook: Qatar",
+   "Sun 10:45 Qatar F2: Sprint",
+   "Sun 11:50 Carlos Sainz Sr & Bernie Collins",
+   "Sun 11:55 Live Qatar F2: Feature Race"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sat 23:30 NBC Nightly News With Tom Llamas",
-   "Sun 00:00 Live: Big Ten Countdown",
-   "Sun 00:30 Live: College Football",
-   "Sun 04:00 Live: News 4 NY at 11",
-   "Sun 04:29 Saturday Night Live",
-   "Sun 06:03 The Fall and Rise of Reggie Dinkins"
+   "Sun 07:32 Open House NYC",
+   "Sun 08:02 Open House NYC",
+   "Sun 08:30 Open House Outrageous",
+   "Sun 09:00 Open House NYC",
+   "Sun 09:30 Bathroom Makeover",
+   "Sun 10:00 The Coach Harbaugh Show"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sat 23:30 Live: College Football Scoreboard",
-   "Sun 00:00 Live: College Football",
-   "Sun 03:00 Live: College Football Scoreboard",
-   "Sun 03:30 Live: College Basketball",
-   "Sun 05:30 Live: SportsCenter",
-   "Sun 06:30 Live: SportsCenter"
+   "Sun 07:30 SportsCenter",
+   "Sun 08:00 College Football Final",
+   "Sun 09:00 NFL Matchup",
+   "Sun 09:30 College Football",
+   "Sun 11:30 NFL Matchup",
+   "Sun 12:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sat 23:00 CNN Newsroom",
-   "Sun 00:00 CNN Newsroom",
-   "Sun 01:00 Death Cap: The Mushroom Murders",
-   "Sun 02:00 Death Cap: The Mushroom Murders",
-   "Sun 03:00 Death Cap: The Mushroom Murders",
-   "Sun 04:00 Death Cap: The Mushroom Murders"
+   "Sun 07:00 How It Really Happened",
+   "Sun 08:00 How It Really Happened",
+   "Sun 09:00 CNN Newsroom Live",
+   "Sun 10:00 CNN Newsroom Live",
+   "Sun 11:00 CNN This Morning Weekend",
+   "Sun 12:00 CNN This Morning Weekend"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sat 23:30 Live: College Football",
-   "Sun 03:00 Live: College Football",
-   "Sun 06:30 KTLA 5 News at 10",
-   "Sun 07:00 KTLA 5 News at 11",
    "Sun 07:35 KTLA 5 Sports Final",
-   "Sun 08:05 The Silver and Black Show"
+   "Sun 08:05 The Silver and Black Show",
+   "Sun 08:35 The Big Bang Theory",
+   "Sun 09:05 The Big Bang Theory",
+   "Sun 09:35 Police 24/7",
+   "Sun 10:02 Lung Cancer from Asbestos?"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sat 22:30 F1 Qatar GP Qualifying Highlights",
-   "Sun 00:00 The Northman",
-   "Sun 02:25 Ramsay&apos;s Kitchen Nightmares USA",
-   "Sun 03:20 The Dog House",
-   "Sun 04:15 The Simpsons",
-   "Sun 04:40 The Simpsons"
+   "Sun 07:40 Cheers",
+   "Sun 08:05 Cheers",
+   "Sun 08:35 Everybody Loves Raymond",
+   "Sun 09:00 Everybody Loves Raymond",
+   "Sun 09:30 Everybody Loves Raymond",
+   "Sun 09:55 The Simpsons"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Sat 23:40 Would I Lie To You?",
-   "Sun 00:20 Would I Lie To You?",
-   "Sun 01:00 Have I Got a Bit More News for You",
-   "Sun 02:00 Live at the Apollo",
-   "Sun 03:00 World&apos;s Most Dangerous Roads",
-   "Sun 04:00 Teleshopping"
+   "Sun 07:45 Yukon Gold",
+   "Sun 08:40 Yukon Gold",
+   "Sun 09:40 Yukon Gold",
+   "Sun 10:40 Red Bull Soapbox Race",
+   "Sun 11:40 Red Bull Soapbox Race",
+   "Sun 12:40 Our Guy in Colombia"
   ]
  },
- "doubleEscaped": 5,
+ "doubleEscaped": 4,
  "counts": {
-  "weakMatches": 1209,
-  "sharedIds": 21,
-  "stale": 1,
-  "gaps": 4,
+  "weakMatches": 1187,
+  "sharedIds": 22,
+  "stale": 0,
+  "gaps": 3,
   "overlaps": 0,
   "badTimes": 5,
   "offsets": 0
