@@ -1,18 +1,18 @@
 {
- "built": "2026-11-29T18:04",
- "channels": 1578,
- "programmes": 105470,
- "noListings": 111,
- "withLogo": 1129,
- "xmlMB": 51,
- "gzMB": 6.9,
+ "built": "2026-11-30T00:35",
+ "channels": 1528,
+ "programmes": 127239,
+ "noListings": 61,
+ "withLogo": 1085,
+ "xmlMB": 61.1,
+ "gzMB": 8,
  "bySite": {
   "epgshare01.online": [
-   647,
-   62
+   649,
+   5
   ],
   "sky.com": [
-   421,
+   416,
    0
   ],
   "tvinsider.com": [
@@ -24,24 +24,24 @@
    0
   ],
   "freeview.co.uk": [
-   68,
+   69,
    0
   ],
   "tv24.co.uk": [
    0,
-   32
-  ],
-  "mytelly.co.uk": [
-   0,
-   15
+   40
   ],
   "virgintvgo.virginmedia.com": [
-   16,
+   15,
    2
   ],
   "player.ee.co.uk": [
-   8,
+   11,
    0
+  ],
+  "mytelly.co.uk": [
+   0,
+   14
   ],
   "dazn.com": [
    9,
@@ -75,34 +75,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "QVC Style HD = QVC.Style.HD.uk",
-     "GREAT! movies = GREAT!.movies.uk",
-     "BBC One Sth HD = BBC.One.Sth.HD.uk",
-     "Smooth = Smooth.uk",
-     "BBC One EastHD = BBC.One.EastHD.uk",
-     "QUEST = QUEST.uk"
+     "TWR = TWR.uk",
+     "DMAX = DMAX.uk",
+     "ID = ID.uk",
+     "Virgin Media One +1 = Virgin.Media.One.+1.uk",
+     "BBC One NE and C HD = BBC.One.NE.and.C.HD.uk",
+     "Cartoonito = Cartoonito.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "PBS Stream = PBS.Stream.us2",
-     "Jewish Life TV = Jewish.Life.TV.us2",
-     "Game+ Game Plus HD = Game+.Game.Plus.HD.us2",
-     "DirecTV - MLB Extra Innings - MLBEI = DirecTV.-.MLB.Extra.Innings.-.MLBEI.us2",
-     "The Weather Channel HD = The.Weather.Channel.HD.us2",
-     "MLS Direct Kick - Direct TV - MLSSO = MLS.Direct.Kick.-.Direct.TV.-.MLSSO.us2"
+     "CSPAN3 = CSPAN3.us2",
+     "ESTRELLA NEWS = ESTRELLA.NEWS.us2",
+     "MSG SportsZone = MSG.SportsZone.us2",
+     "Vevo Hip-Hop = Vevo.Hip-Hop.us2",
+     "Great American Romcoms = Great.American.Romcoms.us2",
+     "Cinevault Classics = Cinevault.Classics.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "K28JL-D = K28JL-D.us_locals1",
-     "K17MY-D = K17MY-D.us_locals1",
-     "CJOH-DT = CJOH-DT.us_locals1",
-     "WGRZ-DT = WGRZ-DT.us_locals1",
-     "W15CO-D = W15CO-D.us_locals1",
-     "K30AF-D = K30AF-D.us_locals1"
+     "K49AS-D = K49AS-D.us_locals1",
+     "WNAC-DT = WNAC-DT.us_locals1",
+     "KPXJ-DT = KPXJ-DT.us_locals1",
+     "WMDN-DT = WMDN-DT.us_locals1",
+     "WDAZ-DT = WDAZ-DT.us_locals1",
+     "KHDF-CD = KHDF-CD.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -119,29 +119,29 @@
   },
   "listings": {
    "CA2": {
-    "channels": 13,
-    "withListings": 13,
-    "programmes": 1249
+    "channels": 14,
+    "withListings": 14,
+    "programmes": 1352
    },
    "IE1": {
-    "channels": 3,
-    "withListings": 3,
-    "programmes": 267
+    "channels": 2,
+    "withListings": 2,
+    "programmes": 142
    },
    "UK1": {
     "channels": 36,
     "withListings": 32,
-    "programmes": 1895
+    "programmes": 2428
    },
    "US2": {
     "channels": 225,
     "withListings": 225,
-    "programmes": 16321
+    "programmes": 19641
    },
    "US_LOCALS1": {
-    "channels": 216,
-    "withListings": 170,
-    "programmes": 14219
+    "channels": 172,
+    "withListings": 172,
+    "programmes": 17470
    },
    "US_SPORTS1": {
     "channels": 22,
@@ -150,5 +150,5 @@
    }
   }
  },
- "logoFails": 63
+ "logoFails": 50
 }

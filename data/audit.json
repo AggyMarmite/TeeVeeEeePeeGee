@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T18:04",
+ "built": "2026-11-30T00:35",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -18,6 +18,12 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
+  },
+  {
+   "ch": "UK| BBC ONE NORTHERN IRELAND FHD",
+   "src": "BBC1 · tv24.co.uk",
+   "score": 84,
+   "auto": true
   },
   {
    "ch": "UK| BBC ONE SOUTH EAST",
@@ -86,28 +92,16 @@
    "auto": false
   },
   {
+   "ch": "UK| ITV 1 Granada FHD",
+   "src": "ITV1 HD · sky.com London",
+   "score": 88,
+   "auto": true
+  },
+  {
    "ch": "UK| ITV WALES",
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
    "auto": false
-  },
-  {
-   "ch": "US| CBS 14 (KGWC) CASPER",
-   "src": "KGWC-DT · epgshare01.online US_LOCALS1 US",
-   "score": 86,
-   "auto": true
-  },
-  {
-   "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 10 WICHITA KS (KAKE)",
-   "src": "KAKE-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
   },
   {
    "ch": "US| ABC 3 LAFAYETTE LA (KATC)",
@@ -116,39 +110,9 @@
    "auto": true
   },
   {
-   "ch": "US| ABC 7 SAN FRANCISCO CA (KGO)",
-   "src": "KGO-LD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 8 LINCOLN NE (KLKN)",
-   "src": "KLKN-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
    "ch": "US| ABC 4 SEATTLE WA (KOMO)",
    "src": "KOMO-DT · epgshare01.online CA2 CA",
    "score": 81,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 8 TULSA OK (KTUL)",
-   "src": "KTUL-LD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 18 BUTTE MT (KWYB)",
-   "src": "KWYB-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
    "auto": true
   },
   {
@@ -200,12 +164,6 @@
    "auto": true
   },
   {
-   "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
    "ch": "US| ABC 5 BOSTON MA (WCVB)",
    "src": "WCVB-DT · epgshare01.online CA2 CA",
    "score": 81,
@@ -218,12 +176,6 @@
    "auto": true
   },
   {
-   "ch": "US| ABC 9 ORLANDO FL (WFTV)",
-   "src": "WFTV-LD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
    "ch": "US| ABC 11 LOUISVILLE KY (WHAS)",
    "src": "WHAS-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
@@ -231,7 +183,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -272,12 +224,6 @@
    "auto": true
   },
   {
-   "ch": "US| ABC 8 PORTLAND ME (WMTW)",
-   "src": "WMTW-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
    "ch": "US| ABC 32 MONTGOMERY AL (WNCF)",
    "src": "WNCF-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
@@ -296,20 +242,8 @@
    "auto": true
   },
   {
-   "ch": "US| ABC 2 ATLANTA GA (WSB)",
-   "src": "WSB-LD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
    "ch": "US| ABC 3 HARRISBURG IL (WSIL)",
    "src": "WSIL-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 9 CHARLOTTE NC (WSOC)",
-   "src": "WSOC-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -362,12 +296,6 @@
    "auto": true
   },
   {
-   "ch": "US| CBS 7 SEATTLE WA (KIRO)",
-   "src": "KIRO-LD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
    "ch": "US| CBS 10 LAFAYETTE LA (KLFY)",
    "src": "KLFY-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
@@ -376,18 +304,6 @@
   {
    "ch": "US| CBS 8 MONROE LA (KNOE)",
    "src": "KNOE-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 13 TUCSON AZ (KOLD)",
-   "src": "KOLD-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 6 TULSA OK (KOTV)",
-   "src": "KOTV-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -428,12 +344,6 @@
    "auto": true
   },
   {
-   "ch": "US| CBS 2 NEW YORK NY (WCBS)",
-   "src": "WCBS-LD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
    "ch": "US| CBS 3 CHAMPAIGN IL (WCIA)",
    "src": "WCIA-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
@@ -448,12 +358,6 @@
   {
    "ch": "US| CBS 5 GREEN BAY WI (WFRV)",
    "src": "WFRV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 4 ROCK ISLAND IL (WHBF)",
-   "src": "WHBF-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -543,7 +447,7 @@
   },
   {
    "ch": "US| CBS 19 CLEVELAND OH (WOIO)",
-   "src": "WOIO-DT · epgshare01.online US_LOCALS1 US",
+   "src": "WOIO-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -609,7 +513,7 @@
   },
   {
    "ch": "US| CBS 9 CADILLAC MI (WWTV)",
-   "src": "WWTV-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WWTV-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -646,12 +550,6 @@
   {
    "ch": "US| CW 58 NASHVILLE TN (WNAB)",
    "src": "WNAB-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CW 23 BUFFALO NY (WNLO)",
-   "src": "WNLO-CD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -699,50 +597,8 @@
   },
   {
    "ch": "US| FOX 13 SEATTLE WA (KCPQ)",
-   "src": "KCPQ-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 51 LINCOLN NE (KFXL)",
-   "src": "KFXL-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 34 LUBBOCK TX (KJTV)",
-   "src": "KJTV-CD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 26 FRESNO CA (KMPH)",
-   "src": "KMPH-CD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 11 RENO NV (KRXI)",
-   "src": "KRXI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 17 MISSOULA MT (KTMF)",
-   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 2 SAN FRANCISCO CA (KTVU)",
-   "src": "KTVU-LD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 19 VICTORIA TX (KVCT)",
-   "src": "KVCT-LD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
+   "src": "KCPQ-DT · epgshare01.online CA2 CA",
+   "score": 81,
    "auto": true
   },
   {
@@ -813,7 +669,7 @@
   },
   {
    "ch": "US| FOX 43 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -884,12 +740,6 @@
    "auto": true
   },
   {
-   "ch": "US| FOX 29 PHILADELPHIA PA (WTXF)",
-   "src": "WTXF-LD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
    "ch": "US| FOX 36 TOLEDO OH (WUPW)",
    "src": "WUPW-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
@@ -898,6 +748,156 @@
   {
    "ch": "US| FOX 8 NEW ORLEANS LA (WVUE)",
    "src": "WVUE-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| FOX 59 INDIANAPOLIS IN (WXIN)",
+   "src": "WXIN-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| FOX 19 NEWPORT KY (WXIX)",
+   "src": "WXIX-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| FOX 17 GRAND RAPIDS MI (WXMI)",
+   "src": "WXMI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| FOX 25 GULFPORT MS (WXXV)",
+   "src": "WXXV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| FOX 17 NASHVILLE TN (WZTV)",
+   "src": "WZTV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| MY 49 PADUCAH KY (WDKA)",
+   "src": "WDKA-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| MY 30 NASHVILLE TN (WUXP)",
+   "src": "WUXP-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| MY 50 CHICAGO IL (WPWR)",
+   "src": "WPWR-DT · epgshare01.online US_LOCALS1 US",
+   "score": 86,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 5 ALEXANDRIA LA (KALB)",
+   "src": "KALB-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 10 WEST MONROE LA (KTVE)",
+   "src": "KTVE-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 20 FORT MYERS FL (WBBH)",
+   "src": "WBBH-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 10 BOSTON MA (WBTS)",
+   "src": "WBTS-CD · epgshare01.online CA2 CA",
+   "score": 81,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 4 COLUMBUS OH (WCMH)",
+   "src": "WCMH-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 7 HATTIESBURG MS (WDAM)",
+   "src": "WDAM-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 4 DETROIT MI (WDIV)",
+   "src": "WDIV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 6 NEW ORLEANS LA (WDSU)",
+   "src": "WDSU-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 2 DAYTON OH (WDTN)",
+   "src": "WDTN-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 25 CLIO MI (WEYI)",
+   "src": "WEYI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 14 EVANSVILLE IN (WFIE)",
+   "src": "WFIE-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 26 GREEN BAY WI (WGBA)",
+   "src": "WGBA-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 30 MERIDIAN MS (WGBC)",
+   "src": "WGBC-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 10 ONONDAGA MI (WILX)",
+   "src": "WILX-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 3 JACKSON MS (WLBT)",
+   "src": "WLBT-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 18 LEXINGTON KY (WLEX)",
+   "src": "WLEX-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 8 LIMA OH (WLIO)",
+   "src": "WLIO-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   }
@@ -923,13 +923,6 @@
    "names": [
     "D+| ID",
     "UK| INVESTIGATION DISCOVERY"
-   ]
-  },
-  {
-   "tvgId": "KCAL.us",
-   "names": [
-    "US| CBS 14 (KGWC) CASPER",
-    "US| CBS 9 LOS ANGELES CA (KCAL)"
    ]
   },
   {
@@ -1026,16 +1019,6 @@
  "stale": [],
  "gaps": [
   {
-   "ch": "US| MAV TV",
-   "hours": 5,
-   "src": "tvinsider.com"
-  },
-  {
-   "ch": "US| MAV TV HD",
-   "hours": 5,
-   "src": "tvinsider.com"
-  },
-  {
    "ch": "US| PBS HD",
    "hours": 7,
    "src": "tvinsider.com"
@@ -1055,7 +1038,7 @@
   },
   {
    "ch": "TV| TASTEMADE HOME ᴿᴬᵂ",
-   "bad": 1,
+   "bad": 2,
    "src": "epgshare01.online"
   },
   {
@@ -1072,11 +1055,11 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 607,
+   "+0000": 609,
    "-0500": 29
   },
   "sky.com": {
-   "+0000": 379
+   "+0000": 374
   },
   "directv.com": {
    "+0000": 267
@@ -1085,13 +1068,13 @@
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 66
+   "+0000": 67
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 15
+   "+0000": 14
   },
   "player.ee.co.uk": {
-   "+0000": 8
+   "+0000": 11
   },
   "dazn.com": {
    "+0000": 9
@@ -1099,92 +1082,92 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sun 17:40 Antiques Roadshow",
-   "Sun 18:40 Heal with the Princess of Wales",
-   "Sun 19:15 Strictly Come Dancing",
-   "Sun 20:00 Blue Planet III",
-   "Sun 21:00 The Witch Farm",
-   "Sun 22:00 BBC Weekend News"
+   "Mon 00:00 The Graham Norton Show",
+   "Mon 00:50 Weather for the Week Ahead",
+   "Mon 00:55 Joins BBC News",
+   "Mon 06:00 Breakfast",
+   "Mon 09:30 Morning Live",
+   "Mon 10:45 Farm 999"
   ],
   "UK| ITV 1 <- ITV1 HD · sky.com": [
-   "Sun 15:45 France v South Africa: Nations Championship",
-   "Sun 19:10 Who Wants to Be a...",
-   "Sun 20:00 Emmerdale",
-   "Sun 20:30 Coronation Street",
-   "Sun 21:00 New: I&apos;m a Celebrity... Get Me",
-   "Sun 22:30 New: Sorry, I Didn&apos;t Know"
+   "Mon 00:00 The Debrief with Dan and ROG",
+   "Mon 01:05 Shop on TV",
+   "Mon 02:50 Motorsport UK",
+   "Mon 03:45 Unwind with ITV",
+   "Mon 05:00 Ainsley&apos;s Taste of the Bahamas",
+   "Mon 05:30 Clodagh: Cooking at Home"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sun 16:00 Live PL: Arsenal v Manchester City",
-   "Sun 19:30 Live NFL Falcons @ Vikings",
-   "Sun 21:15 Live NFL Seahawks @ 49ers",
    "Mon 00:30 Live Football Night In America",
    "Mon 01:10 Live NFL Raiders @ Browns",
-   "Mon 04:45 Sky Sports News"
+   "Mon 04:45 Sky Sports News",
+   "Mon 05:00 Sky Sports News",
+   "Mon 06:00 Sky Sports News",
+   "Mon 07:00 Sky Sports Breakfast"
   ],
   "F1| SKY SPORTS F1 <- SkySpF1 UHD · sky.com": [
-   "Sun 18:00 Live Chequered Flag: Qatar",
-   "Sun 19:00 Live Ted&apos;s Notebook: Qatar",
-   "Sun 19:30 Qatar F1 GP Highlights",
-   "Sun 20:30 Qatar F1 Grand Prix",
-   "Sun 22:45 Ted&apos;s Notebook: Qatar",
-   "Sun 23:15 Qatar F1 GP Highlights"
+   "Mon 00:15 Qatar F2: Feature Race",
+   "Mon 01:35 Arvid Lindblad Talks to Karun",
+   "Mon 01:45 Simon & Naomi with Liam Lawson",
+   "Mon 02:00 The Best of Barcelona 2026",
+   "Mon 02:30 The Best of Austria 2026",
+   "Mon 03:00 The Best of Britain 2026"
   ],
   "TV| A3 NEW YORK 04 WNBC NBC ᴿᴬᵂ <- A3 New York 04 WNBC NBC · directv.com": [
-   "Sun 18:00 FIS Alpine Skiing",
-   "Sun 20:00 2026 Incredible Dog Challenge",
-   "Sun 21:00 The National Dog Show",
-   "Sun 23:00 News4 NY at 6 Weekend",
-   "Sun 23:30 NBC Nightly News With Tom Llamas",
-   "Mon 00:00 Football Night in America"
+   "Mon 00:00 Football Night in America",
+   "Mon 01:15 NFL Football",
+   "Mon 04:30 News 4 NY at 11:30",
+   "Mon 05:00 Sports Final",
+   "Mon 05:30 Open House Outrageous",
+   "Mon 06:00 Open House NYC"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sun 18:00 Live: College Basketball",
-   "Sun 20:00 College Basketball Live Scoreboard",
-   "Sun 20:30 Live: College Basketball",
-   "Sun 22:30 College Basketball Live Scoreboard",
-   "Sun 23:00 Live: NCAA Women&apos;s Volleyball Selection Show",
-   "Mon 00:00 Live: SportsCenter"
+   "Mon 00:00 Live: SportsCenter",
+   "Mon 01:00 Live: SportsCenter",
+   "Mon 01:30 Cade Cunningham as Deuce Sangfroid",
+   "Mon 02:30 Portrait of an Artist: Stephen Curry",
+   "Mon 04:00 Live: SportsCenter",
+   "Mon 04:30 Live: SportsCenter With Scott Van Pelt"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sun 18:00 Fareed Zakaria GPS",
-   "Sun 19:00 CNN Newsroom With Fredricka Whitfield",
-   "Sun 20:00 CNN Newsroom With Fredricka Whitfield",
-   "Sun 21:00 CNN Newsroom With Fredricka Whitfield",
-   "Sun 22:00 CNN Newsroom",
-   "Sun 23:00 CNN Newsroom"
+   "Mon 00:00 CNN Newsroom",
+   "Mon 01:00 Top of the World",
+   "Mon 02:00 Decades In Sports",
+   "Mon 03:00 Decades In Sports",
+   "Mon 04:00 Decades In Sports",
+   "Mon 05:00 Decades In Sports"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sun 18:00 College Tip-Off 2026",
-   "Sun 19:00 Live: College Basketball",
-   "Sun 21:00 Live: College Basketball",
-   "Sun 23:00 The Big Bang Theory",
-   "Sun 23:30 Jack Hanna&apos;s Into the Wild",
-   "Mon 00:00 Jack Hanna&apos;s Into the Wild"
+   "Mon 00:30 Jack Hanna&apos;s Into the Wild",
+   "Mon 01:00 KTLA 5 News at 5",
+   "Mon 02:00 KTLA 5 News at 6",
+   "Mon 02:30 KTLA 5 News at 6:30",
+   "Mon 03:00 The Holiday",
+   "Mon 06:00 KTLA 5 News at 10"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sun 17:30 Groundhog Day",
-   "Sun 19:30 Channel 4 News",
-   "Sun 20:00 New Zealand by Train",
-   "Sun 21:00 New: Stacey Dooley&apos;s Australia:...",
-   "Sun 22:00 F1 Qatar GP Highlights",
-   "Mon 00:30 Le Mans &apos;66"
+   "Mon 00:30 Le Mans &apos;66",
+   "Mon 03:05 Ramsay&apos;s Kitchen Nightmares USA",
+   "Mon 03:55 The Simpsons",
+   "Mon 04:20 The Simpsons",
+   "Mon 04:50 Kirstie and Phil&apos;s Love It or...",
+   "Mon 05:45 Grand Designs"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Sun 18:00 Caribbean with Simon Reeve",
-   "Sun 19:00 Our Guy in Colombia",
-   "Sun 20:00 World&apos;s Most Dangerous Roads",
-   "Sun 21:00 Have I Got a Bit More News for You",
-   "Sun 22:00 Jack Dee&apos;s Help Me Tiny Big Brain",
-   "Sun 22:40 Mock the Week"
+   "Mon 00:00 Live at the Apollo",
+   "Mon 01:00 QI XL",
+   "Mon 02:00 Dave Gorman: Modern Life Is Goodish",
+   "Mon 03:00 Will & Ralf Should Know Better",
+   "Mon 04:00 Teleshopping",
+   "Mon 06:00 Teleshopping"
   ]
  },
  "doubleEscaped": 4,
  "counts": {
-  "weakMatches": 400,
-  "sharedIds": 16,
+  "weakMatches": 347,
+  "sharedIds": 15,
   "stale": 0,
-  "gaps": 3,
+  "gaps": 1,
   "overlaps": 0,
   "badTimes": 5,
   "offsets": 0
