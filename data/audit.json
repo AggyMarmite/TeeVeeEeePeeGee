@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T00:35",
+ "built": "2026-11-30T14:06",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -18,12 +18,6 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
-  },
-  {
-   "ch": "UK| BBC ONE NORTHERN IRELAND FHD",
-   "src": "BBC1 · tv24.co.uk",
-   "score": 84,
-   "auto": true
   },
   {
    "ch": "UK| BBC ONE SOUTH EAST",
@@ -333,7 +327,7 @@
   },
   {
    "ch": "US| CBS 4 BOSTON MA (WBZ)",
-   "src": "WBZ-DT · epgshare01.online CA2 CA",
+   "src": "WBZ · epgshare01.online CA2 CA",
    "score": 81,
    "auto": true
   },
@@ -645,7 +639,7 @@
   },
   {
    "ch": "US| FOX 25 BOSTON MA (WFXT)",
-   "src": "WFXT · epgshare01.online CA2 CA",
+   "src": "WFXT-DT · epgshare01.online CA2 CA",
    "score": 81,
    "auto": true
   },
@@ -900,6 +894,12 @@
    "src": "WLIO-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
+  },
+  {
+   "ch": "US| NBC 5 CINCINNATI OH (WLWT)",
+   "src": "WLWT-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
   }
  ],
  "sharedIds": [
@@ -1055,11 +1055,11 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 609,
+   "+0000": 610,
    "-0500": 29
   },
   "sky.com": {
-   "+0000": 374
+   "+0000": 380
   },
   "directv.com": {
    "+0000": 267
@@ -1071,7 +1071,7 @@
    "+0000": 67
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 14
+   "+0000": 19
   },
   "player.ee.co.uk": {
    "+0000": 11
@@ -1082,84 +1082,84 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Mon 00:00 The Graham Norton Show",
-   "Mon 00:50 Weather for the Week Ahead",
-   "Mon 00:55 Joins BBC News",
-   "Mon 06:00 Breakfast",
-   "Mon 09:30 Morning Live",
-   "Mon 10:45 Farm 999"
+   "Mon 14:00 Scam Interceptors",
+   "Mon 14:30 Doorbell Detectives",
+   "Mon 15:00 Escape to the Country",
+   "Mon 15:45 The Repair Shop on the Road",
+   "Mon 16:30 The Finish Line",
+   "Mon 17:15 Pointless"
   ],
   "UK| ITV 1 <- ITV1 HD · sky.com": [
-   "Mon 00:00 The Debrief with Dan and ROG",
-   "Mon 01:05 Shop on TV",
-   "Mon 02:50 Motorsport UK",
-   "Mon 03:45 Unwind with ITV",
-   "Mon 05:00 Ainsley&apos;s Taste of the Bahamas",
-   "Mon 05:30 Clodagh: Cooking at Home"
+   "Mon 14:00 Dickinson&apos;s Real Deal",
+   "Mon 15:00 New: Deal or No Deal",
+   "Mon 16:00 New: Deal or No Deal",
+   "Mon 17:00 New: The Chase",
+   "Mon 18:00 ITV News Tyne Tees",
+   "Mon 18:30 ITV Evening News"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Mon 00:30 Live Football Night In America",
-   "Mon 01:10 Live NFL Raiders @ Browns",
-   "Mon 04:45 Sky Sports News",
-   "Mon 05:00 Sky Sports News",
-   "Mon 06:00 Sky Sports News",
-   "Mon 07:00 Sky Sports Breakfast"
+   "Mon 14:00 The EFL Show",
+   "Mon 15:00 Sports Desk",
+   "Mon 16:00 Sports Desk",
+   "Mon 16:30 Live World Darts Championship Draw",
+   "Mon 17:00 Live: The Premier League Show",
+   "Mon 18:00 Live: The Premier League Show"
   ],
   "F1| SKY SPORTS F1 <- SkySpF1 UHD · sky.com": [
-   "Mon 00:15 Qatar F2: Feature Race",
-   "Mon 01:35 Arvid Lindblad Talks to Karun",
-   "Mon 01:45 Simon & Naomi with Liam Lawson",
-   "Mon 02:00 The Best of Barcelona 2026",
-   "Mon 02:30 The Best of Austria 2026",
-   "Mon 03:00 The Best of Britain 2026"
+   "Mon 13:30 The F1 Show: Qatar",
+   "Mon 14:30 Qatar F1 GP: Practice 3",
+   "Mon 15:45 Simon & Naomi with Liam Lawson",
+   "Mon 16:00 Qatar F1 GP: Qualifying",
+   "Mon 18:00 Ted&apos;s Quali Notebook: Qatar",
+   "Mon 18:30 An Interview with Pedro Cueto"
   ],
   "TV| A3 NEW YORK 04 WNBC NBC ᴿᴬᵂ <- A3 New York 04 WNBC NBC · directv.com": [
-   "Mon 00:00 Football Night in America",
-   "Mon 01:15 NFL Football",
-   "Mon 04:30 News 4 NY at 11:30",
-   "Mon 05:00 Sports Final",
-   "Mon 05:30 Open House Outrageous",
-   "Mon 06:00 Open House NYC"
+   "Mon 14:00 Today 3rd Hour",
+   "Mon 15:00 Today With Jenna & Sheinelle",
+   "Mon 16:00 News 4 NY at 11AM",
+   "Mon 16:30 New York Live",
+   "Mon 17:00 NBC News Daily",
+   "Mon 18:00 Dateline"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Mon 00:00 Live: SportsCenter",
-   "Mon 01:00 Live: SportsCenter",
-   "Mon 01:30 Cade Cunningham as Deuce Sangfroid",
-   "Mon 02:30 Portrait of an Artist: Stephen Curry",
-   "Mon 04:00 Live: SportsCenter",
-   "Mon 04:30 Live: SportsCenter With Scott Van Pelt"
+   "Mon 13:00 Live: Get Up",
+   "Mon 15:00 Live: First Take",
+   "Mon 17:00 Live: The Pat McAfee Show",
+   "Mon 19:00 Live: Big Day With Peter Schrager",
+   "Mon 20:00 NFL Live",
+   "Mon 22:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Mon 00:00 CNN Newsroom",
-   "Mon 01:00 Top of the World",
-   "Mon 02:00 Decades In Sports",
-   "Mon 03:00 Decades In Sports",
-   "Mon 04:00 Decades In Sports",
-   "Mon 05:00 Decades In Sports"
+   "Mon 14:00 Live: CNN News Central",
+   "Mon 15:00 Live: The Situation Room",
+   "Mon 16:00 Live: The Situation Room",
+   "Mon 17:00 Live: Inside Politics With Dana Bash",
+   "Mon 18:00 Live: CNN News Central",
+   "Mon 19:00 Live: CNN News Central"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Mon 00:30 Jack Hanna&apos;s Into the Wild",
-   "Mon 01:00 KTLA 5 News at 5",
-   "Mon 02:00 KTLA 5 News at 6",
-   "Mon 02:30 KTLA 5 News at 6:30",
-   "Mon 03:00 The Holiday",
-   "Mon 06:00 KTLA 5 News at 10"
+   "Mon 14:00 KTLA 5 Morning News at 6",
+   "Mon 15:00 KTLA 5 Morning News at 7",
+   "Mon 17:00 KTLA 5 Morning News at 9",
+   "Mon 18:00 KTLA 5 Morning News at 10",
+   "Mon 19:00 KTLA 5 Morning News at 11",
+   "Mon 20:00 KTLA 5 News at Noon"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Mon 00:30 Le Mans &apos;66",
-   "Mon 03:05 Ramsay&apos;s Kitchen Nightmares USA",
-   "Mon 03:55 The Simpsons",
-   "Mon 04:20 The Simpsons",
-   "Mon 04:50 Kirstie and Phil&apos;s Love It or...",
-   "Mon 05:45 Grand Designs"
+   "Mon 13:10 Sun, Sea and Selling Houses",
+   "Mon 14:10 Christmas at Warwick Castle",
+   "Mon 15:10 Countdown",
+   "Mon 16:00 A Place in the Sun",
+   "Mon 17:00 Help! We Bought a Village",
+   "Mon 18:00 Kirstie&apos;s Handmade Christmas"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Mon 00:00 Live at the Apollo",
-   "Mon 01:00 QI XL",
-   "Mon 02:00 Dave Gorman: Modern Life Is Goodish",
-   "Mon 03:00 Will & Ralf Should Know Better",
-   "Mon 04:00 Teleshopping",
-   "Mon 06:00 Teleshopping"
+   "Mon 14:00 Top Gear",
+   "Mon 15:00 Speed with Guy Martin",
+   "Mon 16:00 Rick Stein&apos;s Cornwall",
+   "Mon 16:30 Rick Stein&apos;s Cornwall",
+   "Mon 17:00 Rick Stein&apos;s Cornwall",
+   "Mon 17:30 Rick Stein&apos;s Cornwall"
   ]
  },
  "doubleEscaped": 4,
