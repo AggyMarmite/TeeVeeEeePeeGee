@@ -1,18 +1,18 @@
 {
- "built": "2026-11-30T14:06",
- "channels": 1521,
- "programmes": 114259,
- "noListings": 42,
- "withLogo": 1090,
- "xmlMB": 55.1,
- "gzMB": 7.1,
+ "built": "2026-12-01T06:00",
+ "channels": 1538,
+ "programmes": 120343,
+ "noListings": 116,
+ "withLogo": 1087,
+ "xmlMB": 58.2,
+ "gzMB": 7.5,
  "bySite": {
   "epgshare01.online": [
-   650,
+   648,
    5
   ],
   "sky.com": [
-   422,
+   408,
    0
   ],
   "tvinsider.com": [
@@ -20,28 +20,28 @@
    0
   ],
   "directv.com": [
-   267,
-   0
+   260,
+   1
   ],
   "freeview.co.uk": [
-   69,
-   0
+   54,
+   2
   ],
   "tv24.co.uk": [
    0,
-   29
-  ],
-  "virgintvgo.virginmedia.com": [
-   20,
-   1
-  ],
-  "player.ee.co.uk": [
-   11,
-   0
+   73
   ],
   "mytelly.co.uk": [
    0,
-   7
+   34
+  ],
+  "virgintvgo.virginmedia.com": [
+   8,
+   1
+  ],
+  "player.ee.co.uk": [
+   4,
+   0
   ],
   "dazn.com": [
    9,
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "RTV International = RTV.International.ca2",
-     "Odyssey Greek TV = Odyssey.Greek.TV.ca2",
-     "Citytv Winnipeg HD = Citytv.Winnipeg.HD.ca2",
-     "ZesteHD (Zeste-HD) = ZesteHD.(Zeste-HD).ca2",
-     "GAME 4 = GAME.4.ca2",
-     "KIRO 7 SD = KIRO.7.SD.ca2"
+     "NFL Sunday Ticket NFL4 (HDTV) = NFL.Sunday.Ticket.NFL4.(HDTV).ca2",
+     "Golf Channel = Golf.Channel.ca2",
+     "TVA Sports HD = TVA.Sports.HD.ca2",
+     "Makeful TV SD = Makeful.TV.SD.ca2",
+     "Boomerang Network Canada = Boomerang.Network.Canada.ca2",
+     "PPV - PPV = PPV.-.PPV.ca2"
     ]
    },
    "IE1": {
@@ -75,34 +75,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "TWR = TWR.uk",
-     "DMAX = DMAX.uk",
-     "ID = ID.uk",
-     "Virgin Media One +1 = Virgin.Media.One.+1.uk",
-     "BBC One NE and C HD = BBC.One.NE.and.C.HD.uk",
-     "Cartoonito = Cartoonito.uk"
+     "Quest Red = Quest.Red.uk",
+     "Sky History2 = Sky.History2.uk",
+     "BBC One CI HD = BBC.One.CI.HD.uk",
+     "XXX Girl Girl = XXX.Girl.Girl.uk",
+     "CBS Justice = CBS.Justice.uk",
+     "NDTV 24x7 = NDTV.24x7.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "CSPAN3 = CSPAN3.us2",
-     "ESTRELLA NEWS = ESTRELLA.NEWS.us2",
-     "MSG SportsZone = MSG.SportsZone.us2",
-     "Vevo Hip-Hop = Vevo.Hip-Hop.us2",
-     "Great American Romcoms = Great.American.Romcoms.us2",
-     "Cinevault Classics = Cinevault.Classics.us2"
+     "NBA League Pass 9 = NBA.League.Pass.9.us2",
+     "Big Ten Network Overflow = Big.Ten.Network.Overflow.us2",
+     "Vevo R and B = Vevo.R.andB.us2",
+     "Honvietv = Honvietv.us2",
+     "FOX SOUL = FOX.SOUL.us2",
+     "Marquee Sports Network Overflow = Marquee.Sports.Network.Overflow.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "K49AS-D = K49AS-D.us_locals1",
-     "WNAC-DT = WNAC-DT.us_locals1",
-     "KPXJ-DT = KPXJ-DT.us_locals1",
-     "WMDN-DT = WMDN-DT.us_locals1",
-     "WDAZ-DT = WDAZ-DT.us_locals1",
-     "KHDF-CD = KHDF-CD.us_locals1"
+     "KETD-DT = KETD-DT.us_locals1",
+     "WVEB-LD = WVEB-LD.us_locals1",
+     "KEZT-CD = KEZT-CD.us_locals1",
+     "WZAW-LD = WZAW-LD.us_locals1",
+     "KSBO-CD = KSBO-CD.us_locals1",
+     "K22GW-D = K22GW-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 14,
     "withListings": 14,
-    "programmes": 1406
+    "programmes": 1297
    },
    "IE1": {
-    "channels": 3,
-    "withListings": 3,
-    "programmes": 261
+    "channels": 2,
+    "withListings": 2,
+    "programmes": 140
    },
    "UK1": {
-    "channels": 36,
-    "withListings": 32,
-    "programmes": 2039
+    "channels": 34,
+    "withListings": 30,
+    "programmes": 2120
    },
    "US2": {
-    "channels": 225,
-    "withListings": 225,
-    "programmes": 17673
+    "channels": 226,
+    "withListings": 226,
+    "programmes": 19616
    },
    "US_LOCALS1": {
     "channels": 172,
     "withListings": 172,
-    "programmes": 16172
+    "programmes": 18122
    },
    "US_SPORTS1": {
     "channels": 22,
@@ -150,5 +150,5 @@
    }
   }
  },
- "logoFails": 50
+ "logoFails": 31
 }

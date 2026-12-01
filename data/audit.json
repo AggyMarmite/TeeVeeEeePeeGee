@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T14:06",
+ "built": "2026-12-01T06:00",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -20,12 +20,6 @@
    "auto": false
   },
   {
-   "ch": "UK| BBC ONE SOUTH EAST",
-   "src": "BBC ONE South · freeview.co.uk South",
-   "score": 85,
-   "auto": true
-  },
-  {
    "ch": "UK| TNT ULTIMATE 4K+ [LIVE-EVENT]",
    "src": "TNTUltimateUHD · sky.com",
    "score": 0,
@@ -33,7 +27,7 @@
   },
   {
    "ch": "US| KTLA LOS ANGELES HD",
-   "src": "KTLA-DT · epgshare01.online CA2 CA",
+   "src": "KTLA · epgshare01.online CA2 CA",
    "score": 81,
    "auto": true
   },
@@ -84,12 +78,6 @@
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
    "auto": false
-  },
-  {
-   "ch": "UK| ITV 1 Granada FHD",
-   "src": "ITV1 HD · sky.com London",
-   "score": 88,
-   "auto": true
   },
   {
    "ch": "UK| ITV WALES",
@@ -639,7 +627,7 @@
   },
   {
    "ch": "US| FOX 25 BOSTON MA (WFXT)",
-   "src": "WFXT-DT · epgshare01.online CA2 CA",
+   "src": "WFXT · epgshare01.online CA2 CA",
    "score": 81,
    "auto": true
   },
@@ -900,6 +888,18 @@
    "src": "WLWT-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
+  },
+  {
+   "ch": "US| NBC 5 CHICAGO IL (WMAQ)",
+   "src": "WMAQ-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 5 MEMPHIS TN (WMC)",
+   "src": "WMC-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
   }
  ],
  "sharedIds": [
@@ -986,6 +986,13 @@
    ]
   },
   {
+   "tvgId": "UK| ITV 1",
+   "names": [
+    "UK| ITV YORKSHIRE EAST",
+    "UK| ITV YORKSHIRE WEST"
+   ]
+  },
+  {
    "tvgId": "US-PBS (KCTS) Seattle, WA",
    "names": [
     "US| PBS HD",
@@ -1016,7 +1023,23 @@
    ]
   }
  ],
- "stale": [],
+ "stale": [
+  {
+   "ch": "TV| FOX SPORTS ᴿᴬᵂ",
+   "hoursAhead": 5,
+   "src": "epgshare01.online"
+  },
+  {
+   "ch": "US| FOX SPORTS NORTH HD",
+   "hoursAhead": 5,
+   "src": "epgshare01.online"
+  },
+  {
+   "ch": "US| FOX SPORTS SOUTH HD",
+   "hoursAhead": 5,
+   "src": "epgshare01.online"
+  }
+ ],
  "gaps": [
   {
    "ch": "US| PBS HD",
@@ -1038,7 +1061,7 @@
   },
   {
    "ch": "TV| TASTEMADE HOME ᴿᴬᵂ",
-   "bad": 2,
+   "bad": 1,
    "src": "epgshare01.online"
   },
   {
@@ -1055,26 +1078,26 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 610,
-   "-0500": 29
+   "+0000": 605,
+   "-0500": 32
   },
   "sky.com": {
-   "+0000": 380
+   "+0000": 367
   },
   "directv.com": {
-   "+0000": 267
+   "+0000": 260
   },
   "tvinsider.com": {
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 67
+   "+0000": 52
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 19
+   "+0000": 7
   },
   "player.ee.co.uk": {
-   "+0000": 11
+   "+0000": 4
   },
   "dazn.com": {
    "+0000": 9
@@ -1082,91 +1105,91 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Mon 14:00 Scam Interceptors",
-   "Mon 14:30 Doorbell Detectives",
-   "Mon 15:00 Escape to the Country",
-   "Mon 15:45 The Repair Shop on the Road",
-   "Mon 16:30 The Finish Line",
-   "Mon 17:15 Pointless"
+   "Tue 06:00 Breakfast",
+   "Tue 09:30 Morning Live",
+   "Tue 10:45 Farm 999",
+   "Tue 11:15 Homes Under the Hammer",
+   "Tue 12:15 Bargain Hunt",
+   "Tue 13:00 BBC News at One"
   ],
   "UK| ITV 1 <- ITV1 HD · sky.com": [
-   "Mon 14:00 Dickinson&apos;s Real Deal",
-   "Mon 15:00 New: Deal or No Deal",
-   "Mon 16:00 New: Deal or No Deal",
-   "Mon 17:00 New: The Chase",
-   "Mon 18:00 ITV News Tyne Tees",
-   "Mon 18:30 ITV Evening News"
+   "Tue 06:00 Good Morning Britain",
+   "Tue 10:00 This Morning",
+   "Tue 12:30 Loose Women",
+   "Tue 13:30 ITV Lunchtime News",
+   "Tue 13:55 ITV News Tyne Tees",
+   "Tue 14:00 Dickinson&apos;s Real Deal"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Mon 14:00 The EFL Show",
-   "Mon 15:00 Sports Desk",
-   "Mon 16:00 Sports Desk",
-   "Mon 16:30 Live World Darts Championship Draw",
-   "Mon 17:00 Live: The Premier League Show",
-   "Mon 18:00 Live: The Premier League Show"
+   "Tue 06:00 Sky Sports News",
+   "Tue 07:00 Sky Sports Breakfast",
+   "Tue 07:30 Live 1st ODI SA V BAN",
+   "Tue 16:00 Sports Desk",
+   "Tue 17:00 Live: The Premier League Show",
+   "Tue 18:00 Live: The Premier League Show"
   ],
   "F1| SKY SPORTS F1 <- SkySpF1 UHD · sky.com": [
-   "Mon 13:30 The F1 Show: Qatar",
-   "Mon 14:30 Qatar F1 GP: Practice 3",
-   "Mon 15:45 Simon & Naomi with Liam Lawson",
-   "Mon 16:00 Qatar F1 GP: Qualifying",
-   "Mon 18:00 Ted&apos;s Quali Notebook: Qatar",
-   "Mon 18:30 An Interview with Pedro Cueto"
+   "Tue 06:00 Abu Dhabi F1 GP Highlights 2014",
+   "Tue 07:00 Abu Dhabi F1 GP Highlights 2015",
+   "Tue 08:00 Abu Dhabi F1 GP Highlights 2016",
+   "Tue 09:00 Abu Dhabi F1 GP Highlights 2017",
+   "Tue 10:00 Ferrari Challenge Europe Highlights",
+   "Tue 11:00 The F1 Show: Qatar"
   ],
   "TV| A3 NEW YORK 04 WNBC NBC ᴿᴬᵂ <- A3 New York 04 WNBC NBC · directv.com": [
-   "Mon 14:00 Today 3rd Hour",
-   "Mon 15:00 Today With Jenna & Sheinelle",
-   "Mon 16:00 News 4 NY at 11AM",
-   "Mon 16:30 New York Live",
-   "Mon 17:00 NBC News Daily",
-   "Mon 18:00 Dateline"
+   "Tue 05:35 Late Night With Seth Meyers",
+   "Tue 06:34 News 4 NY at 11",
+   "Tue 07:09 NBC Nightly News With Tom Llamas",
+   "Tue 07:39 Top Story With Tom Llamas",
+   "Tue 08:30 New York Live Tonight",
+   "Tue 09:00 Early Today"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Mon 13:00 Live: Get Up",
-   "Mon 15:00 Live: First Take",
-   "Mon 17:00 Live: The Pat McAfee Show",
-   "Mon 19:00 Live: Big Day With Peter Schrager",
-   "Mon 20:00 NFL Live",
-   "Mon 22:00 Live: SportsCenter"
+   "Tue 05:30 Live: SportsCenter",
+   "Tue 06:30 Live: SportsCenter",
+   "Tue 07:30 College Football",
+   "Tue 09:30 SportsCenter",
+   "Tue 10:00 SportsCenter",
+   "Tue 11:00 SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Mon 14:00 Live: CNN News Central",
-   "Mon 15:00 Live: The Situation Room",
-   "Mon 16:00 Live: The Situation Room",
-   "Mon 17:00 Live: Inside Politics With Dana Bash",
-   "Mon 18:00 Live: CNN News Central",
-   "Mon 19:00 Live: CNN News Central"
+   "Tue 06:00 Live: The Story Is With Elex Michaelson",
+   "Tue 07:00 Anderson Cooper 360",
+   "Tue 08:00 CNN NewsNight With Abby Phillip",
+   "Tue 09:00 Anderson Cooper 360",
+   "Tue 10:00 Live: CNN Headline Express",
+   "Tue 11:00 Live: CNN This Morning"
   ],
-  "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Mon 14:00 KTLA 5 Morning News at 6",
-   "Mon 15:00 KTLA 5 Morning News at 7",
-   "Mon 17:00 KTLA 5 Morning News at 9",
-   "Mon 18:00 KTLA 5 Morning News at 10",
-   "Mon 19:00 KTLA 5 Morning News at 11",
-   "Mon 20:00 KTLA 5 News at Noon"
+  "US| KTLA LOS ANGELES HD <- KTLA · epgshare01.online": [
+   "Tue 06:00 KTLA 5 News at 10",
+   "Tue 06:45 KTLA 5 Sports Final",
+   "Tue 07:00 KTLA 5 News at 11",
+   "Tue 07:35 Friends",
+   "Tue 08:05 Friends",
+   "Tue 08:35 The Big Bang Theory"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Mon 13:10 Sun, Sea and Selling Houses",
-   "Mon 14:10 Christmas at Warwick Castle",
-   "Mon 15:10 Countdown",
-   "Mon 16:00 A Place in the Sun",
-   "Mon 17:00 Help! We Bought a Village",
-   "Mon 18:00 Kirstie&apos;s Handmade Christmas"
+   "Tue 05:30 Hollyoaks Omnibus",
+   "Tue 06:40 Cheers",
+   "Tue 07:05 Cheers",
+   "Tue 07:35 The King of Queens",
+   "Tue 08:00 The King of Queens",
+   "Tue 08:25 The King of Queens"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Mon 14:00 Top Gear",
-   "Mon 15:00 Speed with Guy Martin",
-   "Mon 16:00 Rick Stein&apos;s Cornwall",
-   "Mon 16:30 Rick Stein&apos;s Cornwall",
-   "Mon 17:00 Rick Stein&apos;s Cornwall",
-   "Mon 17:30 Rick Stein&apos;s Cornwall"
+   "Tue 06:00 Teleshopping",
+   "Tue 07:30 Top Gear",
+   "Tue 08:25 Special Ops: Crime Squad UK",
+   "Tue 09:25 Special Ops: Crime Squad UK",
+   "Tue 10:25 Rick Stein&apos;s Cornwall",
+   "Tue 10:55 Rick Stein&apos;s Cornwall"
   ]
  },
- "doubleEscaped": 4,
+ "doubleEscaped": 3,
  "counts": {
-  "weakMatches": 347,
-  "sharedIds": 15,
-  "stale": 0,
+  "weakMatches": 333,
+  "sharedIds": 16,
+  "stale": 3,
   "gaps": 1,
   "overlaps": 0,
   "badTimes": 5,
