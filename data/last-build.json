@@ -1,51 +1,51 @@
 {
- "built": "2026-12-01T06:00",
- "channels": 1538,
- "programmes": 120343,
- "noListings": 116,
- "withLogo": 1087,
- "xmlMB": 58.2,
- "gzMB": 7.5,
+ "built": "2026-12-02T03:15",
+ "channels": 2401,
+ "programmes": 207416,
+ "noListings": 114,
+ "withLogo": 1965,
+ "xmlMB": 102.7,
+ "gzMB": 12.4,
  "bySite": {
   "epgshare01.online": [
-   648,
-   5
+   1515,
+   9
   ],
   "sky.com": [
-   408,
-   0
+   409,
+   6
   ],
   "tvinsider.com": [
    31,
    0
   ],
   "directv.com": [
-   260,
-   1
+   262,
+   3
   ],
   "freeview.co.uk": [
-   54,
-   2
+   52,
+   0
   ],
   "tv24.co.uk": [
    0,
-   73
+   51
   ],
   "mytelly.co.uk": [
    0,
-   34
+   43
   ],
   "virgintvgo.virginmedia.com": [
-   8,
+   12,
    1
   ],
   "player.ee.co.uk": [
-   4,
+   6,
    0
   ],
   "dazn.com": [
-   9,
-   0
+   0,
+   1
   ]
  },
  "epgshare": {
@@ -75,34 +75,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "Quest Red = Quest.Red.uk",
-     "Sky History2 = Sky.History2.uk",
-     "BBC One CI HD = BBC.One.CI.HD.uk",
-     "XXX Girl Girl = XXX.Girl.Girl.uk",
-     "CBS Justice = CBS.Justice.uk",
-     "NDTV 24x7 = NDTV.24x7.uk"
+     "U and Transport = U.and.Transport.uk",
+     "ITV1 HD = ITV1.HD.uk",
+     "The Box = The.Box.uk",
+     "U and The Past = U.and.The.Past.uk",
+     "TNT Sports 4 HD = TNT.Sports.4.HD.uk",
+     "Cartoon Net HD = Cartoon.Net.HD.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "NBA League Pass 9 = NBA.League.Pass.9.us2",
-     "Big Ten Network Overflow = Big.Ten.Network.Overflow.us2",
-     "Vevo R and B = Vevo.R.andB.us2",
-     "Honvietv = Honvietv.us2",
-     "FOX SOUL = FOX.SOUL.us2",
-     "Marquee Sports Network Overflow = Marquee.Sports.Network.Overflow.us2"
+     "AFN sports = AFN.sports.us2",
+     "CANAL 22 INTERNACIONAL = CANAL.22.INTERNACIONAL.us2",
+     "ROOT Sports Northwest HD = ROOT.Sports.Northwest.HD.us2",
+     "Starz Encore Family SD = Starz.Encore.Family.SD.us2",
+     "In The Garage = In.The.Garage.us2",
+     "Spectrum News - Michigan STVA = Spectrum.News.-.Michigan.STVA.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "KETD-DT = KETD-DT.us_locals1",
-     "WVEB-LD = WVEB-LD.us_locals1",
-     "KEZT-CD = KEZT-CD.us_locals1",
-     "WZAW-LD = WZAW-LD.us_locals1",
-     "KSBO-CD = KSBO-CD.us_locals1",
-     "K22GW-D = K22GW-D.us_locals1"
+     "WPBM-DT = WPBM-DT.us_locals1",
+     "KHBA-LD = KHBA-LD.us_locals1",
+     "K46BX-D = K46BX-D.us_locals1",
+     "K35HB-D = K35HB-D.us_locals1",
+     "K25LQ-D = K25LQ-D.us_locals1",
+     "WFOX-DT = WFOX-DT.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -119,29 +119,29 @@
   },
   "listings": {
    "CA2": {
-    "channels": 14,
-    "withListings": 14,
-    "programmes": 1297
+    "channels": 4,
+    "withListings": 4,
+    "programmes": 313
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 140
+    "programmes": 131
    },
    "UK1": {
-    "channels": 34,
-    "withListings": 30,
-    "programmes": 2120
+    "channels": 40,
+    "withListings": 31,
+    "programmes": 2323
    },
    "US2": {
     "channels": 226,
     "withListings": 226,
-    "programmes": 19616
+    "programmes": 19669
    },
    "US_LOCALS1": {
-    "channels": 172,
-    "withListings": 172,
-    "programmes": 18122
+    "channels": 921,
+    "withListings": 921,
+    "programmes": 96874
    },
    "US_SPORTS1": {
     "channels": 22,
@@ -150,5 +150,5 @@
    }
   }
  },
- "logoFails": 31
+ "logoFails": 32
 }

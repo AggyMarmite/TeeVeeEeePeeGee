@@ -1,7 +1,7 @@
 {
  "dazn.com|es|es#1o8qrrfzjsf0r1gh6jmd74rbi2": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "directv.com|en|01ea1d5d-dd94-4db1-9eef-4a1f5979251b": {
   "reason": "notice",
@@ -17,19 +17,7 @@
  },
  "directv.com|en|23d4fb04-2b56-4a9e-9066-47022a5e164f": {
   "reason": "empty",
-  "since": "2026-11-29"
- },
- "directv.com|en|2fa52b7a-1118-4922-9e38-662df44f5225": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "directv.com|en|4428ff9c-a80a-409f-8fa4-f5ed43a11891": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "directv.com|en|47c10a14-e199-4bdf-82ef-78deb343d8d8": {
-  "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "directv.com|en|8f7c844a-e121-4ecf-87ca-6b1128e7a192": {
   "reason": "empty",
@@ -39,17 +27,9 @@
   "reason": "empty",
   "since": "2026-12-01"
  },
- "directv.com|en|ab074342-55eb-4db8-bbe4-f5b15b17e737": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "directv.com|en|cfaf4c6b-fc72-4b3a-af5d-be8074adfbe1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
  "directv.com|en|e68a9f77-7585-4b8a-a365-efffe5531d25": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "directv.com|en|fd7bb93b-6935-4eb7-bf9f-e7b7546f60b7": {
   "reason": "notice",
@@ -57,3247 +37,55 @@
  },
  "epgshare01.online|en|UK1#CITV.uk": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "epgshare01.online|en|UK1#Court.TV.uk": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "epgshare01.online|en|UK1#Gems.TV.uk": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "epgshare01.online|en|UK1#London.Live.uk": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "epgshare01.online|en|UK1#NBCNewsNowHD.uk": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "epgshare01.online|en|UK1#Nat.Geo+1.uk": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "epgshare01.online|en|UK1#PTV.Global.uk": {
   "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|UK1#Sky.Crime+1.uk": {
-  "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "epgshare01.online|en|UK1#SkyPremiere+1.uk": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "epgshare01.online|en|UK1#WION.HD.uk": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "epgshare01.online|en|US2#Nosey.us2": {
   "reason": "notice",
   "since": "2026-11-25"
  },
- "epgshare01.online|en|US_LOCALS1#FOX.(WCTI-TV2).New.Bern,.NC.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KAAL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KABB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KABC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KAGS-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KAJB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KAKE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KAKE-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KAKW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KAMC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KAMR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KARE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KARK-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KASA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KATH-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KATU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KATV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KAUZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KAVU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KAYU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KBAK-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KBDI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KBJR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KBLR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KBMT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KBMY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KBNZ-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KBOI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KBTC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KBTC-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KBTX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KBWF-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCAL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCAU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCBA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCBD-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCBS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCCI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCEC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCEN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCIT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCLO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCNC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCOP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCOY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCPQ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCPQ-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCPT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCRA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCRG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCRP-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCSO-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCTS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCWE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCWT-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCWY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KCYU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KDBC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KDCU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KDEN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KDFI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KDFW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KDFX-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KDKA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KDLT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KDNL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KDRV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KDSM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KDVR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KECI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KECY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KELO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KELV-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KENS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KEPB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KERA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KERO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KESE-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KESQ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KETC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KETF-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KETK-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KETS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KETV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KEYE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KEYT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KEZI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFAA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFBB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFBI-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFDA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFDM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFDX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFDY-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFFX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFJX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFMB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFOR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFOX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFPH-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFPH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFQX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFSM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFSN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFTA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFTH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFTU-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFTU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFXA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFXK-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFXL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFXL-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFXO-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFXV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KFYR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGAN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGBT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGET-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGHB-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGKC-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGMB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGNS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGO-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGPE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGUN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGWC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KGWN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KHBS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KHII-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KHMT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KHNL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KHON-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KHOU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KHQ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KHQA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KHRR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KIAH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KIDY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KIEM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KIFI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KIII-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KIMA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KIMT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KINC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KINT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KION-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KIRO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KIRO-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KITV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KIVI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KJCT-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KJNB-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KJRH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KJTL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KJTV-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KJTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KJZZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KKCO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KKFX-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KKTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KKYK-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLAF-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLAS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLAX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLBK-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLCS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLDO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLJB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLKN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLKN-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLRT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLSR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLST-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLTL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLUZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLVX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KLWY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMAX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMBC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMCC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMGH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMID-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMIZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMOL-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMOV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMPH-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMPH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMSB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMSP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMSS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMTR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMVT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KMVU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNBC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNBN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNDO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNIC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNIN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNOP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNPG-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNSD-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNSO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNVN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNVO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNWA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KNXV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOAA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOAA-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOAM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOAT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOBI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOCB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOCO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KODE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOHA-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOIN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOKH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOKI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOLD-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOLD-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOLN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOLO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOLR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOMO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOMU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KONG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOPB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOPB-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KORO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOSA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOTA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOTV-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KOVR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KPAX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KPEJ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KPHO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KPIX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KPLC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KPNX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KPRC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KPTH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KPTM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KPTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KPVI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KPXJ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KQCA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KQCW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KQDS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KQED-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KQFX-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KQIN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KQRE-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KQTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRBC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRBK-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRCB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRCG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRDO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KREM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KREN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KREX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRGV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRIS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRIV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRMA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRNS-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRNV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRQE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRXI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KRXI-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSAN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSAS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSAT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSAZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSBW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSBY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSCC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSDK-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSEE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSFY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSHB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSLA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSMO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSNB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSNF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSNT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSNV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSNW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSPR-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSTP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSTR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSTS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSTU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSTW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSVI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSVT-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSWB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSWL-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KSWO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTAB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTAL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTAZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTBC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTBS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTDO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTEN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTFN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTFO-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTFT-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTFV-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTHV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTIV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTKA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTLA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTLM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTLM-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTMD-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTMF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTMF-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTMJ-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTMW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTNV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTRK-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTSM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTTC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTTW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTUL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTUL-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTUU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTUZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVD-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVQ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVU-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVW-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTVZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTXA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTXH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTXL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KTXS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUAN-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUAT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUED-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUKC-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KULR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUNW-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUOK-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUOK-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUPB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUPX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUSA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUSI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUTH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUTU-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUVE-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUVE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUVN-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KUVN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVAL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVCT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVCT-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVCW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVDA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVEA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVEO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVEW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVHP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVIA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVII-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVLY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVOA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVOS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVRR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVSN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVUE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVVU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KVYE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KWCH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KWES-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KWEX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KWGN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KWKT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KWQC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KWTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KWTX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KWWL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KWYB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KWYB-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXAN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXAS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXII-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXJB-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXLF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXLN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXLT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXLY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXNV-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXOF-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXPI-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXRM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXTQ-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXTX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXVA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KXXV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KYLX-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KYMA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KYTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KYTX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KYUR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KYW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#KZTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#Spectrum.OC16.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WAAY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WABC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WABE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WABI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WACH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WAFF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WAGA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WAGM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WAGT-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WALA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WALB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WAMI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WAND-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WANF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WAOW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WATE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WATM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WAVY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WBAL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WBFF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WBFS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WBGH-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WBIR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WBNG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WBOY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WBRE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WBTS-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WBTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WBTW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WBZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCAU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCAV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCAX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCBD-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCBS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCBS-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCCB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCCO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCHS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCIV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCJB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCNC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCOV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCSC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCSH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCTI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCVB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCWG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCWJ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCWN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCYB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WCYB-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WDAF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WDAY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WDBJ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WDCA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WDEF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WDFX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WDHN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WDIO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WDJT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WEAU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
  "epgshare01.online|en|US_LOCALS1#WEAU-LD.us_locals1": {
   "reason": "notice",
   "since": "2026-11-25"
- },
- "epgshare01.online|en|US_LOCALS1#WECT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WEDW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WEMT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WENH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WESH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WESH-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WETA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WETM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WEWS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFAA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFDC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFFF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFLA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFLI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFLX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFMJ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFMY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFMZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFMZ-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFOR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFOX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFPA-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFSB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFTC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFTS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFTV-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFUT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFXB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFXG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFXL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFXP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFXR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFXT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WFXV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WGAL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WGAL-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WGBH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WGBY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WGEM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WGGB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WGHP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WGME-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WGRZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WGTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WGXA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHAM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHBF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHBF-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHDH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHEC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHIZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHNS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHNT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHSV-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHSV-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHTM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHTX-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WHYY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WIBW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WICS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WICU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WICZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WIFR-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WIS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WISC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WISN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WITF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WITI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WITN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WIVB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WIVT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJAC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJAC-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJAR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJAX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJBF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJCL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJET-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJFW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJHG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJHL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJLA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJXX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WJZY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WKAS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WKBN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WKBT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WKBW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WKCF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WKMG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WKOW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WKRG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WKTB-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WKTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WKYC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WLAX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WLBZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WLIW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WLNE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WLNY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WLOS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WLRN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WLTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WLTX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WLTZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WLVI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMAR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMAZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMBB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMBD-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMBF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMDT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMGT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMSN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMTW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMTW-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMUM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMUR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMYT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WMYV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNAC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNBC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNBW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNCN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNCT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNED-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNET-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNEU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNGH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNJN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNJT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNJU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNLO-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNLO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNNE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNUV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNYO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNYT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNYT-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WNYW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WOAI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WOFL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WOGX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WOI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WOLO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WOWK-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WOWT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPBF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPDE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPEC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPFO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPGH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPGX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPIX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPLG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPMI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPMT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPNT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPRI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPSG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPTZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPVI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WPXI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WQAD-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WQED-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WQMY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WQOW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WQPT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WQRF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRAL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRAZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRBL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRCB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRCF-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRDC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRDM-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRDW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WREX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRGB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRGX-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRIC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRLH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WROC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WRSP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSAV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSAW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSAZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSB-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSBK-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSCV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSEE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSET-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSFL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSFX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSHM-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSKG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSLS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSOC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSOC-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSPA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSTM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSVN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSWB-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSYR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WSYT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTAE-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTAJ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTAP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTAT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTCI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTEN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTGS-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTIC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTKR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTLV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTMJ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTMO-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTNC-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTNH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTNZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTOC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTOG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTOV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTRF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTTG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTVC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTVD-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTVH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTVJ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTVM-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTVO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTVR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTVT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTVY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTWC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTXF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTXF-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WTXL-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUCW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUHF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUMN-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUNI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUPA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUSA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUTH-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUVC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUVG-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUVG-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUVN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WUVP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVAH-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVAW-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVBT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVEA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVEC-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVEN-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVIR-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVIR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVIT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVLT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVNY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WVVA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WWAY-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WWBT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WWCP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WWLP-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WWOR-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WWSI-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WXIA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WXII-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WXLV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WXOW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WXTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WXTX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WXXA-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WYCW-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WYDO-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WYFF-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WYFX-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WYMT-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WYOU-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WYTU-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WYTV-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WYZZ-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WZAW-LD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WZDC-CD.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "epgshare01.online|en|US_LOCALS1#WZDX-DT.us_locals1": {
-  "reason": "empty",
-  "since": "2026-11-29"
  },
  "freeview.co.uk|en|64257#15584": {
   "reason": "empty",
   "since": "2026-12-01"
  },
- "mytelly.co.uk|en|1/bbc-one-northern-ireland": {
+ "mytelly.co.uk|en|10/bbc-one-east-midlands": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|102/cartoon-network": {
   "reason": "empty",
@@ -3305,11 +93,15 @@
  },
  "mytelly.co.uk|en|1076/eurosport-2": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
+ },
+ "mytelly.co.uk|en|11/bbc-one-west-midlands": {
+  "reason": "empty",
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|12/bbc-one-yorkshire": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|129/discovery-science": {
   "reason": "empty",
@@ -3321,7 +113,7 @@
  },
  "mytelly.co.uk|en|1355/sky-showcase-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|14/bbc-one-north-west": {
   "reason": "empty",
@@ -3337,7 +129,7 @@
  },
  "mytelly.co.uk|en|1524/food-network-1": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|153/discovery-turbo": {
   "reason": "empty",
@@ -3361,19 +153,15 @@
  },
  "mytelly.co.uk|en|1649/rte-jr": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|1653/cartoon-network-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|1654/itv1-meridian-hd": {
   "reason": "empty",
   "since": "2026-11-30"
- },
- "mytelly.co.uk|en|1655/itv1-granada-hd": {
-  "reason": "empty",
-  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|1663/bbc-one-channel-islands": {
   "reason": "empty",
@@ -3387,29 +175,17 @@
   "reason": "empty",
   "since": "2026-12-01"
  },
- "mytelly.co.uk|en|1745/eurosport-2-hd": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
  "mytelly.co.uk|en|1770/bbc-one-northern-ireland-hd": {
   "reason": "empty",
   "since": "2026-12-01"
  },
- "mytelly.co.uk|en|1776/bbc-one-scotland-hd": {
+ "mytelly.co.uk|en|1856/rte-one-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
- },
- "mytelly.co.uk|en|1863/london-live": {
-  "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|19/bbc-two-northern-ireland": {
   "reason": "empty",
   "since": "2026-12-01"
- },
- "mytelly.co.uk|en|1900/itvbe": {
-  "reason": "empty",
-  "since": "2026-11-29"
  },
  "mytelly.co.uk|en|1930/itvbe-hd": {
   "reason": "empty",
@@ -3419,25 +195,21 @@
   "reason": "empty",
   "since": "2026-12-01"
  },
- "mytelly.co.uk|en|1999/itv1-tyne-tees-hd": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
  "mytelly.co.uk|en|2113/discovery-turbo-1": {
   "reason": "empty",
   "since": "2026-12-01"
  },
  "mytelly.co.uk|en|2156/bbc-two-northern-ireland-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|222/sky-showcase": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|2352/sky-max": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|2353/sky-max-hd": {
   "reason": "empty",
@@ -3445,11 +217,7 @@
  },
  "mytelly.co.uk|en|2363/bbc-one-channel-islands-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
- },
- "mytelly.co.uk|en|2365/bbc-one-east-midlands-hd": {
-  "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|2366/bbc-one-london-hd": {
   "reason": "empty",
@@ -3457,47 +225,39 @@
  },
  "mytelly.co.uk|en|2367/bbc-one-north-east-cumbria-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|2368/bbc-one-north-west-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|2370/bbc-one-south-east-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|2372/bbc-one-south-west-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
- },
- "mytelly.co.uk|en|2374/bbc-one-west-midlands-hd": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "mytelly.co.uk|en|2376/bbc-one-yorkshire-hd": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "mytelly.co.uk|en|275/eurosport-1": {
-  "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|35/itv1-granada": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
+ },
+ "mytelly.co.uk|en|37/itv1-tyne-tees": {
+  "reason": "empty",
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|4/bbc-one": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|48/itv1-west-country": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|49/itv1-london": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|52/bbc-two-england": {
   "reason": "empty",
@@ -3509,35 +269,27 @@
  },
  "mytelly.co.uk|en|713/bbc-one-london": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "mytelly.co.uk|en|919/sky-replay": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "sky.com|en|GB#1017": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "sky.com|en|GB#4330": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "sky.com|it|IT#150": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
- "tv24.co.uk|en|bbc-1-northern-ireland-hd-vm-custom": {
+ "tv24.co.uk|en|bbc-one-channel-islands": {
   "reason": "empty",
-  "since": "2026-11-29"
- },
- "tv24.co.uk|en|bbc-1-scotland-hd-vm-custom": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
- "tv24.co.uk|en|bbc-1-wales-hd-vm-custom": {
-  "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|bbc-one-east-midlands-hd": {
   "reason": "empty",
@@ -3547,6 +299,10 @@
   "reason": "empty",
   "since": "2026-12-01"
  },
+ "tv24.co.uk|en|bbc-one-north-east-cumbria-hd": {
+  "reason": "empty",
+  "since": "2026-12-02"
+ },
  "tv24.co.uk|en|bbc-one-north-west-hd": {
   "reason": "empty",
   "since": "2026-12-01"
@@ -3554,6 +310,14 @@
  "tv24.co.uk|en|bbc-one-scotland": {
   "reason": "empty",
   "since": "2026-12-01"
+ },
+ "tv24.co.uk|en|bbc-one-south-east-hd": {
+  "reason": "empty",
+  "since": "2026-12-02"
+ },
+ "tv24.co.uk|en|bbc-one-south-west-hd": {
+  "reason": "empty",
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|bbc-one-wales": {
   "reason": "empty",
@@ -3566,6 +330,10 @@
  "tv24.co.uk|en|bbc-one-yorkshire": {
   "reason": "empty",
   "since": "2026-12-01"
+ },
+ "tv24.co.uk|en|bbc-one-yorkshire-hd": {
+  "reason": "empty",
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|bbc-red-button-1": {
   "reason": "notice",
@@ -3593,7 +361,7 @@
  },
  "tv24.co.uk|en|bbc-two-wales-hd-1": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|bbc1": {
   "reason": "empty",
@@ -3601,15 +369,19 @@
  },
  "tv24.co.uk|en|bbc1-northern-ireland": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|bbc1-scotland": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|bbc1-wales": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
+ },
+ "tv24.co.uk|en|bbc2-england": {
+  "reason": "empty",
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|bt-sport-uhd-4k": {
   "reason": "empty",
@@ -3619,13 +391,13 @@
   "reason": "empty",
   "since": "2026-12-01"
  },
- "tv24.co.uk|en|cartoon-network-uk": {
+ "tv24.co.uk|en|cartoon-network-1": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
- "tv24.co.uk|en|cartoon-network-uk-hd": {
+ "tv24.co.uk|en|cartoon-network-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|channel-4-midlands": {
   "reason": "empty",
@@ -3637,7 +409,7 @@
  },
  "tv24.co.uk|en|cnn": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|cnn-international-hd": {
   "reason": "empty",
@@ -3651,6 +423,18 @@
   "reason": "empty",
   "since": "2026-12-01"
  },
+ "tv24.co.uk|en|discovery-history": {
+  "reason": "empty",
+  "since": "2026-12-02"
+ },
+ "tv24.co.uk|en|discovery-science": {
+  "reason": "empty",
+  "since": "2026-12-02"
+ },
+ "tv24.co.uk|en|discovery-turbo": {
+  "reason": "empty",
+  "since": "2026-12-02"
+ },
  "tv24.co.uk|en|discovery-turbo-1": {
   "reason": "empty",
   "since": "2026-12-01"
@@ -3661,23 +445,23 @@
  },
  "tv24.co.uk|en|earth-x-tv-europe": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|eurosport-1": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|eurosport-1-hd-1": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|eurosport-2": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|eurosport-2-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|food-network-1": {
   "reason": "empty",
@@ -3685,11 +469,7 @@
  },
  "tv24.co.uk|en|free-sports": {
   "reason": "empty",
-  "since": "2026-11-29"
- },
- "tv24.co.uk|en|gems-tv": {
-  "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|hgtv": {
   "reason": "notice",
@@ -3705,7 +485,7 @@
  },
  "tv24.co.uk|en|itv-be": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|itv-be-hd": {
   "reason": "empty",
@@ -3721,11 +501,11 @@
  },
  "tv24.co.uk|en|itv-granada-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|itv-meridan-south-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|itv-meridian-north-hd": {
   "reason": "empty",
@@ -3737,7 +517,7 @@
  },
  "tv24.co.uk|en|itv-yorkshire-east-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|itv-yorkshire-west-hd": {
   "reason": "empty",
@@ -3746,6 +526,10 @@
  "tv24.co.uk|en|itv1-border-scotland": {
   "reason": "empty",
   "since": "2026-12-01"
+ },
+ "tv24.co.uk|en|itv1-border-scotland-hd": {
+  "reason": "empty",
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|itv1-granada": {
   "reason": "empty",
@@ -3759,17 +543,17 @@
   "reason": "empty",
   "since": "2026-12-01"
  },
- "tv24.co.uk|en|itv1-tyne-tees-south": {
+ "tv24.co.uk|en|itvbe-hd": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|mtv-music": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|mtvive-hd-1-l": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|nick-junior": {
   "reason": "empty",
@@ -3783,6 +567,10 @@
   "reason": "empty",
   "since": "2026-12-01"
  },
+ "tv24.co.uk|en|rte-2-hd": {
+  "reason": "empty",
+  "since": "2026-12-02"
+ },
  "tv24.co.uk|en|rte1-network": {
   "reason": "empty",
   "since": "2026-12-01"
@@ -3795,9 +583,17 @@
   "reason": "empty",
   "since": "2026-11-30"
  },
+ "tv24.co.uk|en|sky-max-sd": {
+  "reason": "empty",
+  "since": "2026-12-02"
+ },
  "tv24.co.uk|en|sky-sport-news": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
+ },
+ "tv24.co.uk|en|sky-sports-box-office-hd": {
+  "reason": "empty",
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|sky-sports-news-hd-1": {
   "reason": "empty",
@@ -3807,9 +603,17 @@
   "reason": "empty",
   "since": "2026-12-01"
  },
+ "tv24.co.uk|en|stv-central-east-hd": {
+  "reason": "empty",
+  "since": "2026-12-02"
+ },
  "tv24.co.uk|en|stv-central-west": {
   "reason": "empty",
   "since": "2026-12-01"
+ },
+ "tv24.co.uk|en|stv-central-west-hd": {
+  "reason": "empty",
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|talk-tv-hd": {
   "reason": "empty",
@@ -3818,6 +622,10 @@
  "tv24.co.uk|en|tg4": {
   "reason": "empty",
   "since": "2026-12-01"
+ },
+ "tv24.co.uk|en|tg4-hd": {
+  "reason": "empty",
+  "since": "2026-12-02"
  },
  "tv24.co.uk|en|trace-urban": {
   "reason": "empty",
@@ -3831,20 +639,16 @@
   "reason": "empty",
   "since": "2026-12-01"
  },
- "virgintvgo.virginmedia.com|en|1548": {
+ "tv24.co.uk|en|wion-hd-uk": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  },
  "virgintvgo.virginmedia.com|en|1595": {
   "reason": "empty",
   "since": "2026-11-30"
  },
- "virgintvgo.virginmedia.com|en|1767": {
-  "reason": "empty",
-  "since": "2026-11-29"
- },
  "virgintvgo.virginmedia.com|en|2141": {
   "reason": "empty",
-  "since": "2026-11-29"
+  "since": "2026-12-02"
  }
 }

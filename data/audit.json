@@ -1,5 +1,5 @@
 {
- "built": "2026-12-01T06:00",
+ "built": "2026-12-02T03:15",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -27,8 +27,8 @@
   },
   {
    "ch": "US| KTLA LOS ANGELES HD",
-   "src": "KTLA · epgshare01.online CA2 CA",
-   "score": 81,
+   "src": "KTLA-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
    "auto": true
   },
   {
@@ -86,20 +86,500 @@
    "auto": false
   },
   {
+   "ch": "US| CBS 14 (KGWC) CASPER",
+   "src": "KCAL-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| PBS (KERA) DALLAS",
+   "src": "KERA-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 4 (KFOR) OKLAHOMA CITY",
+   "src": "KFOR-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 8 PORTLAND OR (KGW)",
+   "src": "KGW-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| PBS 10 (KLVX) LAS VEGAS",
+   "src": "KLVX-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| FOX 9 MINNEAPOLIS MN (KMSP)",
+   "src": "KMSP-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 5 MEDFORD OR (KOBI)",
+   "src": "KOBI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| PBS PORTLAND (KOPB) OR",
+   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 13 (KRDO)",
+   "src": "KRDO-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| CW 11 TACOMA WA (KSTW)",
+   "src": "KSTW-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| FOX 2 ST LOUIS MO (KTVI)",
+   "src": "KTVI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| CBS 2 SALT LAKE CITY UT (KUTV)",
+   "src": "KUTV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| TELEMUNDO (KBLR) NORTH LAS VEGAS",
+   "src": "KBLR-DT · epgshare01.online US_LOCALS1 US",
+   "score": 86,
+   "auto": true
+  },
+  {
+   "ch": "US| NBC 4 TUCSON AZ (KVOA)",
+   "src": "KVOA-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 6 ROCHESTER MN (KAAL)",
+   "src": "KAAL-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 LOS ANGELES CA (KABC)",
+   "src": "KABC-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 10 WICHITA KS (KAKE)",
+   "src": "KAKE-LD · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
    "ch": "US| ABC 3 LAFAYETTE LA (KATC)",
    "src": "KATC-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
   {
+   "ch": "US| ABC 2 PORTLAND OR (KATU)",
+   "src": "KATU-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 LITTLE ROCK AR (KATV)",
+   "src": "KATV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 25 VICTORIA TX (KAVU)",
+   "src": "KAVU-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 12 BEAUMONT TX (KBMT)",
+   "src": "KBMT-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 17 MINOT ND (KBMY)",
+   "src": "KBMY-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 9 SIOUX CITY IA (KCAU)",
+   "src": "KCAU-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 9 CEDAR RAPIDS IA (KCRG)",
+   "src": "KCRG-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 30 ST LOUIS MO (KDNL)",
+   "src": "KDNL-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 12 MEDFORD OR (KDRV)",
+   "src": "KDRV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 23 BAKERSFIELD CA (KERO)",
+   "src": "KERO-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 3 PALM SPRINGS CA (KESQ)",
+   "src": "KESQ-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 OMAHA NE (KETV)",
+   "src": "KETV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 3 SANTA BARBARA CA (KEYT)",
+   "src": "KEYT-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 9 EUGENE OR (KEZI)",
+   "src": "KEZI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 5 GREAT FALLS MT (KFBB)",
+   "src": "KFBB-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 SAN FRANCISCO CA (KGO)",
+   "src": "KGO-LD · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 10 SAN DIEGO CA (KGTV)",
+   "src": "KGTV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 9 TUCSON AZ (KGUN)",
+   "src": "KGUN-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 40/29 FORT SMITH AR (KHBS)",
+   "src": "KHBS-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 3 CORPUS CHRISTI TX (KIII)",
+   "src": "KIII-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 4 HONOLULU HI (KITV)",
+   "src": "KITV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 6 BOISE ID (KIVI)",
+   "src": "KIVI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 8 GRAND JUNCTION CO (KJCT)",
+   "src": "KJCT-LD · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 31 ALEXANDRIA LA (KLAX)",
+   "src": "KLAX-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 8 LINCOLN NE (KLKN)",
+   "src": "KLKN-LD · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 TYLER TX (KLTV)",
+   "src": "KLTV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 9 KANSAS CITY MO (KMBC)",
+   "src": "KMBC-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 DENVER CO (KMGH)",
+   "src": "KMGH-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 2 MIDLAND TX (KMID)",
+   "src": "KMID-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 17 COLUMBIA MO (KMIZ)",
+   "src": "KMIZ-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 15 PHOENIX AZ (KNXV)",
+   "src": "KNXV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 ALBUQUERQUE NM (KOAT)",
+   "src": "KOAT-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 5 OKLAHOMA CITY OK (KOCO)",
+   "src": "KOCO-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 12 JOPLIN MO (KODE)",
+   "src": "KODE-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 8 RENO NV (KOLO)",
+   "src": "KOLO-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
    "ch": "US| ABC 4 SEATTLE WA (KOMO)",
-   "src": "KOMO-DT · epgshare01.online CA2 CA",
-   "score": 81,
+   "src": "KOMO-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 3 RAPID CITY SD (KOTA)",
+   "src": "KOTA-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 6 WESLACO TX (KRGV)",
+   "src": "KRGV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 12 SAN ANTONIO TX (KSAT)",
+   "src": "KSAT-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 13 SIOUX FALLS SD (KSFY)",
+   "src": "KSFY-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 33 SPRINGFIELD MO (KSPR)",
+   "src": "KSPR-LD · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 5 MINNEAPOLIS MN (KSTP)",
+   "src": "KSTP-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 6 BILLINGS MT (KSVI)",
+   "src": "KSVI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 LAWTON OK (KSWO)",
+   "src": "KSWO-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 3 SHREVEPORT LA (KTBS)",
+   "src": "KTBS-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 49 TOPEKA KS (KTKA)",
+   "src": "KTKA-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 23 MISSOULA MT (KTMF)",
+   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 13 LAS VEGAS NV (KTNV)",
+   "src": "KTNV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 13 HOUSTON TX (KTRK)",
+   "src": "KTRK-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 8 TULSA OK (KTUL)",
+   "src": "KTUL-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 4 SALT LAKE CITY UT (KTVX)",
+   "src": "KTVX-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 12 ABILENE TX (KTXS)",
+   "src": "KTXS-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 42 KENNEWICK WA (KVEW)",
+   "src": "KVEW-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 EL PASO TX (KVIA)",
+   "src": "KVIA-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 AMARILLO TX (KVII)",
+   "src": "KVII-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 24 AUSTIN TX (KVUE)",
+   "src": "KVUE-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 18 BUTTE MT (KWYB)",
+   "src": "KWYB-LD · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 4 SPOKANE WA (KXLY)",
+   "src": "KXLY-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 10 SACRAMENTO CA (KXTV)",
+   "src": "KXTV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 25 WACO TX (KXXV)",
+   "src": "KXXV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 13 ANCHORAGE AK (KYUR)",
+   "src": "KYUR-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 31 HUNTSVILLE AL (WAAY)",
+   "src": "WAAY-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 NEW YORK NY (WABC)",
+   "src": "WABC-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
    "auto": true
   },
   {
    "ch": "US| ABC 16 JACKSON MS (WAPT)",
    "src": "WAPT-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 23 JOHNSTOWN PA (WATM)",
+   "src": "WATM-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -140,20 +620,92 @@
    "auto": true
   },
   {
+   "ch": "US| ABC 8 CHARLESTON WV (WCHS)",
+   "src": "WCHS-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 4 CHARLESTON (WCIV-DT)",
+   "src": "WCIV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 20 GAINESVILLE FL (WCJB)",
+   "src": "WCJB-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
    "ch": "US| ABC 9 CINCINNATI OH (WCPO)",
    "src": "WCPO-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
   {
+   "ch": "US| ABC 12 NEW BERN NC (WCTI)",
+   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
    "ch": "US| ABC 5 BOSTON MA (WCVB)",
-   "src": "WCVB-DT · epgshare01.online CA2 CA",
-   "score": 81,
+   "src": "WCVB-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 6 FARGO ND (WDAY)",
+   "src": "WDAY-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 18 DOTHAN AL (WDHN)",
+   "src": "WDHN-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 10 DULUTH MN (WDIO)",
+   "src": "WDIO-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
    "auto": true
   },
   {
    "ch": "US| ABC 25 EVANSVILLE IN (WEHT)",
    "src": "WEHT-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 5 CLEVELAND OH (WEWS)",
+   "src": "WEWS-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 8 DALLAS TX (WFAA)",
+   "src": "WFAA-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 28 TAMPA FL (WFTS)",
+   "src": "WFTS-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 9 ORLANDO FL (WFTV)",
+   "src": "WFTV-LD · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 13 ROCHESTER NY (WHAM)",
+   "src": "WHAM-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -165,13 +717,73 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-LD · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 27 HARRISBURG PA (WHTM)",
+   "src": "WHTM-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 20 SPRINGFIELD IL (WICS)",
+   "src": "WICS-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 12 MILWAUKEE WI (WISN)",
+   "src": "WISN-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 34 BINGHAMTON NY (WIVT)",
+   "src": "WIVT-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 6 AUGUSTA GA (WJBF)",
+   "src": "WJBF-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 22 SAVANNAH GA (WJCL)",
+   "src": "WJCL-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 24 ERIE PA (WJET)",
+   "src": "WJET-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 WASHINGTON DC (WJLA)",
+   "src": "WJLA-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
   {
    "ch": "US| ABC 12 FLINT MI (WJRT)",
    "src": "WJRT-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 25 JACKSONVILLE FL (WJXX)",
+   "src": "WJXX-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 BUFFALO NY (WKBW)",
+   "src": "WKBW-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -194,6 +806,18 @@
    "auto": true
   },
   {
+   "ch": "US| ABC 6 PROVIDENCE RI (WLNE)",
+   "src": "WLNE-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 13 ASHEVILLE NC (WLOS)",
+   "src": "WLOS-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
    "ch": "US| ABC 13 BILOXI MS (WLOX)",
    "src": "WLOX-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
@@ -206,8 +830,44 @@
    "auto": true
   },
   {
+   "ch": "US| ABC 2 BALTIMORE MD (WMAR)",
+   "src": "WMAR-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 13 PANAMA CITY FL (WMBB)",
+   "src": "WMBB-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 8 PORTLAND ME (WMTW)",
+   "src": "WMTW-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 9 MANCHESTER NH (WMUR)",
+   "src": "WMUR-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
    "ch": "US| ABC 32 MONTGOMERY AL (WNCF)",
    "src": "WNCF-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 5 WEST DES MOINES IA (WOI)",
+   "src": "WOI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 25 COLUMBIA SC (WOLO)",
+   "src": "WOLO-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -218,686 +878,26 @@
    "auto": true
   },
   {
-   "ch": "US| ABC 6 INDIANAPOLIS IN (WRTV)",
-   "src": "WRTV-DT · epgshare01.online US_LOCALS1 US",
+   "ch": "US| ABC 15 FLORENCE SC (WPDE)",
+   "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
   {
-   "ch": "US| ABC 3 HARRISBURG IL (WSIL)",
-   "src": "WSIL-DT · epgshare01.online US_LOCALS1 US",
+   "ch": "US| ABC 10 (WPLG) MIAMI",
+   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
   {
-   "ch": "US| ABC 6 COLUMBUS OH (WSYX)",
-   "src": "WSYX-DT · epgshare01.online US_LOCALS1 US",
+   "ch": "US| ABC 6 PHILADELPHIA PA (WPVI)",
+   "src": "WPVI-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
   {
-   "ch": "US| ABC 11 MERIDIAN MS (WTOK)",
-   "src": "WTOK-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 36 LEXINGTON KY (WTVQ)",
-   "src": "WTVQ-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 7 DETROIT MI (WXYZ)",
-   "src": "WXYZ-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 7 FORT MYERS FL (WZVN)",
-   "src": "WZVN-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 13 GRAND RAPIDS MI (WZZM)",
-   "src": "WZZM-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 33 BIRMINGHAM AL (WABM)",
-   "src": "WABM-DT · epgshare01.online US_LOCALS1 US",
-   "score": 86,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 12 CAPE GIRARDEAU MO (KFVS)",
-   "src": "KFVS-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 10 LAFAYETTE LA (KLFY)",
-   "src": "KLFY-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 8 MONROE LA (KNOE)",
-   "src": "KNOE-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 9 BATON ROUGE LA (WAFB)",
-   "src": "WAFB-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 15 FORT WAYNE IN (WANE)",
-   "src": "WANE-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 2 CHICAGO IL (WBBM)",
-   "src": "WBBM-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 10 COLUMBUS OH (WBNS)",
-   "src": "WBNS-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 4 BOSTON MA (WBZ)",
-   "src": "WBZ · epgshare01.online CA2 CA",
-   "score": 81,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 4 COLUMBUS MS (WCBI)",
-   "src": "WCBI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 3 CHAMPAIGN IL (WCIA)",
-   "src": "WCIA-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 44 EVANSVILLE IN (WEVV)",
-   "src": "WEVV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 5 GREEN BAY WI (WFRV)",
-   "src": "WFRV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 7 DAYTON OH (WHIO)",
-   "src": "WHIO-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 22 HATTIESBURG MS (WHLT)",
-   "src": "WHLT-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 42 BIRMINGHAM AL (WIAT)",
-   "src": "WIAT-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 11 FORT MYERS FL (WINK)",
-   "src": "WINK-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 12 JACKSON MS (WJTV)",
-   "src": "WJTV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 12 CINCINNATI OH (WKRC)",
-   "src": "WKRC-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 27 LEXINGTON KY (WKYT)",
-   "src": "WKYT-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 18 (WECP-LD) PANAMA CITY",
-   "src": "WLFI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 32 LOUISVILLE KY (WLKY)",
-   "src": "WLKY-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 6 LANSING MI (WLNS)",
-   "src": "WLNS-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 13 GULFPORT MS (WLOX)",
-   "src": "WLOX-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 24 MERIDIAN MS (WMDN)",
-   "src": "WMDN-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 5 SAGINAW MI (WNEM)",
-   "src": "WNEM-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 40 BOWLING GREEN KY (WNKY)",
-   "src": "WNKY-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 19 CLEVELAND OH (WOIO)",
-   "src": "WOIO-LD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 3 MEMPHIS TN (WREG)",
-   "src": "WREG-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 22 SOUTH BEND IN (WSBT)",
-   "src": "WSBT-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 10 TERRE HAUTE IN (WTHI)",
-   "src": "WTHI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 11 TOLEDO OH (WTOL)",
-   "src": "WTOL-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 10 TAMPA FL (WTSP)",
-   "src": "WTSP-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 4 INDIANAPOLIS IN (WTTV)",
-   "src": "WTTV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 5 NASHVILLE TN (WTVF)",
-   "src": "WTVF-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 62 DETROIT MI (WWJ)",
-   "src": "WWJ-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 4 NEW ORLEANS LA (WWL)",
-   "src": "WWL-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 3 KALAMAZOO MI (WWMT)",
-   "src": "WWMT-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CBS 9 CADILLAC MI (WWTV)",
-   "src": "WWTV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CW 58 LOUISVILLE  (WBKI-DT)",
-   "src": "WBKI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CW 22 MONTGOMERY AL (WBMM)",
-   "src": "WBMM-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CW 14 GREEN BAY WI (WCWF)",
-   "src": "WCWF-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CW 15 ALBANY NY (WCWN)",
-   "src": "WHDF-DT · epgshare01.online US_LOCALS1 US",
-   "score": 86,
-   "auto": true
-  },
-  {
-   "ch": "US| CW 50 DETROIT MI (WKBD)",
-   "src": "WKBD-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CW 58 NASHVILLE TN (WNAB)",
-   "src": "WNAB-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CW 21 BIRMINGHAM AL (WTTO)",
-   "src": "WTTO-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US|CW 43 CLEVELAND OH (WUAB)",
-   "src": "WUAB-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CW 53 COLUMBUS OH (WWHO)",
-   "src": "WWHO-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| CW 46 FORT MYERS FL (WXCW)",
-   "src": "WXCW-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 15 LAFAYETTE LA (KADN)",
-   "src": "KADN-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 14 WEST MONROE LA (KARD)",
-   "src": "KARD-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 23 CAPE GIRARDEAU MO (KBSI)",
-   "src": "KBSI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 13 SEATTLE WA (KCPQ)",
-   "src": "KCPQ-DT · epgshare01.online CA2 CA",
-   "score": 81,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 6 BIRMINGHAM AL (WBRC)",
-   "src": "WBRC-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 40 JACKSON MS (WDBD)",
-   "src": "WDBD-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 41 LOUISVILLE KY (WDRB)",
-   "src": "WDRB-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 44 EVANSVILLE IN (WEVV)",
-   "src": "WEVV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 55 FORT WAYNE IN (WFFT)",
-   "src": "WFFT-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 32 CHICAGO IL (WFLD)",
-   "src": "WFLD-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 36 CAPE CORAL FL (WFTX)",
-   "src": "WFTX-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 25 BOSTON MA (WFXT)",
-   "src": "WFXT · epgshare01.online CA2 CA",
-   "score": 81,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 30 MERIDIAN MS (WGBC)",
-   "src": "WGBC-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 44 BATON ROUGE LA (WGMB)",
-   "src": "WGMB-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 13 MEMPHIS TN (WHBQ)",
-   "src": "WHBQ-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 43 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 2 DETROIT MI (WJBK)",
-   "src": "WJBK-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 16 JACKSON TN (WJKT)",
-   "src": "WJKT-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 11 GREEN BAY WI (WLUK)",
-   "src": "WLUK-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 48 ALEXANDRIA MS (WNTZ)",
-   "src": "WNTZ-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 16 LAFAYETTE IN (WPBI)",
-   "src": "WPBI-LD · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 45 DAYTON OH (WRGT)",
-   "src": "WRGT-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 22 SOUTH BEND IN (WSBT)",
-   "src": "WSBT-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 66 FLINT MI (WSMH)",
-   "src": "WSMH-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 47 LANSING MI (WSYM)",
-   "src": "WSYM-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 10 TERRE HAUTE IN (WTHI)",
-   "src": "WTHI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 28 COLUMBUS OH (WTTE)",
-   "src": "WTTE-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 36 TOLEDO OH (WUPW)",
-   "src": "WUPW-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 8 NEW ORLEANS LA (WVUE)",
-   "src": "WVUE-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 59 INDIANAPOLIS IN (WXIN)",
-   "src": "WXIN-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 19 NEWPORT KY (WXIX)",
-   "src": "WXIX-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 17 GRAND RAPIDS MI (WXMI)",
-   "src": "WXMI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 25 GULFPORT MS (WXXV)",
-   "src": "WXXV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| FOX 17 NASHVILLE TN (WZTV)",
-   "src": "WZTV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| MY 49 PADUCAH KY (WDKA)",
-   "src": "WDKA-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| MY 30 NASHVILLE TN (WUXP)",
-   "src": "WUXP-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| MY 50 CHICAGO IL (WPWR)",
-   "src": "WPWR-DT · epgshare01.online US_LOCALS1 US",
-   "score": 86,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 5 ALEXANDRIA LA (KALB)",
-   "src": "KALB-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 10 WEST MONROE LA (KTVE)",
-   "src": "KTVE-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 20 FORT MYERS FL (WBBH)",
-   "src": "WBBH-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 10 BOSTON MA (WBTS)",
-   "src": "WBTS-CD · epgshare01.online CA2 CA",
-   "score": 81,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 4 COLUMBUS OH (WCMH)",
-   "src": "WCMH-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 7 HATTIESBURG MS (WDAM)",
-   "src": "WDAM-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 4 DETROIT MI (WDIV)",
-   "src": "WDIV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 6 NEW ORLEANS LA (WDSU)",
-   "src": "WDSU-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 2 DAYTON OH (WDTN)",
-   "src": "WDTN-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 25 CLIO MI (WEYI)",
-   "src": "WEYI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 14 EVANSVILLE IN (WFIE)",
-   "src": "WFIE-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 26 GREEN BAY WI (WGBA)",
-   "src": "WGBA-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 30 MERIDIAN MS (WGBC)",
-   "src": "WGBC-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 10 ONONDAGA MI (WILX)",
-   "src": "WILX-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 3 JACKSON MS (WLBT)",
-   "src": "WLBT-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 18 LEXINGTON KY (WLEX)",
-   "src": "WLEX-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 8 LIMA OH (WLIO)",
-   "src": "WLIO-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 5 CINCINNATI OH (WLWT)",
-   "src": "WLWT-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 5 CHICAGO IL (WMAQ)",
-   "src": "WMAQ-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| NBC 5 MEMPHIS TN (WMC)",
-   "src": "WMC-DT · epgshare01.online US_LOCALS1 US",
+   "ch": "US| ABC 8 RICHMOND VA (WRIC)",
+   "src": "WRIC-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   }
@@ -926,10 +926,24 @@
    ]
   },
   {
+   "tvgId": "KCAL.us",
+   "names": [
+    "US| CBS 14 (KGWC) CASPER",
+    "US| CBS 9 LOS ANGELES CA (KCAL)"
+   ]
+  },
+  {
    "tvgId": "loc.ABC (WBBJ) Jackson, TN",
    "names": [
     "US| ABC 7 (KRCR) CHICO/REDDING",
     "US| ABC 7 JACKSON TN (WBBJ)"
+   ]
+  },
+  {
+   "tvgId": "loc.ABC (WPLG) Miami, FL",
+   "names": [
+    "US| ABC 10 (WPLG) MIAMI",
+    "US| ABC 18 MIAMI FL (WSVN-D2)"
    ]
   },
   {
@@ -951,6 +965,27 @@
    "names": [
     "US| FOX 16 LAFAYETTE IN (WPBI)",
     "US| NBC 16 LAFAYETTE LA (WPBI)"
+   ]
+  },
+  {
+   "tvgId": "loc.FOX (WTVC-DT2) Chattanooga, TN",
+   "names": [
+    "US| FOX 9 (WTVC-DT) CHATTANOOGA",
+    "US| FOX 9 CHATTANOOGA TN (WTVC)"
+   ]
+  },
+  {
+   "tvgId": "loc.NBC (KCWY) Casper, WY",
+   "names": [
+    "US| NBC 13 CASPER WY (KCWY)",
+    "US| NBC 13 CHEYENNE WY (KCHY)"
+   ]
+  },
+  {
+   "tvgId": "loc.NBC (WJAR) Cranston, RI",
+   "names": [
+    "US| NBC 10 (WJAR) RHODE ISLAND",
+    "US| NBC 10 PROVIDENCE RI (WJAR)"
    ]
   },
   {
@@ -1021,22 +1056,29 @@
     "US| CW  (WLMT) 30 MEMPHIS",
     "US| CW (WNOL) 38 NEW ORLEANS"
    ]
+  },
+  {
+   "tvgId": "WTIC.us",
+   "names": [
+    "US| FOX 61 HARTFORD CT (WTIC)",
+    "US| FOX HARTFORD (WTIC)"
+   ]
   }
  ],
  "stale": [
   {
    "ch": "TV| FOX SPORTS ᴿᴬᵂ",
-   "hoursAhead": 5,
+   "hoursAhead": 7,
    "src": "epgshare01.online"
   },
   {
    "ch": "US| FOX SPORTS NORTH HD",
-   "hoursAhead": 5,
+   "hoursAhead": 7,
    "src": "epgshare01.online"
   },
   {
    "ch": "US| FOX SPORTS SOUTH HD",
-   "hoursAhead": 5,
+   "hoursAhead": 7,
    "src": "epgshare01.online"
   }
  ],
@@ -1050,16 +1092,6 @@
  "overlaps": [],
  "badTimes": [
   {
-   "ch": "BG| FIGHT NETWORK HD",
-   "bad": 1,
-   "src": "epgshare01.online"
-  },
-  {
-   "ch": "TV| FIGHT NETWORK ᴿᴬᵂ",
-   "bad": 1,
-   "src": "epgshare01.online"
-  },
-  {
    "ch": "TV| TASTEMADE HOME ᴿᴬᵂ",
    "bad": 1,
    "src": "epgshare01.online"
@@ -1068,131 +1100,123 @@
    "ch": "TV| TASTEMADE TRAVEL ᴿᴬᵂ",
    "bad": 1,
    "src": "epgshare01.online"
-  },
-  {
-   "ch": "US| FIGHT NETWORK HD",
-   "bad": 1,
-   "src": "epgshare01.online"
   }
  ],
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 605,
+   "+0000": 1471,
    "-0500": 32
   },
   "sky.com": {
-   "+0000": 367
+   "+0000": 368
   },
   "directv.com": {
-   "+0000": 260
+   "+0000": 262
   },
   "tvinsider.com": {
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 52
+   "+0000": 50
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 7
+   "+0000": 11
   },
   "player.ee.co.uk": {
-   "+0000": 4
-  },
-  "dazn.com": {
-   "+0000": 9
+   "+0000": 6
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Tue 06:00 Breakfast",
-   "Tue 09:30 Morning Live",
-   "Tue 10:45 Farm 999",
-   "Tue 11:15 Homes Under the Hammer",
-   "Tue 12:15 Bargain Hunt",
-   "Tue 13:00 BBC News at One"
+   "Wed 01:15 Joins BBC News",
+   "Wed 06:00 Breakfast",
+   "Wed 09:30 Morning Live",
+   "Wed 10:45 Farm 999",
+   "Wed 11:15 Homes Under the Hammer",
+   "Wed 12:15 Bargain Hunt"
   ],
   "UK| ITV 1 <- ITV1 HD · sky.com": [
-   "Tue 06:00 Good Morning Britain",
-   "Tue 10:00 This Morning",
-   "Tue 12:30 Loose Women",
-   "Tue 13:30 ITV Lunchtime News",
-   "Tue 13:55 ITV News Tyne Tees",
-   "Tue 14:00 Dickinson&apos;s Real Deal"
+   "Wed 03:00 Bradley and Barney Walsh: Breaking Dad",
+   "Wed 03:25 Bradley and Barney Walsh: Breaking Dad",
+   "Wed 03:50 Unwind with ITV",
+   "Wed 05:05 Deal or No Deal",
+   "Wed 06:00 Good Morning Britain",
+   "Wed 10:00 This Morning"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Tue 06:00 Sky Sports News",
-   "Tue 07:00 Sky Sports Breakfast",
-   "Tue 07:30 Live 1st ODI SA V BAN",
-   "Tue 16:00 Sports Desk",
-   "Tue 17:00 Live: The Premier League Show",
-   "Tue 18:00 Live: The Premier League Show"
+   "Wed 00:00 Live NBA: Knicks @ Bulls",
+   "Wed 04:00 Live NBA: Timberwolves @ Blazers",
+   "Wed 06:00 Live NBA: Timberwolves @ Blazers",
+   "Wed 07:00 Sky Sports Breakfast",
+   "Wed 08:00 Sky Sports Breakfast",
+   "Wed 09:00 Sky Sports Breakfast"
   ],
   "F1| SKY SPORTS F1 <- SkySpF1 UHD · sky.com": [
-   "Tue 06:00 Abu Dhabi F1 GP Highlights 2014",
-   "Tue 07:00 Abu Dhabi F1 GP Highlights 2015",
-   "Tue 08:00 Abu Dhabi F1 GP Highlights 2016",
-   "Tue 09:00 Abu Dhabi F1 GP Highlights 2017",
-   "Tue 10:00 Ferrari Challenge Europe Highlights",
-   "Tue 11:00 The F1 Show: Qatar"
+   "Wed 03:00 The Best of Britain 2026",
+   "Wed 03:35 The Best of Hungary 2026",
+   "Wed 04:00 The Best of Australia 2026",
+   "Wed 04:25 The Best of China 2026",
+   "Wed 05:00 The Best of Japan 2026",
+   "Wed 05:15 The Best of Miami 2026"
   ],
-  "TV| A3 NEW YORK 04 WNBC NBC ᴿᴬᵂ <- A3 New York 04 WNBC NBC · directv.com": [
-   "Tue 05:35 Late Night With Seth Meyers",
-   "Tue 06:34 News 4 NY at 11",
-   "Tue 07:09 NBC Nightly News With Tom Llamas",
-   "Tue 07:39 Top Story With Tom Llamas",
-   "Tue 08:30 New York Live Tonight",
-   "Tue 09:00 Early Today"
+  "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
+   "Wed 01:00 Live: NBA Basketball",
+   "Wed 04:00 Live: News 4 NY at 11",
+   "Wed 04:34 The Tonight Show Starring Jimmy Fallon",
+   "Wed 05:35 Late Night With Seth Meyers",
+   "Wed 06:34 News 4 NY at 11",
+   "Wed 07:09 NBC Nightly News With Tom Llamas"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Tue 05:30 Live: SportsCenter",
-   "Tue 06:30 Live: SportsCenter",
-   "Tue 07:30 College Football",
-   "Tue 09:30 SportsCenter",
-   "Tue 10:00 SportsCenter",
-   "Tue 11:00 SportsCenter"
+   "Wed 02:30 Live: College Basketball",
+   "Wed 04:30 Live: SportsCenter With Scott Van Pelt",
+   "Wed 05:30 Live: SportsCenter",
+   "Wed 06:30 Live: SportsCenter",
+   "Wed 07:30 SportsCenter",
+   "Wed 08:30 SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Tue 06:00 Live: The Story Is With Elex Michaelson",
-   "Tue 07:00 Anderson Cooper 360",
-   "Tue 08:00 CNN NewsNight With Abby Phillip",
-   "Tue 09:00 Anderson Cooper 360",
-   "Tue 10:00 Live: CNN Headline Express",
-   "Tue 11:00 Live: CNN This Morning"
+   "Wed 03:00 Live: CNN NewsNight With Abby Phillip",
+   "Wed 04:00 Laura Coates Live",
+   "Wed 05:00 Live: The Story Is With Elex Michaelson",
+   "Wed 06:00 Live: The Story Is With Elex Michaelson",
+   "Wed 07:00 Anderson Cooper 360",
+   "Wed 08:00 CNN NewsNight With Abby Phillip"
   ],
-  "US| KTLA LOS ANGELES HD <- KTLA · epgshare01.online": [
-   "Tue 06:00 KTLA 5 News at 10",
-   "Tue 06:45 KTLA 5 Sports Final",
-   "Tue 07:00 KTLA 5 News at 11",
-   "Tue 07:35 Friends",
-   "Tue 08:05 Friends",
-   "Tue 08:35 The Big Bang Theory"
+  "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
+   "Wed 03:00 KTLA 5 News at 7",
+   "Wed 03:30 L.A. Unscripted",
+   "Wed 04:00 WWE NXT",
+   "Wed 06:00 KTLA 5 News at 10",
+   "Wed 06:45 KTLA 5 Sports Final",
+   "Wed 07:00 KTLA 5 News at 11"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Tue 05:30 Hollyoaks Omnibus",
-   "Tue 06:40 Cheers",
-   "Tue 07:05 Cheers",
-   "Tue 07:35 The King of Queens",
-   "Tue 08:00 The King of Queens",
-   "Tue 08:25 The King of Queens"
+   "Wed 02:55 Ramsay&apos;s Kitchen Nightmares USA",
+   "Wed 03:50 The Last Leg",
+   "Wed 04:45 Couples Come Dine with Me",
+   "Wed 05:40 Sunday Brunch",
+   "Wed 05:45 Kirstie and Phil&apos;s Love It or...",
+   "Wed 06:40 Cheers"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Tue 06:00 Teleshopping",
-   "Tue 07:30 Top Gear",
-   "Tue 08:25 Special Ops: Crime Squad UK",
-   "Tue 09:25 Special Ops: Crime Squad UK",
-   "Tue 10:25 Rick Stein&apos;s Cornwall",
-   "Tue 10:55 Rick Stein&apos;s Cornwall"
+   "Wed 03:00 Richard Osman&apos;s House of Games",
+   "Wed 03:30 Richard Osman&apos;s House of Games",
+   "Wed 04:00 Teleshopping",
+   "Wed 06:00 Teleshopping",
+   "Wed 07:30 Top Gear",
+   "Wed 08:25 Special Ops: Crime Squad UK"
   ]
  },
- "doubleEscaped": 3,
+ "doubleEscaped": 1,
  "counts": {
-  "weakMatches": 333,
-  "sharedIds": 16,
+  "weakMatches": 1186,
+  "sharedIds": 22,
   "stale": 3,
   "gaps": 1,
   "overlaps": 0,
-  "badTimes": 5,
+  "badTimes": 2,
   "offsets": 0
  }
 }
