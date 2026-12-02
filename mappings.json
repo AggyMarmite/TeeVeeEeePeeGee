@@ -435,7 +435,7 @@
    "auto": true
   },
   "Eurosport 2 HD.uk": {
-   "src": "tv24.co.uk|en|eurosport-2-hd"
+   "src": "virgintvgo.virginmedia.com|en|2085"
   },
   "FaithTV.us": {
    "src": "sky.com|en|GB#4404",
@@ -7649,8 +7649,7 @@
    "auto": true
   },
   "name:UK| SKY SPORTS + HD": {
-   "src": "sky.com|en|GB#3839",
-   "auto": true
+   "src": "sky.com|en|GB#3858"
   },
   "name:UK| SKY SPORTS ACTION HEVC FHD": {
    "src": "sky.com|en|GB#1703",
@@ -8784,20 +8783,17 @@
    "auto": true
   },
   "SkySportsArena.uk": {
-   "src": "sky.com|en|GB#3839",
-   "auto": true
+   "src": "sky.com|en|GB#3858"
   },
   "SkySportsCricket.uk": {
-   "src": "sky.com|en|GB#1702",
-   "auto": true
+   "src": "sky.com|en|GB#1702"
   },
   "SkySportsF1.uk": {
    "src": "sky.com|en|GB#7202",
    "auto": true
   },
   "SkySportsFootball.uk": {
-   "src": "epgshare01.online|en|UK1#Sky.Sports.Football.HD.uk",
-   "auto": true
+   "src": "sky.com|en|GB#3843"
   },
   "SkySportsGolf.uk": {
    "src": "sky.com|en|GB#1094",
@@ -8808,20 +8804,17 @@
    "auto": true
   },
   "SkySportsMix.uk": {
-   "src": "sky.com|en|GB#4090",
-   "auto": true
+   "src": "sky.com|en|GB#4090"
   },
   "SkySportsNews.uk": {
-   "src": "sky.com|en|GB#1340",
-   "auto": true
+   "src": "sky.com|en|GB#1340"
   },
   "SkySportsPlus.uk": {
    "src": "sky.com|en|GB#3839",
    "auto": true
   },
   "SkySportsPremiereLeague.uk": {
-   "src": "sky.com|en|GB#1096",
-   "auto": true
+   "src": "sky.com|en|GB#1096"
   },
   "SkySportsRacing.uk": {
    "src": "sky.com|en|GB#4032",
@@ -9010,8 +9003,7 @@
    "auto": true
   },
   "uk.425 LFCTV HD": {
-   "src": "sky.com|en|GB#3845",
-   "auto": true
+   "src": "sky.com|en|GB#3845"
   },
   "uk.429 Premier 2 HD": {
    "src": "epgshare01.online|en|UK1#Premier.Sports.2.HD.uk",
@@ -9104,13 +9096,13 @@
    "auto": true
   },
   "uk.Eurosport 1": {
-   "src": "tv24.co.uk|en|eurosport-1-hd-1"
+   "src": "virgintvgo.virginmedia.com|en|2084"
   },
   "uk.Eurosport 2": {
    "src": "tv24.co.uk|en|eurosport-2"
   },
   "uk.Eurosport 2 HD": {
-   "src": "tv24.co.uk|en|eurosport-2-hd"
+   "src": "virgintvgo.virginmedia.com|en|2085"
   },
   "uk.GOLD HD": {
    "src": "sky.com|en|GB#6513",
