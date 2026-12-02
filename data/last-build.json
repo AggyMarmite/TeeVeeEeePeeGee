@@ -1,51 +1,51 @@
 {
- "built": "2026-12-02T03:15",
- "channels": 2401,
- "programmes": 207416,
- "noListings": 114,
- "withLogo": 1965,
- "xmlMB": 102.7,
- "gzMB": 12.4,
+ "built": "2026-12-02T20:30",
+ "channels": 2386,
+ "programmes": 193827,
+ "noListings": 57,
+ "withLogo": 1985,
+ "xmlMB": 96.4,
+ "gzMB": 12.2,
  "bySite": {
   "epgshare01.online": [
-   1515,
-   9
+   1513,
+   4
   ],
   "sky.com": [
-   409,
-   6
+   421,
+   0
   ],
   "tvinsider.com": [
    31,
    0
   ],
   "directv.com": [
-   262,
-   3
+   265,
+   0
   ],
   "freeview.co.uk": [
-   52,
+   66,
    0
   ],
   "tv24.co.uk": [
    0,
-   51
+   29
   ],
   "mytelly.co.uk": [
    0,
-   43
+   20
   ],
   "virgintvgo.virginmedia.com": [
-   12,
-   1
+   16,
+   4
   ],
   "player.ee.co.uk": [
-   6,
+   8,
    0
   ],
   "dazn.com": [
-   0,
-   1
+   9,
+   0
   ]
  },
  "epgshare": {
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "NFL Sunday Ticket NFL4 (HDTV) = NFL.Sunday.Ticket.NFL4.(HDTV).ca2",
-     "Golf Channel = Golf.Channel.ca2",
-     "TVA Sports HD = TVA.Sports.HD.ca2",
-     "Makeful TV SD = Makeful.TV.SD.ca2",
-     "Boomerang Network Canada = Boomerang.Network.Canada.ca2",
-     "PPV - PPV = PPV.-.PPV.ca2"
+     "Phoenix Satellite TV = Phoenix.Satellite.TV.ca2",
+     "NHL Centre Ice HD 1 = NHL.Centre.Ice.HD.1.ca2",
+     "Stingray Rock = Stingray.Rock.ca2",
+     "DirecTV - NHL Center Ice - NHLCI7 = DirecTV.-.NHL.Center.Ice.-.NHLCI7.ca2",
+     "CBC Radio Two FM = CBC.Radio.Two.FM.ca2",
+     "TVA Sports HD = TVA.Sports.HD.ca2"
     ]
    },
    "IE1": {
@@ -97,23 +97,23 @@
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "WPBM-DT = WPBM-DT.us_locals1",
-     "KHBA-LD = KHBA-LD.us_locals1",
-     "K46BX-D = K46BX-D.us_locals1",
-     "K35HB-D = K35HB-D.us_locals1",
-     "K25LQ-D = K25LQ-D.us_locals1",
-     "WFOX-DT = WFOX-DT.us_locals1"
+     "WRTV-DT = WRTV-DT.us_locals1",
+     "WDLI-DT = WDLI-DT.us_locals1",
+     "XHLAT-TDT = XHLAT-TDT.us_locals1",
+     "K30BP-D = K30BP-D.us_locals1",
+     "K38KV-D = K38KV-D.us_locals1",
+     "KYMA-DT = KYMA-DT.us_locals1"
     ]
    },
    "US_SPORTS1": {
-    "channels": 297,
+    "channels": 299,
     "sample": [
      "MILB - Inland Empire 66ers = MILB-InlandEmpire66ers.us",
      "MILB - Hillsboro Hops = MILB-HillsboroHops.us",
      "MILB - Nashville Sounds = MILB-NashvilleSounds.us",
      "MLB - Minnesota Twins = MLB-MinnesotaTwins.us",
-     "NBA - Brooklyn Nets = NBA-BrooklynNets.us",
-     "NHL - St. Louis Blues = NHL-St.LouisBlues.us"
+     "NBA - Orlando Magic = NBA-OrlandoMagic.us",
+     "NHL - Chicago Blackhawks = NHL-ChicagoBlackhawks.us"
     ]
    }
   },
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 313
+    "programmes": 308
    },
    "IE1": {
-    "channels": 2,
-    "withListings": 2,
-    "programmes": 131
+    "channels": 3,
+    "withListings": 3,
+    "programmes": 250
    },
    "UK1": {
-    "channels": 40,
-    "withListings": 31,
-    "programmes": 2323
+    "channels": 36,
+    "withListings": 32,
+    "programmes": 1839
    },
    "US2": {
-    "channels": 226,
-    "withListings": 226,
-    "programmes": 19669
+    "channels": 225,
+    "withListings": 225,
+    "programmes": 15841
    },
    "US_LOCALS1": {
     "channels": 921,
     "withListings": 921,
-    "programmes": 96874
+    "programmes": 96715
    },
    "US_SPORTS1": {
     "channels": 22,
@@ -150,5 +150,5 @@
    }
   }
  },
- "logoFails": 32
+ "logoFails": 20
 }
