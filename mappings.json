@@ -7695,8 +7695,7 @@
    "auto": true
   },
   "name:UK| SKY SPORTS TENNIS FHD": {
-   "src": "sky.com|en|GB#1284",
-   "auto": true
+   "src": "sky.com|en|GB#1284"
   },
   "name:UK| SKY SPORTS TENNIS HEVC FHD": {
    "src": "sky.com|en|GB#1284",
@@ -8715,15 +8714,13 @@
    "auto": true
   },
   "SkyCinemaAnimation.uk": {
-   "src": "virgintvgo.virginmedia.com|en|2141"
+   "src": "sky.com|en|GB#4020"
   },
   "SkyCinemaComedy.uk": {
-   "src": "sky.com|en|GB#4019",
-   "auto": true
+   "src": "sky.com|en|GB#4019"
   },
   "SkyCinemaDrama.uk": {
-   "src": "sky.com|en|GB#4016",
-   "auto": true
+   "src": "sky.com|en|GB#4016"
   },
   "SkyCinemaFamily.uk": {
    "src": "sky.com|en|GB#4018"
@@ -8789,8 +8786,7 @@
    "src": "sky.com|en|GB#1702"
   },
   "SkySportsF1.uk": {
-   "src": "sky.com|en|GB#7202",
-   "auto": true
+   "src": "sky.com|en|GB#3835"
   },
   "SkySportsFootball.uk": {
    "src": "sky.com|en|GB#3843"
