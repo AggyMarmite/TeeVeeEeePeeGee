@@ -1,18 +1,18 @@
 {
- "built": "2026-12-02T20:30",
- "channels": 2386,
- "programmes": 193827,
- "noListings": 57,
- "withLogo": 1985,
- "xmlMB": 96.4,
- "gzMB": 12.2,
+ "built": "2026-12-03T02:49",
+ "channels": 2389,
+ "programmes": 207251,
+ "noListings": 62,
+ "withLogo": 1979,
+ "xmlMB": 102.2,
+ "gzMB": 13.3,
  "bySite": {
   "epgshare01.online": [
-   1513,
+   1512,
    4
   ],
   "sky.com": [
-   421,
+   418,
    0
   ],
   "tvinsider.com": [
@@ -24,24 +24,24 @@
    0
   ],
   "freeview.co.uk": [
-   66,
+   69,
    0
   ],
   "tv24.co.uk": [
    0,
-   29
+   37
   ],
   "mytelly.co.uk": [
    0,
-   20
-  ],
-  "virgintvgo.virginmedia.com": [
-   16,
-   4
+   17
   ],
   "player.ee.co.uk": [
-   8,
+   11,
    0
+  ],
+  "virgintvgo.virginmedia.com": [
+   12,
+   4
   ],
   "dazn.com": [
    9,
@@ -75,23 +75,23 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "U and Transport = U.and.Transport.uk",
-     "ITV1 HD = ITV1.HD.uk",
-     "The Box = The.Box.uk",
-     "U and The Past = U.and.The.Past.uk",
-     "TNT Sports 4 HD = TNT.Sports.4.HD.uk",
-     "Cartoon Net HD = Cartoon.Net.HD.uk"
+     "BBC R n Gael = BBC.R.n.Gael.uk",
+     "Nickelodeon+1 = Nickelodeon+1.uk",
+     "GREAT! tv = GREAT!.tv.uk",
+     "ColorsRishtey = ColorsRishtey.uk",
+     "NBCNewsNowHD = NBCNewsNowHD.uk",
+     "TNTSBoxOff2HD = TNTSBoxOff2HD.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "AFN sports = AFN.sports.us2",
-     "CANAL 22 INTERNACIONAL = CANAL.22.INTERNACIONAL.us2",
-     "ROOT Sports Northwest HD = ROOT.Sports.Northwest.HD.us2",
-     "Starz Encore Family SD = Starz.Encore.Family.SD.us2",
-     "In The Garage = In.The.Garage.us2",
-     "Spectrum News - Michigan STVA = Spectrum.News.-.Michigan.STVA.us2"
+     "NBA League Pass 6 HD = NBA.League.Pass.6.HD.us2",
+     "Victory Channel = Victory.Channel.us2",
+     "ScreenPix Action = ScreenPix.Action.us2",
+     "RetroPlex HD = RetroPlex.HD.us2",
+     "Disney XD HD = Disney.XD.HD.us2",
+     "LMN HD = LMN.HD.us2"
     ]
    },
    "US_LOCALS1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 308
+    "programmes": 301
    },
    "IE1": {
-    "channels": 3,
-    "withListings": 3,
-    "programmes": 250
+    "channels": 2,
+    "withListings": 2,
+    "programmes": 126
    },
    "UK1": {
     "channels": 36,
     "withListings": 32,
-    "programmes": 1839
+    "programmes": 2354
    },
    "US2": {
     "channels": 225,
     "withListings": 225,
-    "programmes": 15841
+    "programmes": 19476
    },
    "US_LOCALS1": {
     "channels": 921,
     "withListings": 921,
-    "programmes": 96715
+    "programmes": 94684
    },
    "US_SPORTS1": {
     "channels": 22,
