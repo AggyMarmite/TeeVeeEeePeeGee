@@ -1,18 +1,18 @@
 {
- "built": "2026-12-04T04:40",
- "channels": 2405,
- "programmes": 195413,
- "noListings": 118,
- "withLogo": 1968,
- "xmlMB": 96.3,
- "gzMB": 13.6,
+ "built": "2026-12-04T15:11",
+ "channels": 2381,
+ "programmes": 174363,
+ "noListings": 40,
+ "withLogo": 1991,
+ "xmlMB": 85.9,
+ "gzMB": 12.3,
  "bySite": {
   "epgshare01.online": [
-   1508,
+   1513,
    4
   ],
   "sky.com": [
-   410,
+   424,
    0
   ],
   "tvinsider.com": [
@@ -20,28 +20,28 @@
    0
   ],
   "directv.com": [
-   263,
-   5
+   264,
+   0
   ],
   "freeview.co.uk": [
-   54,
-   2
+   69,
+   0
   ],
   "tv24.co.uk": [
    0,
-   70
-  ],
-  "mytelly.co.uk": [
-   0,
-   34
+   26
   ],
   "virgintvgo.virginmedia.com": [
-   8,
+   20,
    3
   ],
   "player.ee.co.uk": [
-   4,
+   11,
    0
+  ],
+  "mytelly.co.uk": [
+   0,
+   7
   ],
   "dazn.com": [
    9,
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "CBMT-DT = CBMT-DT.ca2",
-     "BNN Bloomberg HD = BNN.Bloomberg.HD.ca2",
-     "Lock (Static) = Lock.(Static).ca2",
-     "BBC First = BBC.First.ca2",
-     "Aboriginal Peoples Television Network HD = Aboriginal.Peoples.Television.Network.HD.ca2",
-     "Alpha TV = Alpha.TV.ca2"
+     "DORCEL TV = DORCEL.TV.ca2",
+     "CKTV = CKTV.ca2",
+     "CBC Television-Windsor 9 = CBC.Television-Windsor.9.ca2",
+     "NBA League Pass HD 5 = NBA.League.Pass.HD.5.ca2",
+     "Stingray Alternative = Stingray.Alternative.ca2",
+     "TÉMOIN = TÉMOIN.ca2"
     ]
    },
    "IE1": {
@@ -106,14 +106,14 @@
     ]
    },
    "US_SPORTS1": {
-    "channels": 299,
+    "channels": 297,
     "sample": [
      "MILB - Inland Empire 66ers = MILB-InlandEmpire66ers.us",
      "MILB - Hillsboro Hops = MILB-HillsboroHops.us",
      "MILB - Nashville Sounds = MILB-NashvilleSounds.us",
      "MLB - Minnesota Twins = MLB-MinnesotaTwins.us",
-     "NBA - Orlando Magic = NBA-OrlandoMagic.us",
-     "NHL - Chicago Blackhawks = NHL-ChicagoBlackhawks.us"
+     "NBA - Brooklyn Nets = NBA-BrooklynNets.us",
+     "NHL - St. Louis Blues = NHL-St.LouisBlues.us"
     ]
    }
   },
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 292
+    "programmes": 294
    },
    "IE1": {
-    "channels": 2,
-    "withListings": 2,
-    "programmes": 122
+    "channels": 3,
+    "withListings": 3,
+    "programmes": 241
    },
    "UK1": {
-    "channels": 34,
-    "withListings": 30,
-    "programmes": 2087
+    "channels": 36,
+    "withListings": 32,
+    "programmes": 1944
    },
    "US2": {
     "channels": 225,
     "withListings": 225,
-    "programmes": 19188
+    "programmes": 16878
    },
    "US_LOCALS1": {
     "channels": 921,
     "withListings": 921,
-    "programmes": 89449
+    "programmes": 76733
    },
    "US_SPORTS1": {
     "channels": 22,
