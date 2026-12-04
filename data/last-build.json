@@ -1,18 +1,18 @@
 {
- "built": "2026-12-03T02:49",
- "channels": 2389,
- "programmes": 207251,
- "noListings": 62,
- "withLogo": 1979,
- "xmlMB": 102.2,
- "gzMB": 13.3,
+ "built": "2026-12-04T04:40",
+ "channels": 2405,
+ "programmes": 195413,
+ "noListings": 118,
+ "withLogo": 1968,
+ "xmlMB": 96.3,
+ "gzMB": 13.6,
  "bySite": {
   "epgshare01.online": [
-   1512,
+   1508,
    4
   ],
   "sky.com": [
-   418,
+   410,
    0
   ],
   "tvinsider.com": [
@@ -20,28 +20,28 @@
    0
   ],
   "directv.com": [
-   265,
-   0
+   263,
+   5
   ],
   "freeview.co.uk": [
-   69,
-   0
+   54,
+   2
   ],
   "tv24.co.uk": [
    0,
-   37
+   70
   ],
   "mytelly.co.uk": [
    0,
-   17
-  ],
-  "player.ee.co.uk": [
-   11,
-   0
+   34
   ],
   "virgintvgo.virginmedia.com": [
-   12,
-   4
+   8,
+   3
+  ],
+  "player.ee.co.uk": [
+   4,
+   0
   ],
   "dazn.com": [
    9,
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "Phoenix Satellite TV = Phoenix.Satellite.TV.ca2",
-     "NHL Centre Ice HD 1 = NHL.Centre.Ice.HD.1.ca2",
-     "Stingray Rock = Stingray.Rock.ca2",
-     "DirecTV - NHL Center Ice - NHLCI7 = DirecTV.-.NHL.Center.Ice.-.NHLCI7.ca2",
-     "CBC Radio Two FM = CBC.Radio.Two.FM.ca2",
-     "TVA Sports HD = TVA.Sports.HD.ca2"
+     "CBMT-DT = CBMT-DT.ca2",
+     "BNN Bloomberg HD = BNN.Bloomberg.HD.ca2",
+     "Lock (Static) = Lock.(Static).ca2",
+     "BBC First = BBC.First.ca2",
+     "Aboriginal Peoples Television Network HD = Aboriginal.Peoples.Television.Network.HD.ca2",
+     "Alpha TV = Alpha.TV.ca2"
     ]
    },
    "IE1": {
@@ -75,34 +75,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "BBC R n Gael = BBC.R.n.Gael.uk",
-     "Nickelodeon+1 = Nickelodeon+1.uk",
-     "GREAT! tv = GREAT!.tv.uk",
-     "ColorsRishtey = ColorsRishtey.uk",
-     "NBCNewsNowHD = NBCNewsNowHD.uk",
-     "TNTSBoxOff2HD = TNTSBoxOff2HD.uk"
+     "GINXeSportsTV = GINXeSportsTV.uk",
+     "True Crime = True.Crime.uk",
+     "BBC One NE and C HD = BBC.One.NE.and.C.HD.uk",
+     "Nick Jr. HD = Nick.Jr..HD.uk",
+     "Sky Arts HD = Sky.Arts.HD.uk",
+     "Hidayat TV = Hidayat.TV.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "NBA League Pass 6 HD = NBA.League.Pass.6.HD.us2",
-     "Victory Channel = Victory.Channel.us2",
-     "ScreenPix Action = ScreenPix.Action.us2",
-     "RetroPlex HD = RetroPlex.HD.us2",
-     "Disney XD HD = Disney.XD.HD.us2",
-     "LMN HD = LMN.HD.us2"
+     "Turner Classic Movies HD = Turner.Classic.Movies.HD.us2",
+     "Vevo Regional Mexicano = Vevo.Regional.Mexicano.us2",
+     "Tastemade Home = Tastemade.Home.us2",
+     "Playboy HD = Playboy.HD.us2",
+     "GMA Pinoy TV = GMA.Pinoy.TV.us2",
+     "TV Chile = TV.Chile.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "WRTV-DT = WRTV-DT.us_locals1",
-     "WDLI-DT = WDLI-DT.us_locals1",
-     "XHLAT-TDT = XHLAT-TDT.us_locals1",
-     "K30BP-D = K30BP-D.us_locals1",
-     "K38KV-D = K38KV-D.us_locals1",
-     "KYMA-DT = KYMA-DT.us_locals1"
+     "K47LY-D = K47LY-D.us_locals1",
+     "KDRV-DT = KDRV-DT.us_locals1",
+     "WDSI-DT = WDSI-DT.us_locals1",
+     "WTIU-DT = WTIU-DT.us_locals1",
+     "WMBC-DT = WMBC-DT.us_locals1",
+     "WVEO-DT = WVEO-DT.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 301
+    "programmes": 292
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 126
+    "programmes": 122
    },
    "UK1": {
-    "channels": 36,
-    "withListings": 32,
-    "programmes": 2354
+    "channels": 34,
+    "withListings": 30,
+    "programmes": 2087
    },
    "US2": {
     "channels": 225,
     "withListings": 225,
-    "programmes": 19476
+    "programmes": 19188
    },
    "US_LOCALS1": {
     "channels": 921,
     "withListings": 921,
-    "programmes": 94684
+    "programmes": 89449
    },
    "US_SPORTS1": {
     "channels": 22,
@@ -150,5 +150,5 @@
    }
   }
  },
- "logoFails": 20
+ "logoFails": 13
 }
