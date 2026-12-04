@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T15:11",
+ "built": "2026-12-04T22:42",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -201,7 +201,7 @@
   },
   {
    "ch": "US| ABC 10 WICHITA KS (KAKE)",
-   "src": "KAKE-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KAKE-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -357,7 +357,7 @@
   },
   {
    "ch": "US| ABC 8 LINCOLN NE (KLKN)",
-   "src": "KLKN-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KLKN-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -489,7 +489,7 @@
   },
   {
    "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -507,7 +507,7 @@
   },
   {
    "ch": "US| ABC 8 TULSA OK (KTUL)",
-   "src": "KTUL-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KTUL-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -663,7 +663,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
+   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -735,7 +735,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-CD · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -861,7 +861,7 @@
   },
   {
    "ch": "US| ABC 8 PORTLAND ME (WMTW)",
-   "src": "WMTW-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WMTW-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -1068,19 +1068,99 @@
  "stale": [],
  "gaps": [
   {
+   "ch": "UK| BBC ONE SCOTLAND HD",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
    "ch": "US| CBS HD",
    "hours": 7,
    "src": "tvinsider.com"
   },
   {
-   "ch": "IT| SKY SPORT GOLF",
-   "hours": 7,
-   "src": "sky.com"
+   "ch": "D+| DISCOVERY HISTORY",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
   },
   {
-   "ch": "TV| THE JIM ROME SHOW ᴿᴬᵂ",
-   "hours": 21,
-   "src": "directv.com"
+   "ch": "D+| DISCOVERY SCIENCE",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "D+| DISCOVERY TURBO",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "4K| SKY SPORTS DARTS UHD",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK-BBCI| BBC ONE SCOTLAND",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK-NOWTV| SKY MAX FHD",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK-NOWTV| SKY MAX HD",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK| BBC ONE SCOTLAND HEVC",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK| CARTOON NETWORK +1",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK| COMEDY CENTRAL +1",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK| DISCOVERY TURBO +1",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK| GEMS TV",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK| SKY SPORT MAIN EVENT",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK| SKY SPORTS DARTS HEVC HD",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "4K| SKY SPORTS 1 UHD",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK| SKY MAX",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK| ITV BE ᴴᴰ",
+   "hours": 6,
+   "src": "virgintvgo.virginmedia.com"
   },
   {
    "ch": "US| PBS HD",
@@ -1104,11 +1184,11 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1472,
-   "-0500": 29
+   "+0000": 1471,
+   "-0500": 30
   },
   "sky.com": {
-   "+0000": 383
+   "+0000": 384
   },
   "directv.com": {
    "+0000": 264
@@ -1131,84 +1211,84 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Fri 14:45 Escape to the Country",
-   "Fri 15:45 The Repair Shop on the Road",
-   "Fri 16:30 The Finish Line",
-   "Fri 17:15 Pointless",
-   "Fri 18:00 BBC News at Six",
-   "Fri 18:30 BBC London"
+   "Fri 22:40 The Graham Norton Show",
+   "Fri 23:35 Planes, Trains and Automobiles",
+   "Sat 01:00 Weather for the Week Ahead",
+   "Sat 01:05 Joins BBC News",
+   "Sat 06:00 Breakfast",
+   "Sat 10:00 Saturday Kitchen"
   ],
   "UK| ITV 1 <- ITV1 HD · sky.com": [
-   "Fri 15:00 Lingo",
-   "Fri 16:00 New: Deal or No Deal",
-   "Fri 17:00 New: The Chase",
-   "Fri 18:00 ITV News Tyne Tees",
-   "Fri 18:30 ITV Evening News",
-   "Fri 19:30 It&apos;ll Be Alright on the Night"
+   "Fri 22:35 ITV News at Ten",
+   "Fri 23:10 ITV News Tyne Tees",
+   "Fri 23:20 A Good Day to Die Hard",
+   "Sat 00:55 Shop on TV",
+   "Sat 03:00 How to Clean Up for Cash",
+   "Sat 03:25 How to Clean Up for Cash"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Fri 14:15 Live The F1 Show: Abu Dhabi",
-   "Fri 15:15 Total Football",
-   "Fri 16:00 Fight Night: Zuffa Boxing",
-   "Fri 20:00 Live EFL: Sheff Utd v West Ham Utd",
    "Fri 22:30 Paper Talk",
-   "Fri 23:00 Sky Sports News"
+   "Fri 23:00 Sky Sports News",
+   "Sat 00:00 Sky Sports News",
+   "Sat 01:00 Live DP World Tour Golf",
+   "Sat 06:00 Sky Sports News",
+   "Sat 07:00 Sky Sports Breakfast"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Fri 14:15 Live The F1 Show: Abu Dhabi",
-   "Fri 15:15 Abu Dhabi F1 GP: Practice 2",
-   "Fri 16:30 The F1 Show: Abu Dhabi",
-   "Fri 17:30 Abu Dhabi F1 GP: Practice 2",
-   "Fri 18:45 The F1 Show: Abu Dhabi",
-   "Fri 19:45 Abu Dhabi F1 GP: Practice 1"
+   "Fri 22:15 The F1 Show: Abu Dhabi",
+   "Fri 23:15 Weekend Wrapped",
+   "Fri 23:45 The F1 Show: Abu Dhabi",
+   "Sat 00:45 Simon & Naomi with Liam Lawson",
+   "Sat 01:00 The Best of Australia 2026",
+   "Sat 01:25 The Best of China 2026"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Fri 15:00 Today With Jenna & Sheinelle",
-   "Fri 16:00 Live: News 4 NY at 11AM",
-   "Fri 16:30 New York Live",
-   "Fri 17:00 NBC News Daily",
-   "Fri 18:00 Dateline",
-   "Fri 19:00 NBC News Daily"
+   "Fri 22:30 Live: News 4 NY at 5:30",
+   "Fri 23:00 Live: News 4 NY at 6",
+   "Fri 23:30 NBC Nightly News With Tom Llamas",
+   "Sat 00:00 News 4 NY at 7",
+   "Sat 00:15 Good Seats",
+   "Sat 00:30 New York Live Tonight"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Fri 15:00 Live: First Take",
-   "Fri 17:00 Live: The Pat McAfee Show",
-   "Fri 19:00 Live: Bussin&apos; & Pate On Campus",
-   "Fri 20:00 Live: NBA Today",
-   "Fri 21:00 NFL Live",
-   "Fri 22:00 Live: SportsCenter"
+   "Fri 22:30 Live: Pardon the Interruption",
+   "Fri 23:00 Live: SportsCenter",
+   "Sat 00:00 Live: College Football",
+   "Sat 03:00 Live: SportsCenter",
+   "Sat 04:00 Live: SportsCenter",
+   "Sat 05:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Fri 15:00 Live: The Situation Room",
-   "Fri 16:00 Live: The Situation Room",
-   "Fri 17:00 Live: Inside Politics With Dana Bash",
-   "Fri 18:00 Live: CNN News Central",
-   "Fri 19:00 Live: CNN News Central",
-   "Fri 20:00 Live: CNN News Central"
+   "Fri 22:00 Live: The Lead With Jake Tapper",
+   "Fri 23:00 Live: The Lead With Jake Tapper",
+   "Sat 00:00 Live: Erin Burnett OutFront",
+   "Sat 01:00 Live: Anderson Cooper 360",
+   "Sat 02:00 Live: The Source With Kaitlan Collins",
+   "Sat 03:00 Live: CNN NewsNight With Abby Phillip"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Fri 15:00 KTLA 5 Morning News at 7",
-   "Fri 17:00 KTLA 5 Morning News at 9",
-   "Fri 18:00 KTLA 5 Morning News at 10",
-   "Fri 19:00 KTLA 5 Morning News at 11",
-   "Fri 20:00 KTLA 5 News at Noon",
-   "Fri 21:00 KTLA 5 News at 1"
+   "Fri 22:00 Off the Clock",
+   "Fri 23:00 KTLA 5 News at 3",
+   "Sat 00:00 KTLA 5 News at 4",
+   "Sat 01:00 KTLA 5 News at 5",
+   "Sat 02:00 KTLA 5 News at 6",
+   "Sat 02:30 KTLA 5 News at 6:30"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Fri 15:10 Countdown",
-   "Fri 16:00 A Place in the Sun",
-   "Fri 17:00 Help! We Bought a Village",
-   "Fri 18:00 Kirstie&apos;s Handmade Christmas",
-   "Fri 19:00 A Place in the Sun",
-   "Fri 20:00 Channel 4 News"
+   "Fri 22:00 New: Gogglebox",
+   "Fri 23:00 Live: The Last Leg",
+   "Sat 00:05 Bill Bailey: Bewilderness",
+   "Sat 01:10 Snake Eyes",
+   "Sat 03:15 Ramsay&apos;s Kitchen Nightmares USA",
+   "Sat 04:05 Four in a Bed"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Fri 15:00 Speed with Guy Martin",
-   "Fri 16:00 Rick Stein&apos;s Secret France",
-   "Fri 17:00 Rick Stein&apos;s Secret France",
-   "Fri 18:00 Hairy Bikers&apos; Best of British",
-   "Fri 19:00 Would I Lie To You?",
-   "Fri 19:40 Would I Lie To You?"
+   "Fri 22:00 Have I Got a Bit More News for You",
+   "Fri 23:00 Taskmaster",
+   "Sat 00:00 Mock the Week",
+   "Sat 00:40 Would I Lie To You?",
+   "Sat 01:20 Would I Lie To You?",
+   "Sat 02:00 Guy Martin: Proper Jobs"
   ]
  },
  "doubleEscaped": 0,
@@ -1216,7 +1296,7 @@
   "weakMatches": 1211,
   "sharedIds": 22,
   "stale": 0,
-  "gaps": 4,
+  "gaps": 20,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0

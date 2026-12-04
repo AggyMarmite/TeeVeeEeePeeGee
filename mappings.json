@@ -731,7 +731,7 @@
    "auto": true
   },
   "loc.ABC (KAKE) Wichita, KS": {
-   "src": "epgshare01.online|en|US_LOCALS1#KAKE-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KAKE-LD.us_locals1",
    "auto": true
   },
   "loc.ABC (KATC) Lafayette, LA": {
@@ -835,7 +835,7 @@
    "auto": true
   },
   "loc.ABC (KLKN) Lincoln, NE": {
-   "src": "epgshare01.online|en|US_LOCALS1#KLKN-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KLKN-LD.us_locals1",
    "auto": true
   },
   "loc.ABC (KLTV) Tyler, TX": {
@@ -923,7 +923,7 @@
    "auto": true
   },
   "loc.ABC (KTMF) Missoula, MT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KTMF-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KTMF-LD.us_locals1",
    "auto": true
   },
   "loc.ABC (KTNV) Las Vegas, NV": {
@@ -935,7 +935,7 @@
    "auto": true
   },
   "loc.ABC (KTUL) Tulsa, OK": {
-   "src": "epgshare01.online|en|US_LOCALS1#KTUL-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KTUL-LD.us_locals1",
    "auto": true
   },
   "loc.ABC (KTVX) Salt Lake City, UT": {
@@ -1039,7 +1039,7 @@
    "auto": true
   },
   "loc.ABC (WCTI) New Bern, NC": {
-   "src": "epgshare01.online|en|US_LOCALS1#WCTI-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#FOX.(WCTI-TV2).New.Bern,.NC.us_locals1",
    "auto": true
   },
   "loc.ABC (WCVB) Boston, MA": {
@@ -1087,7 +1087,7 @@
    "auto": true
   },
   "loc.ABC (WHSV) Harrisonburg, VA": {
-   "src": "epgshare01.online|en|US_LOCALS1#WHSV-CD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WHSV-DT.us_locals1",
    "auto": true
   },
   "loc.ABC (WHTM) Harrisburg, PA": {
@@ -1171,7 +1171,7 @@
    "auto": true
   },
   "loc.ABC (WMTW) Auburn, ME": {
-   "src": "epgshare01.online|en|US_LOCALS1#WMTW-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WMTW-DT.us_locals1",
    "auto": true
   },
   "loc.ABC (WMUR) Manchester, NH": {
@@ -1215,7 +1215,7 @@
    "auto": true
   },
   "loc.ABC (WSB) Atlanta, GA": {
-   "src": "epgshare01.online|en|US_LOCALS1#WSB-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WSB-DT.us_locals1",
    "auto": true
   },
   "loc.ABC (WSET) Lynchburg, VA": {
@@ -1495,7 +1495,7 @@
    "auto": true
   },
   "loc.CBS (KOLD) Tucson, AZ": {
-   "src": "epgshare01.online|en|US_LOCALS1#KOLD-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KOLD-DT.us_locals1",
    "auto": true
   },
   "loc.CBS (KOLN) Lincoln, NE": {
@@ -1675,7 +1675,7 @@
    "auto": true
   },
   "loc.CBS (WCBS) New York, NY": {
-   "src": "epgshare01.online|en|US_LOCALS1#WCBS-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WCBS-DT.us_locals1",
    "auto": true
   },
   "loc.CBS (WCCO) Minneapolis, MN": {
@@ -1855,7 +1855,7 @@
    "auto": true
   },
   "loc.CBS (WOIO) Cleveland, OH": {
-   "src": "epgshare01.online|en|US_LOCALS1#WOIO-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WOIO-LD.us_locals1",
    "auto": true
   },
   "loc.CBS (WOWK) Huntington, WV": {
@@ -1979,7 +1979,7 @@
    "auto": true
   },
   "loc.CBS (WWTV) Cadillac, MI": {
-   "src": "epgshare01.online|en|US_LOCALS1#WWTV-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WWTV-LD.us_locals1",
    "auto": true
   },
   "loc.CBS (WYOU) Scranton, PA": {
@@ -2239,7 +2239,7 @@
    "auto": true
   },
   "loc.FOX (KJTV) Lubbock, TX": {
-   "src": "epgshare01.online|en|US_LOCALS1#KJTV-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KJTV-CD.us_locals1",
    "auto": true
   },
   "loc.FOX (KKFX) Santa Barbara, CA": {
@@ -2263,7 +2263,7 @@
    "auto": true
   },
   "loc.FOX (KMPH) Fresno, CA": {
-   "src": "epgshare01.online|en|US_LOCALS1#KMPH-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KMPH-CD.us_locals1",
    "auto": true
   },
   "loc.FOX (KMSB) Tucson, AZ": {
@@ -2355,7 +2355,7 @@
    "auto": true
   },
   "loc.FOX (KTMF-DT2) Missoula, MT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KTMF-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KTMF-LD.us_locals1",
    "auto": true
   },
   "loc.FOX (KTMJ) Topeka, KS": {
@@ -2379,7 +2379,7 @@
    "auto": true
   },
   "loc.FOX (KVCT) Victoria, TX": {
-   "src": "epgshare01.online|en|US_LOCALS1#KVCT-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KVCT-LD.us_locals1",
    "auto": true
   },
   "loc.FOX (KVHP) Lake Charles, LA": {
@@ -2551,7 +2551,7 @@
    "auto": true
   },
   "loc.FOX (WHSV-DT2) Harrisonburg, VA": {
-   "src": "epgshare01.online|en|US_LOCALS1#WHSV-CD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WHSV-DT.us_locals1",
    "auto": true
   },
   "loc.FOX (WICZ) Binghamton, NY": {
@@ -3239,7 +3239,7 @@
    "auto": true
   },
   "loc.NBC (WCYB) Bristol, VA": {
-   "src": "epgshare01.online|en|US_LOCALS1#WCYB-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WCYB-LD.us_locals1",
    "auto": true
   },
   "loc.NBC (WDAM) Laurel, MS": {
@@ -3267,7 +3267,7 @@
    "auto": true
   },
   "loc.NBC (WESH) Winter Park, FL": {
-   "src": "epgshare01.online|en|US_LOCALS1#WESH-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WESH-LD.us_locals1",
    "auto": true
   },
   "loc.NBC (WEYI) Flint, MI": {
@@ -3706,19 +3706,19 @@
    "src": "player.ee.co.uk|en|http://bds.tv/services/BT_768397"
   },
   "name:AZ| PHOENIX-FLAGSTAFF| UNIMÁS 13 KFPH-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KFPH-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KFPH-CD.us_locals1",
    "auto": true
   },
   "name:AZ| PHOENIX| UNIVISION 33 KTVW-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KTVW-CD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KTVW-DT.us_locals1",
    "auto": true
   },
   "name:AZ| TUCSON-DOUGLAS| UNIMÁS 3 KFTU-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KFTU-CD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KFTU-DT.us_locals1",
    "auto": true
   },
   "name:AZ| TUCSON| UNIVISION 46 KUVE-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KUVE-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KUVE-CD.us_locals1",
    "auto": true
   },
   "name:AZ| YUMA-EL CENTRO| UNIMÁS 54 KAJB": {
@@ -4238,7 +4238,7 @@
    "auto": true
   },
   "name:TV| A3 NEW YORK 02 WCBS CBS NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US_LOCALS1#WCBS-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WCBS-DT.us_locals1",
    "auto": true
   },
   "name:TV| A3 NEW YORK 02 WCBS CBS ᴿᴬᵂ": {
@@ -4378,7 +4378,7 @@
    "auto": true
   },
   "name:TV| ATLANTA, GA WSB ABC 2 A3 HD ATLANTA ᶜᶦᵗʸ ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US_LOCALS1#WSB-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WSB-DT.us_locals1",
    "auto": true
   },
   "name:TV| ATLANTA, GA WUPA CBS 69 A3 HD ATLANTA ᶜᶦᵗʸ ᴿᴬᵂ": {
@@ -6344,7 +6344,7 @@
    "auto": true
   },
   "name:TX| DALLAS-FORT WORTH| UNIVISION 23 KUVN-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KUVN-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KUVN-CD.us_locals1",
    "auto": true
   },
   "name:TX| EL PASO| UNIMÁS 65 KTFN": {
@@ -7435,6 +7435,10 @@
   },
   "name:UK| NICKELODEON FHD": {
    "src": "sky.com|en|GB#4069",
+   "auto": true
+  },
+  "name:UK| NOW 70S": {
+   "src": "sky.com|en|GB#3403",
    "auto": true
   },
   "name:UK| NOW 80S": {
