@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T18:17",
+ "built": "2026-12-05T22:58",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -90,6 +90,12 @@
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
    "auto": false
+  },
+  {
+   "ch": "UK| ITV 1 Granada FHD",
+   "src": "ITV1 HD · sky.com London",
+   "score": 88,
+   "auto": true
   },
   {
    "ch": "UK| ITV WALES",
@@ -894,12 +900,6 @@
    "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
-  },
-  {
-   "ch": "US| ABC 10 (WPLG) MIAMI",
-   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
   }
  ],
  "sharedIds": [
@@ -1068,7 +1068,7 @@
  "stale": [
   {
    "ch": "TV| ALTITUDE SPORTS ALTERNATE ᴿᴬᵂ",
-   "hoursAhead": 9,
+   "hoursAhead": 5,
    "src": "directv.com"
   }
  ],
@@ -1104,7 +1104,7 @@
    "-0500": 30
   },
   "sky.com": {
-   "+0000": 376
+   "+0000": 383
   },
   "directv.com": {
    "+0000": 264
@@ -1113,100 +1113,103 @@
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 64
+   "+0000": 68
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 15
+   "+0000": 19
   },
   "player.ee.co.uk": {
-   "+0000": 8
+   "+0000": 11
+  },
+  "dazn.com": {
+   "+0000": 9
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sat 17:35 The Hit List",
-   "Sat 18:20 The Famous Finish Line",
-   "Sat 19:05 Strictly Come Dancing",
-   "Sat 20:20 Michael McIntyre&apos;s The Wheel",
-   "Sat 21:20 Honey",
-   "Sat 22:10 BBC Weekend News"
+   "Sat 22:25 Match of the Day",
+   "Sat 23:50 Office Christmas Party",
+   "Sun 01:30 Weather for the Week Ahead",
+   "Sun 01:35 Joins BBC News",
+   "Sun 06:00 BBC News",
+   "Sun 07:32 Match of the Day"
   ],
-  "UK| ITV 1 <- ITV1 HD · sky.com": [
-   "Sat 17:00 England v Ukraine: Women&apos;s European Qualifier",
-   "Sat 19:45 ITV Evening News",
-   "Sat 20:00 The 1% Club",
-   "Sat 21:00 New: I&apos;m a Celebrity... Get Me...",
-   "Sat 22:20 New: Sorry, I Didn&apos;t Know",
-   "Sat 22:45 ITV News"
+  "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
+   "Sat 22:45 ITV News",
+   "Sat 23:00 English Football League Highlights",
+   "Sun 00:05 Shop on TV",
+   "Sun 03:00 Grantchester",
+   "Sun 03:50 Unwind with ITV",
+   "Sun 05:05 Deal or No Deal"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sat 17:00 Live SNF: Nott&apos;m Forest v Brighton",
-   "Sat 19:45 Live SNF: Brentford v Man City",
    "Sat 22:45 New: Countdown To The World Darts",
    "Sat 23:15 Sky Sports News",
    "Sun 00:00 Sky Sports News",
-   "Sun 01:00 Live DP World Tour Golf"
+   "Sun 01:00 Live DP World Tour Golf",
+   "Sun 06:00 Sky Sports News",
+   "Sun 07:00 Sky Sports Breakfast"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sat 16:35 Abu Dhabi F1 GP: Qualifying",
-   "Sat 18:35 Ted&apos;s Quali Notebook:",
-   "Sat 19:05 Flying Lap: Abu Dhabi",
-   "Sat 19:10 Abu Dhabi F1 GP: Qualifying",
-   "Sat 21:10 Ted&apos;s Quali Notebook:",
-   "Sat 21:40 Flying Lap: Abu Dhabi"
+   "Sat 22:10 Abu Dhabi F1 GP: Qualifying",
+   "Sun 00:15 Ted&apos;s Quali Notebook:",
+   "Sun 00:45 Abu Dhabi F2: Sprint",
+   "Sun 01:50 Kimi Antonelli - World Champion",
+   "Sun 02:00 The Best of Barcelona 2026",
+   "Sun 02:30 The Best of Austria 2026"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sat 17:30 Live: Premier League Soccer",
-   "Sat 19:30 Live: PGA Tour Golf",
    "Sat 22:00 FIS Alpine Skiing",
    "Sat 23:00 News4 NY at 6 Weekend",
    "Sat 23:30 NBC Nightly News With Tom Llamas",
-   "Sun 00:00 Operation Smile"
+   "Sun 00:00 Operation Smile",
+   "Sun 00:30 1st Look",
+   "Sun 01:00 Dateline NBC"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sat 17:00 Live: College Football",
-   "Sat 20:00 Live: College Football Scoreboard",
-   "Sat 21:00 Live: College Football Playoff Kickoff",
    "Sat 21:10 Live: College Football",
    "Sun 00:00 Live: College Football Studio",
-   "Sun 01:00 Live: College Basketball"
+   "Sun 01:00 Live: College Basketball",
+   "Sun 03:00 Live: College Football",
+   "Sun 06:00 Live: SportsCenter",
+   "Sun 07:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sat 18:00 CNN Newsroom With Fredricka Whitfield",
-   "Sat 19:00 CNN Newsroom With Fredricka Whitfield",
-   "Sat 20:00 CNN Newsroom With Fredricka Whitfield",
-   "Sat 21:00 CNN Newsroom",
    "Sat 22:00 CNN Newsroom",
-   "Sat 23:00 CNN Newsroom"
+   "Sat 23:00 CNN Newsroom",
+   "Sun 00:00 CNN Newsroom",
+   "Sun 01:00 CNN Heroes: An All-Star Tribute",
+   "Sun 02:00 Dolly Parton: The Songs That Shaped Us",
+   "Sun 03:00 The Eighties"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sat 17:00 Live: College Basketball",
-   "Sat 19:15 Live: College Basketball",
    "Sat 21:30 Live: Women&apos;s College Basketball",
    "Sat 23:30 Live: College Basketball",
    "Sun 01:30 Live: College Basketball",
-   "Sun 03:30 Live: Women&apos;s College Basketball"
+   "Sun 03:30 Live: Women&apos;s College Basketball",
+   "Sun 05:30 Holiday Gift Guide 2026",
+   "Sun 06:00 KTLA 5 News at 10"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sat 17:15 Men in Black II",
-   "Sat 19:00 F1 Abu Dhabi GP Qualifying...",
-   "Sat 20:30 Channel 4 News",
-   "Sat 21:00 New: Griff Across the Alps",
    "Sat 22:00 Nobody",
-   "Sat 23:45 Trainspotting"
+   "Sat 23:45 Trainspotting",
+   "Sun 01:35 Ramsay&apos;s Kitchen Nightmares USA",
+   "Sun 02:25 24 Hours in A&E",
+   "Sun 03:20 The Dog House",
+   "Sun 04:15 Kirstie and Phil&apos;s Love It or..."
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Sat 17:50 Would I Lie To You?",
-   "Sat 18:30 Would I Lie To You At Christmas",
-   "Sat 19:05 Red Dwarf",
-   "Sat 19:40 Red Dwarf",
-   "Sat 20:20 Red Dwarf",
-   "Sat 21:00 Not Going Out"
+   "Sat 22:20 Would I Lie To You?",
+   "Sat 23:00 Would I Lie To You?",
+   "Sat 23:40 Would I Lie To You?",
+   "Sun 00:20 Would I Lie To You?",
+   "Sun 01:00 Have I Got a Bit More News for You",
+   "Sun 02:00 Live at the Apollo"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1195,
+  "weakMatches": 1211,
   "sharedIds": 22,
   "stale": 1,
   "gaps": 2,

@@ -307,6 +307,10 @@
   "reason": "empty",
   "since": "2026-12-05"
  },
+ "mytelly.co.uk|en|2376/bbc-one-yorkshire-hd": {
+  "reason": "empty",
+  "since": "2026-12-05"
+ },
  "mytelly.co.uk|en|275/eurosport-1": {
   "reason": "empty",
   "since": "2026-12-05"
@@ -491,6 +495,10 @@
   "reason": "empty",
   "since": "2026-12-05"
  },
+ "tv24.co.uk|en|cartoon-network-uk-hd": {
+  "reason": "empty",
+  "since": "2026-12-05"
+ },
  "tv24.co.uk|en|channel-4-midlands": {
   "reason": "empty",
   "since": "2026-12-04"
@@ -642,6 +650,10 @@
  "tv24.co.uk|en|itv1-tyne-tees-south": {
   "reason": "empty",
   "since": "2026-12-03"
+ },
+ "tv24.co.uk|en|itvbe-hd": {
+  "reason": "empty",
+  "since": "2026-12-05"
  },
  "tv24.co.uk|en|mtv-music": {
   "reason": "empty",
