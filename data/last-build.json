@@ -1,51 +1,51 @@
 {
- "built": "2026-12-04T22:42",
- "channels": 2382,
- "programmes": 180114,
- "noListings": 40,
- "withLogo": 1992,
- "xmlMB": 89.2,
- "gzMB": 12.9,
+ "built": "2026-12-05T08:10",
+ "channels": 2402,
+ "programmes": 189312,
+ "noListings": 128,
+ "withLogo": 1972,
+ "xmlMB": 93.7,
+ "gzMB": 13.7,
  "bySite": {
   "epgshare01.online": [
-   1513,
-   4
+   1512,
+   9
   ],
   "sky.com": [
-   425,
-   0
+   407,
+   6
   ],
   "tvinsider.com": [
    31,
    0
   ],
   "directv.com": [
-   264,
-   0
+   261,
+   4
   ],
   "freeview.co.uk": [
-   69,
+   51,
    0
   ],
   "tv24.co.uk": [
    0,
-   26
-  ],
-  "virgintvgo.virginmedia.com": [
-   20,
-   3
-  ],
-  "player.ee.co.uk": [
-   11,
-   0
+   70
   ],
   "mytelly.co.uk": [
    0,
-   7
+   35
+  ],
+  "virgintvgo.virginmedia.com": [
+   7,
+   3
+  ],
+  "player.ee.co.uk": [
+   5,
+   0
   ],
   "dazn.com": [
-   9,
-   0
+   0,
+   1
   ]
  },
  "epgshare": {
@@ -54,11 +54,11 @@
     "channels": 696,
     "sample": [
      "DORCEL TV = DORCEL.TV.ca2",
-     "CKTV = CKTV.ca2",
-     "CBC Television-Windsor 9 = CBC.Television-Windsor.9.ca2",
-     "NBA League Pass HD 5 = NBA.League.Pass.HD.5.ca2",
-     "Stingray Alternative = Stingray.Alternative.ca2",
-     "TÉMOIN = TÉMOIN.ca2"
+     "Flavour Network HD = Flavour.Network.HD.ca2",
+     "Crave2 = Crave2.ca2",
+     "NFL11SC = NFL11SC.ca2",
+     "Treehouse = Treehouse.ca2",
+     "HPItv International = HPItv.International.ca2"
     ]
    },
    "IE1": {
@@ -75,23 +75,23 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "GINXeSportsTV = GINXeSportsTV.uk",
-     "True Crime = True.Crime.uk",
-     "BBC One NE and C HD = BBC.One.NE.and.C.HD.uk",
-     "Nick Jr. HD = Nick.Jr..HD.uk",
-     "Sky Arts HD = Sky.Arts.HD.uk",
-     "Hidayat TV = Hidayat.TV.uk"
+     "Zee Cinema = Zee.Cinema.uk",
+     "CBeebies HD = CBeebies.HD.uk",
+     "ID+1 = ID+1.uk",
+     "Food Network = Food.Network.uk",
+     "BBC R1 = BBC.R1.uk",
+     "BBC RLondon = BBC.RLondon.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "Turner Classic Movies HD = Turner.Classic.Movies.HD.us2",
-     "Vevo Regional Mexicano = Vevo.Regional.Mexicano.us2",
-     "Tastemade Home = Tastemade.Home.us2",
-     "Playboy HD = Playboy.HD.us2",
-     "GMA Pinoy TV = GMA.Pinoy.TV.us2",
-     "TV Chile = TV.Chile.us2"
+     "Discovery en Español = Discovery.en.Español.us2",
+     "MSG Sportsnet Zone 1 HD = MSG.Sportsnet.Zone.1.HD.us2",
+     "Fox Business HD = Fox.Business.HD.us2",
+     "Disney Junior HD = Disney.Junior.HD.us2",
+     "Altitude Sports 2 HD = Altitude.Sports.2.HD.us2",
+     "Game Show Network HD = Game.Show.Network.HD.us2"
     ]
    },
    "US_LOCALS1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 302
+    "programmes": 283
    },
    "IE1": {
-    "channels": 3,
-    "withListings": 3,
-    "programmes": 250
+    "channels": 2,
+    "withListings": 2,
+    "programmes": 126
    },
    "UK1": {
-    "channels": 36,
-    "withListings": 32,
-    "programmes": 1729
+    "channels": 39,
+    "withListings": 30,
+    "programmes": 2087
    },
    "US2": {
-    "channels": 225,
-    "withListings": 225,
-    "programmes": 14980
+    "channels": 226,
+    "withListings": 226,
+    "programmes": 18629
    },
    "US_LOCALS1": {
     "channels": 921,
     "withListings": 921,
-    "programmes": 88730
+    "programmes": 85716
    },
    "US_SPORTS1": {
     "channels": 22,
@@ -150,5 +150,5 @@
    }
   }
  },
- "logoFails": 13
+ "logoFails": 9
 }

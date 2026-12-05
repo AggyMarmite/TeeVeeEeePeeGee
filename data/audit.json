@@ -1,5 +1,5 @@
 {
- "built": "2026-12-04T22:42",
+ "built": "2026-12-05T08:10",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -18,12 +18,6 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
-  },
-  {
-   "ch": "UK| BBC ONE SOUTH EAST",
-   "src": "BBC ONE South · freeview.co.uk South",
-   "score": 85,
-   "auto": true
   },
   {
    "ch": "UK| TNT ULTIMATE 4K+ [LIVE-EVENT]",
@@ -90,12 +84,6 @@
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
    "auto": false
-  },
-  {
-   "ch": "UK| ITV 1 Granada FHD",
-   "src": "ITV1 HD · sky.com London",
-   "score": 88,
-   "auto": true
   },
   {
    "ch": "UK| ITV WALES",
@@ -900,6 +888,18 @@
    "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
+  },
+  {
+   "ch": "US| ABC 10 (WPLG) MIAMI",
+   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 6 PHILADELPHIA PA (WPVI)",
+   "src": "WPVI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
   }
  ],
  "sharedIds": [
@@ -1028,6 +1028,13 @@
    ]
   },
   {
+   "tvgId": "UK| ITV 1",
+   "names": [
+    "UK| ITV YORKSHIRE EAST",
+    "UK| ITV YORKSHIRE WEST"
+   ]
+  },
+  {
    "tvgId": "US-PBS (KCTS) Seattle, WA",
    "names": [
     "US| PBS HD",
@@ -1065,102 +1072,28 @@
    ]
   }
  ],
- "stale": [],
- "gaps": [
+ "stale": [
   {
-   "ch": "UK| BBC ONE SCOTLAND HD",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
+   "ch": "TV| FOX SPORTS ᴿᴬᵂ",
+   "hoursAhead": 2,
+   "src": "epgshare01.online"
   },
+  {
+   "ch": "US| FOX SPORTS NORTH HD",
+   "hoursAhead": 2,
+   "src": "epgshare01.online"
+  },
+  {
+   "ch": "US| FOX SPORTS SOUTH HD",
+   "hoursAhead": 2,
+   "src": "epgshare01.online"
+  }
+ ],
+ "gaps": [
   {
    "ch": "US| CBS HD",
    "hours": 7,
    "src": "tvinsider.com"
-  },
-  {
-   "ch": "D+| DISCOVERY HISTORY",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "D+| DISCOVERY SCIENCE",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "D+| DISCOVERY TURBO",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "4K| SKY SPORTS DARTS UHD",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK-BBCI| BBC ONE SCOTLAND",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK-NOWTV| SKY MAX FHD",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK-NOWTV| SKY MAX HD",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK| BBC ONE SCOTLAND HEVC",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK| CARTOON NETWORK +1",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK| COMEDY CENTRAL +1",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK| DISCOVERY TURBO +1",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK| GEMS TV",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK| SKY SPORT MAIN EVENT",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK| SKY SPORTS DARTS HEVC HD",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "4K| SKY SPORTS 1 UHD",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK| SKY MAX",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK| ITV BE ᴴᴰ",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
   },
   {
    "ch": "US| PBS HD",
@@ -1184,119 +1117,116 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1471,
-   "-0500": 30
+   "+0000": 1467,
+   "-0500": 33
   },
   "sky.com": {
-   "+0000": 384
+   "+0000": 366
   },
   "directv.com": {
-   "+0000": 264
+   "+0000": 261
   },
   "tvinsider.com": {
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 67
+   "+0000": 49
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 19
+   "+0000": 6
   },
   "player.ee.co.uk": {
-   "+0000": 11
-  },
-  "dazn.com": {
-   "+0000": 9
+   "+0000": 5
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Fri 22:40 The Graham Norton Show",
-   "Fri 23:35 Planes, Trains and Automobiles",
-   "Sat 01:00 Weather for the Week Ahead",
-   "Sat 01:05 Joins BBC News",
    "Sat 06:00 Breakfast",
-   "Sat 10:00 Saturday Kitchen"
+   "Sat 10:00 Saturday Kitchen",
+   "Sat 11:30 Simply Nigella",
+   "Sat 12:00 Bargain Hunt",
+   "Sat 12:30 The Football Interview",
+   "Sat 12:45 BBC Weekend News"
   ],
   "UK| ITV 1 <- ITV1 HD · sky.com": [
-   "Fri 22:35 ITV News at Ten",
-   "Fri 23:10 ITV News Tyne Tees",
-   "Fri 23:20 A Good Day to Die Hard",
-   "Sat 00:55 Shop on TV",
-   "Sat 03:00 How to Clean Up for Cash",
-   "Sat 03:25 How to Clean Up for Cash"
+   "Sat 07:30 Mariah Carey: Merry Christmas to All",
+   "Sat 09:25 ITV News",
+   "Sat 09:30 New: James Martin&apos;s Saturday Morning at Christmas",
+   "Sat 12:00 Ainsley&apos;s Taste of the Bahamas",
+   "Sat 12:30 ITV News",
+   "Sat 12:45 ITV Racing: Live from Sandown"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Fri 22:30 Paper Talk",
-   "Fri 23:00 Sky Sports News",
-   "Sat 00:00 Sky Sports News",
-   "Sat 01:00 Live DP World Tour Golf",
-   "Sat 06:00 Sky Sports News",
-   "Sat 07:00 Sky Sports Breakfast"
+   "Sat 08:00 Sky Sports Breakfast",
+   "Sat 09:00 Sky Sports Breakfast",
+   "Sat 10:00 Kimi Antonelli - World Champion",
+   "Sat 10:15 Live Abu Dhabi F1 GP: Practice 3",
+   "Sat 11:30 Live EFL: Bolton v Blackburn",
+   "Sat 14:30 Live Abu Dhabi F1 GP: Qualifying"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Fri 22:15 The F1 Show: Abu Dhabi",
-   "Fri 23:15 Weekend Wrapped",
-   "Fri 23:45 The F1 Show: Abu Dhabi",
-   "Sat 00:45 Simon & Naomi with Liam Lawson",
-   "Sat 01:00 The Best of Australia 2026",
-   "Sat 01:25 The Best of China 2026"
+   "Sat 08:00 Abu Dhabi F1 GP: Practice 2",
+   "Sat 09:15 The F1 Show: Abu Dhabi",
+   "Sat 10:15 Live Abu Dhabi F1 GP: Practice 3",
+   "Sat 12:10 Live Abu Dhabi F2: Sprint",
+   "Sat 13:15 Live Abu Dhabi F1 GP: Qualifying",
+   "Sat 16:00 Live Ted&apos;s Quali Notebook:"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Fri 22:30 Live: News 4 NY at 5:30",
-   "Fri 23:00 Live: News 4 NY at 6",
-   "Fri 23:30 NBC Nightly News With Tom Llamas",
-   "Sat 00:00 News 4 NY at 7",
-   "Sat 00:15 Good Seats",
-   "Sat 00:30 New York Live Tonight"
+   "Sat 07:39 Top Story With Tom Llamas",
+   "Sat 08:30 New York Live Tonight",
+   "Sat 09:00 1st Look",
+   "Sat 09:30 Paid Programming",
+   "Sat 10:00 1st Look",
+   "Sat 10:30 Open House NYC"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Fri 22:30 Live: Pardon the Interruption",
-   "Fri 23:00 Live: SportsCenter",
-   "Sat 00:00 Live: College Football",
-   "Sat 03:00 Live: SportsCenter",
-   "Sat 04:00 Live: SportsCenter",
-   "Sat 05:00 Live: SportsCenter"
+   "Sat 08:00 SportsCenter",
+   "Sat 09:00 College Football",
+   "Sat 11:00 SportsCenter",
+   "Sat 12:00 Live: SportsCenter",
+   "Sat 14:00 Live: College GameDay",
+   "Sat 17:00 Live: College Football"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Fri 22:00 Live: The Lead With Jake Tapper",
-   "Fri 23:00 Live: The Lead With Jake Tapper",
-   "Sat 00:00 Live: Erin Burnett OutFront",
-   "Sat 01:00 Live: Anderson Cooper 360",
-   "Sat 02:00 Live: The Source With Kaitlan Collins",
-   "Sat 03:00 Live: CNN NewsNight With Abby Phillip"
+   "Sat 08:00 CNN NewsNight With Abby Phillip",
+   "Sat 09:00 Anderson Cooper 360",
+   "Sat 10:00 CNN Newsroom Live",
+   "Sat 11:00 CNN This Morning Weekend",
+   "Sat 12:00 CNN This Morning Weekend",
+   "Sat 13:00 First of All With Victor Blackwell"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Fri 22:00 Off the Clock",
-   "Fri 23:00 KTLA 5 News at 3",
-   "Sat 00:00 KTLA 5 News at 4",
-   "Sat 01:00 KTLA 5 News at 5",
-   "Sat 02:00 KTLA 5 News at 6",
-   "Sat 02:30 KTLA 5 News at 6:30"
+   "Sat 08:05 Friends",
+   "Sat 08:35 The Big Bang Theory",
+   "Sat 09:05 The Big Bang Theory",
+   "Sat 09:35 Two and a Half Men",
+   "Sat 10:05 Scrabble",
+   "Sat 10:31 Trivial Pursuit"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Fri 22:00 New: Gogglebox",
-   "Fri 23:00 Live: The Last Leg",
-   "Sat 00:05 Bill Bailey: Bewilderness",
-   "Sat 01:10 Snake Eyes",
-   "Sat 03:15 Ramsay&apos;s Kitchen Nightmares USA",
-   "Sat 04:05 Four in a Bed"
+   "Sat 08:00 Cheers",
+   "Sat 08:25 Cheers",
+   "Sat 08:55 Everybody Loves Raymond",
+   "Sat 09:20 Everybody Loves Raymond",
+   "Sat 09:50 Frasier",
+   "Sat 10:20 Frasier"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Fri 22:00 Have I Got a Bit More News for You",
-   "Fri 23:00 Taskmaster",
-   "Sat 00:00 Mock the Week",
-   "Sat 00:40 Would I Lie To You?",
-   "Sat 01:20 Would I Lie To You?",
-   "Sat 02:00 Guy Martin: Proper Jobs"
+   "Sat 07:30 Top Gear",
+   "Sat 08:25 Train Rescue Down Under",
+   "Sat 09:25 Train Rescue Down Under",
+   "Sat 10:30 Would I Lie To You?",
+   "Sat 11:10 Would I Lie To You?",
+   "Sat 11:50 Would I Lie To You?"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1211,
-  "sharedIds": 22,
-  "stale": 0,
-  "gaps": 20,
+  "weakMatches": 1186,
+  "sharedIds": 23,
+  "stale": 3,
+  "gaps": 2,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0
