@@ -1,18 +1,18 @@
 {
- "built": "2026-12-06T00:23",
- "channels": 2390,
- "programmes": 203802,
- "noListings": 63,
- "withLogo": 1989,
- "xmlMB": 100.3,
- "gzMB": 13.8,
+ "built": "2026-12-06T07:58",
+ "channels": 2382,
+ "programmes": 200739,
+ "noListings": 40,
+ "withLogo": 1994,
+ "xmlMB": 99.1,
+ "gzMB": 13.5,
  "bySite": {
   "epgshare01.online": [
-   1512,
+   1513,
    4
   ],
   "sky.com": [
-   418,
+   424,
    0
   ],
   "tvinsider.com": [
@@ -29,19 +29,19 @@
   ],
   "tv24.co.uk": [
    0,
-   38
+   26
   ],
-  "mytelly.co.uk": [
-   0,
-   17
+  "virgintvgo.virginmedia.com": [
+   20,
+   3
   ],
   "player.ee.co.uk": [
    11,
    0
   ],
-  "virgintvgo.virginmedia.com": [
-   12,
-   4
+  "mytelly.co.uk": [
+   0,
+   7
   ],
   "dazn.com": [
    9,
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "DORCEL TV = DORCEL.TV.ca2",
-     "Flavour Network HD = Flavour.Network.HD.ca2",
-     "Crave2 = Crave2.ca2",
-     "NFL11SC = NFL11SC.ca2",
-     "Treehouse = Treehouse.ca2",
-     "HPItv International = HPItv.International.ca2"
+     "MLB Extra Innings HD 9 = MLB.Extra.Innings.HD.9.ca2",
+     "Crave 2 West HD = Crave.2.West.HD.ca2",
+     "Évasion HD = Évasion.HD.ca2",
+     "ATN Jaya TV = ATN.Jaya.TV.ca2",
+     "MLB Extra Innings HD 2 = MLB.Extra.Innings.HD.2.ca2",
+     "Odyssey Greek TV = Odyssey.Greek.TV.ca2"
     ]
    },
    "IE1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 299
+    "programmes": 291
    },
    "IE1": {
-    "channels": 2,
-    "withListings": 2,
-    "programmes": 138
+    "channels": 3,
+    "withListings": 3,
+    "programmes": 263
    },
    "UK1": {
     "channels": 36,
     "withListings": 32,
-    "programmes": 2429
+    "programmes": 2241
    },
    "US2": {
     "channels": 225,
     "withListings": 225,
-    "programmes": 19446
+    "programmes": 19024
    },
    "US_LOCALS1": {
     "channels": 921,
     "withListings": 921,
-    "programmes": 88567
+    "programmes": 88514
    },
    "US_SPORTS1": {
     "channels": 22,
