@@ -1,18 +1,18 @@
 {
- "built": "2026-12-05T22:58",
- "channels": 2384,
- "programmes": 181425,
- "noListings": 42,
- "withLogo": 1998,
- "xmlMB": 89.8,
- "gzMB": 12.4,
+ "built": "2026-12-06T00:23",
+ "channels": 2390,
+ "programmes": 203802,
+ "noListings": 63,
+ "withLogo": 1989,
+ "xmlMB": 100.3,
+ "gzMB": 13.8,
  "bySite": {
   "epgshare01.online": [
-   1513,
+   1512,
    4
   ],
   "sky.com": [
-   424,
+   418,
    0
   ],
   "tvinsider.com": [
@@ -29,19 +29,19 @@
   ],
   "tv24.co.uk": [
    0,
-   26
+   38
   ],
-  "virgintvgo.virginmedia.com": [
-   20,
-   3
+  "mytelly.co.uk": [
+   0,
+   17
   ],
   "player.ee.co.uk": [
    11,
    0
   ],
-  "mytelly.co.uk": [
-   0,
-   9
+  "virgintvgo.virginmedia.com": [
+   12,
+   4
   ],
   "dazn.com": [
    9,
@@ -75,23 +75,23 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "Zee Cinema = Zee.Cinema.uk",
-     "CBeebies HD = CBeebies.HD.uk",
-     "ID+1 = ID+1.uk",
-     "Food Network = Food.Network.uk",
-     "BBC R1 = BBC.R1.uk",
-     "BBC RLondon = BBC.RLondon.uk"
+     "HobbyMaker = HobbyMaker.uk",
+     "Film4 HD = Film4.HD.uk",
+     "Heart 80s = Heart.80s.uk",
+     "Utsav GOLD = Utsav.GOLD.uk",
+     "QUEST+1 = QUEST+1.uk",
+     "BBC One WM HD = BBC.One.WM.HD.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "Discovery en Español = Discovery.en.Español.us2",
-     "MSG Sportsnet Zone 1 HD = MSG.Sportsnet.Zone.1.HD.us2",
-     "Fox Business HD = Fox.Business.HD.us2",
-     "Disney Junior HD = Disney.Junior.HD.us2",
-     "Altitude Sports 2 HD = Altitude.Sports.2.HD.us2",
-     "Game Show Network HD = Game.Show.Network.HD.us2"
+     "Arizona Family Sports = Arizona.Family.Sports.us2",
+     "Spectrum News 1 - Austin = Spectrum.News.1.-.Austin.us2",
+     "JBS = JBS.us2",
+     "MSG Plus (Zone 2) = MSG.Plus.(Zone.2).us2",
+     "Spectrum News - Hudson Valley STVA = Spectrum.News.-.Hudson.Valley.STVA.us2",
+     "Compre AQUI los productos mejores del TV = Compre.AQUI.los.productos.mejores.del.TV.us2"
     ]
    },
    "US_LOCALS1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 298
+    "programmes": 299
    },
    "IE1": {
-    "channels": 3,
-    "withListings": 3,
-    "programmes": 259
+    "channels": 2,
+    "withListings": 2,
+    "programmes": 138
    },
    "UK1": {
     "channels": 36,
     "withListings": 32,
-    "programmes": 1754
+    "programmes": 2429
    },
    "US2": {
     "channels": 225,
     "withListings": 225,
-    "programmes": 14957
+    "programmes": 19446
    },
    "US_LOCALS1": {
     "channels": 921,
     "withListings": 921,
-    "programmes": 87268
+    "programmes": 88567
    },
    "US_SPORTS1": {
     "channels": 22,

@@ -55,10 +55,6 @@
   "reason": "empty",
   "since": "2026-12-05"
  },
- "epgshare01.online|en|UK1#Channel.5.uk": {
-  "reason": "empty",
-  "since": "2026-12-03"
- },
  "epgshare01.online|en|UK1#Court.TV.uk": {
   "reason": "empty",
   "since": "2026-12-05"
@@ -153,11 +149,11 @@
  },
  "mytelly.co.uk|en|1434/eurosport-1-hd": {
   "reason": "empty",
-  "since": "2026-12-03"
+  "since": "2026-12-06"
  },
  "mytelly.co.uk|en|1470/sky-crime-1": {
   "reason": "empty",
-  "since": "2026-12-03"
+  "since": "2026-12-06"
  },
  "mytelly.co.uk|en|1524/food-network-1": {
   "reason": "empty",
@@ -169,7 +165,7 @@
  },
  "mytelly.co.uk|en|1558/bbc-red-button-1": {
   "reason": "empty",
-  "since": "2026-12-03"
+  "since": "2026-12-06"
  },
  "mytelly.co.uk|en|1560/itv1-london-hd": {
   "reason": "empty",
@@ -193,7 +189,7 @@
  },
  "mytelly.co.uk|en|1654/itv1-meridian-hd": {
   "reason": "empty",
-  "since": "2026-12-03"
+  "since": "2026-12-06"
  },
  "mytelly.co.uk|en|1655/itv1-granada-hd": {
   "reason": "empty",
@@ -221,7 +217,7 @@
  },
  "mytelly.co.uk|en|1776/bbc-one-scotland-hd": {
   "reason": "empty",
-  "since": "2026-12-03"
+  "since": "2026-12-06"
  },
  "mytelly.co.uk|en|1856/rte-one-hd": {
   "reason": "empty",
@@ -457,7 +453,7 @@
  },
  "tv24.co.uk|en|bbc1": {
   "reason": "empty",
-  "since": "2026-12-03"
+  "since": "2026-12-06"
  },
  "tv24.co.uk|en|bbc1-northern-ireland": {
   "reason": "empty",
@@ -477,7 +473,7 @@
  },
  "tv24.co.uk|en|bt-sport-uhd-4k": {
   "reason": "empty",
-  "since": "2026-12-03"
+  "since": "2026-12-06"
  },
  "tv24.co.uk|en|cartoon-network": {
   "reason": "empty",
@@ -593,7 +589,7 @@
  },
  "tv24.co.uk|en|itv-be-hd": {
   "reason": "empty",
-  "since": "2026-12-03"
+  "since": "2026-12-06"
  },
  "tv24.co.uk|en|itv-central-east-hd": {
   "reason": "empty",
@@ -649,7 +645,7 @@
  },
  "tv24.co.uk|en|itv1-tyne-tees-south": {
   "reason": "empty",
-  "since": "2026-12-03"
+  "since": "2026-12-06"
  },
  "tv24.co.uk|en|itvbe-hd": {
   "reason": "empty",
@@ -689,7 +685,7 @@
  },
  "tv24.co.uk|en|sky-max-hd": {
   "reason": "empty",
-  "since": "2026-12-03"
+  "since": "2026-12-06"
  },
  "tv24.co.uk|en|sky-max-sd": {
   "reason": "empty",
@@ -725,7 +721,7 @@
  },
  "tv24.co.uk|en|talk-tv-hd": {
   "reason": "empty",
-  "since": "2026-12-03"
+  "since": "2026-12-06"
  },
  "tv24.co.uk|en|tg4": {
   "reason": "empty",
@@ -757,7 +753,7 @@
  },
  "virgintvgo.virginmedia.com|en|1595": {
   "reason": "empty",
-  "since": "2026-12-03"
+  "since": "2026-12-06"
  },
  "virgintvgo.virginmedia.com|en|1767": {
   "reason": "empty",

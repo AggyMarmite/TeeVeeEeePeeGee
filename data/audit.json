@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05T22:58",
+ "built": "2026-12-06T00:23",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -18,6 +18,12 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
+  },
+  {
+   "ch": "UK| BBC ONE NORTHERN IRELAND FHD",
+   "src": "BBC1 · tv24.co.uk",
+   "score": 84,
+   "auto": true
   },
   {
    "ch": "UK| BBC ONE SOUTH EAST",
@@ -894,12 +900,6 @@
    "src": "WOTV-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
-  },
-  {
-   "ch": "US| ABC 15 FLORENCE SC (WPDE)",
-   "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
   }
  ],
  "sharedIds": [
@@ -1068,19 +1068,14 @@
  "stale": [
   {
    "ch": "TV| ALTITUDE SPORTS ALTERNATE ᴿᴬᵂ",
-   "hoursAhead": 5,
+   "hoursAhead": 3,
    "src": "directv.com"
   }
  ],
  "gaps": [
   {
-   "ch": "US| CBS HD",
-   "hours": 7,
-   "src": "tvinsider.com"
-  },
-  {
    "ch": "US| PBS HD",
-   "hours": 8,
+   "hours": 7,
    "src": "tvinsider.com"
   }
  ],
@@ -1088,7 +1083,7 @@
  "badTimes": [
   {
    "ch": "TV| TASTEMADE HOME ᴿᴬᵂ",
-   "bad": 1,
+   "bad": 2,
    "src": "epgshare01.online"
   },
   {
@@ -1100,11 +1095,11 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1471,
+   "+0000": 1470,
    "-0500": 30
   },
   "sky.com": {
-   "+0000": 383
+   "+0000": 377
   },
   "directv.com": {
    "+0000": 264
@@ -1115,10 +1110,10 @@
   "freeview.co.uk": {
    "+0000": 68
   },
-  "virgintvgo.virginmedia.com": {
-   "+0000": 19
-  },
   "player.ee.co.uk": {
+   "+0000": 11
+  },
+  "virgintvgo.virginmedia.com": {
    "+0000": 11
   },
   "dazn.com": {
@@ -1127,92 +1122,92 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sat 22:25 Match of the Day",
-   "Sat 23:50 Office Christmas Party",
    "Sun 01:30 Weather for the Week Ahead",
    "Sun 01:35 Joins BBC News",
    "Sun 06:00 BBC News",
-   "Sun 07:32 Match of the Day"
+   "Sun 07:32 Match of the Day",
+   "Sun 09:00 Sunday with Laura Kuenssberg",
+   "Sun 10:00 Politics London"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sat 22:45 ITV News",
-   "Sat 23:00 English Football League Highlights",
    "Sun 00:05 Shop on TV",
    "Sun 03:00 Grantchester",
    "Sun 03:50 Unwind with ITV",
-   "Sun 05:05 Deal or No Deal"
+   "Sun 05:05 Deal or No Deal",
+   "Sun 06:00 James Martin&apos;s Great British Adventure",
+   "Sun 07:00 James Martin&apos;s Saturday Morning"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sat 22:45 New: Countdown To The World Darts",
-   "Sat 23:15 Sky Sports News",
    "Sun 00:00 Sky Sports News",
    "Sun 01:00 Live DP World Tour Golf",
    "Sun 06:00 Sky Sports News",
-   "Sun 07:00 Sky Sports Breakfast"
+   "Sun 07:00 Sky Sports Breakfast",
+   "Sun 08:00 Sky Sports Breakfast",
+   "Sun 09:00 Live DP World Tour Golf"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sat 22:10 Abu Dhabi F1 GP: Qualifying",
    "Sun 00:15 Ted&apos;s Quali Notebook:",
    "Sun 00:45 Abu Dhabi F2: Sprint",
    "Sun 01:50 Kimi Antonelli - World Champion",
    "Sun 02:00 The Best of Barcelona 2026",
-   "Sun 02:30 The Best of Austria 2026"
+   "Sun 02:30 The Best of Austria 2026",
+   "Sun 03:00 The Best of Britain 2026"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sat 22:00 FIS Alpine Skiing",
-   "Sat 23:00 News4 NY at 6 Weekend",
-   "Sat 23:30 NBC Nightly News With Tom Llamas",
    "Sun 00:00 Operation Smile",
    "Sun 00:30 1st Look",
-   "Sun 01:00 Dateline NBC"
+   "Sun 01:00 Dateline NBC",
+   "Sun 02:00 Dateline NBC",
+   "Sun 03:00 Saturday Night Live",
+   "Sun 04:00 Live: News 4 NY at 11"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sat 21:10 Live: College Football",
    "Sun 00:00 Live: College Football Studio",
    "Sun 01:00 Live: College Basketball",
    "Sun 03:00 Live: College Football",
    "Sun 06:00 Live: SportsCenter",
-   "Sun 07:00 Live: SportsCenter"
+   "Sun 07:00 Live: SportsCenter",
+   "Sun 08:00 College Football Final"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sat 22:00 CNN Newsroom",
-   "Sat 23:00 CNN Newsroom",
    "Sun 00:00 CNN Newsroom",
    "Sun 01:00 CNN Heroes: An All-Star Tribute",
    "Sun 02:00 Dolly Parton: The Songs That Shaped Us",
-   "Sun 03:00 The Eighties"
+   "Sun 03:00 The Eighties",
+   "Sun 04:00 CNN Heroes: An All-Star Tribute",
+   "Sun 05:00 Eva Longoria: Searching for France"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sat 21:30 Live: Women&apos;s College Basketball",
    "Sat 23:30 Live: College Basketball",
    "Sun 01:30 Live: College Basketball",
    "Sun 03:30 Live: Women&apos;s College Basketball",
    "Sun 05:30 Holiday Gift Guide 2026",
-   "Sun 06:00 KTLA 5 News at 10"
+   "Sun 06:00 KTLA 5 News at 10",
+   "Sun 06:45 KTLA 5 Sports Final"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sat 22:00 Nobody",
    "Sat 23:45 Trainspotting",
    "Sun 01:35 Ramsay&apos;s Kitchen Nightmares USA",
    "Sun 02:25 24 Hours in A&E",
    "Sun 03:20 The Dog House",
-   "Sun 04:15 Kirstie and Phil&apos;s Love It or..."
+   "Sun 04:15 Kirstie and Phil&apos;s Love It or...",
+   "Sun 05:10 Find It, Fix It, Flog It"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Sat 22:20 Would I Lie To You?",
-   "Sat 23:00 Would I Lie To You?",
-   "Sat 23:40 Would I Lie To You?",
    "Sun 00:20 Would I Lie To You?",
    "Sun 01:00 Have I Got a Bit More News for You",
-   "Sun 02:00 Live at the Apollo"
+   "Sun 02:00 Live at the Apollo",
+   "Sun 03:00 Not Going Out",
+   "Sun 03:30 Red Dwarf",
+   "Sun 04:00 Teleshopping"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1211,
+  "weakMatches": 1212,
   "sharedIds": 22,
   "stale": 1,
-  "gaps": 2,
+  "gaps": 1,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0
