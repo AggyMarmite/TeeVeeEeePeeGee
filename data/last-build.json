@@ -1,18 +1,18 @@
 {
- "built": "2026-12-06T18:06",
- "channels": 2382,
- "programmes": 172487,
- "noListings": 40,
- "withLogo": 2000,
- "xmlMB": 85.5,
- "gzMB": 11.3,
+ "built": "2026-12-07T00:30",
+ "channels": 2406,
+ "programmes": 209520,
+ "noListings": 91,
+ "withLogo": 1978,
+ "xmlMB": 103.1,
+ "gzMB": 12.8,
  "bySite": {
   "epgshare01.online": [
-   1513,
+   1508,
    4
   ],
   "sky.com": [
-   424,
+   410,
    0
   ],
   "tvinsider.com": [
@@ -20,28 +20,28 @@
    0
   ],
   "directv.com": [
-   264,
-   0
+   263,
+   5
   ],
   "freeview.co.uk": [
-   70,
-   0
+   55,
+   2
   ],
   "tv24.co.uk": [
    0,
-   26
+   70
+  ],
+  "mytelly.co.uk": [
+   27,
+   7
   ],
   "virgintvgo.virginmedia.com": [
-   20,
+   8,
    3
   ],
   "player.ee.co.uk": [
-   11,
+   4,
    0
-  ],
-  "mytelly.co.uk": [
-   0,
-   7
   ],
   "dazn.com": [
    9,
@@ -75,34 +75,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "HobbyMaker = HobbyMaker.uk",
-     "Film4 HD = Film4.HD.uk",
-     "Heart 80s = Heart.80s.uk",
-     "Utsav GOLD = Utsav.GOLD.uk",
-     "QUEST+1 = QUEST+1.uk",
-     "BBC One WM HD = BBC.One.WM.HD.uk"
+     "Classic Rock = Classic.Rock.uk",
+     "GEO News = GEO.News.uk",
+     "Planet Rock = Planet.Rock.uk",
+     "Islam Channel = Islam.Channel.uk",
+     "Tiny Pop = Tiny.Pop.uk",
+     "London Live = London.Live.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "Arizona Family Sports = Arizona.Family.Sports.us2",
-     "Spectrum News 1 - Austin = Spectrum.News.1.-.Austin.us2",
-     "JBS = JBS.us2",
-     "MSG Plus (Zone 2) = MSG.Plus.(Zone.2).us2",
+     "Multimedios USA = Multimedios.USA.us2",
+     "Shorts TV = Shorts.TV.us2",
      "Spectrum News - Hudson Valley STVA = Spectrum.News.-.Hudson.Valley.STVA.us2",
-     "Compre AQUI los productos mejores del TV = Compre.AQUI.los.productos.mejores.del.TV.us2"
+     "RTV International = RTV.International.us2",
+     "Great American Faith and Living = Great.American.Faith.and.Living.us2",
+     "Heroes and Icons Network SD = Heroes.and.Icons.Network.SD.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "KWYT-LD = KWYT-LD.us_locals1",
-     "K34JT-D = K34JT-D.us_locals1",
-     "WNIBDT3 = WNIBDT3.us_locals1",
-     "KRMU-DT = KRMU-DT.us_locals1",
-     "WEPH-DT = WEPH-DT.us_locals1",
-     "WYDC-DT = WYDC-DT.us_locals1"
+     "KUNP-LD = KUNP-LD.us_locals1",
+     "KALB-DT2 = KALB-DT2.us_locals1",
+     "K36KH-D = K36KH-D.us_locals1",
+     "K51JO-D = K51JO-D.us_locals1",
+     "KMEX-DT = KMEX-DT.us_locals1",
+     "K15HH-D = K15HH-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -124,24 +124,24 @@
     "programmes": 320
    },
    "IE1": {
-    "channels": 3,
-    "withListings": 3,
-    "programmes": 273
+    "channels": 2,
+    "withListings": 2,
+    "programmes": 146
    },
    "UK1": {
-    "channels": 36,
-    "withListings": 32,
-    "programmes": 1923
+    "channels": 34,
+    "withListings": 30,
+    "programmes": 2245
    },
    "US2": {
     "channels": 225,
     "withListings": 225,
-    "programmes": 16448
+    "programmes": 19689
    },
    "US_LOCALS1": {
     "channels": 921,
     "withListings": 921,
-    "programmes": 76232
+    "programmes": 92528
    },
    "US_SPORTS1": {
     "channels": 22,
@@ -150,5 +150,5 @@
    }
   }
  },
- "logoFails": 3
+ "logoFails": 2
 }

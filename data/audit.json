@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T18:06",
+ "built": "2026-12-07T00:30",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -18,12 +18,6 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
-  },
-  {
-   "ch": "UK| BBC ONE SOUTH EAST",
-   "src": "BBC ONE South · freeview.co.uk South",
-   "score": 85,
-   "auto": true
   },
   {
    "ch": "UK| TNT ULTIMATE 4K+ [LIVE-EVENT]",
@@ -92,12 +86,6 @@
    "auto": false
   },
   {
-   "ch": "UK| ITV 1 Granada FHD",
-   "src": "ITV1 HD · sky.com London",
-   "score": 88,
-   "auto": true
-  },
-  {
    "ch": "UK| ITV WALES",
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
@@ -147,7 +135,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -489,7 +477,7 @@
   },
   {
    "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -549,7 +537,7 @@
   },
   {
    "ch": "US| ABC 18 BUTTE MT (KWYB)",
-   "src": "KWYB-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KWYB-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -663,7 +651,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
+   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -717,7 +705,7 @@
   },
   {
    "ch": "US| ABC 9 ORLANDO FL (WFTV)",
-   "src": "WFTV-DT · epgshare01.online US_LOCALS1 US",
+   "src": "WFTV-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -735,7 +723,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-CD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -900,6 +888,18 @@
    "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
+  },
+  {
+   "ch": "US| ABC 10 (WPLG) MIAMI",
+   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 6 PHILADELPHIA PA (WPVI)",
+   "src": "WPVI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
   }
  ],
  "sharedIds": [
@@ -1028,6 +1028,13 @@
    ]
   },
   {
+   "tvgId": "UK| ITV 1",
+   "names": [
+    "UK| ITV YORKSHIRE EAST",
+    "UK| ITV YORKSHIRE WEST"
+   ]
+  },
+  {
    "tvgId": "US-PBS (KCTS) Seattle, WA",
    "names": [
     "US| PBS HD",
@@ -1068,6 +1075,16 @@
  "stale": [],
  "gaps": [
   {
+   "ch": "UK-BBCI| BBC RED BUTTON 1",
+   "hours": 6,
+   "src": "mytelly.co.uk"
+  },
+  {
+   "ch": "UK| SKY SPORTS BOX OFFICE HD",
+   "hours": 7,
+   "src": "mytelly.co.uk"
+  },
+  {
    "ch": "US| PBS HD",
    "hours": 7,
    "src": "tvinsider.com"
@@ -1089,26 +1106,29 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1471,
-   "-0500": 30
+   "+0000": 1467,
+   "-0500": 29
   },
   "sky.com": {
-   "+0000": 383
+   "+0000": 369
   },
   "directv.com": {
-   "+0000": 264
+   "+0000": 263
   },
   "tvinsider.com": {
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 68
+   "+0000": 53
+  },
+  "mytelly.co.uk": {
+   "+0000": 27
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 19
+   "+0000": 7
   },
   "player.ee.co.uk": {
-   "+0000": 11
+   "+0000": 4
   },
   "dazn.com": {
    "+0000": 9
@@ -1116,92 +1136,92 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sun 17:15 Countryfile",
-   "Sun 18:15 Antiques Roadshow",
-   "Sun 19:15 Strictly Come Dancing",
-   "Sun 20:00 Blue Planet III",
-   "Sun 21:00 Strike",
-   "Sun 22:00 BBC Weekend News"
+   "Mon 00:50 The Graham Norton Show",
+   "Mon 01:40 Weather for the Week Ahead",
+   "Mon 01:45 Joins BBC News",
+   "Mon 06:00 Breakfast",
+   "Mon 09:30 Morning Live",
+   "Mon 10:45 Farm 999"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sun 17:40 The Chase Celebrity Special",
-   "Sun 18:30 ITV Evening News",
-   "Sun 18:40 ITV News London",
-   "Sun 18:50 Barbie",
-   "Sun 21:00 New: I&apos;m a Celebrity... Get Me...",
-   "Sun 22:20 Sorry, I Didn&apos;t Know"
+   "Mon 00:15 Shop on TV",
+   "Mon 03:15 Motorsport UK",
+   "Mon 04:00 Unwind with ITV",
+   "Mon 05:00 Fletchers&apos; Family Farm at Christmas",
+   "Mon 06:00 Good Morning Britain",
+   "Mon 10:00 This Morning"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sun 16:00 Live PL: Spurs v Arsenal",
-   "Sun 19:30 Live NFL Jaguars @ Bears",
-   "Sun 21:15 Live NFL Bills @ Patriots",
    "Mon 00:30 Live Football Night In America",
    "Mon 01:10 Live: NFL Texans @ Steelers",
-   "Mon 04:45 My Icon: Nigel Owens"
+   "Mon 04:45 My Icon: Nigel Owens",
+   "Mon 05:00 Sky Sports News",
+   "Mon 06:00 Sky Sports News",
+   "Mon 07:00 Sky Sports Breakfast"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sun 17:40 Abu Dhabi F1 Grand Prix",
-   "Sun 19:55 Ted&apos;s Notebook: Abu Dhabi",
-   "Sun 20:25 Flying Lap: Abu Dhabi",
-   "Sun 20:30 Abu Dhabi F1 GP Highlights",
-   "Sun 21:30 Ted&apos;s Notebook: Abu Dhabi",
-   "Sun 22:00 Abu Dhabi F1 Grand Prix"
+   "Sun 22:35 Abu Dhabi F1 Grand Prix",
+   "Mon 00:50 Ted&apos;s Notebook: Abu Dhabi",
+   "Mon 01:25 Abu Dhabi F2: Feature Race",
+   "Mon 03:05 Carlos Sainz: 250 Grand Prixs",
+   "Mon 03:15 The Best of Miami 2026",
+   "Mon 04:00 The Best of Canada 2026"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sun 17:00 World Aquatics Swimming",
-   "Sun 18:30 Live: PGA Tour Golf",
-   "Sun 21:30 ISU Grand Prix of Figure Skating",
-   "Sun 23:00 News4 NY at 6 Weekend",
-   "Sun 23:30 NBC Nightly News With Tom Llamas",
-   "Mon 00:00 Live: Football Night in America"
+   "Mon 00:00 Live: Football Night in America",
+   "Mon 01:15 Live: NFL Football",
+   "Mon 04:30 News 4 NY at 11:30",
+   "Mon 05:00 Sports Final",
+   "Mon 05:30 1st Look",
+   "Mon 06:00 Open House NYC"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sun 17:00 Live: CFP Selection Show",
-   "Sun 20:00 College Football Live",
-   "Sun 22:00 Live: College Basketball",
    "Mon 00:00 Live: College Basketball",
    "Mon 02:00 College Football Live",
-   "Mon 04:00 Live: SportsCenter"
+   "Mon 04:00 Live: SportsCenter",
+   "Mon 04:30 Live: SportsCenter With Scott Van Pelt",
+   "Mon 06:00 Live: SportsCenter",
+   "Mon 07:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sun 18:00 Fareed Zakaria GPS",
-   "Sun 19:00 CNN Newsroom With Fredricka Whitfield",
-   "Sun 20:00 CNN Newsroom With Fredricka Whitfield",
-   "Sun 21:00 CNN Newsroom With Fredricka Whitfield",
-   "Sun 22:00 CNN Newsroom",
-   "Sun 23:00 CNN Newsroom"
+   "Mon 00:00 CNN Newsroom",
+   "Mon 01:00 Dolly Parton: The Songs That Shaped Us",
+   "Mon 02:00 I&apos;m Chevy Chase and You&apos;re Not",
+   "Mon 04:00 Dolly Parton: The Songs That Shaped Us",
+   "Mon 05:00 The Seventies",
+   "Mon 06:00 The Seventies"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sun 18:00 KTLA 5 Morning News at 10",
-   "Sun 19:00 Live: Women&apos;s College Basketball",
-   "Sun 21:00 Live: College Basketball",
-   "Sun 23:00 The Big Bang Theory",
-   "Sun 23:30 Jack Hanna&apos;s Into the Wild",
-   "Mon 00:00 Jack Hanna&apos;s Into the Wild"
+   "Mon 00:30 Jack Hanna&apos;s Into the Wild",
+   "Mon 01:00 KTLA 5 News at 5",
+   "Mon 02:00 KTLA 5 News at 6",
+   "Mon 02:30 KTLA 5 News at 6:30",
+   "Mon 03:00 Trivial Pursuit",
+   "Mon 03:30 A Very Brady Christmas"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sun 18:00 Channel 4 News",
-   "Sun 18:30 F1 Abu Dhabi GP Highlights",
-   "Sun 21:00 New: Our Scottish Hotel",
-   "Sun 22:00 New: Stacey Dooley&apos;s Australia...",
-   "Sun 23:00 Gogglebox",
-   "Mon 00:00 Gogglebox"
+   "Mon 00:00 Gogglebox",
+   "Mon 01:00 Last Night in Soho",
+   "Mon 03:05 The Simpsons",
+   "Mon 03:30 The Simpsons",
+   "Mon 04:00 The Simpsons",
+   "Mon 04:25 The Simpsons"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Sun 18:00 Ireland with Simon Reeve",
-   "Sun 19:00 Our Guy in Colombia",
-   "Sun 20:00 World&apos;s Most Dangerous Roads",
-   "Sun 21:00 Have I Got a Bit More News for You",
-   "Sun 22:00 QI",
-   "Sun 22:40 Mock the Week"
+   "Mon 00:00 Live at the Apollo",
+   "Mon 01:00 QI XL",
+   "Mon 02:00 World&apos;s Most Dangerous Roads",
+   "Mon 03:00 Will & Ralf Should Know Better",
+   "Mon 04:00 Teleshopping",
+   "Mon 06:00 Teleshopping"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1211,
-  "sharedIds": 22,
+  "weakMatches": 1197,
+  "sharedIds": 23,
   "stale": 0,
-  "gaps": 1,
+  "gaps": 3,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0
