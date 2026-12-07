@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T00:30",
+ "built": "2026-12-07T13:57",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -84,6 +84,12 @@
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
    "auto": false
+  },
+  {
+   "ch": "UK| ITV 1 Granada FHD",
+   "src": "ITV1 HD · sky.com London",
+   "score": 88,
+   "auto": true
   },
   {
    "ch": "UK| ITV WALES",
@@ -894,12 +900,6 @@
    "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
-  },
-  {
-   "ch": "US| ABC 6 PHILADELPHIA PA (WPVI)",
-   "src": "WPVI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
   }
  ],
  "sharedIds": [
@@ -1028,13 +1028,6 @@
    ]
   },
   {
-   "tvgId": "UK| ITV 1",
-   "names": [
-    "UK| ITV YORKSHIRE EAST",
-    "UK| ITV YORKSHIRE WEST"
-   ]
-  },
-  {
    "tvgId": "US-PBS (KCTS) Seattle, WA",
    "names": [
     "US| PBS HD",
@@ -1075,16 +1068,6 @@
  "stale": [],
  "gaps": [
   {
-   "ch": "UK-BBCI| BBC RED BUTTON 1",
-   "hours": 6,
-   "src": "mytelly.co.uk"
-  },
-  {
-   "ch": "UK| SKY SPORTS BOX OFFICE HD",
-   "hours": 7,
-   "src": "mytelly.co.uk"
-  },
-  {
    "ch": "US| PBS HD",
    "hours": 7,
    "src": "tvinsider.com"
@@ -1106,29 +1089,26 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1467,
+   "+0000": 1473,
    "-0500": 29
   },
   "sky.com": {
-   "+0000": 369
+   "+0000": 381
   },
   "directv.com": {
-   "+0000": 263
+   "+0000": 264
   },
   "tvinsider.com": {
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 53
-  },
-  "mytelly.co.uk": {
-   "+0000": 27
+   "+0000": 64
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 7
+   "+0000": 10
   },
   "player.ee.co.uk": {
-   "+0000": 4
+   "+0000": 5
   },
   "dazn.com": {
    "+0000": 9
@@ -1136,92 +1116,92 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Mon 00:50 The Graham Norton Show",
-   "Mon 01:40 Weather for the Week Ahead",
-   "Mon 01:45 Joins BBC News",
-   "Mon 06:00 Breakfast",
-   "Mon 09:30 Morning Live",
-   "Mon 10:45 Farm 999"
+   "Mon 13:00 BBC News at One",
+   "Mon 14:00 Scam Interceptors",
+   "Mon 14:30 Celebrity Escape to the Country",
+   "Mon 15:00 Escape to the Country",
+   "Mon 15:45 The Marvellous Miniature Workshop",
+   "Mon 16:30 The Finish Line"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Mon 00:15 Shop on TV",
-   "Mon 03:15 Motorsport UK",
-   "Mon 04:00 Unwind with ITV",
-   "Mon 05:00 Fletchers&apos; Family Farm at Christmas",
-   "Mon 06:00 Good Morning Britain",
-   "Mon 10:00 This Morning"
+   "Mon 13:55 ITV News London",
+   "Mon 14:00 Dickinson&apos;s Real Deal",
+   "Mon 15:00 Deal or No Deal",
+   "Mon 16:00 Tipping Point",
+   "Mon 17:00 The Chase",
+   "Mon 18:00 ITV News London"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Mon 00:30 Live Football Night In America",
-   "Mon 01:10 Live: NFL Texans @ Steelers",
-   "Mon 04:45 My Icon: Nigel Owens",
-   "Mon 05:00 Sky Sports News",
-   "Mon 06:00 Sky Sports News",
-   "Mon 07:00 Sky Sports Breakfast"
+   "Mon 11:00 Live 3rd ODI SA V BAN",
+   "Mon 19:00 Live SPFL: Hibernian v Rangers",
+   "Mon 22:30 Paper Talk",
+   "Mon 23:00 Sky Sports News",
+   "Mon 23:30 Live NBA: Miami @ Indiana",
+   "Tue 01:00 Live NFL Cowboys @ Seahawks"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sun 22:35 Abu Dhabi F1 Grand Prix",
-   "Mon 00:50 Ted&apos;s Notebook: Abu Dhabi",
-   "Mon 01:25 Abu Dhabi F2: Feature Race",
-   "Mon 03:05 Carlos Sainz: 250 Grand Prixs",
-   "Mon 03:15 The Best of Miami 2026",
-   "Mon 04:00 The Best of Canada 2026"
+   "Mon 13:55 The F1 Show: Abu Dhabi",
+   "Mon 15:00 Abu Dhabi F1 GP: Practice 3",
+   "Mon 16:10 Simon & Naomi with Liam Lawson",
+   "Mon 16:25 Abu Dhabi F1 GP: Qualifying",
+   "Mon 18:30 Ted&apos;s Quali Notebook:",
+   "Mon 19:00 Zac Brown Talks to Simon"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Mon 00:00 Live: Football Night in America",
-   "Mon 01:15 Live: NFL Football",
-   "Mon 04:30 News 4 NY at 11:30",
-   "Mon 05:00 Sports Final",
-   "Mon 05:30 1st Look",
-   "Mon 06:00 Open House NYC"
+   "Mon 12:00 Today",
+   "Mon 14:00 Today 3rd Hour",
+   "Mon 15:00 Today With Jenna & Sheinelle",
+   "Mon 16:00 Live: News 4 NY at 11AM",
+   "Mon 16:30 New York Live",
+   "Mon 17:00 NBC News Daily"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Mon 00:00 Live: College Basketball",
-   "Mon 02:00 College Football Live",
-   "Mon 04:00 Live: SportsCenter",
-   "Mon 04:30 Live: SportsCenter With Scott Van Pelt",
-   "Mon 06:00 Live: SportsCenter",
-   "Mon 07:00 Live: SportsCenter"
+   "Mon 13:00 Live: Get Up",
+   "Mon 15:00 Live: First Take",
+   "Mon 17:00 Live: The Pat McAfee Show",
+   "Mon 19:00 Live: Big Day With Peter Schrager",
+   "Mon 20:00 NFL Live",
+   "Mon 22:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Mon 00:00 CNN Newsroom",
-   "Mon 01:00 Dolly Parton: The Songs That Shaped Us",
-   "Mon 02:00 I&apos;m Chevy Chase and You&apos;re Not",
-   "Mon 04:00 Dolly Parton: The Songs That Shaped Us",
-   "Mon 05:00 The Seventies",
-   "Mon 06:00 The Seventies"
+   "Mon 13:00 Live: CNN News Central",
+   "Mon 14:00 Live: CNN News Central",
+   "Mon 15:00 Live: The Situation Room",
+   "Mon 16:00 Live: The Situation Room",
+   "Mon 17:00 Live: Inside Politics With Dana Bash",
+   "Mon 18:00 Live: CNN News Central"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Mon 00:30 Jack Hanna&apos;s Into the Wild",
-   "Mon 01:00 KTLA 5 News at 5",
-   "Mon 02:00 KTLA 5 News at 6",
-   "Mon 02:30 KTLA 5 News at 6:30",
-   "Mon 03:00 Trivial Pursuit",
-   "Mon 03:30 A Very Brady Christmas"
+   "Mon 13:00 KTLA 5 Morning News at 5",
+   "Mon 14:00 KTLA 5 Morning News at 6",
+   "Mon 15:00 KTLA 5 Morning News at 7",
+   "Mon 17:00 KTLA 5 Morning News at 9",
+   "Mon 18:00 KTLA 5 Morning News at 10",
+   "Mon 19:00 KTLA 5 Morning News at 11"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Mon 00:00 Gogglebox",
-   "Mon 01:00 Last Night in Soho",
-   "Mon 03:05 The Simpsons",
-   "Mon 03:30 The Simpsons",
-   "Mon 04:00 The Simpsons",
-   "Mon 04:25 The Simpsons"
+   "Mon 13:10 Sun, Sea and Selling Houses",
+   "Mon 14:10 Jamie&apos;s Christmas Shortcuts",
+   "Mon 15:10 Countdown",
+   "Mon 16:00 A Place in the Sun",
+   "Mon 17:00 Help! We Bought a Village",
+   "Mon 18:00 Kirstie&apos;s Handmade Christmas"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Mon 00:00 Live at the Apollo",
-   "Mon 01:00 QI XL",
-   "Mon 02:00 World&apos;s Most Dangerous Roads",
-   "Mon 03:00 Will & Ralf Should Know Better",
-   "Mon 04:00 Teleshopping",
-   "Mon 06:00 Teleshopping"
+   "Mon 13:00 Great Canal Journeys",
+   "Mon 14:00 Guy Martin&apos;s Great Escape",
+   "Mon 16:00 Rick Stein&apos;s Secret France",
+   "Mon 17:00 Rick Stein&apos;s Secret France",
+   "Mon 18:00 Hairy Bikers&apos; Best of British",
+   "Mon 19:00 Would I Lie To You?"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1197,
-  "sharedIds": 23,
+  "weakMatches": 1206,
+  "sharedIds": 22,
   "stale": 0,
-  "gaps": 3,
+  "gaps": 1,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0

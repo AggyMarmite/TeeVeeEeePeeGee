@@ -1,18 +1,18 @@
 {
- "built": "2026-12-07T00:30",
- "channels": 2406,
- "programmes": 209520,
- "noListings": 91,
- "withLogo": 1978,
- "xmlMB": 103.1,
- "gzMB": 12.8,
+ "built": "2026-12-07T13:57",
+ "channels": 2389,
+ "programmes": 190072,
+ "noListings": 67,
+ "withLogo": 2009,
+ "xmlMB": 94.2,
+ "gzMB": 11.4,
  "bySite": {
   "epgshare01.online": [
-   1508,
+   1514,
    4
   ],
   "sky.com": [
-   410,
+   422,
    0
   ],
   "tvinsider.com": [
@@ -20,27 +20,27 @@
    0
   ],
   "directv.com": [
-   263,
-   5
+   264,
+   0
   ],
   "freeview.co.uk": [
-   55,
-   2
+   66,
+   0
   ],
   "tv24.co.uk": [
    0,
-   70
+   26
   ],
   "mytelly.co.uk": [
-   27,
-   7
+   0,
+   34
   ],
   "virgintvgo.virginmedia.com": [
-   8,
+   11,
    3
   ],
   "player.ee.co.uk": [
-   4,
+   5,
    0
   ],
   "dazn.com": [
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "MLB Extra Innings HD 9 = MLB.Extra.Innings.HD.9.ca2",
-     "Crave 2 West HD = Crave.2.West.HD.ca2",
-     "Évasion HD = Évasion.HD.ca2",
-     "ATN Jaya TV = ATN.Jaya.TV.ca2",
-     "MLB Extra Innings HD 2 = MLB.Extra.Innings.HD.2.ca2",
-     "Odyssey Greek TV = Odyssey.Greek.TV.ca2"
+     "TSN 5 HD = TSN.5.HD.ca2",
+     "CTV Saskatoon = CTV.Saskatoon.ca2",
+     "GAME 7 = GAME.7.ca2",
+     "TFO = TFO.ca2",
+     "CTV LIFE CHANNEL = CTV.LIFE.CHANNEL.ca2",
+     "ZesteHD (Zeste-HD) = ZesteHD.(Zeste-HD).ca2"
     ]
    },
    "IE1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 320
+    "programmes": 330
    },
    "IE1": {
-    "channels": 2,
-    "withListings": 2,
-    "programmes": 146
+    "channels": 3,
+    "withListings": 3,
+    "programmes": 272
    },
    "UK1": {
-    "channels": 34,
-    "withListings": 30,
-    "programmes": 2245
+    "channels": 36,
+    "withListings": 32,
+    "programmes": 2082
    },
    "US2": {
     "channels": 225,
     "withListings": 225,
-    "programmes": 19689
+    "programmes": 17874
    },
    "US_LOCALS1": {
-    "channels": 921,
-    "withListings": 921,
-    "programmes": 92528
+    "channels": 922,
+    "withListings": 922,
+    "programmes": 86918
    },
    "US_SPORTS1": {
     "channels": 22,

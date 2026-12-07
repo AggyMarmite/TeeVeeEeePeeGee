@@ -23,6 +23,10 @@
   "reason": "empty",
   "since": "2026-12-07"
  },
+ "directv.com|en|4428ff9c-a80a-409f-8fa4-f5ed43a11891": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
  "directv.com|en|47c10a14-e199-4bdf-82ef-78deb343d8d8": {
   "reason": "empty",
   "since": "2026-12-05"
@@ -36,6 +40,10 @@
   "since": "2026-12-07"
  },
  "directv.com|en|ab074342-55eb-4db8-bbe4-f5b15b17e737": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
+ "directv.com|en|cfaf4c6b-fc72-4b3a-af5d-be8074adfbe1": {
   "reason": "empty",
   "since": "2026-12-07"
  },
@@ -115,6 +123,10 @@
   "reason": "empty",
   "since": "2026-12-05"
  },
+ "mytelly.co.uk|en|102/cartoon-network": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
  "mytelly.co.uk|en|1076/eurosport-2": {
   "reason": "empty",
   "since": "2026-12-05"
@@ -127,9 +139,21 @@
   "reason": "empty",
   "since": "2026-12-05"
  },
+ "mytelly.co.uk|en|129/discovery-science": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
+ "mytelly.co.uk|en|13/bbc-one-north-east-cumbria": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
  "mytelly.co.uk|en|1355/sky-showcase-hd": {
   "reason": "empty",
   "since": "2026-12-05"
+ },
+ "mytelly.co.uk|en|14/bbc-one-north-west": {
+  "reason": "empty",
+  "since": "2026-12-07"
  },
  "mytelly.co.uk|en|1434/eurosport-1-hd": {
   "reason": "empty",
@@ -143,9 +167,25 @@
   "reason": "empty",
   "since": "2026-12-05"
  },
+ "mytelly.co.uk|en|153/discovery-turbo": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
  "mytelly.co.uk|en|1558/bbc-red-button-1": {
   "reason": "empty",
   "since": "2026-12-06"
+ },
+ "mytelly.co.uk|en|1560/itv1-london-hd": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
+ "mytelly.co.uk|en|16/bbc-one-south-east": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
+ "mytelly.co.uk|en|1606/discovery-history": {
+  "reason": "empty",
+  "since": "2026-12-07"
  },
  "mytelly.co.uk|en|1649/rte-jr": {
   "reason": "empty",
@@ -163,9 +203,25 @@
   "reason": "empty",
   "since": "2026-12-05"
  },
+ "mytelly.co.uk|en|1663/bbc-one-channel-islands": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
+ "mytelly.co.uk|en|17/bbc-one-south-west": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
+ "mytelly.co.uk|en|1738/bbc-red-button-1-hd": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
  "mytelly.co.uk|en|1745/eurosport-2-hd": {
   "reason": "empty",
   "since": "2026-12-05"
+ },
+ "mytelly.co.uk|en|1770/bbc-one-northern-ireland-hd": {
+  "reason": "empty",
+  "since": "2026-12-07"
  },
  "mytelly.co.uk|en|1776/bbc-one-scotland-hd": {
   "reason": "empty",
@@ -179,9 +235,21 @@
   "reason": "empty",
   "since": "2026-12-05"
  },
+ "mytelly.co.uk|en|19/bbc-two-northern-ireland": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
  "mytelly.co.uk|en|1900/itvbe": {
   "reason": "empty",
   "since": "2026-12-05"
+ },
+ "mytelly.co.uk|en|1930/itvbe-hd": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
+ "mytelly.co.uk|en|1939/sky-sports-box-office-hd": {
+  "reason": "empty",
+  "since": "2026-12-07"
  },
  "mytelly.co.uk|en|1999/itv1-tyne-tees-hd": {
   "reason": "empty",
@@ -190,6 +258,10 @@
  "mytelly.co.uk|en|2/bbc-one-scotland": {
   "reason": "empty",
   "since": "2026-12-05"
+ },
+ "mytelly.co.uk|en|2113/discovery-turbo-1": {
+  "reason": "empty",
+  "since": "2026-12-07"
  },
  "mytelly.co.uk|en|2156/bbc-two-northern-ireland-hd": {
   "reason": "empty",
@@ -203,6 +275,10 @@
   "reason": "empty",
   "since": "2026-12-05"
  },
+ "mytelly.co.uk|en|2353/sky-max-hd": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
  "mytelly.co.uk|en|2363/bbc-one-channel-islands-hd": {
   "reason": "empty",
   "since": "2026-12-05"
@@ -210,6 +286,10 @@
  "mytelly.co.uk|en|2365/bbc-one-east-midlands-hd": {
   "reason": "empty",
   "since": "2026-12-05"
+ },
+ "mytelly.co.uk|en|2366/bbc-one-london-hd": {
+  "reason": "empty",
+  "since": "2026-12-07"
  },
  "mytelly.co.uk|en|2367/bbc-one-north-east-cumbria-hd": {
   "reason": "empty",
@@ -258,6 +338,14 @@
  "mytelly.co.uk|en|49/itv1-london": {
   "reason": "empty",
   "since": "2026-12-05"
+ },
+ "mytelly.co.uk|en|52/bbc-two-england": {
+  "reason": "empty",
+  "since": "2026-12-07"
+ },
+ "mytelly.co.uk|en|705/cartoon-network-1": {
+  "reason": "empty",
+  "since": "2026-12-07"
  },
  "mytelly.co.uk|en|713/bbc-one-london": {
   "reason": "empty",
