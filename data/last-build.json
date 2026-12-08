@@ -1,42 +1,42 @@
 {
- "built": "2026-12-07T13:57",
- "channels": 2389,
- "programmes": 190072,
- "noListings": 67,
- "withLogo": 2009,
- "xmlMB": 94.2,
- "gzMB": 11.4,
+ "built": "2026-12-08T04:32",
+ "channels": 2403,
+ "programmes": 207047,
+ "noListings": 131,
+ "withLogo": 1983,
+ "xmlMB": 102.6,
+ "gzMB": 12.4,
  "bySite": {
   "epgshare01.online": [
-   1514,
-   4
+   1510,
+   12
   ],
   "sky.com": [
-   422,
-   0
+   406,
+   6
   ],
   "tvinsider.com": [
    31,
    0
   ],
   "directv.com": [
-   264,
-   0
+   261,
+   3
   ],
   "freeview.co.uk": [
-   66,
+   52,
    0
   ],
   "tv24.co.uk": [
    0,
-   26
+   71
   ],
   "mytelly.co.uk": [
    0,
-   34
+   35
   ],
   "virgintvgo.virginmedia.com": [
-   11,
+   7,
    3
   ],
   "player.ee.co.uk": [
@@ -44,8 +44,8 @@
    0
   ],
   "dazn.com": [
-   9,
-   0
+   0,
+   1
   ]
  },
  "epgshare": {
@@ -75,34 +75,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "Classic Rock = Classic.Rock.uk",
-     "GEO News = GEO.News.uk",
-     "Planet Rock = Planet.Rock.uk",
-     "Islam Channel = Islam.Channel.uk",
-     "Tiny Pop = Tiny.Pop.uk",
-     "London Live = London.Live.uk"
+     "Cartoon Net HD = Cartoon.Net.HD.uk",
+     "TNT Sports 5 HD = TNT.Sports.5.HD.uk",
+     "BBC Radio Bristol 104.6FM = BBC.Radio.Bristol.104.6FM.uk",
+     "SkySp Racing = SkySp.Racing.uk",
+     "SkySp Mix HD = SkySp.Mix.HD.uk",
+     "TV One = TV.One.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "Multimedios USA = Multimedios.USA.us2",
-     "Shorts TV = Shorts.TV.us2",
-     "Spectrum News - Hudson Valley STVA = Spectrum.News.-.Hudson.Valley.STVA.us2",
-     "RTV International = RTV.International.us2",
-     "Great American Faith and Living = Great.American.Faith.and.Living.us2",
-     "Heroes and Icons Network SD = Heroes.and.Icons.Network.SD.us2"
+     "MASN2 - Mid Atlantic Sports Network 2 HD = MASN2.-.Mid.Atlantic.Sports.Network.2.HD.us2",
+     "De Pelicula Clasico = De.Pelicula.Clasico.us2",
+     "Disney Channel HD = Disney.Channel.HD.us2",
+     "Lifetime HD = Lifetime.HD.us2",
+     "NBC Sports California HD = NBC.Sports.California.SAT.us2",
+     "Eternal Word Television Network = Eternal.Word.Television.Network.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "KUNP-LD = KUNP-LD.us_locals1",
-     "KALB-DT2 = KALB-DT2.us_locals1",
-     "K36KH-D = K36KH-D.us_locals1",
-     "K51JO-D = K51JO-D.us_locals1",
-     "KMEX-DT = KMEX-DT.us_locals1",
-     "K15HH-D = K15HH-D.us_locals1"
+     "WPHY-CD = WPHY-CD.us_locals1",
+     "WIYC-DT = WIYC-DT.us_locals1",
+     "WPTA-DT2 = WPTA-DT2.us_locals1",
+     "W19CO-D = W19CO-D.us_locals1",
+     "K24NA-D = K24NA-D.us_locals1",
+     "K49JE-D = K49JE-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 330
+    "programmes": 325
    },
    "IE1": {
-    "channels": 3,
-    "withListings": 3,
-    "programmes": 272
+    "channels": 2,
+    "withListings": 2,
+    "programmes": 138
    },
    "UK1": {
-    "channels": 36,
-    "withListings": 32,
-    "programmes": 2082
+    "channels": 39,
+    "withListings": 30,
+    "programmes": 2231
    },
    "US2": {
-    "channels": 225,
+    "channels": 226,
     "withListings": 225,
-    "programmes": 17874
+    "programmes": 19841
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 86918
+    "programmes": 97293
    },
    "US_SPORTS1": {
     "channels": 22,
@@ -150,5 +150,5 @@
    }
   }
  },
- "logoFails": 2
+ "logoFails": 0
 }
