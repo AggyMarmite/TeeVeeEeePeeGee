@@ -89,10 +89,6 @@
    "src": "sky.com|en|GB#3645",
    "auto": true
   },
-  "BABYUS Baby TV US": {
-   "src": "directv.com|en|e68a9f77-7585-4b8a-a365-efffe5531d25",
-   "auto": true
-  },
   "BBC1.uk": {
    "src": "freeview.co.uk|en|64257#4164"
   },
@@ -126,7 +122,7 @@
    "auto": true
   },
   "BBCOneNorthernIreland.uk": {
-   "src": "tv24.co.uk|en|bbc1-northern-ireland",
+   "src": "mytelly.co.uk|en|1/bbc-one-northern-ireland",
    "auto": true
   },
   "BBCOneNorthWest.uk": {
@@ -134,15 +130,15 @@
    "auto": true
   },
   "BBCOneScotland.uk": {
-   "src": "tv24.co.uk|en|bbc1-scotland",
+   "src": "mytelly.co.uk|en|2/bbc-one-scotland",
    "auto": true
   },
   "BBCOneSouthEast.uk": {
-   "src": "mytelly.co.uk|en|2370/bbc-one-south-east-hd",
+   "src": "freeview.co.uk|en|64265#4163",
    "auto": true
   },
   "BBCOneWales.uk": {
-   "src": "tv24.co.uk|en|bbc1-wales",
+   "src": "freeview.co.uk|en|64416#4222",
    "auto": true
   },
   "BBCParliament.uk": {
@@ -245,7 +241,7 @@
    "auto": true
   },
   "CartoonNetwork.uk": {
-   "src": "mytelly.co.uk|en|1653/cartoon-network-hd",
+   "src": "tv24.co.uk|en|cartoon-network-uk",
    "auto": true
   },
   "CartoonNetwork.us": {
@@ -304,10 +300,6 @@
   },
   "CNBCWorld.us": {
    "src": "epgshare01.online|en|US2#CNBC.World.us2",
-   "auto": true
-  },
-  "CNN.uk": {
-   "src": "tv24.co.uk|en|cnn",
    "auto": true
   },
   "CNN.us": {
@@ -372,7 +364,7 @@
    "auto": true
   },
   "DiscoveryHistory.uk": {
-   "src": "tv24.co.uk|en|discovery-history",
+   "src": "virgintvgo.virginmedia.com|en|230",
    "auto": true
   },
   "DiscoveryLife.us": {
@@ -380,11 +372,11 @@
    "auto": true
   },
   "DiscoveryScience.uk": {
-   "src": "tv24.co.uk|en|discovery-science",
+   "src": "virgintvgo.virginmedia.com|en|231",
    "auto": true
   },
   "DiscoveryTurbo.uk": {
-   "src": "tv24.co.uk|en|discovery-turbo",
+   "src": "virgintvgo.virginmedia.com|en|232",
    "auto": true
   },
   "DisneyChannel.us": {
@@ -655,7 +647,7 @@
    "auto": true
   },
   "ITVGranada.uk": {
-   "src": "mytelly.co.uk|en|35/itv1-granada",
+   "src": "sky.com|en|GB#1043",
    "auto": true
   },
   "ITVWales.uk": {
@@ -3589,16 +3581,12 @@
    "src": "epgshare01.online|en|US_LOCALS1#WSBK-DT.us_locals1",
    "auto": true
   },
-  "LocalTVTyneAndWear.uk": {
-   "src": "mytelly.co.uk|en|37/itv1-tyne-tees",
-   "auto": true
-  },
   "Logo.us": {
    "src": "epgshare01.online|en|US2#Logo.us2",
    "auto": true
   },
   "LondonLive.uk": {
-   "src": "epgshare01.online|en|UK1#London.Live.uk",
+   "src": "virgintvgo.virginmedia.com|en|1767",
    "auto": true
   },
   "LoveNature.ca": {
@@ -3643,10 +3631,6 @@
   },
   "MilitaryHistory.us": {
    "src": "tvinsider.com|en|military-history",
-   "auto": true
-  },
-  "MLB Strike Zone - MLBSZ1": {
-   "src": "directv.com|en|23d4fb04-2b56-4a9e-9066-47022a5e164f",
    "auto": true
   },
   "MLBNetwork.us": {
@@ -3749,7 +3733,7 @@
    "auto": true
   },
   "name:BG| EUROSPORT2 HD": {
-   "src": "tv24.co.uk|en|eurosport-2-hd",
+   "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
    "auto": true
   },
   "name:BG| FIGHT NETWORK HD": {
@@ -3900,16 +3884,12 @@
    "src": "sky.com|en|GB#4033",
    "auto": true
   },
-  "name:ES| LALIGATV HYPERMOTION": {
-   "src": "dazn.com|es|es#1o8qrrfzjsf0r1gh6jmd74rbi2",
-   "auto": true
-  },
   "name:FL| EUROSPORT 1 HD": {
-   "src": "tv24.co.uk|en|eurosport-1",
+   "src": "mytelly.co.uk|en|275/eurosport-1",
    "auto": true
   },
   "name:FL| EUROSPORT 2 HD": {
-   "src": "tv24.co.uk|en|eurosport-2-hd",
+   "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
    "auto": true
   },
   "name:FL| FORT MYERS-NAPLES| UNIMÁS 2.2 WUVF-LD": {
@@ -3945,7 +3925,7 @@
    "auto": true
   },
   "name:FR| EUROSPORT 2 FHD": {
-   "src": "sky.com|it|IT#150",
+   "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
    "auto": true
   },
   "name:FR| GOLF CHANNEL HD": {
@@ -3961,11 +3941,11 @@
    "auto": true
   },
   "name:GR| EUROSPORT 1": {
-   "src": "tv24.co.uk|en|eurosport-1",
+   "src": "mytelly.co.uk|en|275/eurosport-1",
    "auto": true
   },
   "name:GR| EUROSPORT 2": {
-   "src": "tv24.co.uk|en|eurosport-2-hd",
+   "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
    "auto": true
   },
   "name:IL| CHICAGO| UNIMÁS 60 WXFT-DT": {
@@ -4033,11 +4013,11 @@
    "auto": true
   },
   "name:LV| EUROSPORT 1": {
-   "src": "tv24.co.uk|en|eurosport-1",
+   "src": "mytelly.co.uk|en|275/eurosport-1",
    "auto": true
   },
   "name:LV| EUROSPORT 2": {
-   "src": "tv24.co.uk|en|eurosport-2-hd",
+   "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
    "auto": true
   },
   "name:MA| BOSTON| UNIVISION 66 WUNI": {
@@ -4157,7 +4137,7 @@
    "auto": true
   },
   "name:NL| EUROSPORT 2 HD": {
-   "src": "sky.com|it|IT#150",
+   "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
    "auto": true
   },
   "name:NM| ALBUQUERQUE-SANTA FE| UNIVISION 14 KLUZ": {
@@ -4225,23 +4205,23 @@
    "auto": true
   },
   "name:PL| EUROSPORT 2 HD": {
-   "src": "sky.com|it|IT#150",
+   "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
    "auto": true
   },
   "name:RO| EUROSPORT 1 HD": {
-   "src": "tv24.co.uk|en|eurosport-1",
+   "src": "mytelly.co.uk|en|275/eurosport-1",
    "auto": true
   },
   "name:RO| EUROSPORT 2 HD": {
-   "src": "tv24.co.uk|en|eurosport-2-hd",
+   "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
    "auto": true
   },
   "name:SR| EUROSPORT 1": {
-   "src": "tv24.co.uk|en|eurosport-1",
+   "src": "mytelly.co.uk|en|275/eurosport-1",
    "auto": true
   },
   "name:SR| EUROSPORT 2": {
-   "src": "tv24.co.uk|en|eurosport-2-hd",
+   "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
    "auto": true
   },
   "name:TN| NASHVILLE| UNIMÁS 42.2 WLLC-LD": {
@@ -5055,7 +5035,7 @@
    "auto": true
   },
   "name:TV| FOX SPORTS ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US2#Fox.Sports.4K.us2",
+   "src": "directv.com|en|9f07c24a-045f-42b4-90a7-fee624e62356",
    "auto": true
   },
   "name:TV| FOX WEATHER ᴿᴬᵂ": {
@@ -5500,10 +5480,6 @@
   },
   "name:TV| MLB NETWORK ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#MLB.Network.HD.us2",
-   "auto": true
-  },
-  "name:TV| MLB STRIKE ZONE ᴿᴬᵂ": {
-   "src": "directv.com|en|23d4fb04-2b56-4a9e-9066-47022a5e164f",
    "auto": true
   },
   "name:TV| MODERN MARVELS ᴿᴬᵂ": {
@@ -6431,7 +6407,7 @@
    "auto": true
   },
   "name:UK-BBCI| BBC ONE CHANNEL ISLANDS": {
-   "src": "mytelly.co.uk|en|2363/bbc-one-channel-islands-hd",
+   "src": "tv24.co.uk|en|bbc-one-channel-islands-hd",
    "auto": true
   },
   "name:UK-BBCI| BBC ONE EAST": {
@@ -6439,30 +6415,22 @@
    "auto": true
   },
   "name:UK-BBCI| BBC ONE EAST MIDLANDS": {
-   "src": "mytelly.co.uk|en|10/bbc-one-east-midlands",
+   "src": "sky.com|en|GB#3006",
    "auto": true
   },
   "name:UK-BBCI| BBC ONE EAST YORKSHIRE & LINCOLNSHIRE": {
    "src": null
   },
   "name:UK-BBCI| BBC ONE LONDON": {
-   "src": "mytelly.co.uk|en|713/bbc-one-london",
+   "src": "player.ee.co.uk|en|dvb://233a..1044",
    "auto": true
   },
   "name:UK-BBCI| BBC ONE NI": {
    "src": "epgshare01.online|en|UK1#BBC.One.NI.HD.uk",
    "auto": true
   },
-  "name:UK-BBCI| BBC ONE NORTH EAST & CUMBRIA": {
-   "src": "mytelly.co.uk|en|2367/bbc-one-north-east-cumbria-hd",
-   "auto": true
-  },
-  "name:UK-BBCI| BBC ONE NORTH WEST": {
-   "src": "mytelly.co.uk|en|2368/bbc-one-north-west-hd",
-   "auto": true
-  },
   "name:UK-BBCI| BBC ONE SCOTLAND": {
-   "src": "tv24.co.uk|en|bbc1-scotland",
+   "src": "mytelly.co.uk|en|2/bbc-one-scotland",
    "auto": true
   },
   "name:UK-BBCI| BBC ONE SOUTH": {
@@ -6470,15 +6438,15 @@
    "auto": true
   },
   "name:UK-BBCI| BBC ONE SOUTH EAST": {
-   "src": "mytelly.co.uk|en|2370/bbc-one-south-east-hd",
+   "src": "freeview.co.uk|en|64265#4163",
    "auto": true
   },
   "name:UK-BBCI| BBC ONE SOUTH WEST": {
-   "src": "mytelly.co.uk|en|2372/bbc-one-south-west-hd",
+   "src": "freeview.co.uk|en|64265#4163",
    "auto": true
   },
   "name:UK-BBCI| BBC ONE WALES": {
-   "src": "tv24.co.uk|en|bbc1-wales",
+   "src": "freeview.co.uk|en|64416#4222",
    "auto": true
   },
   "name:UK-BBCI| BBC ONE WEST": {
@@ -6486,11 +6454,11 @@
    "auto": true
   },
   "name:UK-BBCI| BBC ONE WEST MIDLANDS": {
-   "src": "mytelly.co.uk|en|11/bbc-one-west-midlands",
+   "src": "freeview.co.uk|en|64320#4161",
    "auto": true
   },
   "name:UK-BBCI| BBC ONE YORKSHIRE": {
-   "src": "tv24.co.uk|en|bbc-one-yorkshire-hd",
+   "src": "mytelly.co.uk|en|2376/bbc-one-yorkshire-hd",
    "auto": true
   },
   "name:UK-BBCI| BBC PARLIAMENT": {
@@ -6596,10 +6564,6 @@
    "src": "freeview.co.uk|en|64257#4416",
    "auto": true
   },
-  "name:UK-BBCI| BBC RED BUTTON 1": {
-   "src": "tv24.co.uk|en|bbc-red-button-1",
-   "auto": true
-  },
   "name:UK-BBCI| BBC RED BUTTON 4": {
    "src": null
   },
@@ -6624,7 +6588,7 @@
    "auto": true
   },
   "name:UK-BBCI| BBC TWO ENGLAND": {
-   "src": "tv24.co.uk|en|bbc2-england",
+   "src": "sky.com|en|GB#2075",
    "auto": true
   },
   "name:UK-BBCI| BBC TWO NI": {
@@ -6632,7 +6596,7 @@
    "auto": true
   },
   "name:UK-BBCI| BBC TWO WALES": {
-   "src": "tv24.co.uk|en|bbc-two-wales-hd-1",
+   "src": "freeview.co.uk|en|64416#4286",
    "auto": true
   },
   "name:UK-BBCI| CBBC": {
@@ -6660,11 +6624,11 @@
    "auto": true
   },
   "name:UK-NOWTV| CARTOON NETWORK FHD": {
-   "src": "mytelly.co.uk|en|1653/cartoon-network-hd",
+   "src": "tv24.co.uk|en|cartoon-network-uk",
    "auto": true
   },
   "name:UK-NOWTV| CARTOON NETWORK HD": {
-   "src": "mytelly.co.uk|en|1653/cartoon-network-hd",
+   "src": "tv24.co.uk|en|cartoon-network-uk",
    "auto": true
   },
   "name:UK-NOWTV| COMEDY CENTRAL FHD": {
@@ -6812,11 +6776,11 @@
    "auto": true
   },
   "name:UK-NOWTV| SKY MAX FHD": {
-   "src": "mytelly.co.uk|en|2352/sky-max",
+   "src": "virgintvgo.virginmedia.com|en|2181",
    "auto": true
   },
   "name:UK-NOWTV| SKY MAX HD": {
-   "src": "mytelly.co.uk|en|2352/sky-max",
+   "src": "virgintvgo.virginmedia.com|en|2181",
    "auto": true
   },
   "name:UK-NOWTV| SKY NATURE FHD": {
@@ -6841,14 +6805,6 @@
   },
   "name:UK-NOWTV| SKY SCI-FI HD": {
    "src": "sky.com|en|GB#4074",
-   "auto": true
-  },
-  "name:UK-NOWTV| SKY SHOWCASE FHD": {
-   "src": "mytelly.co.uk|en|222/sky-showcase",
-   "auto": true
-  },
-  "name:UK-NOWTV| SKY SHOWCASE HD": {
-   "src": "mytelly.co.uk|en|222/sky-showcase",
    "auto": true
   },
   "name:UK-NOWTV| SKY SPORTS ACTION FHD": {
@@ -7047,10 +7003,6 @@
   "name:UK| BBC ONE NORTH EAST& CAM": {
    "src": null
   },
-  "name:UK| BBC ONE NORTH WEST": {
-   "src": "mytelly.co.uk|en|2368/bbc-one-north-west-hd",
-   "auto": true
-  },
   "name:UK| BBC ONE SCOT": {
    "src": "epgshare01.online|en|UK1#BBC.One.ScotHD.uk",
    "auto": true
@@ -7060,19 +7012,19 @@
    "auto": true
   },
   "name:UK| BBC ONE SCOTLAND HEVC": {
-   "src": "tv24.co.uk|en|bbc1-scotland",
+   "src": "mytelly.co.uk|en|2/bbc-one-scotland",
    "auto": true
   },
   "name:UK| BBC ONE SOUTH WEST": {
-   "src": "mytelly.co.uk|en|2372/bbc-one-south-west-hd",
+   "src": "freeview.co.uk|en|64265#4163",
    "auto": true
   },
   "name:UK| BBC ONE WALES": {
-   "src": "tv24.co.uk|en|bbc1-wales",
+   "src": "freeview.co.uk|en|64416#4222",
    "auto": true
   },
   "name:UK| BBC ONE WALES HD": {
-   "src": "tv24.co.uk|en|bbc1-wales",
+   "src": "freeview.co.uk|en|64416#4222",
    "auto": true
   },
   "name:UK| BBC ONE WEST": {
@@ -7080,7 +7032,7 @@
    "auto": true
   },
   "name:UK| BBC ONE WEST MIDLANDS": {
-   "src": "mytelly.co.uk|en|11/bbc-one-west-midlands",
+   "src": "freeview.co.uk|en|64320#4161",
    "auto": true
   },
   "name:UK| BBC ONE YK LI": {
@@ -7091,7 +7043,7 @@
    "auto": true
   },
   "name:UK| BBC ONE YORKSHIRE": {
-   "src": "tv24.co.uk|en|bbc-one-yorkshire-hd",
+   "src": "mytelly.co.uk|en|2376/bbc-one-yorkshire-hd",
    "auto": true
   },
   "name:UK| BBC RADIO 1": {
@@ -7120,7 +7072,7 @@
    "src": "sky.com|en|GB#2127"
   },
   "name:UK| BBC TWO NORTHERN IRELAND": {
-   "src": "mytelly.co.uk|en|2156/bbc-two-northern-ireland-hd",
+   "src": "sky.com|en|GB#2075",
    "auto": true
   },
   "name:UK| BBC TWO SCOTLAND": {
@@ -7128,15 +7080,15 @@
    "auto": true
   },
   "name:UK| BBC TWO WALES": {
-   "src": "tv24.co.uk|en|bbc-two-wales-hd-1",
+   "src": "freeview.co.uk|en|64416#4286",
    "auto": true
   },
   "name:UK| BBC TWO WALES HD": {
-   "src": "tv24.co.uk|en|bbc-two-wales-hd-1",
+   "src": "freeview.co.uk|en|64416#4286",
    "auto": true
   },
   "name:UK| BBC TWO WALES HEVC": {
-   "src": "tv24.co.uk|en|bbc-two-wales-hd-1",
+   "src": "freeview.co.uk|en|64416#4286",
    "auto": true
   },
   "name:UK| BBC2 HEVC FHD": {
@@ -7152,7 +7104,7 @@
    "auto": true
   },
   "name:UK| CARTOON NETWORK +1": {
-   "src": "tv24.co.uk|en|cartoon-network-1",
+   "src": "virgintvgo.virginmedia.com|en|407",
    "auto": true
   },
   "name:UK| CBBC FHD": {
@@ -7216,7 +7168,7 @@
    "auto": true
   },
   "name:UK| DISCOVERY TURBO +1": {
-   "src": "tv24.co.uk|en|discovery-turbo",
+   "src": "virgintvgo.virginmedia.com|en|232",
    "offset": 1,
    "auto": true
   },
@@ -7247,7 +7199,8 @@
    "src": "sky.com|en|GB#1629"
   },
   "name:UK| FOOD NETWORK +1": {
-   "src": "mytelly.co.uk|en|1524/food-network-1",
+   "src": "sky.com|en|GB#3590",
+   "offset": 1,
    "auto": true
   },
   "name:UK| FRANCE 24": {
@@ -7263,7 +7216,7 @@
    "auto": true
   },
   "name:UK| GEMS TV": {
-   "src": "epgshare01.online|en|UK1#Gems.TV.uk",
+   "src": "virgintvgo.virginmedia.com|en|418",
    "auto": true
   },
   "name:UK| GEOTV": {
@@ -7385,10 +7338,6 @@
   "name:UK| ITV LONDON": {
    "src": "player.ee.co.uk|en|dvb://233a..2045"
   },
-  "name:UK| ITV MERIDIAN SOUTH FHD": {
-   "src": "tv24.co.uk|en|itv-meridan-south-hd",
-   "auto": true
-  },
   "name:UK| ITV MERIDIAN WEST": {
    "src": "mytelly.co.uk|en|1654/itv1-meridian-hd"
   },
@@ -7400,7 +7349,7 @@
    "src": "sky.com|en|GB#6501"
   },
   "name:UK| ITV1 BORDER SCOTLAND FHD": {
-   "src": "tv24.co.uk|en|itv1-border-scotland-hd",
+   "src": "freeview.co.uk|en|64392#8259",
    "auto": true
   },
   "name:UK| ITV1 FHD": {
@@ -7408,7 +7357,7 @@
    "auto": true
   },
   "name:UK| ITV1 LONDON FHD": {
-   "src": "mytelly.co.uk|en|49/itv1-london",
+   "src": "player.ee.co.uk|en|dvb://233a..2045",
    "auto": true
   },
   "name:UK| LEGEND": {
@@ -7454,7 +7403,8 @@
    "auto": true
   },
   "name:UK| NAT GEO +1": {
-   "src": "epgshare01.online|en|UK1#Nat.Geo+1.uk",
+   "src": "sky.com|en|GB#4031",
+   "offset": 1,
    "auto": true
   },
   "name:UK| NAT GEO HD": {
@@ -7553,7 +7503,7 @@
    "src": "tv24.co.uk|en|rt-hd"
   },
   "name:UK| RTE 1 HEVC FHD": {
-   "src": "mytelly.co.uk|en|1856/rte-one-hd",
+   "src": "sky.com|en|GB#2816",
    "auto": true
   },
   "name:UK| RTE JR": {
@@ -7584,7 +7534,8 @@
    "auto": true
   },
   "name:UK| SKY CRIME +1": {
-   "src": "sky.com|en|GB#4330",
+   "src": "sky.com|en|GB#1212",
+   "offset": 1,
    "auto": true
   },
   "name:UK| SKY CRIME HEVC FHD": {
@@ -7631,7 +7582,8 @@
    "auto": true
   },
   "name:UK| SKY PREMIERE +1": {
-   "src": "epgshare01.online|en|UK1#SkyPremiere+1.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Premiere.uk",
+   "offset": 1,
    "auto": true
   },
   "name:UK| SKY REPLAY": {
@@ -7647,10 +7599,6 @@
    "src": "virgintvgo.virginmedia.com|en|2257",
    "auto": true
   },
-  "name:UK| SKY SPORT NEWS": {
-   "src": "tv24.co.uk|en|sky-sport-news",
-   "auto": true
-  },
   "name:UK| SKY SPORTS + HD": {
    "src": "sky.com|en|GB#3858"
   },
@@ -7659,7 +7607,7 @@
    "auto": true
   },
   "name:UK| SKY SPORTS BOX OFFICE HD": {
-   "src": "tv24.co.uk|en|sky-sports-box-office-hd",
+   "src": "player.ee.co.uk|en|http://bds.tv/services/BT_769095",
    "auto": true
   },
   "name:UK| SKY SPORTS CRICKET HEVC FHD": {
@@ -7717,11 +7665,11 @@
    "auto": true
   },
   "name:UK| STV CENTRAL EAST": {
-   "src": "tv24.co.uk|en|stv-central-east-hd",
+   "src": "epgshare01.online|en|UK1#STV.Central.uk",
    "auto": true
   },
   "name:UK| STV CENTRAL WEST": {
-   "src": "tv24.co.uk|en|stv-central-west-hd",
+   "src": "epgshare01.online|en|UK1#STV.Central.uk",
    "auto": true
   },
   "name:UK| STV NORTH": {
@@ -7732,15 +7680,15 @@
    "src": "tv24.co.uk|en|talk-tv-hd"
   },
   "name:UK| TG4 HD": {
-   "src": "tv24.co.uk|en|tg4-hd",
+   "src": "sky.com|en|GB#4034",
    "auto": true
   },
   "name:UK| THAT'S TV": {
-   "src": "sky.com|en|GB#1017",
+   "src": "freeview.co.uk|en|64409#32880",
    "auto": true
   },
   "name:UK| THATS TV": {
-   "src": "sky.com|en|GB#1017",
+   "src": "freeview.co.uk|en|64409#32880",
    "auto": true
   },
   "name:UK| TIMES RADIO": {
@@ -7808,10 +7756,6 @@
   },
   "name:UK| VIRGIN 2 HEVC FHD": {
    "src": "sky.com|en|GB#1046",
-   "auto": true
-  },
-  "name:UK| WION FHD": {
-   "src": "epgshare01.online|en|UK1#WION.HD.uk",
    "auto": true
   },
   "name:US|  ABC MOLINE (WQAD)": {
@@ -8687,7 +8631,7 @@
    "auto": true
   },
   "RTETwo.ie": {
-   "src": "tv24.co.uk|en|rte-2-hd",
+   "src": "sky.com|en|GB#1270",
    "auto": true
   },
   "S4C.uk": {
@@ -8768,7 +8712,7 @@
    "auto": true
   },
   "SkyMax.uk": {
-   "src": "mytelly.co.uk|en|2352/sky-max",
+   "src": "virgintvgo.virginmedia.com|en|2181",
    "auto": true
   },
   "SkyNature.uk": {
@@ -8879,7 +8823,7 @@
    "auto": true
   },
   "TG4.ie": {
-   "src": "tv24.co.uk|en|tg4-hd",
+   "src": "sky.com|en|GB#4034",
    "auto": true
   },
   "Thats.TV.uk": {
@@ -9037,7 +8981,7 @@
    "auto": true
   },
   "uk.BBC One HD (England)": {
-   "src": "mytelly.co.uk|en|4/bbc-one",
+   "src": "epgshare01.online|en|IE1#BBC1.HD.ie",
    "auto": true
   },
   "uk.BBC1 London": {
@@ -9112,7 +9056,7 @@
    "auto": true
   },
   "uk.ITV BE": {
-   "src": "tv24.co.uk|en|itv-be",
+   "src": "tv24.co.uk|en|itvbe-hd",
    "auto": true
   },
   "uk.ITV Central": {
@@ -9140,7 +9084,7 @@
    "auto": true
   },
   "uk.RTÉ Two": {
-   "src": "tv24.co.uk|en|rte-2-hd",
+   "src": "sky.com|en|GB#1270",
    "auto": true
   },
   "uk.Sky Cinema Family": {
@@ -9173,10 +9117,6 @@
    "src": "epgshare01.online|en|UK1#BBC.One.NI.HD.uk",
    "auto": true
   },
-  "UK| ITV 1": {
-   "src": "tv24.co.uk|en|itv-yorkshire-east-hd",
-   "auto": true
-  },
   "UK| SKY CINEMA ACTION": {
    "src": "sky.com|en|GB#4014",
    "auto": true
@@ -9186,7 +9126,7 @@
    "auto": true
   },
   "ukBBC1 East Midlands": {
-   "src": "mytelly.co.uk|en|10/bbc-one-east-midlands",
+   "src": "sky.com|en|GB#3006",
    "auto": true
   },
   "UpliftingEntertainment.us": {
@@ -9242,11 +9182,11 @@
    "auto": true
   },
   "US-Fox Sports North": {
-   "src": "epgshare01.online|en|US2#Fox.Sports.4K.us2",
+   "src": "directv.com|en|9f07c24a-045f-42b4-90a7-fee624e62356",
    "auto": true
   },
   "US-Fox Sports South": {
-   "src": "epgshare01.online|en|US2#Fox.Sports.4K.us2",
+   "src": "directv.com|en|9f07c24a-045f-42b4-90a7-fee624e62356",
    "auto": true
   },
   "US-Lifetime Movies - East": {

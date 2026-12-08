@@ -1,51 +1,47 @@
 {
- "built": "2026-12-08T04:32",
- "channels": 2403,
- "programmes": 207047,
- "noListings": 131,
- "withLogo": 1983,
- "xmlMB": 102.6,
- "gzMB": 12.4,
+ "built": "2026-12-08T18:54",
+ "channels": 2387,
+ "programmes": 178779,
+ "noListings": 66,
+ "withLogo": 2005,
+ "xmlMB": 88.7,
+ "gzMB": 10.7,
  "bySite": {
   "epgshare01.online": [
-   1510,
-   12
+   1514,
+   4
   ],
   "sky.com": [
-   406,
-   6
+   419,
+   0
   ],
   "tvinsider.com": [
    31,
    0
   ],
   "directv.com": [
-   261,
-   3
+   264,
+   0
   ],
   "freeview.co.uk": [
-   52,
+   69,
    0
   ],
   "tv24.co.uk": [
    0,
-   71
+   31
   ],
   "mytelly.co.uk": [
    0,
-   35
+   27
   ],
   "virgintvgo.virginmedia.com": [
-   7,
-   3
+   16,
+   4
   ],
   "player.ee.co.uk": [
-   5,
+   8,
    0
-  ],
-  "dazn.com": [
-   0,
-   1
   ]
  },
  "epgshare": {
@@ -53,12 +49,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "TSN 5 HD = TSN.5.HD.ca2",
-     "CTV Saskatoon = CTV.Saskatoon.ca2",
-     "GAME 7 = GAME.7.ca2",
-     "TFO = TFO.ca2",
-     "CTV LIFE CHANNEL = CTV.LIFE.CHANNEL.ca2",
-     "ZesteHD (Zeste-HD) = ZesteHD.(Zeste-HD).ca2"
+     "Stingray Classic R’n’B & Soul = Stingray.Classic.R’n’B.&.Soul.ca2",
+     "CBC Toronto HD = CBC.Toronto.HD.ca2",
+     "CBKT-DT = CBKT-DT.ca2",
+     "A and E Canada HD = A.and.E.Canada.HD.ca2",
+     "NHL Centre Ice HD 9 = NHL.Centre.Ice.HD.9.ca2",
+     "Super Channel Fuse = Super.Channel.Fuse.ca2"
     ]
    },
    "IE1": {
@@ -106,14 +102,14 @@
     ]
    },
    "US_SPORTS1": {
-    "channels": 297,
+    "channels": 299,
     "sample": [
      "MILB - Inland Empire 66ers = MILB-InlandEmpire66ers.us",
      "MILB - Hillsboro Hops = MILB-HillsboroHops.us",
      "MILB - Nashville Sounds = MILB-NashvilleSounds.us",
      "MLB - Minnesota Twins = MLB-MinnesotaTwins.us",
-     "NBA - Brooklyn Nets = NBA-BrooklynNets.us",
-     "NHL - St. Louis Blues = NHL-St.LouisBlues.us"
+     "NBA - Orlando Magic = NBA-OrlandoMagic.us",
+     "NHL - Chicago Blackhawks = NHL-ChicagoBlackhawks.us"
     ]
    }
   },
@@ -121,27 +117,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 325
+    "programmes": 322
    },
    "IE1": {
-    "channels": 2,
-    "withListings": 2,
-    "programmes": 138
+    "channels": 3,
+    "withListings": 3,
+    "programmes": 271
    },
    "UK1": {
-    "channels": 39,
-    "withListings": 30,
-    "programmes": 2231
+    "channels": 36,
+    "withListings": 32,
+    "programmes": 1933
    },
    "US2": {
-    "channels": 226,
+    "channels": 225,
     "withListings": 225,
-    "programmes": 19841
+    "programmes": 16584
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 97293
+    "programmes": 80874
    },
    "US_SPORTS1": {
     "channels": 22,

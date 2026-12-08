@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T04:32",
+ "built": "2026-12-08T18:54",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -18,6 +18,12 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
+  },
+  {
+   "ch": "UK| BBC ONE SOUTH EAST",
+   "src": "BBC ONE South · freeview.co.uk South",
+   "score": 85,
+   "auto": true
   },
   {
    "ch": "UK| TNT ULTIMATE 4K+ [LIVE-EVENT]",
@@ -84,6 +90,12 @@
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
    "auto": false
+  },
+  {
+   "ch": "UK| ITV 1 Granada FHD",
+   "src": "ITV1 HD · sky.com London",
+   "score": 88,
+   "auto": true
   },
   {
    "ch": "UK| ITV WALES",
@@ -888,18 +900,6 @@
    "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
-  },
-  {
-   "ch": "US| ABC 10 (WPLG) MIAMI",
-   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 6 PHILADELPHIA PA (WPVI)",
-   "src": "WPVI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
   }
  ],
  "sharedIds": [
@@ -1028,13 +1028,6 @@
    ]
   },
   {
-   "tvgId": "UK| ITV 1",
-   "names": [
-    "UK| ITV YORKSHIRE EAST",
-    "UK| ITV YORKSHIRE WEST"
-   ]
-  },
-  {
    "tvgId": "US-PBS (KCTS) Seattle, WA",
    "names": [
     "US| PBS HD",
@@ -1096,114 +1089,114 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1469,
+   "+0000": 1473,
    "-0500": 29
   },
   "sky.com": {
-   "+0000": 365
+   "+0000": 378
   },
   "directv.com": {
-   "+0000": 261
+   "+0000": 264
   },
   "tvinsider.com": {
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 50
+   "+0000": 67
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 6
+   "+0000": 15
   },
   "player.ee.co.uk": {
-   "+0000": 5
+   "+0000": 8
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Tue 01:00 Joins BBC News",
-   "Tue 06:00 Breakfast",
-   "Tue 09:30 Morning Live",
-   "Tue 10:45 Farm 999",
-   "Tue 11:15 Homes Under the Hammer",
-   "Tue 12:15 Bargain Hunt"
+   "Tue 18:30 BBC London",
+   "Tue 19:00 The One Show",
+   "Tue 19:30 EastEnders",
+   "Tue 20:00 Stacey & Joe&apos;s Crafty Christmas",
+   "Tue 21:00 MasterChef: The Professionals",
+   "Tue 22:00 BBC News at Ten"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Tue 03:50 Unwind with ITV",
-   "Tue 05:05 Inside The Langham: Britain’s First Grand Hotel",
-   "Tue 05:30 Inside The Langham: Britain’s First Grand Hotel",
-   "Tue 06:00 Good Morning Britain",
-   "Tue 10:00 This Morning",
-   "Tue 12:30 Loose Women"
+   "Tue 18:30 ITV Evening News",
+   "Tue 19:15 New: The Martin Lewis Money Show Live",
+   "Tue 20:00 Emmerdale",
+   "Tue 20:30 Coronation Street",
+   "Tue 21:00 Accidental Tourist",
+   "Tue 22:00 ITV News at Ten"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Tue 04:30 Sky Sports News",
-   "Tue 05:00 Sky Sports News",
-   "Tue 06:00 Sky Sports News",
-   "Tue 07:00 Sky Sports Breakfast",
-   "Tue 08:00 Sky Sports Breakfast",
-   "Tue 09:00 Sky Sports Breakfast"
+   "Tue 18:00 Live: The Premier League Show",
+   "Tue 19:00 Soccer Special",
+   "Tue 19:30 Live EFL: West Ham v Middlesbrough",
+   "Tue 22:30 Paper Talk",
+   "Tue 23:00 Sky Sports News",
+   "Wed 00:00 Sky Sports News"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Tue 04:10 The Best of Britain 2026",
-   "Tue 04:45 The Best of Hungary 2026",
-   "Tue 05:10 The Best of China 2026",
-   "Tue 05:45 The Best of Japan 2026",
-   "Tue 06:00 Mexico City F1 GP Highlights",
-   "Tue 07:00 Sao Paulo F1 GP Highlights"
+   "Tue 17:00 Abu Dhabi F1 Grand Prix",
+   "Tue 19:30 Ted&apos;s Notebook: Abu Dhabi",
+   "Tue 20:10 Ferrari Challenge Europe Hlts",
+   "Tue 21:00 Sao Paulo F1 GP Highlights",
+   "Tue 22:00 Las Vegas F1 GP Highlights",
+   "Tue 23:00 Qatar F1 GP Highlights"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Tue 04:00 Live: News 4 NY at 11",
-   "Tue 04:34 The Tonight Show Starring Jimmy Fallon",
-   "Tue 05:35 Late Night With Seth Meyers",
-   "Tue 06:34 News 4 NY at 11",
-   "Tue 07:09 NBC Nightly News With Tom Llamas",
-   "Tue 07:39 Top Story With Tom Llamas"
+   "Tue 18:00 Dateline",
+   "Tue 19:00 NBC News Daily",
+   "Tue 20:00 Live: News Zone",
+   "Tue 21:00 Live: News 4 NY at 4",
+   "Tue 21:30 Live: News 4 NY at 4:30",
+   "Tue 22:00 Live: News 4 NY at 5"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Tue 04:30 Live: SportsCenter With Scott Van Pelt",
-   "Tue 05:30 Live: SportsCenter",
-   "Tue 06:30 Live: SportsCenter",
-   "Tue 07:30 SportsCenter",
-   "Tue 08:30 SportsCenter",
-   "Tue 09:30 SportsCenter"
+   "Tue 17:00 Live: The Pat McAfee Show",
+   "Tue 19:00 Live: Big Day With Peter Schrager",
+   "Tue 20:00 Live: NBA Today",
+   "Tue 21:00 NFL Live",
+   "Tue 22:00 Live: SportsCenter",
+   "Tue 22:30 Live: Pardon the Interruption"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Tue 04:00 Laura Coates Live",
-   "Tue 05:00 Live: The Story Is With Elex Michaelson",
-   "Tue 06:00 Live: The Story Is With Elex Michaelson",
-   "Tue 07:00 Anderson Cooper 360",
-   "Tue 08:00 CNN NewsNight With Abby Phillip",
-   "Tue 09:00 Anderson Cooper 360"
+   "Tue 18:00 Live: CNN News Central",
+   "Tue 19:00 Live: CNN News Central",
+   "Tue 20:00 Live: CNN News Central",
+   "Tue 21:00 Live: The Arena With Kasie Hunt",
+   "Tue 22:00 Live: The Lead With Jake Tapper",
+   "Tue 23:00 Live: The Lead With Jake Tapper"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Tue 04:00 Private Eyes West Coast",
-   "Tue 05:00 Law & Order Toronto: Criminal Intent",
-   "Tue 06:00 KTLA 5 News at 10",
-   "Tue 06:45 KTLA 5 Sports Final",
-   "Tue 07:00 KTLA 5 News at 11",
-   "Tue 07:35 Friends"
+   "Tue 18:00 KTLA 5 Morning News at 10",
+   "Tue 19:00 KTLA 5 Morning News at 11",
+   "Tue 20:00 KTLA 5 News at Noon",
+   "Tue 21:00 KTLA 5 News at 1",
+   "Tue 22:00 Off the Clock",
+   "Tue 23:00 KTLA 5 News at 3"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Tue 02:45 The Night of the 12th",
-   "Tue 04:40 Couples Come Dine with Me",
-   "Tue 05:30 Hollyoaks Omnibus",
-   "Tue 06:40 Cheers",
-   "Tue 07:05 Cheers",
-   "Tue 07:35 The King of Queens"
+   "Tue 18:00 Kirstie&apos;s Handmade Christmas",
+   "Tue 19:00 A Place in the Sun",
+   "Tue 20:00 Channel 4 News",
+   "Tue 21:00 New: Prue and Sandi&apos;s South...",
+   "Tue 22:00 New: 24 Hours in Police Custody",
+   "Tue 23:00 New: Sydney Harbour Cops"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Tue 04:00 Teleshopping",
-   "Tue 06:00 Teleshopping",
-   "Tue 07:10 Top Gear",
-   "Tue 08:00 Special Ops: Crime Squad UK",
-   "Tue 09:00 Special Ops: Crime Squad UK",
-   "Tue 10:00 Rick Stein&apos;s Secret France"
+   "Tue 18:00 Hairy Bikers&apos; Best of British",
+   "Tue 19:00 Would I Lie To You?",
+   "Tue 19:40 Would I Lie To You?",
+   "Tue 20:20 Would I Lie To You?",
+   "Tue 21:00 Have I Got a Bit More News for You",
+   "Tue 22:00 QI XL"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1187,
-  "sharedIds": 23,
+  "weakMatches": 1201,
+  "sharedIds": 22,
   "stale": 0,
   "gaps": 1,
   "overlaps": 0,
