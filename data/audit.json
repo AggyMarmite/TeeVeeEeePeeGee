@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T19:44",
+ "built": "2026-12-09T06:00",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -18,6 +18,12 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
+  },
+  {
+   "ch": "UK| BBC ONE NORTHERN IRELAND FHD",
+   "src": "BBC1 · tv24.co.uk",
+   "score": 84,
+   "auto": true
   },
   {
    "ch": "UK| BBC ONE SOUTH EAST",
@@ -147,7 +153,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -201,7 +207,7 @@
   },
   {
    "ch": "US| ABC 10 WICHITA KS (KAKE)",
-   "src": "KAKE-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KAKE-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -357,7 +363,7 @@
   },
   {
    "ch": "US| ABC 8 LINCOLN NE (KLKN)",
-   "src": "KLKN-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KLKN-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -489,7 +495,7 @@
   },
   {
    "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -663,7 +669,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
+   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -861,7 +867,7 @@
   },
   {
    "ch": "US| ABC 8 PORTLAND ME (WMTW)",
-   "src": "WMTW-DT · epgshare01.online US_LOCALS1 US",
+   "src": "WMTW-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -892,12 +898,6 @@
   {
    "ch": "US| ABC 4 BATTLE CREEK MI (WOTV)",
    "src": "WOTV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 15 FLORENCE SC (WPDE)",
-   "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   }
@@ -1089,14 +1089,14 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1473,
-   "-0500": 29
+   "+0000": 1471,
+   "-0500": 30
   },
   "sky.com": {
-   "+0000": 383
+   "+0000": 377
   },
   "directv.com": {
-   "+0000": 264
+   "+0000": 262
   },
   "tvinsider.com": {
    "+0000": 29
@@ -1104,10 +1104,10 @@
   "freeview.co.uk": {
    "+0000": 68
   },
-  "virgintvgo.virginmedia.com": {
-   "+0000": 19
-  },
   "player.ee.co.uk": {
+   "+0000": 11
+  },
+  "virgintvgo.virginmedia.com": {
    "+0000": 11
   },
   "dazn.com": {
@@ -1116,89 +1116,89 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Tue 19:30 EastEnders",
-   "Tue 20:00 Stacey & Joe&apos;s Crafty Christmas",
-   "Tue 21:00 MasterChef: The Professionals",
-   "Tue 22:00 BBC News at Ten",
-   "Tue 22:30 BBC London",
-   "Tue 22:40 Tall Tales & Murder"
+   "Wed 06:00 Breakfast",
+   "Wed 09:30 Morning Live",
+   "Wed 10:45 Farm 999",
+   "Wed 11:15 Homes Under the Hammer",
+   "Wed 12:15 Bargain Hunt",
+   "Wed 13:00 BBC News at One"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Tue 19:15 New: The Martin Lewis Money Show Live",
-   "Tue 20:00 Emmerdale",
-   "Tue 20:30 Coronation Street",
-   "Tue 21:00 Accidental Tourist",
-   "Tue 22:00 ITV News at Ten",
-   "Tue 22:30 ITV News London"
+   "Wed 06:00 Good Morning Britain",
+   "Wed 10:00 This Morning",
+   "Wed 12:30 Loose Women",
+   "Wed 13:30 ITV Lunchtime News",
+   "Wed 13:55 ITV News London",
+   "Wed 14:00 Dickinson&apos;s Real Deal"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Tue 19:30 Live EFL: West Ham v Middlesbrough",
-   "Tue 22:30 Paper Talk",
-   "Tue 23:00 Sky Sports News",
-   "Wed 00:00 Sky Sports News",
-   "Wed 01:00 Live WTGL: NYGC v Atlanta Drive",
-   "Wed 03:00 Sky Sports News"
+   "Wed 06:00 Sky Sports News",
+   "Wed 07:00 Sky Sports Breakfast",
+   "Wed 07:30 Live Women&apos;s Test Day1: SA v IND",
+   "Wed 16:00 Sports Desk",
+   "Wed 17:00 Live: The Premier League Show",
+   "Wed 18:00 Live: The Premier League Show"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Tue 19:30 Ted&apos;s Notebook: Abu Dhabi",
-   "Tue 20:10 Ferrari Challenge Europe Hlts",
-   "Tue 21:00 Sao Paulo F1 GP Highlights",
-   "Tue 22:00 Las Vegas F1 GP Highlights",
-   "Tue 23:00 Qatar F1 GP Highlights",
-   "Wed 00:00 Abu Dhabi F1 GP Highlights"
+   "Wed 06:00 Abu Dhabi F1 Grand Prix",
+   "Wed 08:30 Abu Dhabi F2: Feature Race",
+   "Wed 10:15 Chasing The Dream",
+   "Wed 10:35 Purple Sectors Charity",
+   "Wed 10:45 Abu Dhabi F1 GP Highlights",
+   "Wed 11:45 Abu Dhabi F1 Grand Prix"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Tue 19:00 NBC News Daily",
-   "Tue 20:00 Live: News Zone",
-   "Tue 21:00 Live: News 4 NY at 4",
-   "Tue 21:30 Live: News 4 NY at 4:30",
-   "Tue 22:00 Live: News 4 NY at 5",
-   "Tue 22:30 Live: News 4 NY at 5:30"
+   "Wed 05:35 Late Night With Seth Meyers",
+   "Wed 06:34 News 4 NY at 11",
+   "Wed 07:09 NBC Nightly News With Tom Llamas",
+   "Wed 07:39 Top Story With Tom Llamas",
+   "Wed 08:30 New York Live Tonight",
+   "Wed 09:00 Early Today"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Tue 19:00 Live: Big Day With Peter Schrager",
-   "Tue 20:00 Live: NBA Today",
-   "Tue 21:00 NFL Live",
-   "Tue 22:00 Live: SportsCenter",
-   "Tue 22:30 Live: Pardon the Interruption",
-   "Tue 23:00 Live: SportsCenter"
+   "Wed 06:00 Live: SportsCenter",
+   "Wed 07:00 SportsCenter",
+   "Wed 08:00 SportsCenter",
+   "Wed 09:00 SportsCenter",
+   "Wed 10:00 SportsCenter",
+   "Wed 11:00 SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Tue 19:00 Live: CNN News Central",
-   "Tue 20:00 Live: CNN News Central",
-   "Tue 21:00 Live: The Arena With Kasie Hunt",
-   "Tue 22:00 Live: The Lead With Jake Tapper",
-   "Tue 23:00 Live: The Lead With Jake Tapper",
-   "Wed 00:00 Live: Erin Burnett OutFront"
+   "Wed 06:00 Live: The Story Is With Elex Michaelson",
+   "Wed 07:00 Anderson Cooper 360",
+   "Wed 08:00 CNN NewsNight With Abby Phillip",
+   "Wed 09:00 Anderson Cooper 360",
+   "Wed 10:00 Live: CNN Headline Express",
+   "Wed 11:00 Live: CNN This Morning"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Tue 19:00 KTLA 5 Morning News at 11",
-   "Tue 20:00 KTLA 5 News at Noon",
-   "Tue 21:00 KTLA 5 News at 1",
-   "Tue 22:00 Off the Clock",
-   "Tue 23:00 KTLA 5 News at 3",
-   "Wed 00:00 KTLA 5 News at 4"
+   "Wed 06:00 KTLA 5 News at 10",
+   "Wed 06:45 KTLA 5 Sports Final",
+   "Wed 07:00 KTLA 5 News at 11",
+   "Wed 07:35 Friends",
+   "Wed 08:05 Friends",
+   "Wed 08:35 The Big Bang Theory"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Tue 19:00 A Place in the Sun",
-   "Tue 20:00 Channel 4 News",
-   "Tue 21:00 New: Prue and Sandi&apos;s South...",
-   "Tue 22:00 New: 24 Hours in Police Custody",
-   "Tue 23:00 New: Sydney Harbour Cops",
-   "Wed 00:05 New: Maybe Tomorrow"
+   "Wed 05:25 Kirstie and Phil&apos;s Love It or...",
+   "Wed 06:25 Sunday Brunch",
+   "Wed 06:40 Cheers",
+   "Wed 07:05 Cheers",
+   "Wed 07:35 The King of Queens",
+   "Wed 08:00 The King of Queens"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Tue 19:40 Would I Lie To You?",
-   "Tue 20:20 Would I Lie To You?",
-   "Tue 21:00 Have I Got a Bit More News for You",
-   "Tue 22:00 QI XL",
-   "Tue 23:00 Taskmaster",
-   "Wed 00:00 Mock the Week"
+   "Wed 06:00 Teleshopping",
+   "Wed 07:10 Top Gear",
+   "Wed 08:00 Special Ops: Crime Squad UK",
+   "Wed 09:00 Special Ops: Crime Squad UK",
+   "Wed 10:00 Rick Stein&apos;s India",
+   "Wed 11:00 Rick Stein&apos;s India"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1213,
+  "weakMatches": 1214,
   "sharedIds": 22,
   "stale": 0,
   "gaps": 1,

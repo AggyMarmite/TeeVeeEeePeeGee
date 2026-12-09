@@ -1,18 +1,18 @@
 {
- "built": "2026-12-08T19:44",
- "channels": 2383,
- "programmes": 177378,
- "noListings": 40,
- "withLogo": 2006,
- "xmlMB": 87.9,
- "gzMB": 10.7,
+ "built": "2026-12-09T06:00",
+ "channels": 2393,
+ "programmes": 209634,
+ "noListings": 67,
+ "withLogo": 2000,
+ "xmlMB": 103.6,
+ "gzMB": 12.3,
  "bySite": {
   "epgshare01.online": [
-   1514,
-   4
+   1513,
+   5
   ],
   "sky.com": [
-   424,
+   418,
    0
   ],
   "tvinsider.com": [
@@ -20,8 +20,8 @@
    0
   ],
   "directv.com": [
-   264,
-   0
+   262,
+   2
   ],
   "freeview.co.uk": [
    70,
@@ -29,19 +29,19 @@
   ],
   "tv24.co.uk": [
    0,
-   26
+   39
   ],
-  "virgintvgo.virginmedia.com": [
-   20,
-   3
+  "mytelly.co.uk": [
+   0,
+   17
   ],
   "player.ee.co.uk": [
    11,
    0
   ],
-  "mytelly.co.uk": [
-   0,
-   7
+  "virgintvgo.virginmedia.com": [
+   12,
+   4
   ],
   "dazn.com": [
    9,
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "Stingray Classic R’n’B & Soul = Stingray.Classic.R’n’B.&.Soul.ca2",
-     "CBC Toronto HD = CBC.Toronto.HD.ca2",
-     "CBKT-DT = CBKT-DT.ca2",
-     "A and E Canada HD = A.and.E.Canada.HD.ca2",
-     "NHL Centre Ice HD 9 = NHL.Centre.Ice.HD.9.ca2",
-     "Super Channel Fuse = Super.Channel.Fuse.ca2"
+     "TSC = TSC.ca2",
+     "Stingray Hot Country = Stingray.Hot.Country.ca2",
+     "STARZ 2 = STARZ.2.ca2",
+     "American Heroes Channel - Canada = American.Heroes.Channel.-.Canada.ca2",
+     "Sportsnet 360 HD = Sportsnet.360.HD.ca2",
+     "PPV - PPV = PPV.-.PPV.ca2"
     ]
    },
    "IE1": {
@@ -75,34 +75,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "Cartoon Net HD = Cartoon.Net.HD.uk",
-     "TNT Sports 5 HD = TNT.Sports.5.HD.uk",
-     "BBC Radio Bristol 104.6FM = BBC.Radio.Bristol.104.6FM.uk",
-     "SkySp Racing = SkySp.Racing.uk",
-     "SkySp Mix HD = SkySp.Mix.HD.uk",
-     "TV One = TV.One.uk"
+     "True Crime +1 = True.Crime.+1.uk",
+     "U and Transport = U.and.Transport.uk",
+     "ATN = ATN.uk",
+     "U and Drama +1 = U.and.Drama.+1.uk",
+     "DMAX+1 = DMAX+1.uk",
+     "Sky Drama HD = Sky.Drama.HD.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "MASN2 - Mid Atlantic Sports Network 2 HD = MASN2.-.Mid.Atlantic.Sports.Network.2.HD.us2",
-     "De Pelicula Clasico = De.Pelicula.Clasico.us2",
-     "Disney Channel HD = Disney.Channel.HD.us2",
-     "Lifetime HD = Lifetime.HD.us2",
-     "NBC Sports California HD = NBC.Sports.California.SAT.us2",
-     "Eternal Word Television Network = Eternal.Word.Television.Network.us2"
+     "Spectrum News - NY1 - STVA = Spectrum.News.-.NY1.-.STVA.us2",
+     "MSG Zone 3 HD = MSG.Zone.3.HD.us2",
+     "Bravo HD = Bravo.HD.us2",
+     "Catchy Comedy = Catchy.Comedy.us2",
+     "Starz HD = Starz.HD.us2",
+     "Spectrum News 1 - Cincinnati - STVA = Spectrum.News.1.-.Cincinnati.-.STVA.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "WPHY-CD = WPHY-CD.us_locals1",
-     "WIYC-DT = WIYC-DT.us_locals1",
-     "WPTA-DT2 = WPTA-DT2.us_locals1",
-     "W19CO-D = W19CO-D.us_locals1",
-     "K24NA-D = K24NA-D.us_locals1",
-     "K49JE-D = K49JE-D.us_locals1"
+     "CIVS-DT = CIVS-DT.us_locals1",
+     "WMDN-DT = WMDN-DT.us_locals1",
+     "K19DU-D = K19DU-D.us_locals1",
+     "KGPX-DT = KGPX-DT.us_locals1",
+     "W33AY-D = W33AY-D.us_locals1",
+     "K18DN-D = K18DN-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 322
+    "programmes": 301
    },
    "IE1": {
-    "channels": 3,
-    "withListings": 3,
-    "programmes": 270
+    "channels": 2,
+    "withListings": 2,
+    "programmes": 122
    },
    "UK1": {
     "channels": 36,
     "withListings": 32,
-    "programmes": 1908
+    "programmes": 2306
    },
    "US2": {
-    "channels": 225,
-    "withListings": 225,
-    "programmes": 16334
+    "channels": 226,
+    "withListings": 226,
+    "programmes": 19590
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 80032
+    "programmes": 96077
    },
    "US_SPORTS1": {
     "channels": 22,
