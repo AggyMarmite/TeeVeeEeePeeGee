@@ -1,18 +1,18 @@
 {
- "built": "2026-12-09T21:30",
- "channels": 2383,
- "programmes": 171857,
- "noListings": 40,
- "withLogo": 2004,
- "xmlMB": 85.1,
- "gzMB": 10.4,
+ "built": "2026-12-10T14:41",
+ "channels": 2407,
+ "programmes": 179775,
+ "noListings": 117,
+ "withLogo": 1981,
+ "xmlMB": 89,
+ "gzMB": 11.9,
  "bySite": {
   "epgshare01.online": [
-   1514,
-   4
+   1508,
+   5
   ],
   "sky.com": [
-   424,
+   410,
    0
   ],
   "tvinsider.com": [
@@ -20,28 +20,28 @@
    0
   ],
   "directv.com": [
-   264,
-   0
+   265,
+   3
   ],
   "freeview.co.uk": [
-   70,
-   0
+   55,
+   2
   ],
   "tv24.co.uk": [
    0,
-   26
-  ],
-  "virgintvgo.virginmedia.com": [
-   20,
-   3
-  ],
-  "player.ee.co.uk": [
-   11,
-   0
+   70
   ],
   "mytelly.co.uk": [
    0,
-   7
+   34
+  ],
+  "virgintvgo.virginmedia.com": [
+   8,
+   3
+  ],
+  "player.ee.co.uk": [
+   4,
+   0
   ],
   "dazn.com": [
    9,
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "TSC = TSC.ca2",
-     "Stingray Hot Country = Stingray.Hot.Country.ca2",
-     "STARZ 2 = STARZ.2.ca2",
-     "American Heroes Channel - Canada = American.Heroes.Channel.-.Canada.ca2",
-     "Sportsnet 360 HD = Sportsnet.360.HD.ca2",
-     "PPV - PPV = PPV.-.PPV.ca2"
+     "MLB Extra Innings HD 3 = MLB.Extra.Innings.HD.3.ca2",
+     "Stingray Flashback ’70s = Stingray.Flashback.’70s.ca2",
+     "GAME 6 = GAME.6.ca2",
+     "MLB Extra Innings HD 5 = MLB.Extra.Innings.HD.5.ca2",
+     "Global Calgary HD = Global.Calgary.HD.ca2",
+     "GAME 7 = GAME.7.ca2"
     ]
    },
    "IE1": {
@@ -75,34 +75,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "True Crime +1 = True.Crime.+1.uk",
-     "U and Transport = U.and.Transport.uk",
-     "ATN = ATN.uk",
-     "U and Drama +1 = U.and.Drama.+1.uk",
-     "DMAX+1 = DMAX+1.uk",
-     "Sky Drama HD = Sky.Drama.HD.uk"
+     "RTÉ Lyric fm = RTÉ.Lyric.fm.uk",
+     "Ideal Extra = Ideal.Extra.uk",
+     "HobbyMaker = HobbyMaker.uk",
+     "ROK = ROK.uk",
+     "TNT Sports 4 HD = TNT.Sports.4.HD.uk",
+     "Clubland TV = Clubland.TV.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "Spectrum News - NY1 - STVA = Spectrum.News.-.NY1.-.STVA.us2",
-     "MSG Zone 3 HD = MSG.Zone.3.HD.us2",
-     "Bravo HD = Bravo.HD.us2",
-     "Catchy Comedy = Catchy.Comedy.us2",
-     "Starz HD = Starz.HD.us2",
-     "Spectrum News 1 - Cincinnati - STVA = Spectrum.News.1.-.Cincinnati.-.STVA.us2"
+     "VME = VME.us2",
+     "AAPKA Colors US = AAPKA.Colors.US.us2",
+     "Rede Globo TV Internacional = Rede.Globo.TV.Internacional.us2",
+     "MSG Sportsnet Zone 1 HD = MSG.Sportsnet.Zone.1.HD.us2",
+     "Meganoticias MX = Meganoticias.MX.us2",
+     "History Channel En Español = History.Channel.En.Español.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "CIVS-DT = CIVS-DT.us_locals1",
-     "WMDN-DT = WMDN-DT.us_locals1",
-     "K19DU-D = K19DU-D.us_locals1",
-     "KGPX-DT = KGPX-DT.us_locals1",
-     "W33AY-D = W33AY-D.us_locals1",
-     "K18DN-D = K18DN-D.us_locals1"
+     "K51AH-D = K51AH-D.us_locals1",
+     "WSES-DT = WSES-DT.us_locals1",
+     "K19GD-D = K19GD-D.us_locals1",
+     "XHLAR-TDT = XHLAR-TDT.us_locals1",
+     "KTSH-CD = KTSH-CD.us_locals1",
+     "W32DJ-D = W32DJ-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 319
+    "programmes": 301
    },
    "IE1": {
-    "channels": 3,
-    "withListings": 3,
-    "programmes": 247
+    "channels": 2,
+    "withListings": 2,
+    "programmes": 138
    },
    "UK1": {
-    "channels": 36,
-    "withListings": 32,
-    "programmes": 1834
+    "channels": 34,
+    "withListings": 29,
+    "programmes": 1730
    },
    "US2": {
     "channels": 225,
     "withListings": 225,
-    "programmes": 15654
+    "programmes": 17453
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 78156
+    "programmes": 83132
    },
    "US_SPORTS1": {
     "channels": 22,
