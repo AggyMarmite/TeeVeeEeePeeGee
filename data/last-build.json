@@ -1,51 +1,51 @@
 {
- "built": "2026-12-10T14:41",
- "channels": 2407,
- "programmes": 179775,
- "noListings": 117,
+ "built": "2026-12-11T07:46",
+ "channels": 2404,
+ "programmes": 192815,
+ "noListings": 131,
  "withLogo": 1981,
- "xmlMB": 89,
- "gzMB": 11.9,
+ "xmlMB": 95.2,
+ "gzMB": 13.5,
  "bySite": {
   "epgshare01.online": [
-   1508,
-   5
+   1510,
+   12
   ],
   "sky.com": [
-   410,
-   0
+   406,
+   6
   ],
   "tvinsider.com": [
    31,
    0
   ],
   "directv.com": [
-   265,
+   262,
    3
   ],
   "freeview.co.uk": [
-   55,
-   2
+   52,
+   0
   ],
   "tv24.co.uk": [
    0,
-   70
+   71
   ],
   "mytelly.co.uk": [
    0,
-   34
+   35
   ],
   "virgintvgo.virginmedia.com": [
-   8,
+   7,
    3
   ],
   "player.ee.co.uk": [
-   4,
+   5,
    0
   ],
   "dazn.com": [
-   9,
-   0
+   0,
+   1
   ]
  },
  "epgshare": {
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "MLB Extra Innings HD 3 = MLB.Extra.Innings.HD.3.ca2",
-     "Stingray Flashback ’70s = Stingray.Flashback.’70s.ca2",
-     "GAME 6 = GAME.6.ca2",
-     "MLB Extra Innings HD 5 = MLB.Extra.Innings.HD.5.ca2",
-     "Global Calgary HD = Global.Calgary.HD.ca2",
-     "GAME 7 = GAME.7.ca2"
+     "T+E = T+E.ca2",
+     "NFL Sunday Ticket NFL9 (HDTV) = NFL.Sunday.Ticket.NFL9.(HDTV).ca2",
+     "Sportsnet One Canucks HD = Sportsnet.One.Canucks.HD.ca2",
+     "TV5 (La Télévision Internationale) = TV5.(La.Télévision.Internationale).ca2",
+     "GAME 4 = GAME.4.ca2",
+     "GAME 11 = GAME.11.ca2"
     ]
    },
    "IE1": {
@@ -75,34 +75,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "RTÉ Lyric fm = RTÉ.Lyric.fm.uk",
-     "Ideal Extra = Ideal.Extra.uk",
-     "HobbyMaker = HobbyMaker.uk",
-     "ROK = ROK.uk",
-     "TNT Sports 4 HD = TNT.Sports.4.HD.uk",
-     "Clubland TV = Clubland.TV.uk"
+     "SkySp Tennis HD = SkySp.Tennis.HD.uk",
+     "KICC TV = KICC.TV.uk",
+     "QVC Extra = QVC.Extra.uk",
+     "NEO News = NEO.News.uk",
+     "Sky Cinema Comedy = Sky.Cinema.Comedy.uk",
+     "Channel 7 = Channel.7.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "VME = VME.us2",
-     "AAPKA Colors US = AAPKA.Colors.US.us2",
-     "Rede Globo TV Internacional = Rede.Globo.TV.Internacional.us2",
-     "MSG Sportsnet Zone 1 HD = MSG.Sportsnet.Zone.1.HD.us2",
-     "Meganoticias MX = Meganoticias.MX.us2",
-     "History Channel En Español = History.Channel.En.Español.us2"
+     "Busted TV = Busted.TV.us2",
+     "VividTV = VividTV.us2",
+     "Disney Channel (Pacific) = Disney.Channel.(Pacific).us2",
+     "De Pelicula = De.Pelicula.us2",
+     "Cinema One = Cinema.One.us2",
+     "CSPAN3 = CSPAN3.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "K51AH-D = K51AH-D.us_locals1",
-     "WSES-DT = WSES-DT.us_locals1",
-     "K19GD-D = K19GD-D.us_locals1",
-     "XHLAR-TDT = XHLAR-TDT.us_locals1",
-     "KTSH-CD = KTSH-CD.us_locals1",
-     "W32DJ-D = W32DJ-D.us_locals1"
+     "K24CH-D = K24CH-D.us_locals1",
+     "K17JD-D = K17JD-D.us_locals1",
+     "K43NL-D = K43NL-D.us_locals1",
+     "K41MM-D = K41MM-D.us_locals1",
+     "WXMI-LD = WXMI-LD.us_locals1",
+     "WNJX-DT = WNJX-DT.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 301
+    "programmes": 277
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 138
+    "programmes": 137
    },
    "UK1": {
-    "channels": 34,
-    "withListings": 29,
-    "programmes": 1730
+    "channels": 39,
+    "withListings": 30,
+    "programmes": 2071
    },
    "US2": {
-    "channels": 225,
+    "channels": 226,
     "withListings": 225,
-    "programmes": 17453
+    "programmes": 18879
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 83132
+    "programmes": 89012
    },
    "US_SPORTS1": {
     "channels": 22,

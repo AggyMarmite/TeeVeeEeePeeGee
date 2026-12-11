@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T14:42",
+ "built": "2026-12-11T07:46",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -189,7 +189,7 @@
   },
   {
    "ch": "US| ABC 10 WICHITA KS (KAKE)",
-   "src": "KAKE-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KAKE-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -345,7 +345,7 @@
   },
   {
    "ch": "US| ABC 8 LINCOLN NE (KLKN)",
-   "src": "KLKN-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KLKN-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -477,7 +477,7 @@
   },
   {
    "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -651,7 +651,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
+   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -705,7 +705,7 @@
   },
   {
    "ch": "US| ABC 9 ORLANDO FL (WFTV)",
-   "src": "WFTV-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WFTV-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -1075,13 +1075,13 @@
  "stale": [],
  "gaps": [
   {
-   "ch": "TV| CHICAGO SPORTS NETWORK PLUS ᴿᴬᵂ",
-   "hours": 21,
-   "src": "directv.com"
+   "ch": "US| CBS HD",
+   "hours": 7,
+   "src": "tvinsider.com"
   },
   {
    "ch": "US| PBS HD",
-   "hours": 7,
+   "hours": 8,
    "src": "tvinsider.com"
   }
  ],
@@ -1101,116 +1101,113 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1466,
-   "-0500": 30
+   "+0000": 1469,
+   "-0500": 29
   },
   "sky.com": {
-   "+0000": 369
+   "+0000": 365
   },
   "directv.com": {
-   "+0000": 265
+   "+0000": 262
   },
   "tvinsider.com": {
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 53
+   "+0000": 50
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 7
+   "+0000": 6
   },
   "player.ee.co.uk": {
-   "+0000": 4
-  },
-  "dazn.com": {
-   "+0000": 9
+   "+0000": 5
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Thu 14:30 Celebrity Escape to the Country",
-   "Thu 15:00 Escape to the Country",
-   "Thu 15:45 The Marvellous Miniature Workshop",
-   "Thu 16:30 The Finish Line",
-   "Thu 17:15 Pointless",
-   "Thu 18:00 BBC News at Six"
+   "Fri 06:00 Breakfast",
+   "Fri 09:30 Morning Live",
+   "Fri 10:45 Farm 999",
+   "Fri 11:15 Homes Under the Hammer",
+   "Fri 12:15 Bargain Hunt",
+   "Fri 13:00 BBC News at One"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Thu 14:00 Dickinson&apos;s Real Deal",
-   "Thu 15:00 Deal or No Deal",
-   "Thu 16:00 Tipping Point",
-   "Thu 17:00 The Chase",
-   "Thu 18:00 ITV News London",
-   "Thu 18:30 ITV Evening News"
+   "Fri 06:00 Good Morning Britain",
+   "Fri 10:00 This Morning",
+   "Fri 12:30 ITV Lunchtime News",
+   "Fri 12:50 ITV News London",
+   "Fri 13:00 ITV Racing: Live from Cheltenham",
+   "Fri 16:00 Tipping Point"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Thu 07:30 Live Women&apos;s Test Day2: SA v IND",
-   "Thu 16:00 Live 1st T20 SA V BAN",
-   "Thu 19:30 Live EFL: Leicester v Sheff Weds",
-   "Thu 22:30 Paper Talk",
-   "Thu 23:00 Sky Sports News",
-   "Fri 00:00 Live NFL Vikings @ Patriots"
+   "Fri 07:00 Sky Sports Breakfast",
+   "Fri 08:00 Sky Sports Breakfast",
+   "Fri 08:30 Live DP World Tour Golf",
+   "Fri 13:30 Total Football",
+   "Fri 14:00 Live PGA Tour Featured Groups",
+   "Fri 18:00 Live PGA Tour Golf"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Thu 14:15 WDC Final 2026: Littler v Van Veen",
-   "Thu 17:00 Countdown To The World Darts",
-   "Thu 17:30 The Luke Littler Effect",
-   "Thu 18:00 WDC Final 2026: Littler v Van Veen",
-   "Thu 19:00 Countdown To The World Darts",
-   "Thu 19:30 Rob & Romesh Vs Darts"
+   "Fri 07:00 Game Of Throws: Inside Darts",
+   "Fri 08:00 Game Of Throws: Inside Darts",
+   "Fri 09:00 Countdown To The World Darts",
+   "Fri 09:30 The Luke Littler Effect",
+   "Fri 10:00 WDC Final 2024: Humphries v Littler",
+   "Fri 11:00 Countdown To The World Darts"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Thu 14:00 Today 3rd Hour",
-   "Thu 15:00 Today With Jenna & Sheinelle",
-   "Thu 16:00 Live: News 4 NY at 11AM",
-   "Thu 16:30 New York Live",
-   "Thu 17:00 NBC News Daily",
-   "Thu 18:00 Dateline"
+   "Fri 07:39 Top Story With Tom Llamas",
+   "Fri 08:30 New York Live Tonight",
+   "Fri 09:00 Early Today",
+   "Fri 09:30 Today in New York",
+   "Fri 10:00 Today in New York",
+   "Fri 11:00 Today in New York @ 6AM"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Thu 13:00 Live: Get Up",
-   "Thu 15:00 Live: First Take",
-   "Thu 17:00 Live: The Pat McAfee Show",
-   "Thu 19:00 Live: Big Day With Peter Schrager",
-   "Thu 20:00 Live: NBA Today",
-   "Thu 21:00 NFL Live"
+   "Fri 07:00 SportsCenter With Scott Van Pelt",
+   "Fri 08:00 SportsCenter With Scott Van Pelt",
+   "Fri 09:00 SportsCenter With Scott Van Pelt",
+   "Fri 10:00 SportsCenter With Scott Van Pelt",
+   "Fri 11:00 SportsCenter With Scott Van Pelt",
+   "Fri 12:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Thu 14:00 Live: CNN News Central",
-   "Thu 15:00 Live: The Situation Room",
-   "Thu 16:00 Live: The Situation Room",
-   "Thu 17:00 Live: Inside Politics With Dana Bash",
-   "Thu 18:00 Live: CNN News Central",
-   "Thu 19:00 Live: CNN News Central"
+   "Fri 07:00 Anderson Cooper 360",
+   "Fri 08:00 CNN NewsNight With Abby Phillip",
+   "Fri 09:00 Anderson Cooper 360",
+   "Fri 10:00 Live: CNN Headline Express",
+   "Fri 11:00 Live: CNN This Morning",
+   "Fri 12:00 Live: CNN News Central"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Thu 14:00 KTLA 5 Morning News at 6",
-   "Thu 15:00 KTLA 5 Morning News at 7",
-   "Thu 17:00 KTLA 5 Morning News at 9",
-   "Thu 18:00 KTLA 5 Morning News at 10",
-   "Thu 19:00 KTLA 5 Morning News at 11",
-   "Thu 20:00 KTLA 5 News at Noon"
+   "Fri 07:35 Friends",
+   "Fri 08:05 Friends",
+   "Fri 08:35 The Big Bang Theory",
+   "Fri 09:05 The Big Bang Theory",
+   "Fri 09:35 Two and a Half Men",
+   "Fri 10:05 Scrabble"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Thu 14:10 Jamie&apos;s Ultimate Christmas",
-   "Thu 15:10 Countdown",
-   "Thu 16:00 A Place in the Sun",
-   "Thu 17:00 Help! We Bought a Village",
-   "Thu 18:00 Kirstie&apos;s Handmade Christmas",
-   "Thu 19:00 A Place in the Sun"
+   "Fri 07:35 The King of Queens",
+   "Fri 08:00 The King of Queens",
+   "Fri 08:25 The King of Queens",
+   "Fri 08:50 Everybody Loves Raymond",
+   "Fri 09:15 Everybody Loves Raymond",
+   "Fri 09:40 Everybody Loves Raymond"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Thu 14:10 Guy Martin&apos;s WWI Tank",
-   "Thu 15:30 The Boat That Guy Built",
-   "Thu 16:00 Rick Stein&apos;s India",
-   "Thu 17:00 Rick Stein&apos;s India",
-   "Thu 18:00 Hairy Bikers&apos; Best of British",
-   "Thu 19:00 Would I Lie To You?"
+   "Fri 07:20 Top Gear",
+   "Fri 08:10 Border Force America&apos;s Gatekeepers",
+   "Fri 09:10 Border Force America&apos;s Gatekeepers",
+   "Fri 10:10 Rick Stein&apos;s India",
+   "Fri 11:10 Rick Stein&apos;s India",
+   "Fri 12:10 Hairy Bikers&apos; Best of British"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1199,
+  "weakMatches": 1188,
   "sharedIds": 23,
   "stale": 0,
   "gaps": 2,
