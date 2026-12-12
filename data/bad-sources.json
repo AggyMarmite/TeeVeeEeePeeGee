@@ -143,6 +143,10 @@
   "reason": "empty",
   "since": "2026-12-10"
  },
+ "mytelly.co.uk|en|1434/eurosport-1-hd": {
+  "reason": "empty",
+  "since": "2026-12-12"
+ },
  "mytelly.co.uk|en|1470/sky-crime-1": {
   "reason": "empty",
   "since": "2026-12-12"
@@ -206,6 +210,10 @@
  "mytelly.co.uk|en|1770/bbc-one-northern-ireland-hd": {
   "reason": "empty",
   "since": "2026-12-10"
+ },
+ "mytelly.co.uk|en|1776/bbc-one-scotland-hd": {
+  "reason": "empty",
+  "since": "2026-12-12"
  },
  "mytelly.co.uk|en|1856/rte-one-hd": {
   "reason": "empty",
@@ -288,6 +296,10 @@
   "since": "2026-12-11"
  },
  "mytelly.co.uk|en|2374/bbc-one-west-midlands-hd": {
+  "reason": "empty",
+  "since": "2026-12-12"
+ },
+ "mytelly.co.uk|en|2376/bbc-one-yorkshire-hd": {
   "reason": "empty",
   "since": "2026-12-12"
  },
@@ -475,6 +487,10 @@
   "reason": "empty",
   "since": "2026-12-12"
  },
+ "tv24.co.uk|en|cartoon-network-uk-hd": {
+  "reason": "empty",
+  "since": "2026-12-12"
+ },
  "tv24.co.uk|en|channel-4-midlands": {
   "reason": "empty",
   "since": "2026-12-10"
@@ -567,6 +583,10 @@
   "reason": "empty",
   "since": "2026-12-11"
  },
+ "tv24.co.uk|en|itv-be-hd": {
+  "reason": "empty",
+  "since": "2026-12-12"
+ },
  "tv24.co.uk|en|itv-central-east-hd": {
   "reason": "empty",
   "since": "2026-12-10"
@@ -618,6 +638,14 @@
  "tv24.co.uk|en|itv1-tyne-tees": {
   "reason": "empty",
   "since": "2026-12-10"
+ },
+ "tv24.co.uk|en|itv1-tyne-tees-south": {
+  "reason": "empty",
+  "since": "2026-12-12"
+ },
+ "tv24.co.uk|en|itvbe-hd": {
+  "reason": "empty",
+  "since": "2026-12-12"
  },
  "tv24.co.uk|en|mtv-music": {
   "reason": "empty",

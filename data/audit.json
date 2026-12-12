@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T02:43",
+ "built": "2026-12-12T18:41",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -92,6 +92,12 @@
    "auto": false
   },
   {
+   "ch": "UK| ITV 1 Granada FHD",
+   "src": "ITV1 HD · sky.com London",
+   "score": 88,
+   "auto": true
+  },
+  {
    "ch": "UK| ITV WALES",
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
@@ -141,7 +147,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -195,7 +201,7 @@
   },
   {
    "ch": "US| ABC 10 WICHITA KS (KAKE)",
-   "src": "KAKE-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KAKE-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -351,7 +357,7 @@
   },
   {
    "ch": "US| ABC 8 LINCOLN NE (KLKN)",
-   "src": "KLKN-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KLKN-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -483,7 +489,7 @@
   },
   {
    "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -657,7 +663,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
+   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -729,7 +735,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-CD · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -892,12 +898,6 @@
   {
    "ch": "US| ABC 15 FLORENCE SC (WPDE)",
    "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 10 (WPLG) MIAMI",
-   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   }
@@ -1065,7 +1065,13 @@
    ]
   }
  ],
- "stale": [],
+ "stale": [
+  {
+   "ch": "TV| ALTITUDE SPORTS ALTERNATE ᴿᴬᵂ",
+   "hoursAhead": 11,
+   "src": "directv.com"
+  }
+ ],
  "gaps": [
   {
    "ch": "US| CBS HD",
@@ -1076,6 +1082,16 @@
    "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
    "hours": 49,
    "src": "directv.com"
+  },
+  {
+   "ch": "UK-BBCI| BBC FOUR",
+   "hours": 6,
+   "src": "sky.com"
+  },
+  {
+   "ch": "UK| BBC 4",
+   "hours": 6,
+   "src": "sky.com"
   },
   {
    "ch": "US| PBS HD",
@@ -1100,10 +1116,10 @@
  "zones": {
   "epgshare01.online": {
    "+0000": 1472,
-   "-0500": 29
+   "-0500": 30
   },
   "sky.com": {
-   "+0000": 374
+   "+0000": 383
   },
   "directv.com": {
    "+0000": 264
@@ -1112,103 +1128,106 @@
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 65
-  },
-  "virgintvgo.virginmedia.com": {
-   "+0000": 11
+   "+0000": 68
   },
   "player.ee.co.uk": {
-   "+0000": 8
+   "+0000": 11
+  },
+  "virgintvgo.virginmedia.com": {
+   "+0000": 15
+  },
+  "dazn.com": {
+   "+0000": 9
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sat 01:55 Joins BBC News",
-   "Sat 06:00 Breakfast",
-   "Sat 10:00 Saturday Kitchen",
-   "Sat 11:30 Nigel Slater&apos;s Simple Suppers",
-   "Sat 12:00 BBC Weekend News",
-   "Sat 12:15 The Football Interview"
+   "Sat 18:30 Strictly Come Dancing",
+   "Sat 20:25 Michael McIntyre&apos;s The Wheel",
+   "Sat 21:25 Honey",
+   "Sat 22:10 BBC Weekend News",
+   "Sat 22:30 Match of the Day",
+   "Sat 23:30 The Meg"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sat 00:45 Shop on TV",
-   "Sat 03:00 Barbie",
-   "Sat 04:50 Unwind with ITV",
-   "Sat 06:00 James Martin&apos;s French Adventure",
-   "Sat 06:30 James Martin&apos;s Great British Adventure",
-   "Sat 07:30 Love Your Weekend with Alan Titchmarsh"
+   "Sat 18:30 Celebrity Catchphrase",
+   "Sat 19:25 The 1% Club",
+   "Sat 20:25 Indiana Jones and The Dial of Destiny",
+   "Sat 23:15 ITV News",
+   "Sat 23:35 English Football League Highlights",
+   "Sun 01:00 Shop on TV"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sat 02:00 Sky Sports News",
-   "Sat 03:00 Sky Sports News",
-   "Sat 04:00 Sky Sports News",
-   "Sat 05:00 Sky Sports News",
-   "Sat 06:00 Sky Sports News",
-   "Sat 07:00 Sky Sports Breakfast"
+   "Sat 17:00 Live SNF: Man City v Chelsea",
+   "Sat 19:45 Live World Darts Championship",
+   "Sat 23:00 Sky Sports News",
+   "Sun 00:00 Sky Sports News",
+   "Sun 01:00 Sky Sports News",
+   "Sun 02:00 Sky Sports News"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sat 00:30 World Darts Championship",
-   "Sat 05:00 Bristow v Taylor: WDC SF 1997",
-   "Sat 05:30 30 Years of the PDC World Champs&apos;",
-   "Sat 06:00 World Darts Championship",
-   "Sat 10:30 World Darts C&apos;ship Final 2026 Hlts",
-   "Sat 11:30 World Darts Championship Hlts"
+   "Sat 18:00 World Darts Championship Hlts",
+   "Sat 19:00 Live World Darts Championship",
+   "Sat 23:00 Darts Gold: Lewis v Barneveld",
+   "Sat 23:15 Darts Gold: Mardle v Thornton",
+   "Sat 23:30 Bristow v Taylor: WDC SF 1997",
+   "Sun 00:00 30 Years of the PDC World Champs&apos;"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sat 01:00 Saturday Night Live",
-   "Sat 03:00 Dateline NBC",
-   "Sat 04:00 Live: News 4 NY at 11",
-   "Sat 04:34 The Tonight Show Starring Jimmy Fallon",
-   "Sat 05:35 Late Night With Seth Meyers",
-   "Sat 06:34 News 4 NY at 11"
+   "Sat 17:30 Live: Premier League Soccer",
+   "Sat 19:30 Live: Premier League Goal Zone",
+   "Sat 20:00 Live: PGA Tour Golf",
+   "Sat 22:00 FIS Alpine Skiing",
+   "Sat 23:00 News4 NY at 6 Weekend",
+   "Sat 23:30 NBC Nightly News With Tom Llamas"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sat 02:00 Live: College Football",
-   "Sat 05:00 Live: SportsCenter",
-   "Sat 06:00 Live: SportsCenter",
-   "Sat 07:00 SportsCenter",
-   "Sat 08:00 SportsCenter",
-   "Sat 09:00 SportsCenter"
+   "Sat 17:00 Live: College Football",
+   "Sat 20:00 College Basketball Live Scoreboard",
+   "Sat 20:30 Live: College Basketball",
+   "Sat 22:30 Live: College Basketball",
+   "Sun 00:30 Live: College Football Scoreboard",
+   "Sun 00:45 Live: College Football"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sat 02:00 Live: The Source With Kaitlan Collins",
-   "Sat 03:00 Live: CNN NewsNight With Abby Phillip",
-   "Sat 04:00 Laura Coates Live",
-   "Sat 05:00 Live: The Story Is With Elex Michaelson",
-   "Sat 06:00 Live: The Story Is With Elex Michaelson",
-   "Sat 07:00 Anderson Cooper 360"
+   "Sat 18:00 CNN Newsroom With Fredricka Whitfield",
+   "Sat 19:00 CNN Newsroom With Fredricka Whitfield",
+   "Sat 20:00 CNN Newsroom With Fredricka Whitfield",
+   "Sat 21:00 CNN Newsroom",
+   "Sat 22:00 CNN Newsroom",
+   "Sat 23:00 CNN Newsroom"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sat 01:00 Live: College Basketball",
-   "Sat 03:00 KTLA 5 News at 7",
-   "Sat 03:30 L.A. Unscripted",
-   "Sat 04:00 Remembering Pearl Harbor: 85 Years",
-   "Sat 05:00 Jack Hanna&apos;s Into the Wild",
-   "Sat 05:30 Friends"
+   "Sat 18:30 Live: College Basketball",
+   "Sat 20:45 Live: College Basketball",
+   "Sat 23:00 The Big Bang Theory",
+   "Sat 23:30 Jack Hanna&apos;s Into the Wild",
+   "Sun 00:00 Live: WWE NXT: Tables, Ladders & Chairs",
+   "Sun 03:00 Live: College Basketball"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sat 01:10 The Pope&apos;s Exorcist",
-   "Sat 02:55 The First Omen",
-   "Sat 04:55 Four in a Bed",
-   "Sat 05:20 Four in a Bed",
-   "Sat 05:45 Four in a Bed",
-   "Sat 06:15 Four in a Bed"
+   "Sat 17:55 Men in Black 3",
+   "Sat 19:55 Channel 4 News",
+   "Sat 20:25 Nordic Train at Christmas",
+   "Sat 21:25 New: Bettany Hughes&apos; Lost...",
+   "Sat 22:25 The Banshees of Inisherin",
+   "Sun 00:40 Good Luck to You, Leo Grande"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Sat 02:00 Guy Martin: Proper Jobs",
-   "Sat 03:00 Richard Osman&apos;s House of Games",
-   "Sat 03:30 Go 8 Bit DLC",
-   "Sat 04:00 Teleshopping",
-   "Sat 06:00 Teleshopping",
-   "Sat 07:25 Top Gear"
+   "Sat 18:20 Would I Lie To You?",
+   "Sat 19:00 Red Dwarf",
+   "Sat 19:40 Red Dwarf",
+   "Sat 20:20 Red Dwarf",
+   "Sat 21:00 This Time with Alan Partridge",
+   "Sat 21:40 This Time with Alan Partridge"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1198,
+  "weakMatches": 1213,
   "sharedIds": 22,
-  "stale": 0,
-  "gaps": 3,
+  "stale": 1,
+  "gaps": 5,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0

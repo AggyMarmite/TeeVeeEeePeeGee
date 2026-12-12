@@ -1,18 +1,18 @@
 {
- "built": "2026-12-12T02:43",
- "channels": 2393,
- "programmes": 201881,
- "noListings": 83,
- "withLogo": 2003,
- "xmlMB": 99.8,
- "gzMB": 14.6,
+ "built": "2026-12-12T18:41",
+ "channels": 2385,
+ "programmes": 185478,
+ "noListings": 46,
+ "withLogo": 929,
+ "xmlMB": 91.8,
+ "gzMB": 12.9,
  "bySite": {
   "epgshare01.online": [
-   1513,
+   1514,
    4
   ],
   "sky.com": [
-   415,
+   424,
    0
   ],
   "tvinsider.com": [
@@ -21,26 +21,30 @@
   ],
   "directv.com": [
    264,
-   1
+   0
   ],
   "freeview.co.uk": [
-   67,
+   70,
    0
   ],
   "tv24.co.uk": [
    0,
-   37
+   27
   ],
   "mytelly.co.uk": [
    0,
-   36
-  ],
-  "virgintvgo.virginmedia.com": [
-   12,
-   5
+   12
   ],
   "player.ee.co.uk": [
-   8,
+   11,
+   0
+  ],
+  "virgintvgo.virginmedia.com": [
+   16,
+   3
+  ],
+  "dazn.com": [
+   9,
    0
   ]
  },
@@ -49,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "T+E = T+E.ca2",
-     "NFL Sunday Ticket NFL9 (HDTV) = NFL.Sunday.Ticket.NFL9.(HDTV).ca2",
-     "Sportsnet One Canucks HD = Sportsnet.One.Canucks.HD.ca2",
-     "TV5 (La Télévision Internationale) = TV5.(La.Télévision.Internationale).ca2",
-     "GAME 4 = GAME.4.ca2",
-     "GAME 11 = GAME.11.ca2"
+     "MLB Extra Innings HD 6 = MLB.Extra.Innings.HD.6.ca2",
+     "The Fight Network HD = The.Fight.Network.HD.ca2",
+     "BNN Bloomberg HD = BNN.Bloomberg.HD.ca2",
+     "DirecTV - NHL Center Ice - NHLCI6 = DirecTV.-.NHL.Center.Ice.-.NHLCI6.ca2",
+     "APTN Languages = APTN.Languages.ca2",
+     "NFL Sunday Ticket NFL17 (HDTV) = NFL.Sunday.Ticket.NFL17.(HDTV).ca2"
     ]
    },
    "IE1": {
@@ -93,12 +97,12 @@
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "WECT-DT = WECT-DT.us_locals1",
-     "KVMM-CD = KVMM-CD.us_locals1",
-     "KLSV-LD = KLSV-LD.us_locals1",
-     "KTEN-DT = KTEN-DT.us_locals1",
-     "KQDF-LD = KQDF-LD.us_locals1",
-     "KLAF-LD = KLAF-LD.us_locals1"
+     "KETADT4 = KETADT4.us_locals1",
+     "WLKY-DT = WLKY-DT.us_locals1",
+     "KBEH-DT = KBEH-DT.us_locals1",
+     "K15AA-D = K15AA-D.us_locals1",
+     "WMUR-DT = WMUR-DT.us_locals1",
+     "KNXT-LD = KNXT-LD.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -117,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 300
+    "programmes": 302
    },
    "IE1": {
-    "channels": 2,
-    "withListings": 2,
-    "programmes": 141
+    "channels": 3,
+    "withListings": 3,
+    "programmes": 251
    },
    "UK1": {
     "channels": 36,
     "withListings": 32,
-    "programmes": 2321
+    "programmes": 1840
    },
    "US2": {
     "channels": 225,
     "withListings": 225,
-    "programmes": 19427
+    "programmes": 16180
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 92378
+    "programmes": 89763
    },
    "US_SPORTS1": {
     "channels": 22,
@@ -146,5 +150,5 @@
    }
   }
  },
- "logoFails": 0
+ "logoFails": 1078
 }
