@@ -1,51 +1,47 @@
 {
- "built": "2026-12-11T07:46",
- "channels": 2404,
- "programmes": 192815,
- "noListings": 131,
- "withLogo": 1981,
- "xmlMB": 95.2,
- "gzMB": 13.5,
+ "built": "2026-12-12T02:43",
+ "channels": 2393,
+ "programmes": 201881,
+ "noListings": 83,
+ "withLogo": 2003,
+ "xmlMB": 99.8,
+ "gzMB": 14.6,
  "bySite": {
   "epgshare01.online": [
-   1510,
-   12
+   1513,
+   4
   ],
   "sky.com": [
-   406,
-   6
+   415,
+   0
   ],
   "tvinsider.com": [
    31,
    0
   ],
   "directv.com": [
-   262,
-   3
+   264,
+   1
   ],
   "freeview.co.uk": [
-   52,
+   67,
    0
   ],
   "tv24.co.uk": [
    0,
-   71
+   37
   ],
   "mytelly.co.uk": [
    0,
-   35
+   36
   ],
   "virgintvgo.virginmedia.com": [
-   7,
-   3
+   12,
+   5
   ],
   "player.ee.co.uk": [
-   5,
+   8,
    0
-  ],
-  "dazn.com": [
-   0,
-   1
   ]
  },
  "epgshare": {
@@ -75,34 +71,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "SkySp Tennis HD = SkySp.Tennis.HD.uk",
-     "KICC TV = KICC.TV.uk",
-     "QVC Extra = QVC.Extra.uk",
-     "NEO News = NEO.News.uk",
-     "Sky Cinema Comedy = Sky.Cinema.Comedy.uk",
-     "Channel 7 = Channel.7.uk"
+     "LFCTV HD = LFCTV.HD.uk",
+     "BBC One EastHD = BBC.One.EastHD.uk",
+     "A1TV = A1TV.uk",
+     "SkyPremiere+1 = SkyPremiere+1.uk",
+     "GEO News = GEO.News.uk",
+     "BBC One WM HD = BBC.One.WM.HD.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "Busted TV = Busted.TV.us2",
-     "VividTV = VividTV.us2",
-     "Disney Channel (Pacific) = Disney.Channel.(Pacific).us2",
-     "De Pelicula = De.Pelicula.us2",
-     "Cinema One = Cinema.One.us2",
-     "CSPAN3 = CSPAN3.us2"
+     "RACER Network HD = RACER.Network.HD.us2",
+     "AFN Satellite = AFN.Satellite.us2",
+     "Tribeca Festival + = Tribeca.Festival.+.us2",
+     "BBC America HD = BBC.America.HD.us2",
+     "Playboy TV = Playboy.TV.us2",
+     "ESPN HD = ESPN.HD.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "K24CH-D = K24CH-D.us_locals1",
-     "K17JD-D = K17JD-D.us_locals1",
-     "K43NL-D = K43NL-D.us_locals1",
-     "K41MM-D = K41MM-D.us_locals1",
-     "WXMI-LD = WXMI-LD.us_locals1",
-     "WNJX-DT = WNJX-DT.us_locals1"
+     "WECT-DT = WECT-DT.us_locals1",
+     "KVMM-CD = KVMM-CD.us_locals1",
+     "KLSV-LD = KLSV-LD.us_locals1",
+     "KTEN-DT = KTEN-DT.us_locals1",
+     "KQDF-LD = KQDF-LD.us_locals1",
+     "KLAF-LD = KLAF-LD.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -121,27 +117,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 277
+    "programmes": 300
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 137
+    "programmes": 141
    },
    "UK1": {
-    "channels": 39,
-    "withListings": 30,
-    "programmes": 2071
+    "channels": 36,
+    "withListings": 32,
+    "programmes": 2321
    },
    "US2": {
-    "channels": 226,
+    "channels": 225,
     "withListings": 225,
-    "programmes": 18879
+    "programmes": 19427
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 89012
+    "programmes": 92378
    },
    "US_SPORTS1": {
     "channels": 22,
