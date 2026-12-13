@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T18:41",
+ "built": "2026-12-13T09:16",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -18,12 +18,6 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
-  },
-  {
-   "ch": "UK| BBC ONE SOUTH EAST",
-   "src": "BBC ONE South · freeview.co.uk South",
-   "score": 85,
-   "auto": true
   },
   {
    "ch": "UK| TNT ULTIMATE 4K+ [LIVE-EVENT]",
@@ -90,12 +84,6 @@
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
    "auto": false
-  },
-  {
-   "ch": "UK| ITV 1 Granada FHD",
-   "src": "ITV1 HD · sky.com London",
-   "score": 88,
-   "auto": true
   },
   {
    "ch": "UK| ITV WALES",
@@ -900,6 +888,18 @@
    "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
+  },
+  {
+   "ch": "US| ABC 10 (WPLG) MIAMI",
+   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 6 PHILADELPHIA PA (WPVI)",
+   "src": "WPVI-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
   }
  ],
  "sharedIds": [
@@ -1028,6 +1028,13 @@
    ]
   },
   {
+   "tvgId": "UK| ITV 1",
+   "names": [
+    "UK| ITV YORKSHIRE EAST",
+    "UK| ITV YORKSHIRE WEST"
+   ]
+  },
+  {
    "tvgId": "US-PBS (KCTS) Seattle, WA",
    "names": [
     "US| PBS HD",
@@ -1065,26 +1072,30 @@
    ]
   }
  ],
- "stale": [
-  {
-   "ch": "TV| ALTITUDE SPORTS ALTERNATE ᴿᴬᵂ",
-   "hoursAhead": 11,
-   "src": "directv.com"
-  }
- ],
+ "stale": [],
  "gaps": [
   {
-   "ch": "US| CBS HD",
-   "hours": 7,
-   "src": "tvinsider.com"
-  },
-  {
-   "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
-   "hours": 49,
-   "src": "directv.com"
-  },
-  {
    "ch": "UK-BBCI| BBC FOUR",
+   "hours": 6,
+   "src": "sky.com"
+  },
+  {
+   "ch": "UK-BBCI| BBC RED BUTTON 1",
+   "hours": 6,
+   "src": "mytelly.co.uk"
+  },
+  {
+   "ch": "UK-BBCI| BBC THREE",
+   "hours": 6,
+   "src": "sky.com"
+  },
+  {
+   "ch": "UK-BBCI| CBBC",
+   "hours": 6,
+   "src": "sky.com"
+  },
+  {
+   "ch": "UK-BBCI| CBEEBIES",
    "hours": 6,
    "src": "sky.com"
   },
@@ -1094,8 +1105,18 @@
    "src": "sky.com"
   },
   {
+   "ch": "UK| CBBC FHD",
+   "hours": 6,
+   "src": "sky.com"
+  },
+  {
+   "ch": "UK| SKY SPORTS BOX OFFICE HD",
+   "hours": 7,
+   "src": "mytelly.co.uk"
+  },
+  {
    "ch": "US| PBS HD",
-   "hours": 8,
+   "hours": 7,
    "src": "tvinsider.com"
   }
  ],
@@ -1115,11 +1136,11 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1472,
+   "+0000": 1466,
    "-0500": 30
   },
   "sky.com": {
-   "+0000": 383
+   "+0000": 369
   },
   "directv.com": {
    "+0000": 264
@@ -1128,13 +1149,16 @@
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 68
+   "+0000": 53
   },
-  "player.ee.co.uk": {
-   "+0000": 11
+  "mytelly.co.uk": {
+   "+0000": 27
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 15
+   "+0000": 7
+  },
+  "player.ee.co.uk": {
+   "+0000": 4
   },
   "dazn.com": {
    "+0000": 9
@@ -1142,92 +1166,92 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sat 18:30 Strictly Come Dancing",
-   "Sat 20:25 Michael McIntyre&apos;s The Wheel",
-   "Sat 21:25 Honey",
-   "Sat 22:10 BBC Weekend News",
-   "Sat 22:30 Match of the Day",
-   "Sat 23:30 The Meg"
+   "Sun 09:00 Sunday with Laura Kuenssberg",
+   "Sun 10:00 Politics London",
+   "Sun 10:30 My Life at Christmas with Anita Rani",
+   "Sun 11:30 Mary Berry&apos;s Christmas Countdown",
+   "Sun 12:30 Bargain Hunt",
+   "Sun 13:00 BBC Weekend News"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sat 18:30 Celebrity Catchphrase",
-   "Sat 19:25 The 1% Club",
-   "Sat 20:25 Indiana Jones and The Dial of Destiny",
-   "Sat 23:15 ITV News",
-   "Sat 23:35 English Football League Highlights",
-   "Sun 01:00 Shop on TV"
+   "Sun 07:00 James Martin&apos;s Saturday Morning",
+   "Sun 09:25 ITV News",
+   "Sun 09:30 Love Your Weekend with Alan Titchmarsh",
+   "Sun 11:30 Fletchers&apos; Family Farm",
+   "Sun 12:30 Talking Royals",
+   "Sun 13:00 ITV News"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sat 17:00 Live SNF: Man City v Chelsea",
-   "Sat 19:45 Live World Darts Championship",
-   "Sat 23:00 Sky Sports News",
-   "Sun 00:00 Sky Sports News",
-   "Sun 01:00 Sky Sports News",
-   "Sun 02:00 Sky Sports News"
+   "Sun 08:00 Live DP World Tour Golf",
+   "Sun 11:30 Live WSL: C. Palace v Man City",
+   "Sun 13:00 Live PL: Arsenal v Bournemouth",
+   "Sun 16:00 Live PL: Coventry v Aston Villa",
+   "Sun 19:00 Live World Darts Championship",
+   "Sun 23:00 Live NFL Rams @ 49ers"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sat 18:00 World Darts Championship Hlts",
-   "Sat 19:00 Live World Darts Championship",
-   "Sat 23:00 Darts Gold: Lewis v Barneveld",
-   "Sat 23:15 Darts Gold: Mardle v Thornton",
-   "Sat 23:30 Bristow v Taylor: WDC SF 1997",
-   "Sun 00:00 30 Years of the PDC World Champs&apos;"
+   "Sun 06:00 World Darts Championship",
+   "Sun 10:00 Darts Gold: Barneveld v Bunting",
+   "Sun 10:15 Darts Gold: Barneveld v Baxter",
+   "Sun 10:30 World Darts Championship Hlts",
+   "Sun 11:30 World Darts Championship Hlts",
+   "Sun 12:30 Live World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sat 17:30 Live: Premier League Soccer",
-   "Sat 19:30 Live: Premier League Goal Zone",
-   "Sat 20:00 Live: PGA Tour Golf",
-   "Sat 22:00 FIS Alpine Skiing",
-   "Sat 23:00 News4 NY at 6 Weekend",
-   "Sat 23:30 NBC Nightly News With Tom Llamas"
+   "Sun 09:00 Open House NYC",
+   "Sun 09:30 Natural Blood Pressure Management",
+   "Sun 10:00 The Coach Harbaugh Show",
+   "Sun 10:30 Sunday Today in New York",
+   "Sun 11:00 Sunday Today in New York",
+   "Sun 12:00 Sunday Today in New York"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sat 17:00 Live: College Football",
-   "Sat 20:00 College Basketball Live Scoreboard",
-   "Sat 20:30 Live: College Basketball",
-   "Sat 22:30 Live: College Basketball",
-   "Sun 00:30 Live: College Football Scoreboard",
-   "Sun 00:45 Live: College Football"
+   "Sun 09:00 NFL Matchup",
+   "Sun 09:30 Heisman Trophy Presentation",
+   "Sun 10:30 SportsCenter",
+   "Sun 11:30 NFL Matchup",
+   "Sun 12:00 Live: SportsCenter",
+   "Sun 13:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sat 18:00 CNN Newsroom With Fredricka Whitfield",
-   "Sat 19:00 CNN Newsroom With Fredricka Whitfield",
-   "Sat 20:00 CNN Newsroom With Fredricka Whitfield",
-   "Sat 21:00 CNN Newsroom",
-   "Sat 22:00 CNN Newsroom",
-   "Sat 23:00 CNN Newsroom"
+   "Sun 09:00 CNN Newsroom Live",
+   "Sun 10:00 CNN Newsroom Live",
+   "Sun 11:00 CNN This Morning Weekend",
+   "Sun 12:00 CNN This Morning Weekend",
+   "Sun 13:00 Inside Politics With Manu Raju",
+   "Sun 14:00 State of the Union With Jake Tapper and Dana Bash"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sat 18:30 Live: College Basketball",
-   "Sat 20:45 Live: College Basketball",
-   "Sat 23:00 The Big Bang Theory",
-   "Sat 23:30 Jack Hanna&apos;s Into the Wild",
-   "Sun 00:00 Live: WWE NXT: Tables, Ladders & Chairs",
-   "Sun 03:00 Live: College Basketball"
+   "Sun 09:05 The Big Bang Theory",
+   "Sun 09:35 Police 24/7",
+   "Sun 10:05 Lung Cancer from Asbestos?",
+   "Sun 10:35 Paid Programming",
+   "Sun 11:00 Bathroom Makeover",
+   "Sun 12:00 Lung Cancer from Asbestos?"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sat 17:55 Men in Black 3",
-   "Sat 19:55 Channel 4 News",
-   "Sat 20:25 Nordic Train at Christmas",
-   "Sat 21:25 New: Bettany Hughes&apos; Lost...",
-   "Sat 22:25 The Banshees of Inisherin",
-   "Sun 00:40 Good Luck to You, Leo Grande"
+   "Sun 09:00 Everybody Loves Raymond",
+   "Sun 09:30 The Simpsons",
+   "Sun 09:55 The Simpsons",
+   "Sun 10:30 The Simpsons",
+   "Sun 11:00 Live: Sunday Brunch",
+   "Sun 14:00 Live: Ipswich Town v Southampton"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Sat 18:20 Would I Lie To You?",
-   "Sat 19:00 Red Dwarf",
-   "Sat 19:40 Red Dwarf",
-   "Sat 20:20 Red Dwarf",
-   "Sat 21:00 This Time with Alan Partridge",
-   "Sat 21:40 This Time with Alan Partridge"
+   "Sun 08:40 Yukon Gold",
+   "Sun 09:40 Yukon Gold",
+   "Sun 10:40 Red Bull Soapbox Race",
+   "Sun 11:40 Red Bull Soapbox Race",
+   "Sun 12:40 Our Guy in India",
+   "Sun 13:40 World&apos;s Most Dangerous Roads"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1213,
-  "sharedIds": 22,
-  "stale": 1,
-  "gaps": 5,
+  "weakMatches": 1199,
+  "sharedIds": 23,
+  "stale": 0,
+  "gaps": 9,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0

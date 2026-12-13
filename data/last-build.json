@@ -1,18 +1,18 @@
 {
- "built": "2026-12-12T18:41",
- "channels": 2385,
- "programmes": 185478,
- "noListings": 46,
- "withLogo": 929,
- "xmlMB": 91.8,
- "gzMB": 12.9,
+ "built": "2026-12-13T09:16",
+ "channels": 2406,
+ "programmes": 195730,
+ "noListings": 90,
+ "withLogo": 1983,
+ "xmlMB": 96.2,
+ "gzMB": 12.8,
  "bySite": {
   "epgshare01.online": [
-   1514,
-   4
+   1508,
+   5
   ],
   "sky.com": [
-   424,
+   410,
    0
   ],
   "tvinsider.com": [
@@ -21,27 +21,27 @@
   ],
   "directv.com": [
    264,
-   0
+   3
   ],
   "freeview.co.uk": [
-   70,
-   0
+   55,
+   2
   ],
   "tv24.co.uk": [
    0,
-   27
+   70
   ],
   "mytelly.co.uk": [
-   0,
-   12
-  ],
-  "player.ee.co.uk": [
-   11,
-   0
+   27,
+   7
   ],
   "virgintvgo.virginmedia.com": [
-   16,
+   8,
    3
+  ],
+  "player.ee.co.uk": [
+   4,
+   0
   ],
   "dazn.com": [
    9,
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "MLB Extra Innings HD 6 = MLB.Extra.Innings.HD.6.ca2",
-     "The Fight Network HD = The.Fight.Network.HD.ca2",
-     "BNN Bloomberg HD = BNN.Bloomberg.HD.ca2",
-     "DirecTV - NHL Center Ice - NHLCI6 = DirecTV.-.NHL.Center.Ice.-.NHLCI6.ca2",
-     "APTN Languages = APTN.Languages.ca2",
-     "NFL Sunday Ticket NFL17 (HDTV) = NFL.Sunday.Ticket.NFL17.(HDTV).ca2"
+     "MLB Extra Innings HD 2 = MLB.Extra.Innings.HD.2.ca2",
+     "CFCM = CFCM.ca2",
+     "E! Entertainment Television Canada HD = E!.Entertainment.Television.Canada.HD.ca2",
+     "NHL Centre Ice HD 5 = NHL.Centre.Ice.HD.5.ca2",
+     "CHLT Sherbrooke = CHLT.Sherbrooke.ca2",
+     "Amber Alerts (French) = Amber.Alerts.(French).ca2"
     ]
    },
    "IE1": {
@@ -75,23 +75,23 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "LFCTV HD = LFCTV.HD.uk",
-     "BBC One EastHD = BBC.One.EastHD.uk",
-     "A1TV = A1TV.uk",
-     "SkyPremiere+1 = SkyPremiere+1.uk",
-     "GEO News = GEO.News.uk",
-     "BBC One WM HD = BBC.One.WM.HD.uk"
+     "NickelodeonHD = NickelodeonHD.uk",
+     "SkyValentineHD = SkyValentineHD.uk",
+     "GOD Channel = GOD.Channel.uk",
+     "ComedyXtra = ComedyXtra.uk",
+     "Zee Cinema = Zee.Cinema.uk",
+     "Live 360 = Live.360.uk"
     ]
    },
    "US2": {
     "channels": 792,
     "sample": [
-     "RACER Network HD = RACER.Network.HD.us2",
-     "AFN Satellite = AFN.Satellite.us2",
-     "Tribeca Festival + = Tribeca.Festival.+.us2",
-     "BBC America HD = BBC.America.HD.us2",
-     "Playboy TV = Playboy.TV.us2",
-     "ESPN HD = ESPN.HD.us2"
+     "Spectrum News - Michigan STVA = Spectrum.News.-.Michigan.STVA.us2",
+     "Playboy HD = Playboy.HD.us2",
+     "Jewish Life TV = Jewish.Life.TV.us2",
+     "Vevo True School Hip-Hop = Vevo.True.School.Hip-Hop.us2",
+     "88 Films = 88.Films.us2",
+     "NBA League Pass 5 HD = NBA.League.Pass.5.HD.us2"
     ]
    },
    "US_LOCALS1": {
@@ -124,24 +124,24 @@
     "programmes": 302
    },
    "IE1": {
-    "channels": 3,
-    "withListings": 3,
-    "programmes": 251
+    "channels": 2,
+    "withListings": 2,
+    "programmes": 136
    },
    "UK1": {
-    "channels": 36,
-    "withListings": 32,
-    "programmes": 1840
+    "channels": 34,
+    "withListings": 29,
+    "programmes": 1868
    },
    "US2": {
     "channels": 225,
     "withListings": 225,
-    "programmes": 16180
+    "programmes": 18586
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 89763
+    "programmes": 89128
    },
    "US_SPORTS1": {
     "channels": 22,
@@ -150,5 +150,5 @@
    }
   }
  },
- "logoFails": 1078
+ "logoFails": 0
 }
