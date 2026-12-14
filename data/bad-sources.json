@@ -167,6 +167,10 @@
   "reason": "empty",
   "since": "2026-12-12"
  },
+ "mytelly.co.uk|en|1560/itv1-london-hd": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
  "mytelly.co.uk|en|16/bbc-one-south-east": {
   "reason": "empty",
   "since": "2026-12-14"
@@ -176,6 +180,10 @@
   "since": "2026-12-14"
  },
  "mytelly.co.uk|en|1649/rte-jr": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
+ "mytelly.co.uk|en|1653/cartoon-network-hd": {
   "reason": "empty",
   "since": "2026-12-14"
  },
@@ -195,9 +203,17 @@
   "reason": "empty",
   "since": "2026-12-14"
  },
+ "mytelly.co.uk|en|1738/bbc-red-button-1-hd": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
  "mytelly.co.uk|en|1745/eurosport-2-hd": {
   "reason": "empty",
   "since": "2026-12-12"
+ },
+ "mytelly.co.uk|en|1770/bbc-one-northern-ireland-hd": {
+  "reason": "empty",
+  "since": "2026-12-14"
  },
  "mytelly.co.uk|en|1776/bbc-one-scotland-hd": {
   "reason": "empty",
@@ -219,6 +235,10 @@
   "reason": "empty",
   "since": "2026-12-12"
  },
+ "mytelly.co.uk|en|1930/itvbe-hd": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
  "mytelly.co.uk|en|1939/sky-sports-box-office-hd": {
   "reason": "empty",
   "since": "2026-12-14"
@@ -235,6 +255,10 @@
   "reason": "empty",
   "since": "2026-12-14"
  },
+ "mytelly.co.uk|en|2156/bbc-two-northern-ireland-hd": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
  "mytelly.co.uk|en|222/sky-showcase": {
   "reason": "empty",
   "since": "2026-12-14"
@@ -243,9 +267,37 @@
   "reason": "empty",
   "since": "2026-12-14"
  },
+ "mytelly.co.uk|en|2353/sky-max-hd": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
+ "mytelly.co.uk|en|2363/bbc-one-channel-islands-hd": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
  "mytelly.co.uk|en|2365/bbc-one-east-midlands-hd": {
   "reason": "empty",
   "since": "2026-12-12"
+ },
+ "mytelly.co.uk|en|2366/bbc-one-london-hd": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
+ "mytelly.co.uk|en|2367/bbc-one-north-east-cumbria-hd": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
+ "mytelly.co.uk|en|2368/bbc-one-north-west-hd": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
+ "mytelly.co.uk|en|2370/bbc-one-south-east-hd": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
+ "mytelly.co.uk|en|2372/bbc-one-south-west-hd": {
+  "reason": "empty",
+  "since": "2026-12-14"
  },
  "mytelly.co.uk|en|2374/bbc-one-west-midlands-hd": {
   "reason": "empty",
@@ -415,6 +467,10 @@
   "reason": "empty",
   "since": "2026-12-14"
  },
+ "tv24.co.uk|en|bbc2-england": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
  "tv24.co.uk|en|bt-sport-uhd-4k": {
   "reason": "empty",
   "since": "2026-12-12"
@@ -422,6 +478,10 @@
  "tv24.co.uk|en|cartoon-network": {
   "reason": "empty",
   "since": "2026-12-13"
+ },
+ "tv24.co.uk|en|cartoon-network-1": {
+  "reason": "empty",
+  "since": "2026-12-14"
  },
  "tv24.co.uk|en|cartoon-network-hd": {
   "reason": "empty",
@@ -458,6 +518,18 @@
  "tv24.co.uk|en|crime-investigation-network-1": {
   "reason": "empty",
   "since": "2026-12-13"
+ },
+ "tv24.co.uk|en|discovery-history": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
+ "tv24.co.uk|en|discovery-science": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
+ "tv24.co.uk|en|discovery-turbo": {
+  "reason": "empty",
+  "since": "2026-12-14"
  },
  "tv24.co.uk|en|discovery-turbo-1": {
   "reason": "empty",
@@ -620,6 +692,10 @@
   "since": "2026-12-12"
  },
  "tv24.co.uk|en|sky-sport-news": {
+  "reason": "empty",
+  "since": "2026-12-14"
+ },
+ "tv24.co.uk|en|sky-sports-box-office-hd": {
   "reason": "empty",
   "since": "2026-12-14"
  },

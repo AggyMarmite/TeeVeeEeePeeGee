@@ -1,51 +1,51 @@
 {
- "built": "2026-12-14T01:15",
- "channels": 2403,
- "programmes": 207410,
- "noListings": 131,
- "withLogo": 1989,
- "xmlMB": 102.6,
- "gzMB": 12.8,
+ "built": "2026-12-14T19:48",
+ "channels": 2389,
+ "programmes": 176244,
+ "noListings": 60,
+ "withLogo": 2011,
+ "xmlMB": 87.4,
+ "gzMB": 10.6,
  "bySite": {
   "epgshare01.online": [
-   1511,
-   12
+   1515,
+   4
   ],
   "sky.com": [
-   406,
-   6
+   423,
+   0
   ],
   "tvinsider.com": [
    31,
    0
   ],
   "directv.com": [
-   260,
-   3
+   263,
+   0
   ],
   "freeview.co.uk": [
-   52,
+   66,
    0
   ],
   "tv24.co.uk": [
    0,
-   64
+   26
   ],
   "mytelly.co.uk": [
    0,
-   42
+   27
   ],
   "virgintvgo.virginmedia.com": [
-   7,
+   16,
    3
   ],
   "player.ee.co.uk": [
-   5,
+   6,
    0
   ],
   "dazn.com": [
-   0,
-   1
+   9,
+   0
   ]
  },
  "epgshare": {
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "MLB Extra Innings HD 2 = MLB.Extra.Innings.HD.2.ca2",
-     "CFCM = CFCM.ca2",
-     "E! Entertainment Television Canada HD = E!.Entertainment.Television.Canada.HD.ca2",
-     "NHL Centre Ice HD 5 = NHL.Centre.Ice.HD.5.ca2",
-     "CHLT Sherbrooke = CHLT.Sherbrooke.ca2",
-     "Amber Alerts (French) = Amber.Alerts.(French).ca2"
+     "MLB Extra Innings HD 5 = MLB.Extra.Innings.HD.5.ca2",
+     "Stingray Hit List = Stingray.Hit.List.ca2",
+     "CTV Toronto HD = CTV.Toronto.HD.ca2",
+     "Global Manitoba = Global.Manitoba.ca2",
+     "MovieTime HD = MovieTime.HD.ca2",
+     "Rai Italia = Rai.Italia.ca2"
     ]
    },
    "IE1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 319
+    "programmes": 331
    },
    "IE1": {
-    "channels": 2,
-    "withListings": 2,
-    "programmes": 136
+    "channels": 3,
+    "withListings": 3,
+    "programmes": 263
    },
    "UK1": {
-    "channels": 39,
-    "withListings": 30,
-    "programmes": 2240
+    "channels": 36,
+    "withListings": 32,
+    "programmes": 1852
    },
    "US2": {
-    "channels": 227,
+    "channels": 226,
     "withListings": 226,
-    "programmes": 19659
+    "programmes": 16170
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 94439
+    "programmes": 80193
    },
    "US_SPORTS1": {
     "channels": 22,
