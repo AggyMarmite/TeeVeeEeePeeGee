@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13T09:16",
+ "built": "2026-12-14T01:15",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -135,7 +135,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -345,7 +345,7 @@
   },
   {
    "ch": "US| ABC 8 LINCOLN NE (KLKN)",
-   "src": "KLKN-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KLKN-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -477,7 +477,7 @@
   },
   {
    "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -495,7 +495,7 @@
   },
   {
    "ch": "US| ABC 8 TULSA OK (KTUL)",
-   "src": "KTUL-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KTUL-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -537,7 +537,7 @@
   },
   {
    "ch": "US| ABC 18 BUTTE MT (KWYB)",
-   "src": "KWYB-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KWYB-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -651,7 +651,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
+   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -723,7 +723,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -849,7 +849,7 @@
   },
   {
    "ch": "US| ABC 8 PORTLAND ME (WMTW)",
-   "src": "WMTW-DT · epgshare01.online US_LOCALS1 US",
+   "src": "WMTW-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -1075,14 +1075,14 @@
  "stale": [],
  "gaps": [
   {
+   "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
+   "hours": 46,
+   "src": "directv.com"
+  },
+  {
    "ch": "UK-BBCI| BBC FOUR",
    "hours": 6,
    "src": "sky.com"
-  },
-  {
-   "ch": "UK-BBCI| BBC RED BUTTON 1",
-   "hours": 6,
-   "src": "mytelly.co.uk"
   },
   {
    "ch": "UK-BBCI| BBC THREE",
@@ -1090,29 +1090,9 @@
    "src": "sky.com"
   },
   {
-   "ch": "UK-BBCI| CBBC",
-   "hours": 6,
-   "src": "sky.com"
-  },
-  {
-   "ch": "UK-BBCI| CBEEBIES",
-   "hours": 6,
-   "src": "sky.com"
-  },
-  {
    "ch": "UK| BBC 4",
    "hours": 6,
    "src": "sky.com"
-  },
-  {
-   "ch": "UK| CBBC FHD",
-   "hours": 6,
-   "src": "sky.com"
-  },
-  {
-   "ch": "UK| SKY SPORTS BOX OFFICE HD",
-   "hours": 7,
-   "src": "mytelly.co.uk"
   },
   {
    "ch": "US| PBS HD",
@@ -1124,7 +1104,7 @@
  "badTimes": [
   {
    "ch": "TV| TASTEMADE HOME ᴿᴬᵂ",
-   "bad": 1,
+   "bad": 2,
    "src": "epgshare01.online"
   },
   {
@@ -1136,122 +1116,116 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1466,
-   "-0500": 30
+   "+0000": 1470,
+   "-0500": 29
   },
   "sky.com": {
-   "+0000": 369
+   "+0000": 365
   },
   "directv.com": {
-   "+0000": 264
+   "+0000": 260
   },
   "tvinsider.com": {
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 53
-  },
-  "mytelly.co.uk": {
-   "+0000": 27
+   "+0000": 50
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 7
+   "+0000": 6
   },
   "player.ee.co.uk": {
-   "+0000": 4
-  },
-  "dazn.com": {
-   "+0000": 9
+   "+0000": 5
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sun 09:00 Sunday with Laura Kuenssberg",
-   "Sun 10:00 Politics London",
-   "Sun 10:30 My Life at Christmas with Anita Rani",
-   "Sun 11:30 Mary Berry&apos;s Christmas Countdown",
-   "Sun 12:30 Bargain Hunt",
-   "Sun 13:00 BBC Weekend News"
+   "Mon 01:15 The Graham Norton Show",
+   "Mon 02:10 Weather for the Week Ahead",
+   "Mon 02:15 Joins BBC News",
+   "Mon 06:00 Breakfast",
+   "Mon 09:30 Morning Live",
+   "Mon 10:45 Animal Park"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sun 07:00 James Martin&apos;s Saturday Morning",
-   "Sun 09:25 ITV News",
-   "Sun 09:30 Love Your Weekend with Alan Titchmarsh",
-   "Sun 11:30 Fletchers&apos; Family Farm",
-   "Sun 12:30 Talking Royals",
-   "Sun 13:00 ITV News"
+   "Mon 00:55 Shop on TV",
+   "Mon 03:00 Motorsport UK",
+   "Mon 03:50 Unwind with ITV",
+   "Mon 05:05 Fletchers&apos; Family Farm at Christmas",
+   "Mon 06:00 Good Morning Britain",
+   "Mon 10:00 This Morning"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sun 08:00 Live DP World Tour Golf",
-   "Sun 11:30 Live WSL: C. Palace v Man City",
-   "Sun 13:00 Live PL: Arsenal v Bournemouth",
-   "Sun 16:00 Live PL: Coventry v Aston Villa",
-   "Sun 19:00 Live World Darts Championship",
-   "Sun 23:00 Live NFL Rams @ 49ers"
+   "Mon 01:10 Live NFL Bills @ Packers",
+   "Mon 04:45 My Icon: Nigel Owens",
+   "Mon 05:00 Sky Sports News",
+   "Mon 06:00 Sky Sports News",
+   "Mon 07:00 Sky Sports Breakfast",
+   "Mon 08:00 Sky Sports Breakfast"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sun 06:00 World Darts Championship",
-   "Sun 10:00 Darts Gold: Barneveld v Bunting",
-   "Sun 10:15 Darts Gold: Barneveld v Baxter",
-   "Sun 10:30 World Darts Championship Hlts",
-   "Sun 11:30 World Darts Championship Hlts",
-   "Sun 12:30 Live World Darts Championship"
+   "Mon 00:30 World Darts Championship",
+   "Mon 04:30 Darts Gold: Priestley v Wilson",
+   "Mon 04:45 Darts Gold: Taylor v Mardle",
+   "Mon 05:00 Taylor v Painter 2004",
+   "Mon 05:30 The Greatest Final 07:Taylor v RVB",
+   "Mon 06:00 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sun 09:00 Open House NYC",
-   "Sun 09:30 Natural Blood Pressure Management",
-   "Sun 10:00 The Coach Harbaugh Show",
-   "Sun 10:30 Sunday Today in New York",
-   "Sun 11:00 Sunday Today in New York",
-   "Sun 12:00 Sunday Today in New York"
+   "Mon 01:15 Live: NFL Football",
+   "Mon 04:30 News4 NY at 11 Weekend",
+   "Mon 05:00 Sports Final",
+   "Mon 05:30 1st Look",
+   "Mon 06:00 Open House NYC",
+   "Mon 06:30 Open House"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sun 09:00 NFL Matchup",
-   "Sun 09:30 Heisman Trophy Presentation",
-   "Sun 10:30 SportsCenter",
-   "Sun 11:30 NFL Matchup",
-   "Sun 12:00 Live: SportsCenter",
-   "Sun 13:00 Live: SportsCenter"
+   "Mon 01:00 Live: Men&apos;s College Wrestling",
+   "Mon 03:00 Heisman Trophy Presentation",
+   "Mon 04:00 Live: SportsCenter",
+   "Mon 04:30 Live: SportsCenter With Scott Van Pelt",
+   "Mon 06:00 Live: SportsCenter",
+   "Mon 07:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sun 09:00 CNN Newsroom Live",
-   "Sun 10:00 CNN Newsroom Live",
-   "Sun 11:00 CNN This Morning Weekend",
-   "Sun 12:00 CNN This Morning Weekend",
-   "Sun 13:00 Inside Politics With Manu Raju",
-   "Sun 14:00 State of the Union With Jake Tapper and Dana Bash"
+   "Mon 01:00 Luigi Mangione: When A Murder Becomes A Meme",
+   "Mon 02:00 Death Cap: The Mushroom Murders",
+   "Mon 03:00 Death Cap: The Mushroom Murders",
+   "Mon 04:00 Death Cap: The Mushroom Murders",
+   "Mon 05:00 Luigi Mangione: When A Murder Becomes A Meme",
+   "Mon 06:00 How It Really Happened"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sun 09:05 The Big Bang Theory",
-   "Sun 09:35 Police 24/7",
-   "Sun 10:05 Lung Cancer from Asbestos?",
-   "Sun 10:35 Paid Programming",
-   "Sun 11:00 Bathroom Makeover",
-   "Sun 12:00 Lung Cancer from Asbestos?"
+   "Mon 01:00 KTLA 5 News at 5",
+   "Mon 02:00 KTLA 5 News at 6",
+   "Mon 02:30 KTLA 5 News at 6:30",
+   "Mon 03:00 Police 24/7: On the Beat",
+   "Mon 03:30 Indiana Jones and the Raiders of the Lost Ark",
+   "Mon 06:00 KTLA 5 News at 10"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sun 09:00 Everybody Loves Raymond",
-   "Sun 09:30 The Simpsons",
-   "Sun 09:55 The Simpsons",
-   "Sun 10:30 The Simpsons",
-   "Sun 11:00 Live: Sunday Brunch",
-   "Sun 14:00 Live: Ipswich Town v Southampton"
+   "Mon 01:00 24 Hours in A&E",
+   "Mon 02:00 Ramsay&apos;s Kitchen Nightmares USA",
+   "Mon 02:50 The Simpsons",
+   "Mon 03:15 The Simpsons",
+   "Mon 03:40 The Simpsons",
+   "Mon 04:05 The Simpsons"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Sun 08:40 Yukon Gold",
-   "Sun 09:40 Yukon Gold",
-   "Sun 10:40 Red Bull Soapbox Race",
-   "Sun 11:40 Red Bull Soapbox Race",
-   "Sun 12:40 Our Guy in India",
-   "Sun 13:40 World&apos;s Most Dangerous Roads"
+   "Mon 01:00 QI XL",
+   "Mon 02:00 Have I Got a Bit More News for You",
+   "Mon 03:05 Taskmaster",
+   "Mon 04:00 Teleshopping",
+   "Mon 06:00 Teleshopping",
+   "Mon 07:10 Top Gear"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1199,
+  "weakMatches": 1188,
   "sharedIds": 23,
   "stale": 0,
-  "gaps": 9,
+  "gaps": 5,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0

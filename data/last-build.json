@@ -1,51 +1,51 @@
 {
- "built": "2026-12-13T09:16",
- "channels": 2406,
- "programmes": 195730,
- "noListings": 90,
- "withLogo": 1983,
- "xmlMB": 96.2,
+ "built": "2026-12-14T01:15",
+ "channels": 2403,
+ "programmes": 207410,
+ "noListings": 131,
+ "withLogo": 1989,
+ "xmlMB": 102.6,
  "gzMB": 12.8,
  "bySite": {
   "epgshare01.online": [
-   1508,
-   5
+   1511,
+   12
   ],
   "sky.com": [
-   410,
-   0
+   406,
+   6
   ],
   "tvinsider.com": [
    31,
    0
   ],
   "directv.com": [
-   264,
+   260,
    3
   ],
   "freeview.co.uk": [
-   55,
-   2
+   52,
+   0
   ],
   "tv24.co.uk": [
    0,
-   70
+   64
   ],
   "mytelly.co.uk": [
-   27,
-   7
+   0,
+   42
   ],
   "virgintvgo.virginmedia.com": [
-   8,
+   7,
    3
   ],
   "player.ee.co.uk": [
-   4,
+   5,
    0
   ],
   "dazn.com": [
-   9,
-   0
+   0,
+   1
   ]
  },
  "epgshare": {
@@ -75,45 +75,45 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "NickelodeonHD = NickelodeonHD.uk",
-     "SkyValentineHD = SkyValentineHD.uk",
-     "GOD Channel = GOD.Channel.uk",
-     "ComedyXtra = ComedyXtra.uk",
-     "Zee Cinema = Zee.Cinema.uk",
-     "Live 360 = Live.360.uk"
+     "Channel 7 = Channel.7.uk",
+     "GINXeSportsTV = GINXeSportsTV.uk",
+     "High Street TV 2 = High.Street.TV.2.uk",
+     "Disc.Turbo = Disc.Turbo.uk",
+     "BBC NEWS HD = BBC.NEWS.HD.uk",
+     "Good News TV = Good.News.TV.uk"
     ]
    },
    "US2": {
-    "channels": 792,
+    "channels": 793,
     "sample": [
-     "Spectrum News - Michigan STVA = Spectrum.News.-.Michigan.STVA.us2",
-     "Playboy HD = Playboy.HD.us2",
-     "Jewish Life TV = Jewish.Life.TV.us2",
-     "Vevo True School Hip-Hop = Vevo.True.School.Hip-Hop.us2",
-     "88 Films = 88.Films.us2",
-     "NBA League Pass 5 HD = NBA.League.Pass.5.HD.us2"
+     "Trinity Broadcasting Network HD = Trinity.Broadcasting.Network.HD.us2",
+     "ESPN HD = ESPN.HD.us2",
+     "AFN prime Pacific = AFN.prime.Pacific.us2",
+     "TBN Inspire = TBN.Inspire.us2",
+     "CFN CATHOLIC FAITH NETWORK = CFN.CATHOLIC.FAITH.NETWORK.us2",
+     "NBC Chicago (Live Stream) = NBC.Chicago.(Live.Stream).us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "KETADT4 = KETADT4.us_locals1",
-     "WLKY-DT = WLKY-DT.us_locals1",
-     "KBEH-DT = KBEH-DT.us_locals1",
-     "K15AA-D = K15AA-D.us_locals1",
-     "WMUR-DT = WMUR-DT.us_locals1",
-     "KNXT-LD = KNXT-LD.us_locals1"
+     "WSYT-DT = WSYT-DT.us_locals1",
+     "WUET-LD = WUET-LD.us_locals1",
+     "K22MQ-D = K22MQ-D.us_locals1",
+     "KNMQ-LD = KNMQ-LD.us_locals1",
+     "W42CB-D = W42CB-D.us_locals1",
+     "K23GK-D = K23GK-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
-    "channels": 299,
+    "channels": 297,
     "sample": [
      "MILB - Inland Empire 66ers = MILB-InlandEmpire66ers.us",
      "MILB - Hillsboro Hops = MILB-HillsboroHops.us",
      "MILB - Nashville Sounds = MILB-NashvilleSounds.us",
      "MLB - Minnesota Twins = MLB-MinnesotaTwins.us",
-     "NBA - Orlando Magic = NBA-OrlandoMagic.us",
-     "NHL - Chicago Blackhawks = NHL-ChicagoBlackhawks.us"
+     "NBA - Brooklyn Nets = NBA-BrooklynNets.us",
+     "NHL - St. Louis Blues = NHL-St.LouisBlues.us"
     ]
    }
   },
@@ -121,7 +121,7 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 302
+    "programmes": 319
    },
    "IE1": {
     "channels": 2,
@@ -129,19 +129,19 @@
     "programmes": 136
    },
    "UK1": {
-    "channels": 34,
-    "withListings": 29,
-    "programmes": 1868
+    "channels": 39,
+    "withListings": 30,
+    "programmes": 2240
    },
    "US2": {
-    "channels": 225,
-    "withListings": 225,
-    "programmes": 18586
+    "channels": 227,
+    "withListings": 226,
+    "programmes": 19659
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 89128
+    "programmes": 94439
    },
    "US_SPORTS1": {
     "channels": 22,
