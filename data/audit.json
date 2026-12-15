@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T19:48",
+ "built": "2026-12-15T15:36",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -86,12 +86,6 @@
    "auto": false
   },
   {
-   "ch": "UK| ITV 1 Granada FHD",
-   "src": "ITV1 HD · sky.com London",
-   "score": 88,
-   "auto": true
-  },
-  {
    "ch": "UK| ITV WALES",
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
@@ -141,7 +135,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -297,7 +291,7 @@
   },
   {
    "ch": "US| ABC 7 SAN FRANCISCO CA (KGO)",
-   "src": "KGO-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KGO-LD · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -351,7 +345,7 @@
   },
   {
    "ch": "US| ABC 8 LINCOLN NE (KLKN)",
-   "src": "KLKN-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KLKN-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -483,7 +477,7 @@
   },
   {
    "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -501,7 +495,7 @@
   },
   {
    "ch": "US| ABC 8 TULSA OK (KTUL)",
-   "src": "KTUL-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTUL-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -711,7 +705,7 @@
   },
   {
    "ch": "US| ABC 9 ORLANDO FL (WFTV)",
-   "src": "WFTV-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WFTV-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -729,7 +723,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -855,7 +849,7 @@
   },
   {
    "ch": "US| ABC 8 PORTLAND ME (WMTW)",
-   "src": "WMTW-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WMTW-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   },
@@ -898,6 +892,12 @@
   {
    "ch": "US| ABC 10 (WPLG) MIAMI",
    "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 6 PHILADELPHIA PA (WPVI)",
+   "src": "WPVI-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
   }
@@ -1068,11 +1068,6 @@
  "stale": [],
  "gaps": [
   {
-   "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
-   "hours": 46,
-   "src": "directv.com"
-  },
-  {
    "ch": "US| PBS HD",
    "hours": 7,
    "src": "tvinsider.com"
@@ -1094,119 +1089,116 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1474,
+   "+0000": 1473,
    "-0500": 29
   },
   "sky.com": {
-   "+0000": 382
+   "+0000": 374
   },
   "directv.com": {
-   "+0000": 263
+   "+0000": 264
   },
   "tvinsider.com": {
-   "+0000": 29
+   "+0000": 28
   },
   "freeview.co.uk": {
-   "+0000": 64
+   "+0000": 57
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 15
+   "+0000": 10
   },
   "player.ee.co.uk": {
-   "+0000": 6
-  },
-  "dazn.com": {
-   "+0000": 9
+   "+0000": 8
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Mon 19:30 EastEnders",
-   "Mon 20:00 Panorama",
-   "Mon 21:00 Strike",
-   "Mon 22:00 BBC News at Ten",
-   "Mon 22:30 BBC London",
-   "Mon 22:40 Have I Got News for You"
+   "Tue 15:00 Escape to the Country",
+   "Tue 15:45 The Marvellous Miniature Workshop",
+   "Tue 16:30 The Finish Line",
+   "Tue 17:15 Pointless",
+   "Tue 18:00 BBC News at Six",
+   "Tue 18:30 BBC London"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Mon 19:30 Millionaire Hot Seat",
-   "Mon 20:00 Emmerdale",
-   "Mon 20:30 Coronation Street",
-   "Mon 21:00 Accidental Tourist",
-   "Mon 22:00 ITV News at Ten",
-   "Mon 22:30 ITV News London"
+   "Tue 15:00 Deal or No Deal",
+   "Tue 16:00 Tipping Point",
+   "Tue 17:00 The Chase",
+   "Tue 18:00 ITV News London",
+   "Tue 18:30 ITV Evening News",
+   "Tue 19:30 Christmas Dinner: Less Cost,..."
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Mon 18:30 Live MNF: Hull City v Spurs",
-   "Mon 22:00 Live World Darts Championship",
-   "Mon 23:00 Sky Sports News",
-   "Mon 23:30 Live NBA: 76ers @ Orlando Magic",
-   "Tue 01:00 Live NFL Steelers @ Jaguars",
-   "Tue 04:30 Sky Sports News"
+   "Tue 12:30 Live World Darts Championship",
+   "Tue 16:30 Sports Desk",
+   "Tue 17:00 Live: The Premier League Show",
+   "Tue 18:00 Live: The Premier League Show",
+   "Tue 19:00 Sports Centre",
+   "Tue 19:30 Live EFL Cup: Man City v Bradford"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Mon 19:00 Live World Darts Championship",
-   "Mon 23:00 Darts Gold: Priestley v Wilson",
-   "Mon 23:15 Darts Gold: Taylor v Mardle",
-   "Mon 23:30 Taylor v Painter 2004",
-   "Tue 00:00 The Greatest Final 07:Taylor v RVB",
-   "Tue 00:30 World Darts Championship"
+   "Tue 12:30 Live World Darts Championship",
+   "Tue 16:30 Darts Gold: Anderson v Baxter",
+   "Tue 16:45 Darts Gold: Anderson v Harvey",
+   "Tue 17:00 WDC QF: Manley v Lewis",
+   "Tue 17:30 John Part&apos;s Journey 2001-08",
+   "Tue 18:00 World Darts Championship Hlts"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Mon 19:00 NBC News Daily",
-   "Mon 20:00 Live: News Zone",
-   "Mon 21:00 News 4 NY at 4",
-   "Mon 21:30 News 4 NY at 4:30",
-   "Mon 22:00 News 4 NY at 5",
-   "Mon 22:30 News 4 NY at 5:30"
+   "Tue 15:00 Today With Jenna & Sheinelle",
+   "Tue 16:00 Live: News 4 NY at 11AM",
+   "Tue 16:30 New York Live",
+   "Tue 17:00 NBC News Daily",
+   "Tue 18:00 Dateline",
+   "Tue 19:00 NBC News Daily"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Mon 19:00 Live: Big Day With Peter Schrager",
-   "Mon 20:00 NFL Live",
-   "Mon 22:00 Live: SportsCenter",
-   "Mon 22:30 Live: Pardon the Interruption",
-   "Mon 23:00 Live: Monday Night Countdown",
-   "Tue 01:00 Live: Monday Night Kickoff"
+   "Tue 15:00 Live: First Take",
+   "Tue 17:00 Live: The Pat McAfee Show",
+   "Tue 19:00 Live: Big Day With Peter Schrager",
+   "Tue 20:00 Live: NBA Today",
+   "Tue 21:00 NFL Live",
+   "Tue 22:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Mon 19:00 Live: CNN News Central",
-   "Mon 20:00 Live: CNN News Central",
-   "Mon 21:00 Live: The Arena With Kasie Hunt",
-   "Mon 22:00 Live: The Lead With Jake Tapper",
-   "Mon 23:00 Live: The Lead With Jake Tapper",
-   "Tue 00:00 Live: Erin Burnett OutFront"
+   "Tue 15:00 Live: The Situation Room",
+   "Tue 16:00 Live: The Situation Room",
+   "Tue 17:00 Live: Inside Politics With Dana Bash",
+   "Tue 18:00 Live: CNN News Central",
+   "Tue 19:00 Live: CNN News Central",
+   "Tue 20:00 Live: CNN News Central"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Mon 19:00 KTLA 5 Morning News at 11",
-   "Mon 20:00 KTLA 5 News at Noon",
-   "Mon 21:00 KTLA 5 News at 1",
-   "Mon 22:00 Off the Clock",
-   "Mon 23:00 KTLA 5 News at 3",
-   "Tue 00:00 KTLA 5 News at 4"
+   "Tue 15:00 KTLA 5 Morning News at 7",
+   "Tue 17:00 KTLA 5 Morning News at 9",
+   "Tue 18:00 KTLA 5 Morning News at 10",
+   "Tue 19:00 KTLA 5 Morning News at 11",
+   "Tue 20:00 KTLA 5 News at Noon",
+   "Tue 21:00 KTLA 5 News at 1"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Mon 19:00 A Place in the Sun",
-   "Mon 20:00 Channel 4 News",
-   "Mon 21:00 New: Jamie&apos;s 20 Minute",
-   "Mon 22:00 New: Top Guns: Inside the RAF",
-   "Mon 23:00 New: Sydney Harbour Cops",
-   "Tue 00:05 New: Sydney Harbour Cops"
+   "Tue 15:10 Countdown",
+   "Tue 16:00 A Place in the Sun",
+   "Tue 17:00 Chateau DIY at Christmas",
+   "Tue 18:00 Kirstie&apos;s Handmade Christmas",
+   "Tue 19:00 A Place in the Sun",
+   "Tue 20:00 Channel 4 News"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Mon 19:40 Would I Lie To You?",
-   "Mon 20:20 Would I Lie To You?",
-   "Mon 21:00 Have I Got a Bit More News for You",
-   "Mon 22:00 QI XL",
-   "Mon 23:00 Taskmaster",
-   "Tue 00:00 Mock the Week"
+   "Tue 15:30 The Boat That Guy Built",
+   "Tue 16:00 Rick Stein&apos;s Fresh Food",
+   "Tue 16:30 Rick Stein&apos;s Fresh Food",
+   "Tue 17:00 Rick Stein&apos;s Road to Mexico",
+   "Tue 18:00 Hairy Bikers&apos; Best of British",
+   "Tue 19:00 Would I Lie To You?"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1208,
+  "weakMatches": 1195,
   "sharedIds": 22,
   "stale": 0,
-  "gaps": 2,
+  "gaps": 1,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0

@@ -1,50 +1,46 @@
 {
- "built": "2026-12-14T19:48",
- "channels": 2389,
- "programmes": 176244,
- "noListings": 60,
- "withLogo": 2011,
- "xmlMB": 87.4,
- "gzMB": 10.6,
+ "built": "2026-12-15T15:36",
+ "channels": 2399,
+ "programmes": 183259,
+ "noListings": 98,
+ "withLogo": 1988,
+ "xmlMB": 90.9,
+ "gzMB": 11,
  "bySite": {
   "epgshare01.online": [
-   1515,
-   4
+   1514,
+   5
   ],
   "sky.com": [
-   423,
+   415,
    0
   ],
   "tvinsider.com": [
-   31,
+   30,
    0
   ],
   "directv.com": [
-   263,
-   0
+   264,
+   3
   ],
   "freeview.co.uk": [
-   66,
+   59,
    0
   ],
   "tv24.co.uk": [
    0,
-   26
+   57
+  ],
+  "virgintvgo.virginmedia.com": [
+   11,
+   6
   ],
   "mytelly.co.uk": [
    0,
    27
   ],
-  "virgintvgo.virginmedia.com": [
-   16,
-   3
-  ],
   "player.ee.co.uk": [
-   6,
-   0
-  ],
-  "dazn.com": [
-   9,
+   8,
    0
   ]
  },
@@ -53,12 +49,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "MLB Extra Innings HD 5 = MLB.Extra.Innings.HD.5.ca2",
-     "Stingray Hit List = Stingray.Hit.List.ca2",
-     "CTV Toronto HD = CTV.Toronto.HD.ca2",
-     "Global Manitoba = Global.Manitoba.ca2",
-     "MovieTime HD = MovieTime.HD.ca2",
-     "Rai Italia = Rai.Italia.ca2"
+     "Super Écran HD = Super.Écran.HD.ca2",
+     "Crave3 HD = Crave3.HD.ca2",
+     "Cable News Network = Cable.News.Network.ca2",
+     "MLB Extra Innings HD 9 = MLB.Extra.Innings.HD.9.ca2",
+     "Rewind HD = Rewind.HD.ca2",
+     "Stingray Franco Retro = Stingray.Franco.Retro.ca2"
     ]
    },
    "IE1": {
@@ -75,38 +71,38 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "Channel 7 = Channel.7.uk",
-     "GINXeSportsTV = GINXeSportsTV.uk",
-     "High Street TV 2 = High.Street.TV.2.uk",
-     "Disc.Turbo = Disc.Turbo.uk",
-     "BBC NEWS HD = BBC.NEWS.HD.uk",
-     "Good News TV = Good.News.TV.uk"
+     "BBC One West HD = BBC.One.West.HD.uk",
+     "S4C = S4C.uk",
+     "BBC One CI HD = BBC.One.CI.HD.uk",
+     "QVC HD = QVC.HD.uk",
+     "BBC R Wales = BBC.R.Wales.uk",
+     "U and Transport = U.and.Transport.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "Trinity Broadcasting Network HD = Trinity.Broadcasting.Network.HD.us2",
-     "ESPN HD = ESPN.HD.us2",
-     "AFN prime Pacific = AFN.prime.Pacific.us2",
-     "TBN Inspire = TBN.Inspire.us2",
-     "CFN CATHOLIC FAITH NETWORK = CFN.CATHOLIC.FAITH.NETWORK.us2",
-     "NBC Chicago (Live Stream) = NBC.Chicago.(Live.Stream).us2"
+     "Bon Appétit TV = Bon.Appétit.TV.us2",
+     "Starz HD = Starz.HD.us2",
+     "A and E HD East = A.and.E.HD.East.us2",
+     "Xplore = Xplore.us2",
+     "NBA League Pass 1 = NBA.League.Pass.1.us2",
+     "DirecTV Sports Mix = DirecTV.Sports.Mix.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "WSYT-DT = WSYT-DT.us_locals1",
-     "WUET-LD = WUET-LD.us_locals1",
-     "K22MQ-D = K22MQ-D.us_locals1",
-     "KNMQ-LD = KNMQ-LD.us_locals1",
-     "W42CB-D = W42CB-D.us_locals1",
-     "K23GK-D = K23GK-D.us_locals1"
+     "KSTF-DT = KSTF-DT.us_locals1",
+     "K25JQ-D = K25JQ-D.us_locals1",
+     "KRSU-DT = KRSU-DT.us_locals1",
+     "KLUJ-DT = KLUJ-DT.us_locals1",
+     "WWJX-DT = WWJX-DT.us_locals1",
+     "K33JF-D = K33JF-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
-    "channels": 297,
+    "channels": 298,
     "sample": [
      "MILB - Inland Empire 66ers = MILB-InlandEmpire66ers.us",
      "MILB - Hillsboro Hops = MILB-HillsboroHops.us",
@@ -121,27 +117,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 331
+    "programmes": 320
    },
    "IE1": {
-    "channels": 3,
-    "withListings": 3,
-    "programmes": 263
+    "channels": 2,
+    "withListings": 2,
+    "programmes": 142
    },
    "UK1": {
-    "channels": 36,
+    "channels": 37,
     "withListings": 32,
-    "programmes": 1852
+    "programmes": 1958
    },
    "US2": {
     "channels": 226,
     "withListings": 226,
-    "programmes": 16170
+    "programmes": 17250
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 80193
+    "programmes": 84453
    },
    "US_SPORTS1": {
     "channels": 22,
