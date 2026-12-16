@@ -8045,7 +8045,7 @@
    "src": "freeview.co.uk|en|64257#4416",
    "auto": true,
    "backup": {
-    "src": "mytelly.co.uk|en|1801/bbc-red-button-hd"
+    "src": "player.ee.co.uk|en|dvb://233a..1140"
    }
   },
   "name:UK-BBCI| BBC RED BUTTON 1": {
@@ -8291,14 +8291,14 @@
    "src": "sky.com|en|GB#4053",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#Sky.Atlantic.HD.uk"
+    "src": "player.ee.co.uk|en|http://bds.tv/services/BT_759410_1412_HD"
    }
   },
   "name:UK-NOWTV| SKY ATLANTIC HD": {
    "src": "sky.com|en|GB#4053",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#Sky.Atlantic.HD.uk"
+    "src": "player.ee.co.uk|en|http://bds.tv/services/BT_759410_1412_HD"
    }
   },
   "name:UK-NOWTV| SKY CINEMA PREMIERE FHD": {
@@ -8990,7 +8990,7 @@
    "src": "virgintvgo.virginmedia.com|en|1671",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|channel-5-1"
+    "src": "epgshare01.online|en|UK1#Channel.5+1.uk"
    }
   },
   "name:UK| CITV": {
@@ -9193,7 +9193,8 @@
    "src": "epgshare01.online|en|UK1#GREAT!.movies+1.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|sony-movies-1"
+    "src": "virgintvgo.virginmedia.com|en|1894",
+    "offset": 1
    }
   },
   "name:UK| GREAT TV": {
@@ -9207,7 +9208,8 @@
    "src": "epgshare01.online|en|UK1#GREAT!.movies+1.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|sony-movies-1"
+    "src": "virgintvgo.virginmedia.com|en|1894",
+    "offset": 1
    }
   },
   "name:UK| GREAT! TV +1": {
@@ -9647,9 +9649,10 @@
    }
   },
   "name:UK| RTE JR": {
-   "src": "mytelly.co.uk|en|1649/rte-jr",
+   "src": "sky.com|en|GB#1256",
    "backup": {
-    "src": "sky.com|en|GB#1256"
+    "src": "mytelly.co.uk|en|1649/rte-jr",
+    "manual": true
    }
   },
   "name:UK| RTE NEWS NOW": {
@@ -9674,7 +9677,7 @@
    "src": "sky.com|en|GB#4053",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#Sky.Atlantic.HD.uk"
+    "src": "player.ee.co.uk|en|http://bds.tv/services/BT_759410_1412_HD"
    }
   },
   "name:UK| SKY CINEMA SELECT HD": {
@@ -10029,7 +10032,7 @@
    "src": "sky.com|en|GB#1872",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|together"
+    "src": "epgshare01.online|en|UK1#Together.uk"
    }
   },
   "name:UK| TRUE CRIME": {
@@ -10990,14 +10993,14 @@
    "src": "epgshare01.online|en|UK1#Premier.Sports.1.HD.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|premier-sports-tv-hd"
+    "src": "virgintvgo.virginmedia.com|en|1761"
    }
   },
   "PremierSports2.uk": {
    "src": "epgshare01.online|en|UK1#Premier.Sports.2.HD.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|premier-sports-2-hd"
+    "src": "virgintvgo.virginmedia.com|en|1961"
    }
   },
   "PursuitChannel.us": {
@@ -11145,7 +11148,7 @@
    "src": "sky.com|en|GB#4053",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#Sky.Atlantic.HD.uk"
+    "src": "player.ee.co.uk|en|http://bds.tv/services/BT_759410_1412_HD"
    }
   },
   "SkyCinemaAnimation.uk": {
@@ -11486,7 +11489,7 @@
    "src": "sky.com|en|GB#1242",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#TNT.Sports.5.HD.uk"
+    "src": "player.ee.co.uk|en|http://bds.tv/services/BT_767454"
    }
   },
   "TNT.us": {
