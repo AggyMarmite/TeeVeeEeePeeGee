@@ -126,7 +126,7 @@
    "auto": true
   },
   "BBCOneScotland.uk": {
-   "src": "mytelly.co.uk|en|2/bbc-one-scotland",
+   "src": "mytelly.co.uk|en|1776/bbc-one-scotland-hd",
    "auto": true
   },
   "BBCOneSouthEast.uk": {
@@ -556,7 +556,7 @@
   "HGTV.uk": {
    "src": "tv24.co.uk|en|hgtv",
    "backup": {
-    "src": "mytelly.co.uk|en|89/hgtv"
+    "src": "player.ee.co.uk|en|dvb://233a..6d60"
    }
   },
   "HGTV.us": {
@@ -6421,7 +6421,7 @@
    "auto": true
   },
   "name:UK-BBCI| BBC ONE SCOTLAND": {
-   "src": "mytelly.co.uk|en|2/bbc-one-scotland",
+   "src": "mytelly.co.uk|en|1776/bbc-one-scotland-hd",
    "auto": true
   },
   "name:UK-BBCI| BBC ONE SOUTH": {
@@ -6446,10 +6446,6 @@
   },
   "name:UK-BBCI| BBC ONE WEST MIDLANDS": {
    "src": "freeview.co.uk|en|64320#4161",
-   "auto": true
-  },
-  "name:UK-BBCI| BBC ONE YORKSHIRE": {
-   "src": "mytelly.co.uk|en|2376/bbc-one-yorkshire-hd",
    "auto": true
   },
   "name:UK-BBCI| BBC PARLIAMENT": {
@@ -7003,7 +6999,7 @@
    "auto": true
   },
   "name:UK| BBC ONE SCOTLAND HEVC": {
-   "src": "mytelly.co.uk|en|2/bbc-one-scotland",
+   "src": "mytelly.co.uk|en|1776/bbc-one-scotland-hd",
    "auto": true
   },
   "name:UK| BBC ONE SOUTH WEST": {
@@ -7031,10 +7027,6 @@
   },
   "name:UK| BBC ONE YORKS": {
    "src": "epgshare01.online|en|UK1#BBC.One.Yorks.HD.uk",
-   "auto": true
-  },
-  "name:UK| BBC ONE YORKSHIRE": {
-   "src": "mytelly.co.uk|en|2376/bbc-one-yorkshire-hd",
    "auto": true
   },
   "name:UK| BBC RADIO 1": {
@@ -7289,10 +7281,7 @@
    "auto": true
   },
   "name:UK| ITV 1 WEST COUNTRY WEST FHD": {
-   "src": "mytelly.co.uk|en|48/itv1-west-country",
-   "backup": {
-    "src": "mytelly.co.uk|en|2044/itv1-west-country-hd"
-   }
+   "src": "mytelly.co.uk|en|48/itv1-west-country"
   },
   "name:UK| ITV 2 ᴴᴰ": {
    "src": "sky.com|en|GB#6532",
@@ -7387,16 +7376,10 @@
    "auto": true
   },
   "name:UK| MTV LIVE FHD": {
-   "src": "tv24.co.uk|en|mtvive-hd-1-l",
-   "backup": {
-    "src": "virgintvgo.virginmedia.com|en|1404"
-   }
+   "src": "tv24.co.uk|en|mtvive-hd-1-l"
   },
   "name:UK| MTV MUSIC": {
-   "src": "tv24.co.uk|en|mtv-music",
-   "backup": {
-    "src": "virgintvgo.virginmedia.com|en|1733"
-   }
+   "src": "tv24.co.uk|en|mtv-music"
   },
   "name:UK| MUTV HEVC FHD": {
    "src": "sky.com|en|GB#1003",
@@ -7587,10 +7570,7 @@
    "auto": true
   },
   "name:UK| SKY REPLAY": {
-   "src": "mytelly.co.uk|en|919/sky-replay",
-   "backup": {
-    "src": "tv24.co.uk|en|sky-2"
-   }
+   "src": "mytelly.co.uk|en|919/sky-replay"
   },
   "name:UK| SKY SHOWCASE": {
    "src": "mytelly.co.uk|en|1355/sky-showcase-hd"

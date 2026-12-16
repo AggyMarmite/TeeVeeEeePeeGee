@@ -239,6 +239,10 @@
   "reason": "empty",
   "since": "2026-12-14"
  },
+ "mytelly.co.uk|en|1776/bbc-one-scotland-hd": {
+  "reason": "empty",
+  "since": "2026-12-16"
+ },
  "mytelly.co.uk|en|1856/rte-one-hd": {
   "reason": "empty",
   "since": "2026-12-14"
@@ -795,6 +799,10 @@
   "reason": "empty",
   "since": "2026-12-15"
  },
+ "virgintvgo.virginmedia.com|en|1383": {
+  "reason": "empty",
+  "since": "2026-12-16"
+ },
  "virgintvgo.virginmedia.com|en|1404": {
   "reason": "empty",
   "since": "2026-12-16"
@@ -822,5 +830,9 @@
  "virgintvgo.virginmedia.com|en|2085": {
   "reason": "empty",
   "since": "2026-12-14"
+ },
+ "virgintvgo.virginmedia.com|en|244": {
+  "reason": "empty",
+  "since": "2026-12-16"
  }
 }

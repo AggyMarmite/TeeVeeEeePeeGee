@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T22:18",
+ "built": "2026-12-16T22:25",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -83,6 +83,12 @@
    "ch": "UK| EUROSPORT 2 HD",
    "src": "Eurosport 2HD · virgintvgo.virginmedia.com UK",
    "score": 79,
+   "auto": false
+  },
+  {
+   "ch": "D+| HGTV",
+   "src": "TLC · player.ee.co.uk",
+   "score": 94,
    "auto": false
   },
   {
@@ -894,12 +900,6 @@
    "src": "WOTV-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
-  },
-  {
-   "ch": "US| ABC 15 FLORENCE SC (WPDE)",
-   "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
-   "score": 89,
-   "auto": true
   }
  ],
  "sharedIds": [
@@ -1074,9 +1074,19 @@
  ],
  "gaps": [
   {
+   "ch": "UK| BBC PARLIAMENT",
+   "hours": 6,
+   "src": "freeview.co.uk"
+  },
+  {
    "ch": "TV| SWERVE COMBAT ᴿᴬᵂ",
    "hours": 5,
    "src": "directv.com"
+  },
+  {
+   "ch": "UK-BBCI| BBC PARLIAMENT",
+   "hours": 6,
+   "src": "freeview.co.uk"
   },
   {
    "ch": "US| PBS HD",
@@ -1116,7 +1126,7 @@
    "+0000": 68
   },
   "player.ee.co.uk": {
-   "+0000": 11
+   "+0000": 12
   },
   "virgintvgo.virginmedia.com": {
    "+0000": 16
@@ -1135,12 +1145,12 @@
    "Thu 01:10 Joins BBC News"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Wed 19:30 Liverpool v Bournemouth: EFL...",
    "Wed 22:25 ITV News at Ten",
    "Wed 23:00 ITV News London",
    "Wed 23:15 Live Free or Die Hard",
    "Thu 01:25 Shop on TV",
-   "Thu 03:00 Tonight"
+   "Thu 03:00 Tonight",
+   "Thu 03:25 Unwind with ITV"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
    "Wed 22:00 Live World Darts Championship",
@@ -1209,10 +1219,10 @@
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1214,
+  "weakMatches": 1215,
   "sharedIds": 22,
   "stale": 1,
-  "gaps": 2,
+  "gaps": 4,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0
