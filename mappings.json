@@ -511,10 +511,18 @@
    "src": "epgshare01.online|en|UK1#Court.TV.uk"
   },
   "CrimeAndInvestigationNetwork.uk": {
-   "src": "tv24.co.uk|en|crime-and-investigation-network"
+   "src": "tv24.co.uk|en|crime-and-investigation-network",
+   "backup": {
+    "src": "mytelly.co.uk|en|1480/crime-investigation-hd",
+    "manual": true
+   }
   },
   "CrimeInvestigation.uk": {
-   "src": "tv24.co.uk|en|crime-and-investigation-network"
+   "src": "tv24.co.uk|en|crime-and-investigation-network",
+   "backup": {
+    "src": "mytelly.co.uk|en|1480/crime-investigation-hd",
+    "manual": true
+   }
   },
   "CSPAN2.us": {
    "src": "epgshare01.online|en|US2#CSPAN2.us2",
@@ -672,7 +680,11 @@
    "auto": true
   },
   "Eurosport 2 HD.uk": {
-   "src": "virgintvgo.virginmedia.com|en|2085"
+   "src": "virgintvgo.virginmedia.com|en|2085",
+   "backup": {
+    "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
+    "manual": true
+   }
   },
   "FaithTV.us": {
    "src": "sky.com|en|GB#4404",
@@ -878,7 +890,10 @@
    }
   },
   "HGTV.uk": {
-   "src": "tv24.co.uk|en|hgtv"
+   "src": "tv24.co.uk|en|hgtv",
+   "backup": {
+    "src": "player.ee.co.uk|en|dvb://233a..6d60"
+   }
   },
   "HGTV.us": {
    "src": "directv.com|en|b7669e3c-2916-4b8c-b40d-6266e791ab57",
@@ -8991,10 +9006,18 @@
    }
   },
   "name:UK| CRIME INVESTIGATION +1": {
-   "src": "tv24.co.uk|en|crime-investigation-network-1"
+   "src": "tv24.co.uk|en|crime-investigation-network-1",
+   "backup": {
+    "src": "mytelly.co.uk|en|1491/crime-investigation-1",
+    "manual": true
+   }
   },
   "name:UK| CRIME INVESTIGATION HEVC FHD": {
-   "src": "tv24.co.uk|en|crime-and-investigation-network"
+   "src": "tv24.co.uk|en|crime-and-investigation-network",
+   "backup": {
+    "src": "mytelly.co.uk|en|1480/crime-investigation-hd",
+    "manual": true
+   }
   },
   "name:UK| DAYSTAR HEVC": {
    "src": "sky.com|en|GB#5541",
@@ -9227,7 +9250,7 @@
    }
   },
   "name:UK| ITV +1 GRANADA": {
-   "src": "tv24.co.uk|en|itv-granada-hd",
+   "src": "tv24.co.uk|en|itv1-granada-hd",
    "offset": 1
   },
   "name:UK| ITV +1 LONDON": {
@@ -9241,7 +9264,11 @@
    }
   },
   "name:UK| ITV 1 WEST COUNTRY WEST FHD": {
-   "src": "mytelly.co.uk|en|48/itv1-west-country"
+   "src": "mytelly.co.uk|en|48/itv1-west-country",
+   "backup": {
+    "src": "mytelly.co.uk|en|2044/itv1-west-country-hd",
+    "manual": true
+   }
   },
   "name:UK| ITV 2 ᴴᴰ": {
    "src": "sky.com|en|GB#6532",
@@ -9306,7 +9333,11 @@
    "src": "player.ee.co.uk|en|dvb://233a..2045"
   },
   "name:UK| ITV MERIDIAN WEST": {
-   "src": "mytelly.co.uk|en|1654/itv1-meridian-hd"
+   "src": "mytelly.co.uk|en|1654/itv1-meridian-hd",
+   "backup": {
+    "src": "mytelly.co.uk|en|42/itv1-meridian",
+    "manual": true
+   }
   },
   "name:UK| ITV QUIZ HD": {
    "src": "sky.com|en|GB#3026",
@@ -9397,10 +9428,18 @@
    }
   },
   "name:UK| MTV LIVE FHD": {
-   "src": "tv24.co.uk|en|mtvive-hd-1-l"
+   "src": "tv24.co.uk|en|mtvive-hd-1-l",
+   "backup": {
+    "src": "virgintvgo.virginmedia.com|en|1404",
+    "manual": true
+   }
   },
   "name:UK| MTV MUSIC": {
-   "src": "tv24.co.uk|en|mtv-music"
+   "src": "tv24.co.uk|en|mtv-music",
+   "backup": {
+    "src": "virgintvgo.virginmedia.com|en|1733",
+    "manual": true
+   }
   },
   "name:UK| MUTV HEVC FHD": {
    "src": "sky.com|en|GB#1003",
@@ -9708,13 +9747,25 @@
    }
   },
   "name:UK| SKY REPLAY": {
-   "src": "mytelly.co.uk|en|919/sky-replay"
+   "src": "mytelly.co.uk|en|919/sky-replay",
+   "backup": {
+    "src": "virgintvgo.virginmedia.com|en|1383",
+    "manual": true
+   }
   },
   "name:UK| SKY SHOWCASE": {
-   "src": "mytelly.co.uk|en|1355/sky-showcase-hd"
+   "src": "mytelly.co.uk|en|1355/sky-showcase-hd",
+   "backup": {
+    "src": "virgintvgo.virginmedia.com|en|1548",
+    "manual": true
+   }
   },
   "name:UK| SKY SHOWCASE HEVC FHD": {
-   "src": "mytelly.co.uk|en|1355/sky-showcase-hd"
+   "src": "mytelly.co.uk|en|1355/sky-showcase-hd",
+   "backup": {
+    "src": "virgintvgo.virginmedia.com|en|1548",
+    "manual": true
+   }
   },
   "name:UK| SKY SPORT MAIN EVENT": {
    "src": "virgintvgo.virginmedia.com|en|2257",
@@ -9852,7 +9903,11 @@
    }
   },
   "name:UK| TALK TV FHD": {
-   "src": "tv24.co.uk|en|talk-tv-hd"
+   "src": "tv24.co.uk|en|talk-tv-hd",
+   "backup": {
+    "src": "freeview.co.uk|en|64257#16406",
+    "manual": true
+   }
   },
   "name:UK| TG4 HD": {
    "src": "sky.com|en|GB#4034",
@@ -10797,6 +10852,13 @@
     "src": "directv.com|en|0ae8d67d-2284-4e26-a2f9-4ba1b2819ff9"
    }
   },
+  "NickJrToo.uk": {
+   "src": "sky.com|en|GB#4340",
+   "auto": true,
+   "backup": {
+    "src": "sky.com|en|GB#5192"
+   }
+  },
   "NickJunior.uk": {
    "src": "sky.com|en|GB#4039",
    "auto": true,
@@ -10983,6 +11045,10 @@
     "src": "directv.com|en|33b33049-4d09-4ad9-8c25-b1862f8a7600"
    }
   },
+  "RTEJr.ie": {
+   "src": "sky.com|en|GB#1256",
+   "auto": true
+  },
   "RTENewsNow.ie": {
    "src": "sky.com|en|GB#2804",
    "auto": true,
@@ -11148,7 +11214,11 @@
    }
   },
   "SkyShowcase.uk": {
-   "src": "mytelly.co.uk|en|1355/sky-showcase-hd"
+   "src": "mytelly.co.uk|en|1355/sky-showcase-hd",
+   "backup": {
+    "src": "virgintvgo.virginmedia.com|en|1548",
+    "manual": true
+   }
   },
   "SkySportsAction.uk": {
    "src": "sky.com|en|GB#1703",
@@ -11296,7 +11366,11 @@
    }
   },
   "TalkTV.uk": {
-   "src": "tv24.co.uk|en|talk-tv-hd"
+   "src": "tv24.co.uk|en|talk-tv-hd",
+   "backup": {
+    "src": "freeview.co.uk|en|64257#16406",
+    "manual": true
+   }
   },
   "Tastemade.us": {
    "src": "epgshare01.online|en|US2#Tastemade.us2",
@@ -11629,13 +11703,21 @@
    }
   },
   "uk.Eurosport 1": {
-   "src": "virgintvgo.virginmedia.com|en|2084"
+   "src": "virgintvgo.virginmedia.com|en|2084",
+   "backup": {
+    "src": "mytelly.co.uk|en|1434/eurosport-1-hd",
+    "manual": true
+   }
   },
   "uk.Eurosport 2": {
    "src": "tv24.co.uk|en|eurosport-2"
   },
   "uk.Eurosport 2 HD": {
-   "src": "virgintvgo.virginmedia.com|en|2085"
+   "src": "virgintvgo.virginmedia.com|en|2085",
+   "backup": {
+    "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
+    "manual": true
+   }
   },
   "uk.GOLD HD": {
    "src": "sky.com|en|GB#6513",
@@ -11654,7 +11736,11 @@
    "auto": true
   },
   "uk.ITV Granada": {
-   "src": "tv24.co.uk|en|itv1-granada"
+   "src": "tv24.co.uk|en|itv1-granada",
+   "backup": {
+    "src": "mytelly.co.uk|en|1655/itv1-granada-hd",
+    "manual": true
+   }
   },
   "uk.MTV HD": {
    "src": "sky.com|en|GB#3831",
