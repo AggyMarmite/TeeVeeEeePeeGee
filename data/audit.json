@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T22:35",
+ "built": "2026-12-16T22:40",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -57,14 +57,14 @@
   },
   {
    "ch": "UK| CRIME INVESTIGATION FHD",
-   "src": "Crime & Investigation · tv24.co.uk",
-   "score": 64,
+   "src": "Crime + Investigation HD · mytelly.co.uk",
+   "score": 62,
    "auto": false
   },
   {
    "ch": "UK| CRIME INVESTIGATION HEVC HD",
-   "src": "Crime & Investigation · tv24.co.uk",
-   "score": 64,
+   "src": "Crime + Investigation HD · mytelly.co.uk",
+   "score": 62,
    "auto": false
   },
   {
@@ -1104,7 +1104,7 @@
    "-0500": 30
   },
   "sky.com": {
-   "+0000": 382
+   "+0000": 383
   },
   "directv.com": {
    "+0000": 263
@@ -1127,12 +1127,12 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Wed 22:30 BBC London",
    "Wed 22:40 The Duchess",
    "Thu 00:20 The Famous Finish Line",
    "Thu 01:05 Weather for the Week Ahead",
    "Thu 01:10 Joins BBC News",
-   "Thu 06:00 Breakfast"
+   "Thu 06:00 Breakfast",
+   "Thu 09:30 Morning Live"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
    "Wed 22:25 ITV News at Ten",
@@ -1209,7 +1209,7 @@
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1213,
+  "weakMatches": 1216,
   "sharedIds": 22,
   "stale": 1,
   "gaps": 2,

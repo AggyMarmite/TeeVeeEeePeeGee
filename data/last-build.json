@@ -1,9 +1,9 @@
 {
- "built": "2026-12-16T22:35",
- "channels": 2380,
- "programmes": 167478,
- "noListings": 39,
- "withLogo": 2006,
+ "built": "2026-12-16T22:40",
+ "channels": 2382,
+ "programmes": 167505,
+ "noListings": 40,
+ "withLogo": 2011,
  "xmlMB": 83.1,
  "gzMB": 10.2,
  "bySite": {
@@ -12,7 +12,7 @@
    4
   ],
   "sky.com": [
-   423,
+   424,
    0
   ],
   "tvinsider.com": [
@@ -29,7 +29,7 @@
   ],
   "tv24.co.uk": [
    0,
-   25
+   22
   ],
   "virgintvgo.virginmedia.com": [
    20,
@@ -41,7 +41,7 @@
   ],
   "mytelly.co.uk": [
    0,
-   7
+   11
   ],
   "dazn.com": [
    9,
@@ -136,7 +136,7 @@
    "US2": {
     "channels": 226,
     "withListings": 226,
-    "programmes": 15407
+    "programmes": 15400
    },
    "US_LOCALS1": {
     "channels": 922,
