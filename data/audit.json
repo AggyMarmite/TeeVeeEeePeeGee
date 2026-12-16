@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T22:25",
+ "built": "2026-12-16T22:28",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -1074,19 +1074,9 @@
  ],
  "gaps": [
   {
-   "ch": "UK| BBC PARLIAMENT",
-   "hours": 6,
-   "src": "freeview.co.uk"
-  },
-  {
    "ch": "TV| SWERVE COMBAT ᴿᴬᵂ",
    "hours": 5,
    "src": "directv.com"
-  },
-  {
-   "ch": "UK-BBCI| BBC PARLIAMENT",
-   "hours": 6,
-   "src": "freeview.co.uk"
   },
   {
    "ch": "US| PBS HD",
@@ -1125,11 +1115,11 @@
   "freeview.co.uk": {
    "+0000": 68
   },
+  "virgintvgo.virginmedia.com": {
+   "+0000": 19
+  },
   "player.ee.co.uk": {
    "+0000": 12
-  },
-  "virgintvgo.virginmedia.com": {
-   "+0000": 16
   },
   "dazn.com": {
    "+0000": 9
@@ -1222,7 +1212,7 @@
   "weakMatches": 1215,
   "sharedIds": 22,
   "stale": 1,
-  "gaps": 4,
+  "gaps": 2,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0
