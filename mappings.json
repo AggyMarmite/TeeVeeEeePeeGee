@@ -508,7 +508,11 @@
    }
   },
   "CourtTV.uk": {
-   "src": "epgshare01.online|en|UK1#Court.TV.uk"
+   "src": "epgshare01.online|en|UK1#Court.TV.uk",
+   "backup": {
+    "src": "tv24.co.uk|en|court-tv",
+    "manual": true
+   }
   },
   "CrimeAndInvestigationNetwork.uk": {
    "src": "tv24.co.uk|en|crime-and-investigation-network",
@@ -892,7 +896,8 @@
   "HGTV.uk": {
    "src": "tv24.co.uk|en|hgtv",
    "backup": {
-    "src": "player.ee.co.uk|en|dvb://233a..6d60"
+    "src": "virgintvgo.virginmedia.com|en|244",
+    "manual": true
    }
   },
   "HGTV.us": {
@@ -9071,7 +9076,11 @@
    }
   },
   "name:UK| EARTHX TV": {
-   "src": "tv24.co.uk|en|earth-x-tv-europe"
+   "src": "tv24.co.uk|en|earth-x-tv-europe",
+   "backup": {
+    "src": "epgshare01.online|en|UK1#EarthxTV.HD.uk",
+    "manual": true
+   }
   },
   "name:UK| EDEN +1": {
    "src": "sky.com|en|GB#2307",
@@ -10022,7 +10031,11 @@
    }
   },
   "name:UK| VIAPLAY XTRA HD": {
-   "src": "tv24.co.uk|en|free-sports"
+   "src": "tv24.co.uk|en|free-sports",
+   "backup": {
+    "src": "tv24.co.uk|en|freesports-hd",
+    "manual": true
+   }
   },
   "name:UK| VIRGIN 1 HEVC FHD": {
    "src": "sky.com|en|GB#3881",
