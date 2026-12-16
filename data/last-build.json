@@ -1,18 +1,18 @@
 {
- "built": "2026-12-16T22:28",
- "channels": 2382,
- "programmes": 168665,
+ "built": "2026-12-16T22:35",
+ "channels": 2380,
+ "programmes": 167478,
  "noListings": 39,
- "withLogo": 2007,
- "xmlMB": 83.7,
- "gzMB": 10.3,
+ "withLogo": 2006,
+ "xmlMB": 83.1,
+ "gzMB": 10.2,
  "bySite": {
   "epgshare01.online": [
    1515,
    4
   ],
   "sky.com": [
-   424,
+   423,
    0
   ],
   "tvinsider.com": [
@@ -36,7 +36,7 @@
    3
   ],
   "player.ee.co.uk": [
-   12,
+   11,
    0
   ],
   "mytelly.co.uk": [
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 325
+    "programmes": 327
    },
    "IE1": {
     "channels": 3,
     "withListings": 3,
-    "programmes": 263
+    "programmes": 262
    },
    "UK1": {
     "channels": 36,
     "withListings": 32,
-    "programmes": 1750
+    "programmes": 1741
    },
    "US2": {
     "channels": 226,
     "withListings": 226,
-    "programmes": 15465
+    "programmes": 15407
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 76921
+    "programmes": 76689
    },
    "US_SPORTS1": {
     "channels": 22,

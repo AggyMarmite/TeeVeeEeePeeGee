@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T22:28",
+ "built": "2026-12-16T22:35",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -83,12 +83,6 @@
    "ch": "UK| EUROSPORT 2 HD",
    "src": "Eurosport 2HD · virgintvgo.virginmedia.com UK",
    "score": 79,
-   "auto": false
-  },
-  {
-   "ch": "D+| HGTV",
-   "src": "TLC · player.ee.co.uk",
-   "score": 94,
    "auto": false
   },
   {
@@ -900,6 +894,12 @@
    "src": "WOTV-DT · epgshare01.online US_LOCALS1 US",
    "score": 89,
    "auto": true
+  },
+  {
+   "ch": "US| ABC 15 FLORENCE SC (WPDE)",
+   "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
+   "score": 89,
+   "auto": true
   }
  ],
  "sharedIds": [
@@ -1068,7 +1068,7 @@
  "stale": [
   {
    "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
-   "hoursAhead": 4,
+   "hoursAhead": 3,
    "src": "directv.com"
   }
  ],
@@ -1104,7 +1104,7 @@
    "-0500": 30
   },
   "sky.com": {
-   "+0000": 383
+   "+0000": 382
   },
   "directv.com": {
    "+0000": 263
@@ -1119,7 +1119,7 @@
    "+0000": 19
   },
   "player.ee.co.uk": {
-   "+0000": 12
+   "+0000": 11
   },
   "dazn.com": {
    "+0000": 9
@@ -1127,12 +1127,12 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Wed 22:00 BBC News at Ten",
    "Wed 22:30 BBC London",
    "Wed 22:40 The Duchess",
    "Thu 00:20 The Famous Finish Line",
    "Thu 01:05 Weather for the Week Ahead",
-   "Thu 01:10 Joins BBC News"
+   "Thu 01:10 Joins BBC News",
+   "Thu 06:00 Breakfast"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
    "Wed 22:25 ITV News at Ten",
@@ -1159,20 +1159,20 @@
    "Thu 00:30 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Wed 22:00 News 4 NY at 5",
    "Wed 22:30 News 4 NY at 5:30",
    "Wed 23:00 News 4 NY at 6",
    "Wed 23:30 NBC Nightly News With Tom Llamas",
    "Thu 00:00 News 4 NY at 7",
-   "Thu 00:30 New York Live Tonight"
+   "Thu 00:30 New York Live Tonight",
+   "Thu 01:00 Frosty the Snowman"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Wed 22:00 Live: SportsCenter",
    "Wed 22:30 Live: Pardon the Interruption",
    "Wed 23:00 Live: SportsCenter",
    "Wed 23:30 Live: NBA Countdown",
    "Thu 00:00 Live: NBA Basketball",
-   "Thu 02:35 Live: NBA Basketball"
+   "Thu 02:35 Live: NBA Basketball",
+   "Thu 05:05 Live: SportsCenter With Scott Van Pelt"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
    "Wed 22:00 Live: The Lead With Jake Tapper",
@@ -1209,7 +1209,7 @@
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1215,
+  "weakMatches": 1213,
   "sharedIds": 22,
   "stale": 1,
   "gaps": 2,

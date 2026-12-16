@@ -878,10 +878,7 @@
    }
   },
   "HGTV.uk": {
-   "src": "tv24.co.uk|en|hgtv",
-   "backup": {
-    "src": "player.ee.co.uk|en|dvb://233a..6d60"
-   }
+   "src": "tv24.co.uk|en|hgtv"
   },
   "HGTV.us": {
    "src": "directv.com|en|b7669e3c-2916-4b8c-b40d-6266e791ab57",
@@ -10800,13 +10797,6 @@
     "src": "directv.com|en|0ae8d67d-2284-4e26-a2f9-4ba1b2819ff9"
    }
   },
-  "NickJrToo.uk": {
-   "src": "sky.com|en|GB#4340",
-   "auto": true,
-   "backup": {
-    "src": "sky.com|en|GB#5192"
-   }
-  },
   "NickJunior.uk": {
    "src": "sky.com|en|GB#4039",
    "auto": true,
@@ -10992,10 +10982,6 @@
    "backup": {
     "src": "directv.com|en|33b33049-4d09-4ad9-8c25-b1862f8a7600"
    }
-  },
-  "RTEJr.ie": {
-   "src": "sky.com|en|GB#1256",
-   "auto": true
   },
   "RTENewsNow.ie": {
    "src": "sky.com|en|GB#2804",
