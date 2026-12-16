@@ -1,7 +1,7 @@
 {
- "built": "2026-12-16T22:06",
+ "built": "2026-12-16T22:09",
  "channels": 2384,
- "programmes": 168736,
+ "programmes": 168719,
  "noListings": 40,
  "withLogo": 2009,
  "xmlMB": 83.6,
@@ -136,7 +136,7 @@
    "US2": {
     "channels": 226,
     "withListings": 226,
-    "programmes": 15478
+    "programmes": 15475
    },
    "US_LOCALS1": {
     "channels": 922,
