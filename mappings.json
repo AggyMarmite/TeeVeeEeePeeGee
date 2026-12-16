@@ -4287,7 +4287,11 @@
    "src": "sky.com|en|GB#1701"
   },
   "name:4K| TNT SPORTS UHD [EVENT]": {
-   "src": "tv24.co.uk|en|bt-sport-uhd-4k"
+   "src": "tv24.co.uk|en|bt-sport-uhd-4k",
+   "backup": {
+    "src": "sky.com|en|GB#1336",
+    "manual": true
+   }
   },
   "name:4K| TNT ULTIMATE 4K+ [LIVE-EVENT]": {
    "src": "player.ee.co.uk|en|http://bds.tv/services/BT_768397"
