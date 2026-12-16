@@ -147,12 +147,14 @@ if (fs.existsSync('work/sources-full.json')) for (const c of JSON.parse(fs.readF
   if (c.logos) srcAlt.set(c.key, c.logos)
 }
 const bySite = {}
+const nameOf = {}
 let total = 0
 for (const [key, m] of Object.entries(mappings).sort()) {
   if (!m || !m.src) continue
   const id = key.startsWith('name:') ? key.slice(5) : key
   const g = groups.get(key)
   const names = g ? g.names : [id]
+  nameOf[key] = names[0]
   const gid = grabmap[m.src]
   const cands = logoCandidates(g && g.logo, icons.get(gid), srcLogos.get(m.src), ...(srcAlt.get(m.src) || []))
   const logo = cands[0] || ''
@@ -200,5 +202,10 @@ fs.writeFileSync('out/guide.xml', xml)
 fs.writeFileSync('out/guide.xml.gz', zlib.gzipSync(xml, { level: 9 }))
 fs.writeFileSync('out/status.json', JSON.stringify({ built: new Date().toISOString(), counts: status, logos }))
 const empty = Object.values(status).filter(n => n === 0).length
+// For the problem report (opens/closes GitHub issues): channels with a match but no listings, and sites that returned nothing
+fs.writeFileSync('data/problems.json', JSON.stringify({
+  noListings: Object.keys(status).filter(k => status[k] === 0).map(k => nameOf[k] || k).sort(),
+  deadSites: Object.entries(bySite).filter(([, [ok, bad]]) => ok === 0 && bad > 0).map(([site, [, bad]]) => `${site} (${bad} channels)`).sort()
+}, null, 1) + '\n')
 fs.writeFileSync('data/last-build.json', JSON.stringify({ built: new Date().toISOString().slice(0, 16), channels: mapped, programmes: total, noListings: empty, withLogo: Object.keys(logos).length, xmlMB: +(Buffer.byteLength(xml) / 1048576).toFixed(1), gzMB: +(fs.statSync('out/guide.xml.gz').size / 1048576).toFixed(1), bySite, epgshare: fs.existsSync('work/epgshare-log.json') ? JSON.parse(read('work/epgshare-log.json')) : null }, null, 1) + '\n')
 console.log(`Guide: ${mapped} channels, ${total} programmes${empty ? `, ${empty} with no listings` : ''}`)

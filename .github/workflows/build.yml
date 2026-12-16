@@ -175,6 +175,7 @@ jobs:
             data/last-build.json
             data/bad-sources.json
             data/audit.json
+            data/problems.json
 
   publish:
     needs: build
@@ -182,6 +183,7 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: write
+      issues: write
       pages: write
       id-token: write
     environment:
@@ -213,3 +215,27 @@ jobs:
 
       - id: deploy
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+
+      - name: Report problems (opens or closes GitHub issues, which email you)
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/report-problems.mjs incoming/data/problems.json
+
+  failed:
+    needs: [channels, build, publish]
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Report failed build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/report-problems.mjs --failed "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
