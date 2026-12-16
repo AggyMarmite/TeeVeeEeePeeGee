@@ -46,8 +46,11 @@ for (const g of groups) {
   const cur = map[g.key]
   if (!cur || !cur.src) continue
   if (cur.backup?.manual && cur.backup.src !== cur.src) continue
-  const best = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 4, exclude: bad })
-    .find(s => s.src.k !== cur.src && s.score >= AUTO_THRESHOLD)
+  // prefer a backup on a different site, so one site going down doesn't take out both
+  const site = k => k.split('|')[0]
+  const cands = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 8, exclude: bad })
+    .filter(s => s.src.k !== cur.src && s.score >= AUTO_THRESHOLD)
+  const best = cands.find(s => site(s.src.k) !== site(cur.src)) || cands[0]
   const backup = best ? { src: best.src.k, ...(best.offset ? { offset: best.offset } : {}) } : undefined
   if (JSON.stringify(backup) === JSON.stringify(cur.backup)) continue
   if (backup) cur.backup = backup
