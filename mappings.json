@@ -7880,7 +7880,7 @@
    }
   },
   "name:UK-BBCI| BBC ONE EAST YORKSHIRE & LINCOLNSHIRE": {
-   "src": null
+   "src": "mytelly.co.uk|en|2375/bbc-one-yorkshire-lincolnshire-hd"
   },
   "name:UK-BBCI| BBC ONE LONDON": {
    "src": "player.ee.co.uk|en|dvb://233a..1044",
@@ -8781,7 +8781,7 @@
    }
   },
   "name:UK| BBC ONE EAST W": {
-   "src": null
+   "src": "sky.com|en|GB#3006"
   },
   "name:UK| BBC ONE NI HEVC": {
    "src": "epgshare01.online|en|UK1#BBC.One.NI.HD.uk",
