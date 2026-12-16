@@ -16,12 +16,26 @@ const skipped = skipMatcher(config.skipGroups)
 let added = 0
 let fixed = 0
 let skippedCount = 0
+let backups = 0
 const groups = groupChannels(channels)
 for (const g of groups) {
   const cur = map[g.key]
   if (!cur && skipped(g)) { skippedCount++; continue }
-  // Your own picks are kept; auto picks are re-checked every run so they improve
-  if (cur && !cur.auto) continue
+  // Your own picks are kept. If yours has no usable listings (empty, moved notice,
+  // foreign, or gone), a backup is used until it works again; your pick stays saved.
+  if (cur && !cur.auto) {
+    if (!cur.src) continue
+    let backup
+    if (!known.has(cur.src)) {
+      const best = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 1, exclude: bad })[0]
+      if (best && best.score >= AUTO_THRESHOLD && best.src.k !== cur.src) backup = { src: best.src.k, ...(best.offset ? { offset: best.offset } : {}) }
+    }
+    if (JSON.stringify(backup) !== JSON.stringify(cur.backup)) {
+      if (backup) { cur.backup = backup; backups++ } else delete cur.backup
+      fixed++
+    }
+    continue
+  }
   const best = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 1, exclude: bad })[0]
   if (!best || best.score < AUTO_THRESHOLD) {
     // an old auto pick that no longer passes today's rules (gone, wrong country, bad listings) is dropped
@@ -43,4 +57,4 @@ if (added || fixed) {
   fs.writeFileSync('mappings.json', JSON.stringify({ version: 1, map: sorted }, null, 1) + '\n')
 }
 const matched = Object.values(map).filter(m => m && m.src).length
-console.log(`Auto-match: ${added} new, ${fixed} re-matched — ${matched}/${groups.length - skippedCount} channels have a guide (${skippedCount} in 24/7, PPV or VOD groups skipped)`)
+console.log(`Auto-match: ${added} new, ${fixed} re-matched, ${backups} backups for your own picks — ${matched}/${groups.length - skippedCount} channels have a guide (${skippedCount} in 24/7, PPV or VOD groups skipped)`)

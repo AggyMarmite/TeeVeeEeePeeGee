@@ -62,6 +62,9 @@ export function safeLogo(url, hosts = DEFAULT_LOGO_HOSTS) {
   }
 }
 
+// The source a build actually uses: your pick, or its backup while your pick has no usable listings
+export const effectiveMatch = m => (m && m.src && m.backup ? { ...m, src: m.backup.src, offset: m.backup.offset } : m)
+
 // Group channels by tvg-id (or by name when there is no tvg-id).
 export function channelKey(ch) {
   return ch.tvgId ? ch.tvgId : 'name:' + ch.name

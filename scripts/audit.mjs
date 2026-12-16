@@ -1,9 +1,9 @@
 // Checks the finished guide for likely mistakes and writes data/audit.json.
 import fs from 'node:fs'
-import { groupChannels, prepareSources, normalizeName, suggest } from '../site/shared.js'
+import { groupChannels, prepareSources, normalizeName, suggest, effectiveMatch } from '../site/shared.js'
 
 const config = JSON.parse(fs.readFileSync('config.json', 'utf8'))
-const map = JSON.parse(fs.readFileSync('mappings.json', 'utf8')).map || {}
+const map = Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('mappings.json', 'utf8')).map || {}).map(([k, m]) => [k, effectiveMatch(m)]))
 const channels = JSON.parse(fs.readFileSync('data/channels.json', 'utf8'))
 const sources = prepareSources(JSON.parse(fs.readFileSync('out/sources.json', 'utf8')))
 const bySrc = new Map(sources.map(s => [s.k, s]))

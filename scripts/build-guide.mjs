@@ -2,11 +2,11 @@
 // source, under YOUR channel's tvg-id (so every app matches it automatically).
 import fs from 'node:fs'
 import zlib from 'node:zlib'
-import { groupChannels, normalizeName, logoCandidates } from '../site/shared.js'
+import { groupChannels, normalizeName, logoCandidates, effectiveMatch } from '../site/shared.js'
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
-const mappings = JSON.parse(fs.readFileSync('mappings.json', 'utf8')).map || {}
+const mappings = Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('mappings.json', 'utf8')).map || {}).map(([k, m]) => [k, effectiveMatch(m)]))
 const channels = JSON.parse(fs.readFileSync('data/channels.json', 'utf8'))
 const groups = new Map(groupChannels(channels).map(g => [g.key, g]))
 const grabmap = fs.existsSync('work/grabmap.json') ? JSON.parse(fs.readFileSync('work/grabmap.json', 'utf8')) : {}
