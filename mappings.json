@@ -554,7 +554,10 @@
    "auto": true
   },
   "HGTV.uk": {
-   "src": "tv24.co.uk|en|hgtv"
+   "src": "tv24.co.uk|en|hgtv",
+   "backup": {
+    "src": "mytelly.co.uk|en|89/hgtv"
+   }
   },
   "HGTV.us": {
    "src": "directv.com|en|b7669e3c-2916-4b8c-b40d-6266e791ab57",
@@ -7286,7 +7289,10 @@
    "auto": true
   },
   "name:UK| ITV 1 WEST COUNTRY WEST FHD": {
-   "src": "mytelly.co.uk|en|48/itv1-west-country"
+   "src": "mytelly.co.uk|en|48/itv1-west-country",
+   "backup": {
+    "src": "mytelly.co.uk|en|2044/itv1-west-country-hd"
+   }
   },
   "name:UK| ITV 2 ᴴᴰ": {
    "src": "sky.com|en|GB#6532",
@@ -7381,10 +7387,16 @@
    "auto": true
   },
   "name:UK| MTV LIVE FHD": {
-   "src": "tv24.co.uk|en|mtvive-hd-1-l"
+   "src": "tv24.co.uk|en|mtvive-hd-1-l",
+   "backup": {
+    "src": "virgintvgo.virginmedia.com|en|1404"
+   }
   },
   "name:UK| MTV MUSIC": {
-   "src": "tv24.co.uk|en|mtv-music"
+   "src": "tv24.co.uk|en|mtv-music",
+   "backup": {
+    "src": "virgintvgo.virginmedia.com|en|1733"
+   }
   },
   "name:UK| MUTV HEVC FHD": {
    "src": "sky.com|en|GB#1003",
@@ -7575,7 +7587,10 @@
    "auto": true
   },
   "name:UK| SKY REPLAY": {
-   "src": "mytelly.co.uk|en|919/sky-replay"
+   "src": "mytelly.co.uk|en|919/sky-replay",
+   "backup": {
+    "src": "tv24.co.uk|en|sky-2"
+   }
   },
   "name:UK| SKY SHOWCASE": {
    "src": "mytelly.co.uk|en|1355/sky-showcase-hd"

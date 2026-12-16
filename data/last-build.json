@@ -1,11 +1,11 @@
 {
- "built": "2026-12-16T22:09",
+ "built": "2026-12-16T22:18",
  "channels": 2384,
- "programmes": 168719,
- "noListings": 40,
+ "programmes": 168362,
+ "noListings": 45,
  "withLogo": 2009,
- "xmlMB": 83.6,
- "gzMB": 10.3,
+ "xmlMB": 83.5,
+ "gzMB": 10.2,
  "bySite": {
   "epgshare01.online": [
    1515,
@@ -29,11 +29,11 @@
   ],
   "tv24.co.uk": [
    0,
-   26
+   24
   ],
   "mytelly.co.uk": [
-   5,
-   7
+   0,
+   12
   ],
   "player.ee.co.uk": [
    11,
@@ -41,7 +41,7 @@
   ],
   "virgintvgo.virginmedia.com": [
    17,
-   3
+   5
   ],
   "dazn.com": [
    9,
@@ -126,17 +126,17 @@
    "IE1": {
     "channels": 3,
     "withListings": 3,
-    "programmes": 262
+    "programmes": 263
    },
    "UK1": {
     "channels": 36,
     "withListings": 32,
-    "programmes": 1754
+    "programmes": 1751
    },
    "US2": {
     "channels": 226,
     "withListings": 226,
-    "programmes": 15475
+    "programmes": 15469
    },
    "US_LOCALS1": {
     "channels": 922,
