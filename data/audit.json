@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T22:40",
+ "built": "2026-12-16T23:04",
  "weakMatches": [
   {
    "ch": "UK| BBC 1 HD",
@@ -57,14 +57,14 @@
   },
   {
    "ch": "UK| CRIME INVESTIGATION FHD",
-   "src": "Crime + Investigation HD · mytelly.co.uk",
-   "score": 62,
+   "src": "Crime & Investigation · tv24.co.uk",
+   "score": 64,
    "auto": false
   },
   {
    "ch": "UK| CRIME INVESTIGATION HEVC HD",
-   "src": "Crime + Investigation HD · mytelly.co.uk",
-   "score": 62,
+   "src": "Crime & Investigation · tv24.co.uk",
+   "score": 64,
    "auto": false
   },
   {
@@ -1074,9 +1074,14 @@
  ],
  "gaps": [
   {
-   "ch": "TV| SWERVE COMBAT ᴿᴬᵂ",
-   "hours": 5,
-   "src": "directv.com"
+   "ch": "UK| BBC PARLIAMENT",
+   "hours": 6,
+   "src": "freeview.co.uk"
+  },
+  {
+   "ch": "UK-BBCI| BBC PARLIAMENT",
+   "hours": 6,
+   "src": "freeview.co.uk"
   },
   {
    "ch": "US| PBS HD",
@@ -1135,76 +1140,76 @@
    "Thu 09:30 Morning Live"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Wed 22:25 ITV News at Ten",
    "Wed 23:00 ITV News London",
    "Wed 23:15 Live Free or Die Hard",
    "Thu 01:25 Shop on TV",
    "Thu 03:00 Tonight",
-   "Thu 03:25 Unwind with ITV"
+   "Thu 03:25 Unwind with ITV",
+   "Thu 03:50 It&apos;s a Wonderful Life"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Wed 22:00 Live World Darts Championship",
    "Wed 23:00 Sky Sports News",
    "Thu 00:00 Live NBA: Wizards @ Celtics",
    "Thu 02:30 Sky Sports News",
    "Thu 03:00 Sky Sports News",
-   "Thu 04:00 Sky Sports News"
+   "Thu 04:00 Sky Sports News",
+   "Thu 05:00 Sky Sports News"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Wed 19:00 Live World Darts Championship",
    "Wed 23:00 Darts Gold: Part v Harrington",
    "Wed 23:15 Darts Gold: Priestley v Deller",
    "Wed 23:30 Wld Champs Final: Taylor v RVB 07&apos;",
    "Thu 00:00 The Rise Of MVG (2013)",
-   "Thu 00:30 World Darts Championship"
+   "Thu 00:30 World Darts Championship",
+   "Thu 04:30 Darts Gold: Taylor v Smith"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Wed 22:30 News 4 NY at 5:30",
    "Wed 23:00 News 4 NY at 6",
    "Wed 23:30 NBC Nightly News With Tom Llamas",
    "Thu 00:00 News 4 NY at 7",
    "Thu 00:30 New York Live Tonight",
-   "Thu 01:00 Frosty the Snowman"
+   "Thu 01:00 Frosty the Snowman",
+   "Thu 01:30 Shrek the Halls"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Wed 22:30 Live: Pardon the Interruption",
    "Wed 23:00 Live: SportsCenter",
    "Wed 23:30 Live: NBA Countdown",
    "Thu 00:00 Live: NBA Basketball",
    "Thu 02:35 Live: NBA Basketball",
-   "Thu 05:05 Live: SportsCenter With Scott Van Pelt"
+   "Thu 05:05 Live: SportsCenter With Scott Van Pelt",
+   "Thu 06:00 Live: SportsCenter With Scott Van Pelt"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Wed 22:00 Live: The Lead With Jake Tapper",
    "Wed 23:00 Live: The Lead With Jake Tapper",
    "Thu 00:00 Live: Erin Burnett OutFront",
    "Thu 01:00 Live: Anderson Cooper 360",
    "Thu 02:00 Live: The Source With Kaitlan Collins",
-   "Thu 03:00 Live: CNN NewsNight With Abby Phillip"
+   "Thu 03:00 Live: CNN NewsNight With Abby Phillip",
+   "Thu 04:00 Laura Coates Live"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Wed 22:00 Off the Clock",
    "Wed 23:00 KTLA 5 News at 3",
    "Thu 00:00 KTLA 5 News at 4",
    "Thu 01:00 KTLA 5 News at 5",
    "Thu 02:00 KTLA 5 News at 6",
-   "Thu 02:30 KTLA 5 News at 6:30"
+   "Thu 02:30 KTLA 5 News at 6:30",
+   "Thu 03:00 KTLA 5 News at 7"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Wed 22:00 New: I Killed a Paedophile",
    "Wed 23:00 Gogglebox Festive Special",
    "Thu 00:30 8 Out of 10 Cats Does Countdown",
    "Thu 01:30 Ramsay&apos;s Kitchen Nightmares USA",
    "Thu 02:25 Sydney Harbour Cops",
-   "Thu 03:20 Sydney Harbour Cops"
+   "Thu 03:20 Sydney Harbour Cops",
+   "Thu 04:15 Sydney Harbour Cops"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Wed 22:00 Have I Got a Bit More News for You",
    "Wed 23:00 Taskmaster",
    "Thu 00:00 Mock the Week",
    "Thu 00:40 Would I Lie To You?",
    "Thu 01:20 Would I Lie To You?",
-   "Thu 02:00 Battle in the Box"
+   "Thu 02:00 Battle in the Box",
+   "Thu 03:00 Top Gear"
   ]
  },
  "doubleEscaped": 0,
@@ -1212,7 +1217,7 @@
   "weakMatches": 1216,
   "sharedIds": 22,
   "stale": 1,
-  "gaps": 2,
+  "gaps": 3,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0
