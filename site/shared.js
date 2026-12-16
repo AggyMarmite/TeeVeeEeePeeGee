@@ -249,7 +249,10 @@ export function suggest(group, sources, opts = {}) {
       }
     }
     if (idBase && src._x && src._x === idBase && src._offset === (names[0].offset || 0)) {
-      best = Math.max(best, 95)
+      // Same guide ID — but only trust it if the names look alike too (the shared
+      // channel list sometimes files one channel under another's ID, e.g. "TLC" as HGTV)
+      const alike = best || names.some(n => dice(src._key, n.key) >= 0.5 || src._key.includes(n.key) || n.key.includes(src._key))
+      best = Math.max(best, alike ? 95 : 60)
     }
     if (!best) continue
     // Prefer UK/English feeds unless the channel itself is e.g. "DE: …"
