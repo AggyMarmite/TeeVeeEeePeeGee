@@ -156,6 +156,7 @@ function filtered() {
     if (S.filter === 'auto' && !m?.auto) return false
     if (S.filter === 'ignored' && !(m && !m.src)) return false
     if (S.filter === 'nologo' && !(m?.src && !S.status.logos?.[g.key] && !isDirtyKey(g.key))) return false
+    if (S.filter === 'backup' && !(m?.backup && !isDirtyKey(g.key))) return false
     if (S.filter === 'nolist' && !(m && cnt === 0 && !isDirtyKey(g.key))) return false
     if (S.filter.startsWith('grp:') && !g.groups.includes(S.filter.slice(4))) return false
     if (!raw) return true
@@ -170,12 +171,14 @@ function renderChips() {
   const auto = S.groups.filter(g => S.mappings[g.key]?.auto).length
   const ignored = S.groups.filter(g => S.mappings[g.key] && !S.mappings[g.key].src).length
   const nolist = S.groups.filter(g => S.mappings[g.key]?.src && S.status.counts?.[g.key] === 0).length
+  const backup = S.groups.filter(g => S.mappings[g.key]?.src && S.mappings[g.key]?.backup).length
   const nologo = S.status.logos ? S.groups.filter(g => S.mappings[g.key]?.src && !S.status.logos[g.key]).length : 0
   const chips = [
     ['unmatched', `Unmatched ${unmatched}`],
     ['matched', `Matched ${matched}`],
     ...(auto ? [['auto', `Auto ${auto}`]] : []),
     ...(nolist ? [['nolist', `⚠ No listings ${nolist}`]] : []),
+    ...(backup ? [['backup', `↪ Backup ${backup}`]] : []),
     ...(ignored ? [['ignored', `No guide ${ignored}`]] : []),
     ...(nologo ? [['nologo', `No logo ${nologo}`]] : []),
     ['all', `All ${total}`]
@@ -200,9 +203,14 @@ function rowHtml(g) {
     const src = S.byKey.get(m.src)
     const cnt = S.status.counts?.[g.key]
     const warn = cnt === 0 && !isDirtyKey(g.key)
+    const onBackup = m.backup && !isDirtyKey(g.key)
     match = src
-      ? `<div class="match ${warn ? 'bad' : 'ok'}">${warn ? '⚠ no listings · ' : m.auto ? '✓ auto · ' : '✓ '}${esc(srcLabel(src))}${offLabel(m.offset)}</div>`
+      ? `<div class="match ${onBackup ? 'none' : warn ? 'bad' : 'ok'}">${onBackup ? '✗ your pick (no listings) · ' : warn ? '⚠ no listings · ' : m.auto ? '✓ auto · ' : '✓ '}${esc(srcLabel(src))}${offLabel(m.offset)}</div>`
       : `<div class="match bad">⚠ source no longer available</div>`
+    if (m.backup && !isDirtyKey(g.key)) {
+      const b = S.byKey.get(m.backup.src)
+      match += `<div class="match backup">↪ using backup: ${esc(b ? srcLabel(b) : m.backup.src.split('|')[0])}${offLabel(m.backup.offset)}</div>`
+    }
   } else {
     const s = sugFor(g)[0]
     match = s
@@ -276,6 +284,7 @@ function openSheet(key) {
   const m = S.mappings[key]
   $('#sheetHead').innerHTML = `<div class="name">${esc(g.names[0])}</div>
     <div class="meta" style="white-space:normal">${g.tvgId ? 'tvg-id ' + esc(g.tvgId) : 'no tvg-id'}${g.names.length > 1 ? ' · also: ' + esc(g.names.slice(1).join(', ')) : ''}</div>
+    ${m?.backup ? `<div class="match backup" style="white-space:normal">↪ Your pick has no listings right now, so the guide is using a backup: ${esc(S.byKey.get(m.backup.src) ? srcLabel(S.byKey.get(m.backup.src)) : m.backup.src)}. Pick a source below to replace it, or leave it and it switches back when your pick works again.</div>` : ''}
     <div class="inline">
       <select id="offSel">${[-2, -1, 0, 1, 2].map(o => `<option value="${o}" ${(m?.offset || 0) === o ? 'selected' : ''}>${o === 0 ? 'No time shift' : (o > 0 ? '+' : '') + o + ' hour' + (Math.abs(o) > 1 ? 's' : '')}</option>`).join('')}</select>
       ${m?.src || !m ? '<button id="clearBtn">No guide</button>' : '<button id="clearBtn">Undo skip</button>'}
