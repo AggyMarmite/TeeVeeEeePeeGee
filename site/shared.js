@@ -139,7 +139,7 @@ export function normalizeName(name) {
   let tokens = s.split(' ').filter(Boolean).map(t => NUM_WORDS[t] || t)
   const filtered = tokens.filter(t => !NOISE.has(t))
   if (filtered.length) tokens = filtered
-  let key = tokens.join('').replace(/([a-z])(fhd|uhd|hd|sd)$/, '$1') // "SkyAnimationHD"
+  let key = tokens.join('').replace(/([a-z])(fhd|uhd|hd|sd)$/, '$1').replace(/([0-9])(fhd|uhd|hd)$/, '$1') // "SkyAnimationHD", "Eurosport 2HD"
   // Sky's abbreviations: "SkySp F1", "SkySpMainEv", "SkySp PL"
   key = key.replace(/^skysp(?!orts)/, 'skysports').replace(/mainev$/, 'mainevent').replace(/^skysportspl$/, 'skysportspremierleague')
   return { key, tokens, offset, cc }
@@ -178,6 +178,23 @@ export function prepareSources(sources) {
     if (/^SkyCinema/.test(xb)) alt.push(normalizeName(xb.replace(/([a-z])([A-Z])/g, '$1 $2')).key)
     const g = n.key.match(/^sky(animation|premiere|action|greats|thriller|family|hits|select|romance|disney|christmas)/)
     if (g) alt.push('skycinema' + n.key.slice(3))
+    // The guide ID often spells the name out where the listing abbreviates it ("Crime+Inv HD" =
+    // CrimePlusInvestigation) — use it as another spelling when the two look related
+    if (xb && !/^SkyCinema/.test(xb)) {
+      const xk = normalizeName(xb.replace(/([a-z0-9])([A-Z])/g, '$1 $2').replace(/([A-Z]+)([A-Z][a-z])/g, '$1 $2')).key
+      if (xk && xk !== n.key && (xk.startsWith(n.key.slice(0, 4)) || dice(xk, n.key) >= 0.5)) alt.push(xk)
+    }
+    // Regional feeds: "ITV1 HD" with feed Granada = "ITV Granada"
+    const feedKey = (src.f || '').toLowerCase().replace(/(hd|sd|plus1)$/, '').replace(/[^a-z0-9]/g, '')
+    if (feedKey && !n.key.endsWith(feedKey)) {
+      alt.push(n.key + feedKey)
+      if (/^itv1/.test(n.key)) alt.push('itv' + n.key.slice(4) + feedKey)
+    }
+    // "Crime + Investigation" / "Crime and Investigation" / "Crime Investigation" are the same channel
+    for (const k of [n.key, ...alt]) {
+      const bare = k.replace(/(plus|and)/g, '')
+      if (bare.length >= 4 && bare !== k && !alt.includes(bare)) alt.push(bare)
+    }
     return { ...src, _alt: alt, _cinema: /^SkyCinema/.test(xb), _key: n.key, _offset: n.offset, _x: tvgBase(src.x), _feed: (src.f || '').toLowerCase(), _call: callSigns(src.n, true)[0] || '' }
   })
 }
