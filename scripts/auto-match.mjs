@@ -13,6 +13,12 @@ const sources = prepareSources(JSON.parse(fs.readFileSync('out/sources.json', 'u
 const bad = new Set(Object.keys(fs.existsSync('data/bad-sources.json') ? JSON.parse(fs.readFileSync('data/bad-sources.json', 'utf8')) : {}))
 const known = new Set(sources.map(s => s.k).filter(k => !bad.has(k)))
 const skipped = skipMatcher(config.skipGroups)
+// Sites to avoid as a main source (config.avoidSites): your picks on them are moved to the best
+// other source, keeping the old pick as their backup in case the site comes back
+const avoidSites = new Set(config.avoidSites || [])
+const siteOf = k => k.split('|')[0]
+const avoid = new Set([...bad, ...sources.map(s => s.k).filter(k => avoidSites.has(siteOf(k)))])
+let moved = 0
 let added = 0
 let fixed = 0
 let skippedCount = 0
@@ -21,9 +27,19 @@ const groups = groupChannels(channels)
 for (const g of groups) {
   const cur = map[g.key]
   if (!cur && skipped(g)) { skippedCount++; continue }
-  // Your own picks are kept; auto picks are re-checked every run so they improve
-  if (cur && !cur.auto) continue
-  const best = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 1, exclude: bad })[0]
+  // Your own picks are kept (unless on an avoided site); auto picks are re-checked every run so they improve
+  if (cur && !cur.auto) {
+    if (cur.src && avoidSites.has(siteOf(cur.src))) {
+      const alt = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 1, exclude: avoid })[0]
+      if (alt && alt.score >= AUTO_THRESHOLD) {
+        map[g.key] = { src: alt.src.k, ...(alt.offset ? { offset: alt.offset } : {}), backup: { src: cur.src, ...(cur.offset ? { offset: cur.offset } : {}), manual: true } }
+        moved++
+        fixed++
+      }
+    }
+    continue
+  }
+  const best = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 1, exclude: avoid })[0]
   if (!best || best.score < AUTO_THRESHOLD) {
     // an old auto pick that no longer passes today's rules (gone, wrong country, bad listings) is dropped
     if (cur && cur.src) {
@@ -63,4 +79,4 @@ if (added || fixed || backups) {
   fs.writeFileSync('mappings.json', JSON.stringify({ version: 1, map: sorted }, null, 1) + '\n')
 }
 const matched = Object.values(map).filter(m => m && m.src).length
-console.log(`Auto-match: ${added} new, ${fixed} re-matched, ${backups} backups updated — ${matched}/${groups.length - skippedCount} channels have a guide (${skippedCount} in 24/7, PPV or VOD groups skipped)`)
+console.log(`Auto-match: ${added} new, ${fixed} re-matched, ${backups} backups updated, ${moved} moved off avoided sites — ${matched}/${groups.length - skippedCount} channels have a guide (${skippedCount} in 24/7, PPV or VOD groups skipped)`)
