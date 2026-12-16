@@ -1,5 +1,6 @@
 name: Build guide
 # Rebuilds every 3 hours (at :23 past), whenever matches or channels change, or on demand (Actions → Run workflow)
+# The playlist itself is downloaded once a day (03:23 UTC), on Refresh guide, or on a manual run
 #
 # Security layout:
 #   channels — the only job that sees your playlist secret; runs no third-party code
@@ -39,13 +40,25 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
+          fetch-depth: 2
 
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
 
+      # Download the playlist only once a day (the 03:23 UTC run), on a manual run,
+      # or when Refresh guide is pressed — other builds reuse the saved channel list
+      - name: Decide whether to download the playlist
+        id: when
+        run: |
+          H=$(date -u +%H)
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then echo "fetch=true" >> "$GITHUB_OUTPUT"
+          elif [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$H" -ge 3 ] && [ "$H" -le 5 ]; then echo "fetch=true" >> "$GITHUB_OUTPUT"
+          elif [ "$GITHUB_EVENT_NAME" = "push" ] && git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -qx data/refresh.json; then echo "fetch=true" >> "$GITHUB_OUTPUT"
+          else echo "fetch=false" >> "$GITHUB_OUTPUT"; echo "Using saved channel list"; fi
+
       - name: Refresh channel list from playlist
-        if: env.HAS_M3U == 'true'
+        if: env.HAS_M3U == 'true' && steps.when.outputs.fetch == 'true'
         continue-on-error: true
         env:
           M3U_URL: ${{ secrets.M3U_URL }}
