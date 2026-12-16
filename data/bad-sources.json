@@ -811,11 +811,19 @@
   "reason": "empty",
   "since": "2026-12-15"
  },
+ "tvinsider.com|en|paramount-plus": {
+  "reason": "empty",
+  "since": "2026-12-16"
+ },
  "tvinsider.com|en|telemundo": {
   "reason": "empty",
   "since": "2026-12-15"
  },
  "virgintvgo.virginmedia.com|en|1383": {
+  "reason": "empty",
+  "since": "2026-12-16"
+ },
+ "virgintvgo.virginmedia.com|en|1397": {
   "reason": "empty",
   "since": "2026-12-16"
  },
@@ -839,6 +847,10 @@
   "reason": "empty",
   "since": "2026-12-16"
  },
+ "virgintvgo.virginmedia.com|en|1895": {
+  "reason": "empty",
+  "since": "2026-12-16"
+ },
  "virgintvgo.virginmedia.com|en|2084": {
   "reason": "empty",
   "since": "2026-12-14"
@@ -847,7 +859,15 @@
   "reason": "empty",
   "since": "2026-12-14"
  },
+ "virgintvgo.virginmedia.com|en|2298": {
+  "reason": "empty",
+  "since": "2026-12-16"
+ },
  "virgintvgo.virginmedia.com|en|244": {
+  "reason": "empty",
+  "since": "2026-12-16"
+ },
+ "virgintvgo.virginmedia.com|en|258": {
   "reason": "empty",
   "since": "2026-12-16"
  }
