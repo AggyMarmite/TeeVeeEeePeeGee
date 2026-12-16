@@ -2,11 +2,12 @@
 // source, under YOUR channel's tvg-id (so every app matches it automatically).
 import fs from 'node:fs'
 import zlib from 'node:zlib'
-import { groupChannels, normalizeName, logoCandidates, effectiveMatch } from '../site/shared.js'
+import { groupChannels, normalizeName, logoCandidates, withEffective } from '../site/shared.js'
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
-const mappings = Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync('mappings.json', 'utf8')).map || {}).map(([k, m]) => [k, effectiveMatch(m)]))
+const effective = fs.existsSync('work/effective.json') ? JSON.parse(fs.readFileSync('work/effective.json', 'utf8')) : {}
+const mappings = withEffective(JSON.parse(fs.readFileSync('mappings.json', 'utf8')).map || {}, effective)
 const channels = JSON.parse(fs.readFileSync('data/channels.json', 'utf8'))
 const groups = new Map(groupChannels(channels).map(g => [g.key, g]))
 const grabmap = fs.existsSync('work/grabmap.json') ? JSON.parse(fs.readFileSync('work/grabmap.json', 'utf8')) : {}
@@ -200,7 +201,7 @@ fs.mkdirSync('out', { recursive: true })
 fs.writeFileSync('work/logo-candidates.json', JSON.stringify(logoCands))
 fs.writeFileSync('out/guide.xml', xml)
 fs.writeFileSync('out/guide.xml.gz', zlib.gzipSync(xml, { level: 9 }))
-fs.writeFileSync('out/status.json', JSON.stringify({ built: new Date().toISOString(), counts: status, logos }))
+fs.writeFileSync('out/status.json', JSON.stringify({ built: new Date().toISOString(), counts: status, logos, backupInUse: Object.keys(effective).filter(k => effective[k].onBackup && status[k] > 0) }))
 const empty = Object.values(status).filter(n => n === 0).length
 // For the problem report (opens/closes GitHub issues): channels with a match but no listings, and sites that returned nothing
 fs.writeFileSync('data/problems.json', JSON.stringify({

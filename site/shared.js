@@ -62,8 +62,10 @@ export function safeLogo(url, hosts = DEFAULT_LOGO_HOSTS) {
   }
 }
 
-// The source a build actually uses: your pick, or its backup while your pick has no usable listings
-export const effectiveMatch = m => (m && m.src && m.backup ? { ...m, src: m.backup.src, offset: m.backup.offset } : m)
+// The source a build actually uses for each channel (main or backup), decided by make-grab-list
+export function withEffective(map, effective) {
+  return Object.fromEntries(Object.entries(map).map(([k, m]) => [k, effective && effective[k] ? { ...m, src: effective[k].src, offset: effective[k].offset } : m]))
+}
 
 // Group channels by tvg-id (or by name when there is no tvg-id).
 export function channelKey(ch) {

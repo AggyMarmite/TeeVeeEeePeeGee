@@ -130,6 +130,7 @@ function sugFor(g) {
   return S.sugCache.get(g.key)
 }
 const dirty = () => JSON.stringify(S.mappings) !== S.saved
+const inUse = k => (S.status.backupInUse || []).includes(k) && !isDirtyKey(k)
 const isDirtyKey = k => JSON.stringify(S.mappings[k] || null) !== JSON.stringify(JSON.parse(S.saved)[k] || null)
 function srcLabel(src) {
   const site = src.s.replace(/^(www\.|player\.)/, '')
@@ -156,7 +157,7 @@ function filtered() {
     if (S.filter === 'auto' && !m?.auto) return false
     if (S.filter === 'ignored' && !(m && !m.src)) return false
     if (S.filter === 'nologo' && !(m?.src && !S.status.logos?.[g.key] && !isDirtyKey(g.key))) return false
-    if (S.filter === 'backup' && !(m?.backup && !isDirtyKey(g.key))) return false
+    if (S.filter === 'backup' && !inUse(g.key)) return false
     if (S.filter === 'nolist' && !(m && cnt === 0 && !isDirtyKey(g.key))) return false
     if (S.filter.startsWith('grp:') && !g.groups.includes(S.filter.slice(4))) return false
     if (!raw) return true
@@ -171,14 +172,14 @@ function renderChips() {
   const auto = S.groups.filter(g => S.mappings[g.key]?.auto).length
   const ignored = S.groups.filter(g => S.mappings[g.key] && !S.mappings[g.key].src).length
   const nolist = S.groups.filter(g => S.mappings[g.key]?.src && S.status.counts?.[g.key] === 0).length
-  const backup = S.groups.filter(g => S.mappings[g.key]?.src && S.mappings[g.key]?.backup).length
+  const backup = S.groups.filter(g => S.mappings[g.key]?.src && inUse(g.key)).length
   const nologo = S.status.logos ? S.groups.filter(g => S.mappings[g.key]?.src && !S.status.logos[g.key]).length : 0
   const chips = [
     ['unmatched', `Unmatched ${unmatched}`],
     ['matched', `Matched ${matched}`],
     ...(auto ? [['auto', `Auto ${auto}`]] : []),
     ...(nolist ? [['nolist', `⚠ No listings ${nolist}`]] : []),
-    ...(backup ? [['backup', `↪ Backup ${backup}`]] : []),
+    ...(backup ? [['backup', `↪ On backup ${backup}`]] : []),
     ...(ignored ? [['ignored', `No guide ${ignored}`]] : []),
     ...(nologo ? [['nologo', `No logo ${nologo}`]] : []),
     ['all', `All ${total}`]
@@ -203,13 +204,16 @@ function rowHtml(g) {
     const src = S.byKey.get(m.src)
     const cnt = S.status.counts?.[g.key]
     const warn = cnt === 0 && !isDirtyKey(g.key)
-    const onBackup = m.backup && !isDirtyKey(g.key)
+    const onBackup = m.backup && inUse(g.key)
     match = src
       ? `<div class="match ${onBackup ? 'none' : warn ? 'bad' : 'ok'}">${onBackup ? '✗ your pick (no listings) · ' : warn ? '⚠ no listings · ' : m.auto ? '✓ auto · ' : '✓ '}${esc(srcLabel(src))}${offLabel(m.offset)}</div>`
       : `<div class="match bad">⚠ source no longer available</div>`
-    if (m.backup && !isDirtyKey(g.key)) {
+    if (m.backup) {
       const b = S.byKey.get(m.backup.src)
-      match += `<div class="match backup">↪ using backup: ${esc(b ? srcLabel(b) : m.backup.src.split('|')[0])}${offLabel(m.backup.offset)}</div>`
+      const label = esc(b ? srcLabel(b) : m.backup.src.split('|')[0]) + offLabel(m.backup.offset)
+      match += onBackup
+        ? `<div class="match backup">↪ using backup: ${label}</div>`
+        : `<div class="match none">Backup${m.backup.manual ? ' (yours)' : ''}: ${label}</div>`
     }
   } else {
     const s = sugFor(g)[0]
@@ -278,16 +282,20 @@ function setupHtml(noChannels) {
 
 // ---------- sheet ----------
 let sheetKey = null
-function openSheet(key) {
+let sheetSlot = 'main'
+function openSheet(key, slot = 'main') {
   sheetKey = key
+  sheetSlot = S.mappings[key]?.src ? slot : 'main'
   const g = S.groups.find(x => x.key === key)
   const m = S.mappings[key]
   $('#sheetHead').innerHTML = `<div class="name">${esc(g.names[0])}</div>
     <div class="meta" style="white-space:normal">${g.tvgId ? 'tvg-id ' + esc(g.tvgId) : 'no tvg-id'}${g.names.length > 1 ? ' · also: ' + esc(g.names.slice(1).join(', ')) : ''}</div>
-    ${m?.backup ? `<div class="match backup" style="white-space:normal">↪ Your pick has no listings right now, so the guide is using a backup: ${esc(S.byKey.get(m.backup.src) ? srcLabel(S.byKey.get(m.backup.src)) : m.backup.src)}. Pick a source below to replace it, or leave it and it switches back when your pick works again.</div>` : ''}
+    ${m?.src && inUse(key) ? `<div class="match backup" style="white-space:normal">↪ The main source has no listings right now, so the guide is using the backup. It switches back when the main source works again.</div>` : ''}
+    ${m?.src ? `<div class="seg"><button data-slot="main" class="${sheetSlot === 'main' ? 'on' : ''}">Main guide</button><button data-slot="backup" class="${sheetSlot === 'backup' ? 'on' : ''}">Backup${m.backup ? '' : ' (none)'}</button></div>` : ''}
+    ${m?.src && sheetSlot === 'backup' ? `<div class="meta" style="white-space:normal;margin-top:6px">Used whenever the main source has no listings. ${m.backup?.manual ? 'You chose this one.' : 'Picked automatically — choose one below to set your own.'}</div>` : ''}
     <div class="inline">
-      <select id="offSel">${[-2, -1, 0, 1, 2].map(o => `<option value="${o}" ${(m?.offset || 0) === o ? 'selected' : ''}>${o === 0 ? 'No time shift' : (o > 0 ? '+' : '') + o + ' hour' + (Math.abs(o) > 1 ? 's' : '')}</option>`).join('')}</select>
-      ${m?.src || !m ? '<button id="clearBtn">No guide</button>' : '<button id="clearBtn">Undo skip</button>'}
+      <select id="offSel">${[-2, -1, 0, 1, 2].map(o => `<option value="${o}" ${((sheetSlot === 'backup' ? m?.backup?.offset : m?.offset) || 0) === o ? 'selected' : ''}>${o === 0 ? 'No time shift' : (o > 0 ? '+' : '') + o + ' hour' + (Math.abs(o) > 1 ? 's' : '')}</option>`).join('')}</select>
+      ${sheetSlot === 'backup' ? (m?.backup?.manual ? '<button id="autoBackupBtn">Pick automatically</button>' : '') : m?.src || !m ? '<button id="clearBtn">No guide</button>' : '<button id="clearBtn">Undo skip</button>'}
       <button class="ghost" id="closeBtn">Done</button>
     </div>
     <input type="search" id="sq" placeholder="Search all guide sources…" style="margin-top:8px" autocomplete="off">`
@@ -296,6 +304,15 @@ function openSheet(key) {
   $('#sheetBg').classList.add('open')
   $('#sq').addEventListener('input', e => renderSheetBody(e.target.value))
   $('#offSel').addEventListener('change', e => {
+    if (sheetSlot === 'backup') {
+      const b = S.mappings[key]?.backup
+      if (b) {
+        const off = Number(e.target.value)
+        S.mappings[key] = { ...S.mappings[key], backup: { src: b.src, ...(off ? { offset: off } : {}), manual: true } }
+        afterChange()
+      }
+      return
+    }
     if (S.mappings[key]?.src) {
       const { auto, ...rest } = S.mappings[key]
       S.mappings[key] = { ...rest, offset: Number(e.target.value) }
@@ -303,7 +320,15 @@ function openSheet(key) {
     }
   })
   $('#closeBtn').onclick = closeSheet
-  $('#clearBtn').onclick = () => {
+  $('#sheetHead').querySelectorAll('[data-slot]').forEach(b => (b.onclick = () => openSheet(key, b.dataset.slot)))
+  if ($('#autoBackupBtn')) $('#autoBackupBtn').onclick = () => {
+    const { backup, ...rest } = S.mappings[key]
+    S.mappings[key] = rest
+    afterChange()
+    closeSheet()
+    toast('A backup will be picked at the next build')
+  }
+  if ($('#clearBtn')) $('#clearBtn').onclick = () => {
     if (m && !m.src) delete S.mappings[key]
     else S.mappings[key] = { src: null }
     afterChange()
@@ -313,13 +338,14 @@ function openSheet(key) {
 function renderSheetBody(q) {
   const g = S.groups.find(x => x.key === sheetKey)
   const m = S.mappings[sheetKey]
-  const opt = (src, extra = '', off = null) => `<div class="opt ${m?.src === src.k ? 'cur' : ''}" data-src="${esc(src.k)}" ${off != null ? `data-off="${off}"` : ''}>
+  const opt = (src, extra = '', off = null) => `<div class="opt ${(sheetSlot === 'backup' ? m?.backup?.src : m?.src) === src.k ? 'cur' : ''}" data-src="${esc(src.k)}" ${off != null ? `data-off="${off}"` : ''}>
     <div class="body"><div class="name">${esc(src.n)}</div><div class="meta">${esc(src.s)}${src.r ? ' · ' + esc(src.r) : ''}${src.x ? ' · ' + esc(src.x) : ''}</div></div>
     <div class="score">${extra}</div></div>`
   let html = ''
   if (!q.trim()) {
-    if (m && S.byKey.get(m.src)) html += `<div class="sec">Current</div>` + opt(S.byKey.get(m.src), '✓')
-    const sugs = sugFor(g)
+    const curKey = sheetSlot === 'backup' ? m?.backup?.src : m?.src
+    if (curKey && S.byKey.get(curKey)) html += `<div class="sec">${sheetSlot === 'backup' ? 'Current backup' : 'Current'}</div>` + opt(S.byKey.get(curKey), '✓')
+    const sugs = sugFor(g).filter(s => sheetSlot !== 'backup' || s.src.k !== m?.src)
     html += `<div class="sec">Suggestions</div>` + (sugs.length
       ? sugs.map(s => opt(s.src, (s.offset ? `+${s.offset}h · ` : '') + Math.round(Math.min(s.score, 100)) + '%', s.offset)).join('')
       : `<div class="meta" style="padding:6px 2px">No close matches — search below.</div>`)
@@ -509,7 +535,15 @@ $('#sheetBody').addEventListener('click', e => {
   if (!o || !sheetKey || sheetKey === '__menu') return
   const sel = Number($('#offSel')?.value || 0)
   const off = o.dataset.off != null ? Number(o.dataset.off) : sel
-  S.mappings[sheetKey] = off ? { src: o.dataset.src, offset: off } : { src: o.dataset.src }
+  const cur = S.mappings[sheetKey]
+  if (sheetSlot === 'backup' && cur?.src) {
+    if (o.dataset.src === cur.src) return toast('That is already the main guide')
+    S.mappings[sheetKey] = { ...cur, backup: { src: o.dataset.src, ...(off ? { offset: off } : {}), manual: true } }
+  } else {
+    // a backup you chose yourself is kept when you change the main guide
+    const keep = cur?.backup?.manual && cur.backup.src !== o.dataset.src ? { backup: cur.backup } : {}
+    S.mappings[sheetKey] = { src: o.dataset.src, ...(off ? { offset: off } : {}), ...keep }
+  }
   afterChange()
   closeSheet()
 })

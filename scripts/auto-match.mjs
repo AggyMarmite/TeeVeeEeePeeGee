@@ -21,21 +21,8 @@ const groups = groupChannels(channels)
 for (const g of groups) {
   const cur = map[g.key]
   if (!cur && skipped(g)) { skippedCount++; continue }
-  // Your own picks are kept. If yours has no usable listings (empty, moved notice,
-  // foreign, or gone), a backup is used until it works again; your pick stays saved.
-  if (cur && !cur.auto) {
-    if (!cur.src) continue
-    let backup
-    if (!known.has(cur.src)) {
-      const best = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 1, exclude: bad })[0]
-      if (best && best.score >= AUTO_THRESHOLD && best.src.k !== cur.src) backup = { src: best.src.k, ...(best.offset ? { offset: best.offset } : {}) }
-    }
-    if (JSON.stringify(backup) !== JSON.stringify(cur.backup)) {
-      if (backup) { cur.backup = backup; backups++ } else delete cur.backup
-      fixed++
-    }
-    continue
-  }
+  // Your own picks are kept; auto picks are re-checked every run so they improve
+  if (cur && !cur.auto) continue
   const best = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 1, exclude: bad })[0]
   if (!best || best.score < AUTO_THRESHOLD) {
     // an old auto pick that no longer passes today's rules (gone, wrong country, bad listings) is dropped
@@ -52,9 +39,25 @@ for (const g of groups) {
   cur ? fixed++ : added++
 }
 
-if (added || fixed) {
+// Every matched channel gets a backup source, used whenever its main source has
+// no usable listings. A backup you chose yourself (manual) is kept; otherwise the
+// next-best match is picked automatically and refreshed each run.
+for (const g of groups) {
+  const cur = map[g.key]
+  if (!cur || !cur.src) continue
+  if (cur.backup?.manual && cur.backup.src !== cur.src) continue
+  const best = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 4, exclude: bad })
+    .find(s => s.src.k !== cur.src && s.score >= AUTO_THRESHOLD)
+  const backup = best ? { src: best.src.k, ...(best.offset ? { offset: best.offset } : {}) } : undefined
+  if (JSON.stringify(backup) === JSON.stringify(cur.backup)) continue
+  if (backup) cur.backup = backup
+  else delete cur.backup
+  backups++
+}
+
+if (added || fixed || backups) {
   const sorted = Object.fromEntries(Object.entries(map).sort(([a], [b]) => a.localeCompare(b)))
   fs.writeFileSync('mappings.json', JSON.stringify({ version: 1, map: sorted }, null, 1) + '\n')
 }
 const matched = Object.values(map).filter(m => m && m.src).length
-console.log(`Auto-match: ${added} new, ${fixed} re-matched, ${backups} backups for your own picks — ${matched}/${groups.length - skippedCount} channels have a guide (${skippedCount} in 24/7, PPV or VOD groups skipped)`)
+console.log(`Auto-match: ${added} new, ${fixed} re-matched, ${backups} backups updated — ${matched}/${groups.length - skippedCount} channels have a guide (${skippedCount} in 24/7, PPV or VOD groups skipped)`)
