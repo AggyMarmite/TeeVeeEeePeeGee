@@ -50,7 +50,8 @@ for (const g of groups) {
     continue
   }
   const next = { src: best.src.k, ...(best.offset ? { offset: best.offset } : {}), auto: true }
-  if (JSON.stringify(next) === JSON.stringify(cur)) continue
+  if (cur && cur.src === next.src && (cur.offset || 0) === (next.offset || 0)) continue // unchanged (backup handled below)
+  if (cur?.backup?.manual) next.backup = cur.backup
   map[g.key] = next
   cur ? fixed++ : added++
 }

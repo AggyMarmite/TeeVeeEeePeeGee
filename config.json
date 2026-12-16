@@ -4,12 +4,12 @@
     "virgintvgo.virginmedia.com",
     "freeview.co.uk",
     "epgshare01.online",
-    "tv24.co.uk",
-    "mytelly.co.uk",
     "player.ee.co.uk",
     "dazn.com",
     "directv.com",
-    "tvinsider.com"
+    "tvinsider.com",
+    "tv24.co.uk",
+    "mytelly.co.uk"
   ],
   "skyRegions": [
     "GB",
@@ -80,6 +80,7 @@
     "tvprofil.net"
   ],
   "avoidSites": [
-    "tv24.co.uk"
+    "tv24.co.uk",
+    "mytelly.co.uk"
   ]
 }
