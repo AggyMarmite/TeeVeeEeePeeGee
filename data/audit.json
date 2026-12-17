@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T18:04",
+ "built": "2026-12-17T22:22",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -906,21 +906,26 @@
  "stale": [
   {
    "ch": "TV| BIG TEN NETWORK OVERFLOW 2 ᴿᴬᵂ",
-   "hoursAhead": 17,
+   "hoursAhead": 13,
    "src": "directv.com"
   },
   {
    "ch": "TV| BIG TEN NETWORK OVERFLOW 3 ᴿᴬᵂ",
-   "hoursAhead": 17,
+   "hoursAhead": 13,
    "src": "directv.com"
   },
   {
    "ch": "TV| BIG TEN NETWORK OVERFLOW 4 ᴿᴬᵂ",
-   "hoursAhead": 17,
+   "hoursAhead": 13,
    "src": "directv.com"
   }
  ],
  "gaps": [
+  {
+   "ch": "TV| ESPN+ 1 ᴿᴬᵂ",
+   "hours": 7,
+   "src": "directv.com"
+  },
   {
    "ch": "IR| RTE JUNIOR",
    "hours": 5,
@@ -980,123 +985,120 @@
   },
   "dazn.com": {
    "+0000": 9
-  },
-  "mytelly.co.uk": {
-   "+0000": 2
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Thu 18:00 BBC News at Six",
-   "Thu 18:30 BBC London",
-   "Thu 19:00 The One Show",
-   "Thu 19:30 EastEnders",
-   "Thu 20:00 MasterChef: The Professionals",
-   "Thu 21:00 Shetland"
+   "Thu 22:00 BBC News at Ten",
+   "Thu 22:30 BBC London",
+   "Thu 22:40 The Departed",
+   "Fri 01:00 Weather for the Week Ahead",
+   "Fri 01:05 Joins BBC News",
+   "Fri 06:00 Breakfast"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Thu 18:00 ITV News London",
-   "Thu 18:30 ITV Evening News",
    "Thu 19:30 Fleetwood Town v Everton: EFL...",
    "Thu 22:25 ITV News at Ten",
    "Thu 23:00 ITV News London",
-   "Thu 23:15 Accidental Tourist"
+   "Thu 23:15 Accidental Tourist",
+   "Fri 00:10 Shop on TV",
+   "Fri 03:00 The Last to Disappear"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Thu 18:00 Live: The Premier League Show",
    "Thu 19:00 Live EFL Cup: Fleetwood v Everton",
    "Thu 22:30 Paper Talk",
    "Thu 23:00 Sky Sports News",
    "Fri 00:00 Live NFL 49ers @ Chargers",
-   "Fri 05:15 Sky Sports News"
+   "Fri 05:15 Sky Sports News",
+   "Fri 06:00 Sky Sports News"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Thu 18:00 World Darts Championship Hlts",
    "Thu 19:00 Live World Darts Championship",
    "Thu 23:00 Darts Gold: Taylor v Smith",
    "Thu 23:15 Darts Gold: Lewis v Anderson",
    "Thu 23:30 PDC Classics 2023",
-   "Fri 00:00 Gary Anderson: Back2Back Champion"
+   "Fri 00:00 Gary Anderson: Back2Back Champion",
+   "Fri 00:30 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Thu 18:00 Dateline",
-   "Thu 19:00 NBC News Daily",
-   "Thu 20:00 Live: News Zone",
-   "Thu 21:00 News 4 NY at 4",
-   "Thu 21:30 News 4 NY at 4:30",
-   "Thu 22:00 News 4 NY at 5"
+   "Thu 22:00 News 4 NY at 5",
+   "Thu 22:30 News 4 NY at 5:30",
+   "Thu 23:00 News 4 NY at 6",
+   "Thu 23:30 NBC Nightly News With Tom Llamas",
+   "Fri 00:00 News 4 NY at 7",
+   "Fri 00:30 New York Live Tonight"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Thu 17:00 Live: The Pat McAfee Show",
-   "Thu 19:00 Live: Big Day With Peter Schrager",
-   "Thu 20:00 Live: NBA Today",
-   "Thu 21:00 NFL Live",
    "Thu 22:00 Live: SportsCenter",
-   "Thu 22:30 Live: Pardon the Interruption"
+   "Thu 22:30 Live: Pardon the Interruption",
+   "Thu 23:00 Live: SportsCenter",
+   "Thu 23:30 Live: Women&apos;s College Volleyball",
+   "Fri 01:30 Live: NCAA Women&apos;s Volleyball Studio",
+   "Fri 02:00 Live: Women&apos;s College Volleyball"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Thu 18:00 Live: CNN News Central",
-   "Thu 19:00 Live: CNN News Central",
-   "Thu 20:00 Live: CNN News Central",
-   "Thu 21:00 Live: The Arena With Kasie Hunt",
    "Thu 22:00 Live: The Lead With Jake Tapper",
-   "Thu 23:00 Live: The Lead With Jake Tapper"
+   "Thu 23:00 Live: The Lead With Jake Tapper",
+   "Fri 00:00 Live: Erin Burnett OutFront",
+   "Fri 01:00 Live: Anderson Cooper 360",
+   "Fri 02:00 Live: The Source With Kaitlan Collins",
+   "Fri 03:00 Live: CNN NewsNight With Abby Phillip"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Thu 18:00 KTLA 5 Morning News at 10",
-   "Thu 19:00 KTLA 5 Morning News at 11",
-   "Thu 20:00 KTLA 5 News at Noon",
-   "Thu 21:00 KTLA 5 News at 1",
    "Thu 22:00 Off the Clock",
-   "Thu 23:00 KTLA 5 News at 3"
+   "Thu 23:00 KTLA 5 News at 3",
+   "Fri 00:00 KTLA 5 News at 4",
+   "Fri 01:00 KTLA 5 News at 5",
+   "Fri 02:00 KTLA 5 News at 6",
+   "Fri 02:30 KTLA 5 News at 6:30"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Thu 18:00 Kirstie&apos;s Handmade Christmas",
-   "Thu 19:00 A Place in the Sun",
-   "Thu 20:00 Channel 4 News",
-   "Thu 21:00 New: Aldi: The Next Big Seller...",
    "Thu 22:00 New: Epstein: Secrets, Power...",
-   "Thu 22:50 New: Epstein: Secrets, Power..."
+   "Thu 22:50 New: Epstein: Secrets, Power...",
+   "Thu 23:40 Gogglebox",
+   "Fri 00:45 Top Guns: Inside the RAF",
+   "Fri 01:45 Ramsay&apos;s Kitchen Nightmares USA",
+   "Fri 02:35 I&apos;m Your Man"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Thu 18:00 Rick Stein&apos;s Road to Mexico",
-   "Thu 19:00 Hairy Bikers&apos; Best of British",
-   "Thu 20:00 Would I Lie To You?",
-   "Thu 20:40 Would I Lie To You?",
-   "Thu 21:20 Would I Lie To You?",
-   "Thu 22:00 QI XL"
+   "Thu 22:00 QI XL",
+   "Thu 23:00 Have I Got a Bit More News for You",
+   "Fri 00:00 Taskmaster",
+   "Fri 01:00 Mock the Week",
+   "Fri 01:40 Would I Lie To You?",
+   "Fri 02:20 Would I Lie To You?"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Thu 17:00 Agatha Raisin",
-   "Thu 19:00 Rob & Romesh Vs Lapland",
-   "Thu 20:00 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
    "Thu 21:00 Mission: Impossible - Rogue Nation",
    "Thu 23:20 Josh Widdicombe: Not My Cup...",
-   "Fri 00:35 A Very Brassic Christmas"
+   "Fri 00:35 A Very Brassic Christmas",
+   "Fri 02:00 New: Sports Funniest Moments 2026",
+   "Fri 04:00 New: Good Girls",
+   "Fri 05:00 S.W.A.T."
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Thu 17:00 Agatha Raisin",
-   "Thu 19:00 Rob & Romesh Vs Lapland",
-   "Thu 20:00 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
    "Thu 21:00 Mission: Impossible - Rogue Nation",
    "Thu 23:20 Josh Widdicombe: Not My Cup...",
-   "Fri 00:35 A Very Brassic Christmas"
+   "Fri 00:35 A Very Brassic Christmas",
+   "Fri 02:00 New: Sports Funniest Moments 2026",
+   "Fri 04:00 New: Good Girls",
+   "Fri 05:00 S.W.A.T."
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Thu 17:00 Agatha Raisin",
-   "Thu 19:00 Rob & Romesh Vs Lapland",
-   "Thu 20:00 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
    "Thu 21:00 Mission: Impossible - Rogue Nation",
    "Thu 23:20 Josh Widdicombe: Not My Cup...",
-   "Fri 00:35 A Very Brassic Christmas"
+   "Fri 00:35 A Very Brassic Christmas",
+   "Fri 02:00 New: Sports Funniest Moments 2026",
+   "Fri 04:00 New: Good Girls",
+   "Fri 05:00 S.W.A.T."
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Thu 18:00 Come Dine with Me",
-   "Thu 18:30 Come Dine with Me",
-   "Thu 19:00 Aldi: The Next Big Seller",
-   "Thu 20:00 Our Scottish Hotel",
-   "Thu 21:00 24 Hours in Police Custody",
-   "Thu 22:00 I Killed a Paedophile"
+   "Thu 22:00 I Killed a Paedophile",
+   "Thu 23:00 The Pope&apos;s Exorcist",
+   "Fri 01:00 Prue and Sandi&apos;s South African...",
+   "Fri 02:00 Nordic Train at Christmas",
+   "Fri 03:00 Gogglebox",
+   "Fri 04:00 Gogglebox"
   ]
  },
  "doubleEscaped": 0,
@@ -1104,7 +1106,7 @@
   "weakMatches": 1236,
   "sharedIds": 0,
   "stale": 3,
-  "gaps": 2,
+  "gaps": 3,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 1
