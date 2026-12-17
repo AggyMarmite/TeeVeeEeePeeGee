@@ -182,6 +182,7 @@ jobs:
             data/bad-sources.json
             data/audit.json
             data/problems.json
+            data/no-listings.json
 
   publish:
     needs: build
@@ -210,7 +211,7 @@ jobs:
           cp incoming/data/*.json data/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/channels.json data/last-build.json data/bad-sources.json data/audit.json mappings.json
+          git add data/channels.json data/last-build.json data/bad-sources.json data/audit.json data/no-listings.json mappings.json
           if ! git diff --cached --quiet; then
             git commit -m "Guide update"
             git pull --rebase --autostash || true

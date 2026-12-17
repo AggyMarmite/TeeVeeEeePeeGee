@@ -84,5 +84,14 @@
   "avoidSites": [
     "tv24.co.uk",
     "mytelly.co.uk"
+  ],
+  "closed": [
+    "Sky Showcase",
+    "Sky Replay",
+    "HGTV",
+    "CITV",
+    "Disney Channel",
+    "RT UK",
+    "Talk TV"
   ]
 }

@@ -30,21 +30,21 @@ async function gh(method, path, body) {
 }
 
 const MARK = /<!-- items:(.*?) -->/s
-const bodyFor = (intro, items, extra = '') =>
-  `${ping} ${intro}\n\n${items.map(i => `- ${i}`).join('\n')}\n${extra}\n<!-- items:${JSON.stringify(items)} -->\n${PINGED}\n\n_This issue updates itself after each build and closes when everything is fixed._`
+const bodyFor = (intro, items, extra = '', quiet = false) =>
+  `${quiet ? '' : ping + ' '}${intro}\n\n${items.map(i => `- ${i}`).join('\n')}\n${extra}\n<!-- items:${JSON.stringify(items)} -->\n${PINGED}\n\n_This issue updates itself after each build and closes when everything is fixed._`
 
-async function sync(title, intro, items, extra) {
+async function sync(title, intro, items, extra, quiet = false) {
   const open = (await gh('GET', `/issues?state=open&labels=${LABEL}&per_page=100`)).filter(i => i.title === title)
   const issue = open[0]
   if (!items.length) {
     if (issue) {
-      await gh('POST', `/issues/${issue.number}/comments`, { body: `${ping} All fixed ✅` })
+      if (!quiet) await gh('POST', `/issues/${issue.number}/comments`, { body: `${ping} All fixed ✅` })
       await gh('PATCH', `/issues/${issue.number}`, { state: 'closed', state_reason: 'completed' })
       console.log(`Closed: ${title}`)
     }
     return
   }
-  const body = bodyFor(intro, items, extra)
+  const body = bodyFor(intro, items, extra, quiet)
   if (!issue) {
     await gh('POST', '/issues', { title, body, labels: [LABEL] })
     console.log(`Opened: ${title} (${items.length})`)
@@ -53,7 +53,8 @@ async function sync(title, intro, items, extra) {
   let before = []
   try { before = JSON.parse(issue.body.match(MARK)?.[1] || '[]') } catch {}
   const added = items.filter(i => !before.includes(i))
-  if (added.length) await gh('POST', `/issues/${issue.number}/comments`, { body: `${ping} New:\n\n${added.map(i => `- ${i}`).join('\n')}` })
+  if (quiet) {} // no notifications for this one
+  else if (added.length) await gh('POST', `/issues/${issue.number}/comments`, { body: `${ping} New:\n\n${added.map(i => `- ${i}`).join('\n')}` })
   // issues opened before mentions were added: send one comment with the full list so the owner is told
   else if (!issue.body.includes(PINGED)) await gh('POST', `/issues/${issue.number}/comments`, { body: `${ping} Current list:\n\n${items.map(i => `- ${i}`).join('\n')}` })
   if (issue.body !== body) await gh('PATCH', `/issues/${issue.number}`, { body })
@@ -73,6 +74,9 @@ await sync(FAILED, '', []) // a successful build clears this
 await sync('Channels with no listings',
   'These channels are matched to a guide source, but that source (and its backup) returned no listings. Tap a channel to open it in the matcher, then pick another source or "No guide".',
   (p.noListings || []).map(linkTo))
+await sync('Channels that may have closed',
+  'These channels have had no listings from any guide source for 3 days or more (or are known to have closed), so they have probably closed or been renamed. Nothing to do unless one is still showing a real channel — tap it to pick a source. This issue does not send emails.',
+  (p.probablyClosed || []).map(c => linkTo(c) + ` — no listings since ${c.since}`), '', true)
 await sync('Guide sources not working',
   'These sites returned no listings for any of their channels in the latest build. It is often temporary; the matched channels will move to other sources automatically where possible.',
   p.deadSites || [])
