@@ -229,6 +229,8 @@ export function prepareSources(sources) {
       alt.push(n.key + feedKey)
       if (/^itv1/.test(n.key)) alt.push('itv' + n.key.slice(4) + feedKey)
     }
+    // "Talk" = "Talk TV": a trailing "TV" is often left off a listing's name
+    if (n.key.length >= 4 && !/tv$/.test(n.key) && !/^\d/.test(n.key)) alt.push(n.key + 'tv')
     // "4seven" / "5USA" are often listed as "Channel 4seven" / "Channel 5USA" in playlists
     if (/^[0-9][a-z]/.test(n.key)) alt.push('channel' + n.key)
     // "Crime + Investigation" / "Crime and Investigation" / "Crime Investigation" are the same channel

@@ -8,6 +8,7 @@
     "dazn.com",
     "directv.com",
     "tvinsider.com",
+    "i.mjh.nz",
     "tvireland.ie",
     "tv24.co.uk",
     "mytelly.co.uk"
@@ -23,7 +24,8 @@
   "siteRegions": {
     "directv.com": "US",
     "tvinsider.com": "US",
-    "tvireland.ie": "IE"
+    "tvireland.ie": "IE",
+    "i.mjh.nz": ""
   },
   "skipGroups": [
     "24/7",
@@ -93,12 +95,14 @@
     "Sky Replay",
     "CITV",
     "Disney Channel",
-    "RT UK",
-    "Talk TV"
+    "RT UK"
   ],
   "replacedBy": {
     "Sky Showcase": "Sky One",
     "Sky Max": "Sky One",
     "HGTV": "TLC"
+  },
+  "siteFilters": {
+    "i.mjh.nz": "^(SamsungTVPlus|Plex|PlutoTV)/gb#"
   }
 }

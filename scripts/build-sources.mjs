@@ -97,6 +97,9 @@ for (const site of config.sites) {
         region = ch.site_id.split('#')[0]
         if (config.skyRegions && !config.skyRegions.includes(region)) continue
       }
+      // Only part of a site's list, e.g. i.mjh.nz's UK streaming services (config.siteFilters: site → regex on site_id)
+      const only = (config.siteFilters || {})[site]
+      if (only && !new RegExp(only).test(ch.site_id)) continue
       // Sky lists the same channel once per regional bouquet — keep one
       const dedupe = `${site}|${region}|${ch.lang}|${ch.name}|${ch.xmltv_id}`
       if (seen.has(dedupe)) continue
