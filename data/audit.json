@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T08:27",
+ "built": "2026-12-17T08:31",
  "weakMatches": [
   {
    "ch": "UK| BBC 3 / CBBC HEVC",
@@ -12,6 +12,12 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
+  },
+  {
+   "ch": "UK| BBC ONE NORTHERN IRELAND FHD",
+   "src": "BBC One Northern Ireland HD · tvireland.ie NorthernIreland IE",
+   "score": 89,
+   "auto": true
   },
   {
    "ch": "UK| BBC ONE SOUTH EAST",
@@ -894,12 +900,6 @@
    "src": "WRIC-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
-  },
-  {
-   "ch": "US| ABC 6 INDIANAPOLIS IN (WRTV)",
-   "src": "WRTV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 88,
-   "auto": true
   }
  ],
  "sharedIds": [
@@ -1068,6 +1068,11 @@
  "stale": [],
  "gaps": [
   {
+   "ch": "IR| RTE JUNIOR",
+   "hours": 5,
+   "src": "tvireland.ie"
+  },
+  {
    "ch": "US| PBS HD",
    "hours": 7,
    "src": "tvinsider.com"
@@ -1093,7 +1098,7 @@
    "-0500": 32
   },
   "sky.com": {
-   "+0000": 401
+   "+0000": 399
   },
   "directv.com": {
    "+0000": 264
@@ -1104,6 +1109,9 @@
   "freeview.co.uk": {
    "+0000": 63
   },
+  "tvireland.ie": {
+   "+0000": 4
+  },
   "virgintvgo.virginmedia.com": {
    "+0000": 43
   },
@@ -1112,9 +1120,6 @@
   },
   "dazn.com": {
    "+0000": 9
-  },
-  "mytelly.co.uk": {
-   "+0000": 3
   }
  },
  "samples": {
@@ -1151,12 +1156,12 @@
    "Thu 12:30 Live World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Thu 07:39 Top Story With Tom Llamas",
    "Thu 08:30 New York Live Tonight",
    "Thu 09:00 Early Today",
    "Thu 09:30 Today in New York",
    "Thu 10:00 Today in New York",
-   "Thu 11:00 Today in New York @ 6AM"
+   "Thu 11:00 Today in New York @ 6AM",
+   "Thu 12:00 Today"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
    "Thu 08:00 NBA Basketball",
@@ -1201,10 +1206,10 @@
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1203,
+  "weakMatches": 1205,
   "sharedIds": 22,
   "stale": 0,
-  "gaps": 1,
+  "gaps": 2,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 0

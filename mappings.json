@@ -190,6 +190,13 @@
     "src": "freeview.co.uk|en|64257#4352"
    }
   },
+  "BBCOneNorthernIreland.uk": {
+   "src": "tvireland.ie|en|1770/bbc-one-northern-ireland-hd",
+   "auto": true,
+   "backup": {
+    "src": "tv24.co.uk|en|bbc1-northern-ireland"
+   }
+  },
   "BBCOneNorthWest.uk": {
    "src": "tv24.co.uk|en|bbc-one-north-west-hd",
    "auto": true
@@ -8100,7 +8107,7 @@
    }
   },
   "name:UK-BBCI| BBC TWO ENGLAND": {
-   "src": "sky.com|en|GB#2075",
+   "src": "tvireland.ie|en|52/bbc-two-england",
    "auto": true,
    "backup": {
     "src": "mytelly.co.uk|en|52/bbc-two-england"
@@ -8264,28 +8271,28 @@
    "src": "epgshare01.online|en|UK1#Premier.Sports.1.HD.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|premier-sports-tv-hd"
+    "src": "virgintvgo.virginmedia.com|en|1761"
    }
   },
   "name:UK-NOWTV| PREMIER SPORTS 1 HD": {
    "src": "epgshare01.online|en|UK1#Premier.Sports.1.HD.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|premier-sports-tv-hd"
+    "src": "virgintvgo.virginmedia.com|en|1761"
    }
   },
   "name:UK-NOWTV| PREMIER SPORTS 2 FHD": {
    "src": "epgshare01.online|en|UK1#Premier.Sports.2.HD.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|premier-sports-2-hd"
+    "src": "virgintvgo.virginmedia.com|en|1961"
    }
   },
   "name:UK-NOWTV| PREMIER SPORTS 2 HD": {
    "src": "epgshare01.online|en|UK1#Premier.Sports.2.HD.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|premier-sports-2-hd"
+    "src": "virgintvgo.virginmedia.com|en|1961"
    }
   },
   "name:UK-NOWTV| SKY ACTION FHD": {
@@ -8913,7 +8920,7 @@
    "src": "sky.com|en|GB#2127"
   },
   "name:UK| BBC TWO NORTHERN IRELAND": {
-   "src": "sky.com|en|GB#2075",
+   "src": "tvireland.ie|en|2156/bbc-two-northern-ireland-hd",
    "auto": true,
    "backup": {
     "src": "mytelly.co.uk|en|19/bbc-two-northern-ireland"
@@ -9607,14 +9614,14 @@
    "src": "epgshare01.online|en|UK1#Premier.Sports.1.HD.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|premier-sports-tv-hd"
+    "src": "virgintvgo.virginmedia.com|en|1761"
    }
   },
   "name:UK| PREMIER SPORTS 2 IRELAND HEVC FHD": {
    "src": "epgshare01.online|en|UK1#Premier.Sports.2.HD.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|premier-sports-2-hd"
+    "src": "virgintvgo.virginmedia.com|en|1961"
    }
   },
   "name:UK| PTV GLOBAL": {
@@ -9666,7 +9673,7 @@
    "src": "sky.com|en|GB#2816",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|rte1-network"
+    "src": "freeview.co.uk|en|64424#28737"
    }
   },
   "name:UK| RTE JR": {
@@ -9976,7 +9983,7 @@
    "src": "sky.com|en|GB#4034",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|tg4"
+    "src": "freeview.co.uk|en|64424#28865"
    }
   },
   "name:UK| THAT'S TV": {
@@ -11115,6 +11122,13 @@
     "src": "directv.com|en|33b33049-4d09-4ad9-8c25-b1862f8a7600"
    }
   },
+  "RTEJr.ie": {
+   "src": "tvireland.ie|en|1649/rte-jr",
+   "auto": true,
+   "backup": {
+    "src": "mytelly.co.uk|en|1649/rte-jr"
+   }
+  },
   "RTENewsNow.ie": {
    "src": "sky.com|en|GB#2804",
    "auto": true,
@@ -11624,7 +11638,7 @@
    "src": "epgshare01.online|en|UK1#Premier.Sports.1.HD.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|premier-sports-tv-hd"
+    "src": "virgintvgo.virginmedia.com|en|1761"
    }
   },
   "uk.413 BT Sport 1": {
@@ -11658,7 +11672,7 @@
    "src": "epgshare01.online|en|UK1#Premier.Sports.2.HD.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|premier-sports-2-hd"
+    "src": "virgintvgo.virginmedia.com|en|1961"
    }
   },
   "uk.5 USA +1": {
@@ -11834,7 +11848,7 @@
    "src": "sky.com|en|GB#1270",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|rte-2"
+    "src": "freeview.co.uk|en|64424#28801"
    }
   },
   "uk.Sky Cinema Family": {
@@ -12248,7 +12262,7 @@
    "src": "epgshare01.online|en|UK1#Premier.Sports.2.HD.uk",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|premier-sports-2-hd"
+    "src": "virgintvgo.virginmedia.com|en|1961"
    }
   },
   "ViceOnTV.us": {

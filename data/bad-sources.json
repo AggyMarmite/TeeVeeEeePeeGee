@@ -51,6 +51,22 @@
   "reason": "notice",
   "since": "2026-12-09"
  },
+ "entertainment.ie|en|cbs-reality": {
+  "reason": "empty",
+  "since": "2026-12-17T08:29"
+ },
+ "entertainment.ie|en|rte-jr": {
+  "reason": "empty",
+  "since": "2026-12-17T08:29"
+ },
+ "entertainment.ie|en|sky-replay": {
+  "reason": "empty",
+  "since": "2026-12-17T08:29"
+ },
+ "entertainment.ie|en|sky-showcase": {
+  "reason": "empty",
+  "since": "2026-12-17T08:29"
+ },
  "epgshare01.online|en|UK1#CITV.uk": {
   "reason": "empty",
   "since": "2026-12-17T08:11"
@@ -119,9 +135,29 @@
   "reason": "empty",
   "since": "2026-12-17T08:11"
  },
+ "mytelly.co.uk|en|1654/itv1-meridian-hd": {
+  "reason": "empty",
+  "since": "2026-12-17T08:30"
+ },
  "mytelly.co.uk|en|1745/eurosport-2-hd": {
   "reason": "empty",
   "since": "2026-12-17T08:11"
+ },
+ "mytelly.co.uk|en|2044/itv1-west-country-hd": {
+  "reason": "empty",
+  "since": "2026-12-17T08:31"
+ },
+ "mytelly.co.uk|en|2375/bbc-one-yorkshire-lincolnshire-hd": {
+  "reason": "empty",
+  "since": "2026-12-17T08:30"
+ },
+ "mytelly.co.uk|en|42/itv1-meridian": {
+  "reason": "empty",
+  "since": "2026-12-17T08:31"
+ },
+ "mytelly.co.uk|en|48/itv1-west-country": {
+  "reason": "empty",
+  "since": "2026-12-17T08:30"
  },
  "mytelly.co.uk|en|919/sky-replay": {
   "reason": "empty",
@@ -222,6 +258,62 @@
  "tvinsider.com|en|paramount-plus": {
   "reason": "empty",
   "since": "2026-12-17T08:11"
+ },
+ "tvireland.ie|en|1076/eurosport-2": {
+  "reason": "empty",
+  "since": "2026-12-17T08:29"
+ },
+ "tvireland.ie|en|1355/sky-showcase-hd": {
+  "reason": "empty",
+  "since": "2026-12-17T08:30"
+ },
+ "tvireland.ie|en|1434/eurosport-1-hd": {
+  "reason": "empty",
+  "since": "2026-12-17T08:30"
+ },
+ "tvireland.ie|en|1632/mtv-music": {
+  "reason": "empty",
+  "since": "2026-12-17T08:29"
+ },
+ "tvireland.ie|en|1745/eurosport-2-hd": {
+  "reason": "empty",
+  "since": "2026-12-17T08:30"
+ },
+ "tvireland.ie|en|1764/e-entertainment-hd": {
+  "reason": "empty",
+  "since": "2026-12-17T08:30"
+ },
+ "tvireland.ie|en|19/bbc-two-northern-ireland": {
+  "reason": "empty",
+  "since": "2026-12-17T08:29"
+ },
+ "tvireland.ie|en|222/sky-showcase": {
+  "reason": "empty",
+  "since": "2026-12-17T08:30"
+ },
+ "tvireland.ie|en|2377/talk-tv-hd": {
+  "reason": "empty",
+  "since": "2026-12-17T08:29"
+ },
+ "tvireland.ie|en|2385/earthx-tv": {
+  "reason": "empty",
+  "since": "2026-12-17T08:29"
+ },
+ "tvireland.ie|en|275/eurosport-1": {
+  "reason": "empty",
+  "since": "2026-12-17T08:29"
+ },
+ "tvireland.ie|en|89/hgtv": {
+  "reason": "empty",
+  "since": "2026-12-17T08:29"
+ },
+ "tvireland.ie|en|919/sky-replay": {
+  "reason": "empty",
+  "since": "2026-12-17T08:30"
+ },
+ "tvireland.ie|en|934/e-entertainment": {
+  "reason": "empty",
+  "since": "2026-12-17T08:29"
  },
  "virgintvgo.virginmedia.com|en|1325": {
   "reason": "notice",

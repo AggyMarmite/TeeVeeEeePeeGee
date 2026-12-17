@@ -1,10 +1,10 @@
 {
- "built": "2026-12-17T08:27",
- "channels": 2387,
- "programmes": 200290,
- "noListings": 30,
- "withLogo": 2023,
- "xmlMB": 99.2,
+ "built": "2026-12-17T08:31",
+ "channels": 2389,
+ "programmes": 199849,
+ "noListings": 33,
+ "withLogo": 2025,
+ "xmlMB": 98.9,
  "gzMB": 13.1,
  "bySite": {
   "epgshare01.online": [
@@ -12,7 +12,7 @@
    5
   ],
   "sky.com": [
-   442,
+   440,
    0
   ],
   "tvinsider.com": [
@@ -31,6 +31,10 @@
    0,
    13
   ],
+  "tvireland.ie": [
+   4,
+   0
+  ],
   "virgintvgo.virginmedia.com": [
    44,
    10
@@ -44,8 +48,8 @@
    0
   ],
   "mytelly.co.uk": [
-   3,
-   0
+   0,
+   3
   ]
  },
  "epgshare": {
@@ -126,22 +130,22 @@
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 135
+    "programmes": 134
    },
    "UK1": {
     "channels": 28,
     "withListings": 23,
-    "programmes": 1319
+    "programmes": 1315
    },
    "US2": {
     "channels": 228,
     "withListings": 228,
-    "programmes": 18833
+    "programmes": 18786
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 90976
+    "programmes": 90713
    },
    "US_SPORTS1": {
     "channels": 22,
