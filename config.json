@@ -67,7 +67,10 @@
     "^US\\| CNN",
     "KTLA",
     "^UK\\| CHANNEL 4 \\+1",
-    "^UK\\| DAVE"
+    "^UK\\| DAVE",
+    "^UK\\| SKY SHOWCASE$",
+    "^UK\\| SKY MAX$",
+    "^UK-NOWTV\\| SKY SHOWCASE HD$"
   ],
   "logoHosts": [
     "iili.io",
