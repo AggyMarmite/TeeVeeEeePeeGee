@@ -107,6 +107,14 @@
   "reason": "empty",
   "since": "2026-12-17T22:20"
  },
+ "i.mjh.nz|en|Plex/gb#64305451fc3be5947773c339-606605549dbfca002d2ae877": {
+  "reason": "empty",
+  "since": "2026-12-17T23:04"
+ },
+ "i.mjh.nz|en|SamsungTVPlus/gb#GBBB1500004LG": {
+  "reason": "empty",
+  "since": "2026-12-17T23:04"
+ },
  "mytelly.co.uk|en|1355/sky-showcase-hd": {
   "reason": "empty",
   "since": "2026-12-17T22:21"
@@ -238,6 +246,10 @@
  "tvinsider.com|en|paramount-plus": {
   "reason": "empty",
   "since": "2026-12-17T22:20"
+ },
+ "tvinsider.com|en|viaplay": {
+  "reason": "empty",
+  "since": "2026-12-17T23:04"
  },
  "tvireland.ie|en|1076/eurosport-2": {
   "reason": "empty",

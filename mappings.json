@@ -218,7 +218,7 @@
    "src": "virgintvgo.virginmedia.com|en|2249",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|bbc1-scotland"
+    "src": "sky.com|en|GB#2082"
    }
   },
   "BBCOneSouthEast.uk": {
@@ -1174,6 +1174,13 @@
   "KVOA.us": {
    "src": "epgshare01.online|en|US_LOCALS1#KVOA-DT.us_locals1",
    "auto": true
+  },
+  "Laff.us": {
+   "src": "epgshare01.online|en|US2#Laff.us2",
+   "auto": true,
+   "backup": {
+    "src": "tvinsider.com|en|laff"
+   }
   },
   "LawAndCrime.us": {
    "src": "epgshare01.online|en|US2#Law.and.Crime.us2",
@@ -5364,10 +5371,10 @@
    "auto": true
   },
   "name:TV| BLOOMBERG TV ᴿᴬᵂ": {
-   "src": "directv.com|en|9d556827-6bb0-4e70-b843-1ae390321e74",
+   "src": "epgshare01.online|en|US2#Bloomberg.HD.us2",
    "auto": true,
    "backup": {
-    "src": "directv.com|en|e868d507-c1c5-4a98-8251-9638991a692d"
+    "src": "directv.com|en|9d556827-6bb0-4e70-b843-1ae390321e74"
    }
   },
   "name:TV| BOB ROSS CHANNEL ᴿᴬᵂ": {
@@ -8018,7 +8025,7 @@
    "src": "virgintvgo.virginmedia.com|en|2249",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|bbc1-scotland"
+    "src": "sky.com|en|GB#2082"
    }
   },
   "name:UK-BBCI| BBC ONE SOUTH": {
@@ -8976,7 +8983,7 @@
    "src": "virgintvgo.virginmedia.com|en|2249",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|bbc1-scotland"
+    "src": "sky.com|en|GB#2082"
    }
   },
   "name:UK| BBC ONE SOUTH WEST": {
@@ -9850,7 +9857,7 @@
    "src": "sky.com|en|GB#2816",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|rte1-network"
+    "src": "freeview.co.uk|en|64424#28737"
    }
   },
   "name:UK| RTE JR": {
@@ -10160,13 +10167,16 @@
    "backup": {
     "src": "tv24.co.uk|en|talk-tv-hd",
     "manual": true
+   },
+   "fallback": {
+    "src": "i.mjh.nz|en|SamsungTVPlus/gb#GB1200006IV"
    }
   },
   "name:UK| TG4 HD": {
    "src": "sky.com|en|GB#4034",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|tg4"
+    "src": "freeview.co.uk|en|64424#28865"
    }
   },
   "name:UK| THAT'S TV": {
@@ -10273,6 +10283,10 @@
    "backup": {
     "src": "freeview.co.uk|en|64257#12298"
    }
+  },
+  "name:UK| UFC HD": {
+   "src": "i.mjh.nz|en|Plex/gb#64305451fc3be5947773c339-66ccac69fdf9cd3a568ef135",
+   "auto": true
   },
   "name:UK| VIAPLAY XTRA HD": {
    "src": "tv24.co.uk|en|free-sports",
@@ -10681,6 +10695,10 @@
     "src": "directv.com|en|28cb5863-af10-473d-9625-fb6fd2206fe6"
    }
   },
+  "name:US| STORY TV": {
+   "src": "epgshare01.online|en|US2#Story.us2",
+   "auto": true
+  },
   "name:US| TELEMUNDO": {
    "src": "tvinsider.com|en|telemundo",
    "auto": true,
@@ -10960,6 +10978,13 @@
   "name:US| TELEMUNDO 6 (WTCL) CLEVELAND": {
    "src": "epgshare01.online|en|US_LOCALS1#WTCL-LD.us_locals1",
    "auto": true
+  },
+  "name:US| THE FIRST TV": {
+   "src": "epgshare01.online|en|US2#The.First.us2",
+   "auto": true,
+   "backup": {
+    "src": "directv.com|en|80c25768-273c-4298-a307-a6255e60cf7f"
+   }
   },
   "name:US| THE U (WCIU)": {
    "src": "epgshare01.online|en|US_LOCALS1#WCIU-DT.us_locals1",
@@ -11290,6 +11315,10 @@
    "backup": {
     "src": "tvinsider.com|en|retroplex"
    }
+  },
+  "RetroTV.us": {
+   "src": "epgshare01.online|en|US2#RETRO.us2",
+   "auto": true
   },
   "Revolt.us": {
    "src": "epgshare01.online|en|US2#Revolt.HD.us2",
@@ -11650,6 +11679,9 @@
    "backup": {
     "src": "tv24.co.uk|en|talk-tv-hd",
     "manual": true
+   },
+   "fallback": {
+    "src": "i.mjh.nz|en|SamsungTVPlus/gb#GB1200006IV"
    }
   },
   "Tastemade.us": {
@@ -11999,6 +12031,10 @@
     "manual": true
    }
   },
+  "uk.Eurosport 2 HD~eurovisionsport": {
+   "src": "i.mjh.nz|en|Plex/gb#64305451fc3be5947773c339-69c416084906b54471aab101",
+   "auto": true
+  },
   "uk.GOLD HD": {
    "src": "sky.com|en|GB#6513",
    "auto": true,
@@ -12048,7 +12084,7 @@
    "src": "sky.com|en|GB#1270",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|rte-2"
+    "src": "freeview.co.uk|en|64424#28801"
    }
   },
   "uk.Sky Cinema Family": {
@@ -12584,6 +12620,13 @@
    "auto": true,
    "backup": {
     "src": "epgshare01.online|en|US_LOCALS1#WJAC-LD.us_locals1"
+   }
+  },
+  "WKMGDT2.us": {
+   "src": "epgshare01.online|en|US2#Dabl.us2",
+   "auto": true,
+   "backup": {
+    "src": "tvinsider.com|en|dabl"
    }
   },
   "WKOW.us": {
