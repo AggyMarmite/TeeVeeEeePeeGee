@@ -62,6 +62,10 @@ export function safeLogo(url, hosts = DEFAULT_LOGO_HOSTS) {
   }
 }
 
+// A source marked bad is tried again: empty ones after 2 hours (so the next 3-hourly build
+// retries them), ones with moved-channel notices or foreign listings after 14 days
+export const badExpired = v => Date.now() - Date.parse(v.since) > (v.reason === 'empty' ? 2 * 3600e3 : 14 * 86400e3)
+
 // The source a build actually uses for each channel (main or backup), decided by make-grab-list
 export function withEffective(map, effective) {
   return Object.fromEntries(Object.entries(map).map(([k, m]) => [k, effective && effective[k] ? { ...m, src: effective[k].src, offset: effective[k].offset } : m]))

@@ -1,6 +1,7 @@
 // Turns mappings.json into a channels.xml for the grabber, fetching each
 // matched source only once even if several of your channels use it.
 import fs from 'node:fs'
+import { badExpired } from '../site/shared.js'
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
@@ -8,7 +9,7 @@ const mappings = JSON.parse(fs.readFileSync('mappings.json', 'utf8')).map || {}
 const full = JSON.parse(fs.readFileSync('work/sources-full.json', 'utf8'))
 const byKey = new Map(full.map(c => [c.key, c]))
 
-const bad = new Set(Object.keys(fs.existsSync('data/bad-sources.json') ? JSON.parse(fs.readFileSync('data/bad-sources.json', 'utf8')) : {}))
+const bad = new Set(Object.entries(fs.existsSync('data/bad-sources.json') ? JSON.parse(fs.readFileSync('data/bad-sources.json', 'utf8')) : {}).filter(([, v]) => !badExpired(v)).map(([k]) => k))
 const usable = k => byKey.has(k) && !bad.has(k)
 // Use each channel's main source, or its backup while the main one has no usable listings
 const effective = {}

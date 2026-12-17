@@ -2,7 +2,7 @@
 // suggestion is confident. Your own picks (and "no guide" choices) are never
 // changed. Auto matches are marked so they can be reviewed in the matcher.
 import fs from 'node:fs'
-import { groupChannels, prepareSources, suggest, skipMatcher, AUTO_THRESHOLD } from '../site/shared.js'
+import { badExpired, groupChannels, prepareSources, suggest, skipMatcher, AUTO_THRESHOLD } from '../site/shared.js'
 
 const config = JSON.parse(fs.readFileSync('config.json', 'utf8'))
 const doc = JSON.parse(fs.readFileSync('mappings.json', 'utf8'))
@@ -10,7 +10,7 @@ const map = doc.map || {}
 const channels = JSON.parse(fs.readFileSync('data/channels.json', 'utf8'))
 const sources = prepareSources(JSON.parse(fs.readFileSync('out/sources.json', 'utf8')))
 
-const bad = new Set(Object.keys(fs.existsSync('data/bad-sources.json') ? JSON.parse(fs.readFileSync('data/bad-sources.json', 'utf8')) : {}))
+const bad = new Set(Object.entries(fs.existsSync('data/bad-sources.json') ? JSON.parse(fs.readFileSync('data/bad-sources.json', 'utf8')) : {}).filter(([, v]) => !badExpired(v)).map(([k]) => k))
 const known = new Set(sources.map(s => s.k).filter(k => !bad.has(k)))
 const skipped = skipMatcher(config.skipGroups)
 // Sites to avoid as a main source (config.avoidSites): your picks on them are moved to the best

@@ -2,7 +2,7 @@
 // source, under YOUR channel's tvg-id (so every app matches it automatically).
 import fs from 'node:fs'
 import zlib from 'node:zlib'
-import { groupChannels, normalizeName, logoCandidates, withEffective } from '../site/shared.js'
+import { badExpired, groupChannels, normalizeName, logoCandidates, withEffective } from '../site/shared.js'
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
@@ -56,9 +56,8 @@ function verdict(list, englishOnly) {
 }
 const badPath = 'data/bad-sources.json'
 const bad = fs.existsSync(badPath) ? JSON.parse(fs.readFileSync(badPath, 'utf8')) : {}
-// retry sources after 14 days
-// retry: empty sources after 3 days, the rest after 14
-for (const [k, v] of Object.entries(bad)) if (Date.now() - Date.parse(v.since) > (v.reason === 'empty' ? 3 : 14) * 86400e3) delete bad[k]
+// retry: empty sources at the next build (they're often only briefly down), notices/foreign after 14 days
+for (const [k, v] of Object.entries(bad)) if (badExpired(v)) delete bad[k]
 // sources used by UK/Irish channels must be English
 const ukKeys = new Set()
 for (const [k, m] of Object.entries(mappings)) {
@@ -74,7 +73,7 @@ for (const [gid, list] of programmes) {
   if (!key || bad[key]) continue
   const v = verdict(list, ukKeys.has(key))
   if (v) {
-    bad[key] = { reason: v, since: new Date().toISOString().slice(0, 10) }
+    bad[key] = { reason: v, since: new Date().toISOString().slice(0, 16) }
     newBad++
   }
 }
@@ -82,7 +81,7 @@ for (const [gid, list] of programmes) {
 if (programmes.size) {
   for (const [gid, key] of Object.entries(gidToKey)) {
     if (!programmes.has(gid) && !bad[key]) {
-      bad[key] = { reason: 'empty', since: new Date().toISOString().slice(0, 10) }
+      bad[key] = { reason: 'empty', since: new Date().toISOString().slice(0, 16) }
       newBad++
     }
   }
