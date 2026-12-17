@@ -10,6 +10,10 @@ const repo = process.env.GITHUB_REPOSITORY
 if (!token || !repo) { console.log('No GitHub token — skipping problem report'); process.exit(0) }
 const API = `${process.env.GITHUB_API_URL || 'https://api.github.com'}/repos/${repo}`
 const LABEL = 'guide-problem'
+// @mention the repo owner so GitHub always emails them (bot activity alone only reaches watchers)
+const owner = process.env.GITHUB_REPOSITORY_OWNER || repo.split('/')[0]
+const ping = `@${owner}`
+const PINGED = '<!-- pinged -->'
 
 async function gh(method, path, body) {
   const res = await fetch(API + path, {
@@ -23,14 +27,14 @@ async function gh(method, path, body) {
 
 const MARK = /<!-- items:(.*?) -->/s
 const bodyFor = (intro, items, extra = '') =>
-  `${intro}\n\n${items.map(i => `- ${i}`).join('\n')}\n${extra}\n<!-- items:${JSON.stringify(items)} -->\n\n_This issue updates itself after each build and closes when everything is fixed._`
+  `${ping} ${intro}\n\n${items.map(i => `- ${i}`).join('\n')}\n${extra}\n<!-- items:${JSON.stringify(items)} -->\n${PINGED}\n\n_This issue updates itself after each build and closes when everything is fixed._`
 
 async function sync(title, intro, items, extra) {
   const open = (await gh('GET', `/issues?state=open&labels=${LABEL}&per_page=100`)).filter(i => i.title === title)
   const issue = open[0]
   if (!items.length) {
     if (issue) {
-      await gh('POST', `/issues/${issue.number}/comments`, { body: 'All fixed ✅' })
+      await gh('POST', `/issues/${issue.number}/comments`, { body: `${ping} All fixed ✅` })
       await gh('PATCH', `/issues/${issue.number}`, { state: 'closed', state_reason: 'completed' })
       console.log(`Closed: ${title}`)
     }
@@ -45,7 +49,9 @@ async function sync(title, intro, items, extra) {
   let before = []
   try { before = JSON.parse(issue.body.match(MARK)?.[1] || '[]') } catch {}
   const added = items.filter(i => !before.includes(i))
-  if (added.length) await gh('POST', `/issues/${issue.number}/comments`, { body: `New:\n\n${added.map(i => `- ${i}`).join('\n')}` })
+  if (added.length) await gh('POST', `/issues/${issue.number}/comments`, { body: `${ping} New:\n\n${added.map(i => `- ${i}`).join('\n')}` })
+  // issues opened before mentions were added: send one comment with the full list so the owner is told
+  else if (!issue.body.includes(PINGED)) await gh('POST', `/issues/${issue.number}/comments`, { body: `${ping} Current list:\n\n${items.map(i => `- ${i}`).join('\n')}` })
   if (issue.body !== body) await gh('PATCH', `/issues/${issue.number}`, { body })
   console.log(`Updated: ${title} (${items.length}, ${added.length} new)`)
 }
