@@ -8,7 +8,6 @@
     "dazn.com",
     "directv.com",
     "tvinsider.com",
-    "entertainment.ie",
     "tvireland.ie",
     "tv24.co.uk",
     "mytelly.co.uk"
@@ -24,7 +23,6 @@
   "siteRegions": {
     "directv.com": "US",
     "tvinsider.com": "US",
-    "entertainment.ie": "IE",
     "tvireland.ie": "IE"
   },
   "skipGroups": [
