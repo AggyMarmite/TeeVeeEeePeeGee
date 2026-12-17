@@ -908,6 +908,9 @@
    "backup": {
     "src": "tv24.co.uk|en|hgtv",
     "manual": true
+   },
+   "fallback": {
+    "src": "sky.com|en|GB#3812"
    }
   },
   "HGTV.us": {
@@ -8436,17 +8439,17 @@
    }
   },
   "name:UK-NOWTV| SKY MAX FHD": {
-   "src": "virgintvgo.virginmedia.com|en|2181",
+   "src": "sky.com|en|GB#1400",
    "auto": true,
    "backup": {
-    "src": "player.ee.co.uk|en|http://bds.tv/services/BT_755657_1402_HD"
+    "src": "virgintvgo.virginmedia.com|en|2181"
    }
   },
   "name:UK-NOWTV| SKY MAX HD": {
-   "src": "virgintvgo.virginmedia.com|en|2181",
+   "src": "sky.com|en|GB#1400",
    "auto": true,
    "backup": {
-    "src": "player.ee.co.uk|en|http://bds.tv/services/BT_755657_1402_HD"
+    "src": "virgintvgo.virginmedia.com|en|2181"
    }
   },
   "name:UK-NOWTV| SKY NATURE FHD": {
@@ -8489,6 +8492,20 @@
    "auto": true,
    "backup": {
     "src": "virgintvgo.virginmedia.com|en|1465"
+   }
+  },
+  "name:UK-NOWTV| SKY SHOWCASE FHD": {
+   "src": "sky.com|en|GB#1400",
+   "auto": true,
+   "backup": {
+    "src": "mytelly.co.uk|en|222/sky-showcase"
+   }
+  },
+  "name:UK-NOWTV| SKY SHOWCASE HD": {
+   "src": "sky.com|en|GB#1400",
+   "auto": true,
+   "backup": {
+    "src": "mytelly.co.uk|en|222/sky-showcase"
    }
   },
   "name:UK-NOWTV| SKY SPORTS ACTION FHD": {
@@ -8989,6 +9006,10 @@
    "backup": {
     "src": "virgintvgo.virginmedia.com|en|1759"
    }
+  },
+  "name:UK| CBS REALITY +1": {
+   "src": "sky.com|en|GB#1142",
+   "auto": true
   },
   "name:UK| CHANNEL 4 +1": {
    "src": "sky.com|en|GB#1670",
@@ -9825,6 +9846,9 @@
    "backup": {
     "src": "mytelly.co.uk|en|1355/sky-showcase-hd",
     "manual": true
+   },
+   "fallback": {
+    "src": "sky.com|en|GB#1400"
    }
   },
   "name:UK| SKY SHOWCASE HEVC FHD": {
@@ -9832,6 +9856,9 @@
    "backup": {
     "src": "mytelly.co.uk|en|1355/sky-showcase-hd",
     "manual": true
+   },
+   "fallback": {
+    "src": "sky.com|en|GB#1400"
    }
   },
   "name:UK| SKY SPORT MAIN EVENT": {
@@ -11273,10 +11300,10 @@
    "auto": true
   },
   "SkyMax.uk": {
-   "src": "virgintvgo.virginmedia.com|en|2181",
+   "src": "sky.com|en|GB#1400",
    "auto": true,
    "backup": {
-    "src": "player.ee.co.uk|en|http://bds.tv/services/BT_755657_1402_HD"
+    "src": "virgintvgo.virginmedia.com|en|2181"
    }
   },
   "SkyNature.uk": {
@@ -11298,6 +11325,9 @@
    "backup": {
     "src": "mytelly.co.uk|en|1355/sky-showcase-hd",
     "manual": true
+   },
+   "fallback": {
+    "src": "sky.com|en|GB#1400"
    }
   },
   "SkySportsAction.uk": {
@@ -11807,10 +11837,10 @@
    }
   },
   "uk.ITV BE": {
-   "src": "virgintvgo.virginmedia.com|en|1800",
+   "src": "sky.com|en|GB#3026",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|itv-be"
+    "src": "virgintvgo.virginmedia.com|en|1800"
    }
   },
   "uk.ITV Central": {

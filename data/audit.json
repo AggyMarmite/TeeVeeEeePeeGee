@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T08:38",
+ "built": "2026-12-17T08:42",
  "weakMatches": [
   {
    "ch": "UK| BBC 3 / CBBC HEVC",
@@ -66,6 +66,12 @@
    "src": "ESPN HD · epgshare01.online US2 US",
    "score": 93,
    "auto": true
+  },
+  {
+   "ch": "D+| HGTV",
+   "src": "TLC HD · sky.com",
+   "score": 0,
+   "auto": false
   },
   {
    "ch": "UK| ITV WALES HD",
@@ -894,12 +900,6 @@
    "src": "WPVI-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
-  },
-  {
-   "ch": "US| ABC 8 RICHMOND VA (WRIC)",
-   "src": "WRIC-DT · epgshare01.online US_LOCALS1 US",
-   "score": 88,
-   "auto": true
   }
  ],
  "sharedIds": [
@@ -1091,14 +1091,20 @@
    "src": "epgshare01.online"
   }
  ],
- "offsets": [],
+ "offsets": [
+  {
+   "ch": "UK| CBS REALITY +1",
+   "src": "TRUE CRIME",
+   "offset": 0
+  }
+ ],
  "zones": {
   "epgshare01.online": {
    "+0000": 1449,
    "-0500": 32
   },
   "sky.com": {
-   "+0000": 399
+   "+0000": 410
   },
   "directv.com": {
    "+0000": 264
@@ -1113,7 +1119,7 @@
    "+0000": 4
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 43
+   "+0000": 39
   },
   "player.ee.co.uk": {
    "+0000": 6
@@ -1206,12 +1212,12 @@
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1205,
+  "weakMatches": 1216,
   "sharedIds": 22,
   "stale": 0,
   "gaps": 2,
   "overlaps": 0,
   "badTimes": 2,
-  "offsets": 0
+  "offsets": 1
  }
 }
