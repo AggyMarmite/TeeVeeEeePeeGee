@@ -14,6 +14,10 @@ const LABEL = 'guide-problem'
 const owner = process.env.GITHUB_REPOSITORY_OWNER || repo.split('/')[0]
 const ping = `@${owner}`
 const PINGED = '<!-- pinged -->'
+// Link each channel straight to it in the matcher
+const [o, r] = repo.split('/')
+const matcher = r.toLowerCase() === `${o.toLowerCase()}.github.io` ? `https://${o.toLowerCase()}.github.io/` : `https://${o.toLowerCase()}.github.io/${r}/`
+const linkTo = c => (typeof c === 'string' ? c : `[${c.name.replace(/[[\]]/g, '')}](${matcher}?ch=${encodeURIComponent(c.key)})`)
 
 async function gh(method, path, body) {
   const res = await fetch(API + path, {
@@ -67,8 +71,8 @@ if (process.argv[2] === '--failed') {
 const p = JSON.parse(fs.readFileSync(process.argv[2] || 'data/problems.json', 'utf8'))
 await sync(FAILED, '', []) // a successful build clears this
 await sync('Channels with no listings',
-  'These channels are matched to a guide source, but that source returned no listings. Pick another source for them in the matcher, or set them to "No guide".',
-  p.noListings || [])
+  'These channels are matched to a guide source, but that source (and its backup) returned no listings. Tap a channel to open it in the matcher, then pick another source or "No guide".',
+  (p.noListings || []).map(linkTo))
 await sync('Guide sources not working',
   'These sites returned no listings for any of their channels in the latest build. It is often temporary; the matched channels will move to other sources automatically where possible.',
   p.deadSites || [])

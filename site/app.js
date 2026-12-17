@@ -111,6 +111,15 @@ async function load() {
     S.groups = S.allGroups.filter(g => S.mappings[g.key] || !skip(g)).sort((a, b) => a.names[0].localeCompare(b.names[0], undefined, { numeric: true }))
     S.sugCache.clear()
     render()
+    // Link from a problem email: ?ch=<channel key> opens that channel
+    const want = new URLSearchParams(location.search).get('ch')
+    if (want && !S.opened) {
+      S.opened = true
+      if (S.allGroups.some(g => g.key === want)) {
+        if (!S.groups.some(g => g.key === want)) S.groups.push(S.allGroups.find(g => g.key === want))
+        openSheet(want)
+      } else toast('That channel is no longer in your playlist')
+    }
   } catch (e) {
     if (S.token && /\b(401|403)\b/.test(e.message)) {
       // token wrong, expired, deleted or missing access — forget it and show the connect card

@@ -206,7 +206,7 @@ const empty = Object.values(status).filter(n => n === 0).length
 // For the problem report (opens/closes GitHub issues): channels with a match but no listings, and sites that returned nothing
 fs.writeFileSync('data/problems.json', JSON.stringify({
   // only channels still in your playlist (old matches for removed channels aren't a problem)
-  noListings: Object.keys(status).filter(k => status[k] === 0 && groups.has(k)).map(k => nameOf[k] || k).sort(),
+  noListings: Object.keys(status).filter(k => status[k] === 0 && groups.has(k)).map(k => ({ name: nameOf[k] || k, key: k })).sort((a, b) => a.name.localeCompare(b.name)),
   deadSites: Object.entries(bySite).filter(([, [ok, bad]]) => ok === 0 && bad > 0).map(([site, [, bad]]) => `${site} (${bad} channels)`).sort()
 }, null, 1) + '\n')
 fs.writeFileSync('data/last-build.json', JSON.stringify({ built: new Date().toISOString().slice(0, 16), channels: mapped, programmes: total, noListings: empty, withLogo: Object.keys(logos).length, xmlMB: +(Buffer.byteLength(xml) / 1048576).toFixed(1), gzMB: +(fs.statSync('out/guide.xml.gz').size / 1048576).toFixed(1), bySite, epgshare: fs.existsSync('work/epgshare-log.json') ? JSON.parse(read('work/epgshare-log.json')) : null }, null, 1) + '\n')
