@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T22:22",
+ "built": "2026-12-17T22:47",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -72,12 +72,6 @@
    "src": "ESPN HD · epgshare01.online US2 US",
    "score": 93,
    "auto": true
-  },
-  {
-   "ch": "UK| EUROSPORT 2 HD",
-   "src": "Eurosport 2 HD · tvireland.ie UK IE",
-   "score": 90,
-   "auto": false
   },
   {
    "ch": "D+| HGTV",
@@ -900,31 +894,37 @@
    "src": "WOI-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
+  },
+  {
+   "ch": "US| ABC 25 COLUMBIA SC (WOLO)",
+   "src": "WOLO-DT · epgshare01.online US_LOCALS1 US",
+   "score": 88,
+   "auto": true
   }
  ],
  "sharedIds": [],
  "stale": [
   {
    "ch": "TV| BIG TEN NETWORK OVERFLOW 2 ᴿᴬᵂ",
-   "hoursAhead": 13,
+   "hoursAhead": 12,
    "src": "directv.com"
   },
   {
    "ch": "TV| BIG TEN NETWORK OVERFLOW 3 ᴿᴬᵂ",
-   "hoursAhead": 13,
+   "hoursAhead": 12,
    "src": "directv.com"
   },
   {
    "ch": "TV| BIG TEN NETWORK OVERFLOW 4 ᴿᴬᵂ",
-   "hoursAhead": 13,
+   "hoursAhead": 12,
    "src": "directv.com"
   }
  ],
  "gaps": [
   {
-   "ch": "TV| ESPN+ 1 ᴿᴬᵂ",
+   "ch": "DE| SKY SPORT BUNDESLIGA 1 HD",
    "hours": 7,
-   "src": "directv.com"
+   "src": "sky.com"
   },
   {
    "ch": "IR| RTE JUNIOR",
@@ -989,28 +989,28 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Thu 22:00 BBC News at Ten",
-   "Thu 22:30 BBC London",
    "Thu 22:40 The Departed",
    "Fri 01:00 Weather for the Week Ahead",
    "Fri 01:05 Joins BBC News",
-   "Fri 06:00 Breakfast"
+   "Fri 06:00 Breakfast",
+   "Fri 09:30 Morning Live",
+   "Fri 10:45 Animal Park"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Thu 19:30 Fleetwood Town v Everton: EFL...",
    "Thu 22:25 ITV News at Ten",
    "Thu 23:00 ITV News London",
    "Thu 23:15 Accidental Tourist",
    "Fri 00:10 Shop on TV",
-   "Fri 03:00 The Last to Disappear"
+   "Fri 03:00 The Last to Disappear",
+   "Fri 03:55 The Last to Disappear"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Thu 19:00 Live EFL Cup: Fleetwood v Everton",
    "Thu 22:30 Paper Talk",
    "Thu 23:00 Sky Sports News",
    "Fri 00:00 Live NFL 49ers @ Chargers",
    "Fri 05:15 Sky Sports News",
-   "Fri 06:00 Sky Sports News"
+   "Fri 06:00 Sky Sports News",
+   "Fri 07:00 Sky Sports Breakfast"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
    "Thu 19:00 Live World Darts Championship",
@@ -1021,20 +1021,20 @@
    "Fri 00:30 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Thu 22:00 News 4 NY at 5",
    "Thu 22:30 News 4 NY at 5:30",
    "Thu 23:00 News 4 NY at 6",
    "Thu 23:30 NBC Nightly News With Tom Llamas",
    "Fri 00:00 News 4 NY at 7",
-   "Fri 00:30 New York Live Tonight"
+   "Fri 00:30 New York Live Tonight",
+   "Fri 01:00 Rudolph the Red-Nosed Reindeer"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Thu 22:00 Live: SportsCenter",
    "Thu 22:30 Live: Pardon the Interruption",
    "Thu 23:00 Live: SportsCenter",
    "Thu 23:30 Live: Women&apos;s College Volleyball",
    "Fri 01:30 Live: NCAA Women&apos;s Volleyball Studio",
-   "Fri 02:00 Live: Women&apos;s College Volleyball"
+   "Fri 02:00 Live: Women&apos;s College Volleyball",
+   "Fri 04:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
    "Thu 22:00 Live: The Lead With Jake Tapper",
@@ -1103,7 +1103,7 @@
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1236,
+  "weakMatches": 1232,
   "sharedIds": 0,
   "stale": 3,
   "gaps": 3,

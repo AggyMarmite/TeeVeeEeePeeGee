@@ -722,9 +722,6 @@
    "backup": {
     "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
     "manual": true
-   },
-   "fallback": {
-    "src": "tvireland.ie|en|1745/eurosport-2-hd"
    }
   },
   "FaithTV.us": {
@@ -4654,7 +4651,7 @@
    "src": "dazn.com|de|893cxtl671ey1jf0o6na51es0",
    "auto": true,
    "backup": {
-    "src": "tvireland.ie|en|1745/eurosport-2-hd"
+    "src": "tv24.co.uk|en|eurosport-2-hd"
    }
   },
   "name:FR| GOLF CHANNEL HD": {
@@ -4908,7 +4905,7 @@
    "src": "dazn.com|de|893cxtl671ey1jf0o6na51es0",
    "auto": true,
    "backup": {
-    "src": "tvireland.ie|en|1745/eurosport-2-hd"
+    "src": "tv24.co.uk|en|eurosport-2-hd"
    }
   },
   "name:NM| ALBUQUERQUE-SANTA FE| UNIVISION 14 KLUZ": {
@@ -4991,7 +4988,7 @@
    "src": "dazn.com|de|893cxtl671ey1jf0o6na51es0",
    "auto": true,
    "backup": {
-    "src": "tvireland.ie|en|1745/eurosport-2-hd"
+    "src": "tv24.co.uk|en|eurosport-2-hd"
    }
   },
   "name:RO| EUROSPORT 1 HD": {
@@ -9896,9 +9893,6 @@
    "backup": {
     "src": "mytelly.co.uk|en|919/sky-replay",
     "manual": true
-   },
-   "fallback": {
-    "src": "tvireland.ie|en|919/sky-replay"
    }
   },
   "name:UK| SKY SHOWCASE": {
@@ -11891,9 +11885,6 @@
    "backup": {
     "src": "mytelly.co.uk|en|1434/eurosport-1-hd",
     "manual": true
-   },
-   "fallback": {
-    "src": "tvireland.ie|en|1434/eurosport-1-hd"
    }
   },
   "uk.Eurosport 2": {
@@ -11904,9 +11895,6 @@
    "backup": {
     "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
     "manual": true
-   },
-   "fallback": {
-    "src": "tvireland.ie|en|1745/eurosport-2-hd"
    }
   },
   "uk.GOLD HD": {

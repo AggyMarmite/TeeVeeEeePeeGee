@@ -1,10 +1,10 @@
 {
- "built": "2026-12-17T22:22",
+ "built": "2026-12-17T22:47",
  "channels": 2414,
- "programmes": 166410,
+ "programmes": 165688,
  "noListings": 29,
  "withLogo": 2046,
- "xmlMB": 82.6,
+ "xmlMB": 82.2,
  "gzMB": 11.3,
  "bySite": {
   "epgshare01.online": [
@@ -33,11 +33,11 @@
   ],
   "tvireland.ie": [
    5,
-   4
+   0
   ],
   "virgintvgo.virginmedia.com": [
    40,
-   2
+   6
   ],
   "player.ee.co.uk": [
    6,
@@ -130,22 +130,22 @@
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 145
+    "programmes": 146
    },
    "UK1": {
     "channels": 28,
     "withListings": 23,
-    "programmes": 1050
+    "programmes": 1046
    },
    "US2": {
     "channels": 231,
     "withListings": 231,
-    "programmes": 15536
+    "programmes": 15453
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 74904
+    "programmes": 74667
    },
    "US_SPORTS1": {
     "channels": 22,
