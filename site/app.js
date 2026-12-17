@@ -1,4 +1,4 @@
-import { groupChannels, prepareSources, suggest, normalizeName, parseM3U, skipMatcher, safeLogo, AUTO_THRESHOLD } from './shared.js'
+import { groupChannels, idKey, prepareSources, suggest, normalizeName, parseM3U, skipMatcher, safeLogo, AUTO_THRESHOLD } from './shared.js'
 
 const $ = s => document.querySelector(s)
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
@@ -107,7 +107,8 @@ async function load() {
     S.mappings = (mapText ? JSON.parse(mapText).map : {}) || {}
     S.saved = JSON.stringify(S.mappings)
     const skip = skipMatcher(S.config.skipGroups || [])
-    S.allGroups = groupChannels(channels)
+    S.channels = channels
+    S.allGroups = groupChannels(channels, S.mappings)
     S.groups = S.allGroups.filter(g => S.mappings[g.key] || !skip(g)).sort((a, b) => a.names[0].localeCompare(b.names[0], undefined, { numeric: true }))
     S.sugCache.clear()
     render()
@@ -303,7 +304,15 @@ function openSheet(key, slot = 'main') {
   const g = S.groups.find(x => x.key === key)
   const m = S.mappings[key]
   $('#sheetHead').innerHTML = `<div class="name">${esc(g.names[0])}</div>
-    <div class="meta" style="white-space:normal">${g.tvgId ? 'tvg-id ' + esc(g.tvgId) : 'no tvg-id'}${g.names.length > 1 ? ' · also: ' + esc(g.names.slice(1).join(', ')) : ''}</div>
+    <div class="meta" style="white-space:normal">${g.split ? 'Own guide entry — your playlist gives it the same tvg-id as another channel (' + esc(g.origTvgId) + ')' : g.tvgId ? 'tvg-id ' + esc(g.tvgId) : 'no tvg-id'}${g.names.length > 1 ? ' · also: ' + esc(g.names.slice(1).join(', ')) : ''}</div>
+    <details class="ids"><summary>Guide ID${g.names.length > 1 ? 's' : ''}${g.names.some(n => S.mappings[idKey(n)]) ? ' (changed)' : ''}</summary>
+      <div class="meta" style="white-space:normal">The ID your apps use to find this channel's listings. Give a channel its own ID to separate it from others that share one. Dingus uses these automatically.</div>
+      ${g.names.map(n => {
+        const own = S.mappings[idKey(n)]
+        const cur = own ? own.id : g.split ? g.key : g.tvgId
+        return `<div class="idrow"><div class="meta">${esc(n)}</div><input data-idname="${esc(n)}" value="${esc(cur)}" spellcheck="false" autocapitalize="off"><button data-idset="${esc(n)}">Set</button>${own ? `<button data-idreset="${esc(n)}">Auto</button>` : ''}</div>`
+      }).join('')}
+    </details>
     ${m?.src && inUse(key) ? `<div class="match backup" style="white-space:normal">↪ The main source has no listings right now, so the guide is using the backup. It switches back when the main source works again.</div>` : ''}
     ${m?.src ? `<div class="seg"><button data-slot="main" class="${sheetSlot === 'main' ? 'on' : ''}">Main guide</button><button data-slot="backup" class="${sheetSlot === 'backup' ? 'on' : ''}">Backup${m.backup ? '' : ' (none)'}</button></div>` : ''}
     ${m?.src && sheetSlot === 'backup' ? `<div class="meta" style="white-space:normal;margin-top:6px">Used whenever the main source has no listings. ${m.backup?.manual ? 'You chose this one.' : 'Picked automatically — choose one below to set your own.'}</div>` : ''}
@@ -335,6 +344,28 @@ function openSheet(key, slot = 'main') {
   })
   $('#closeBtn').onclick = closeSheet
   $('#sheetHead').querySelectorAll('[data-slot]').forEach(b => (b.onclick = () => openSheet(key, b.dataset.slot)))
+  const regroup = (name, msg) => {
+    S.allGroups = groupChannels(S.channels, S.mappings)
+    const skip = skipMatcher(S.config.skipGroups || [])
+    S.groups = S.allGroups.filter(g => S.mappings[g.key] || !skip(g)).sort((a, b) => a.names[0].localeCompare(b.names[0], undefined, { numeric: true }))
+    S.sugCache.clear()
+    afterChange()
+    closeSheet()
+    const ng = S.allGroups.find(g => g.names.includes(name))
+    if (ng) openSheet(ng.key)
+    toast(msg)
+  }
+  $('#sheetHead').querySelectorAll('[data-idset]').forEach(b => (b.onclick = () => {
+    const name = b.dataset.idset
+    const val = [...$('#sheetHead').querySelectorAll('[data-idname]')].find(i => i.dataset.idname === name).value.trim()
+    if (/[<>"&]/.test(val)) return toast('That ID has characters that aren\'t allowed')
+    S.mappings[idKey(name)] = { id: val }
+    regroup(name, 'Guide ID changed — save to apply')
+  }))
+  $('#sheetHead').querySelectorAll('[data-idreset]').forEach(b => (b.onclick = () => {
+    delete S.mappings[idKey(b.dataset.idreset)]
+    regroup(b.dataset.idreset, 'Back to the automatic guide ID — save to apply')
+  }))
   if ($('#autoBackupBtn')) $('#autoBackupBtn').onclick = () => {
     const { backup, ...rest } = S.mappings[key]
     S.mappings[key] = rest

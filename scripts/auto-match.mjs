@@ -45,7 +45,7 @@ let added = 0
 let fixed = 0
 let skippedCount = 0
 let backups = 0
-const groups = groupChannels(channels)
+const groups = groupChannels(channels, map)
 for (const g of groups) {
   const cur = map[g.key]
   if (!cur && skipped(g)) { skippedCount++; continue }

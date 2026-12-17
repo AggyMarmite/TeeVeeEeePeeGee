@@ -76,20 +76,55 @@ export function channelKey(ch) {
   return ch.tvgId ? ch.tvgId : 'name:' + ch.name
 }
 
-export function groupChannels(channels) {
-  const map = new Map()
+// Your own guide ID for one playlist channel, kept in mappings.json as map["id:<name>"] = { id }
+export const idKey = name => 'id:' + name
+
+// Channels are grouped by tvg-id (or by name when there is none). Two extra steps:
+//  1. your own guide IDs (map["id:<name>"]) replace the playlist's tvg-id for that channel
+//  2. channels the playlist gives the SAME tvg-id but which are different channels
+//     (e.g. Channel 4 and Channel 4seven) are split into their own groups, keyed
+//     "<tvg-id>~<name>", so each gets its own guide entry
+export function groupChannels(channels, map = {}) {
+  const groups = new Map()
   for (const ch of channels) {
-    const key = channelKey(ch)
-    let g = map.get(key)
+    const own = map[idKey(ch.name)]
+    const tvgId = own && typeof own.id === 'string' ? own.id : ch.tvgId || ''
+    const key = tvgId ? tvgId : 'name:' + ch.name
+    let g = groups.get(key)
     if (!g) {
-      g = { key, tvgId: ch.tvgId || '', names: [], groups: [], logo: ch.logo || '' }
-      map.set(key, g)
+      g = { key, tvgId, names: [], groups: [], logo: ch.logo || '' }
+      groups.set(key, g)
     }
+    if (own && tvgId !== (ch.tvgId || '')) { g.origTvgId = ch.tvgId || ''; g.ownId = true }
+    if (own) (g.pinned ||= new Set()).add(ch.name)
     if (!g.names.includes(ch.name)) g.names.push(ch.name)
     if (ch.group && !g.groups.includes(ch.group)) g.groups.push(ch.group)
     if (!g.logo && ch.logo) g.logo = ch.logo
   }
-  return [...map.values()]
+  const out = []
+  for (const g of groups.values()) {
+    if (!g.tvgId || g.names.length < 2) { out.push(g); continue }
+    const ident = n => { const x = normalizeName(n); return x.key + (x.offset ? 'plus' + x.offset : '') }
+    const clusters = new Map()
+    for (const n of g.names) {
+      const k = g.pinned?.has(n) ? '' : ident(n) // channels you've pinned stay with the main group
+      if (!clusters.has(k)) clusters.set(k, [])
+      clusters.get(k).push(n)
+    }
+    const real = [...clusters.keys()].filter(Boolean)
+    if (real.length < 2) { out.push(g); continue }
+    // the cluster that best fits the tvg-id keeps it (with any channels you pinned to it);
+    // the others get their own entry
+    const base = tvgBase(g.tvgId)
+    const main = real.slice().sort((a, b) => (dice(b, base) - dice(a, base)) || (clusters.get(b).length - clusters.get(a).length))[0]
+    if (clusters.has('')) { clusters.get(main).push(...clusters.get('')); clusters.delete('') }
+    for (const [k, names] of clusters) {
+      const sub = { ...g, names, groups: g.groups, pinned: undefined }
+      if (k !== main) Object.assign(sub, { key: `${g.tvgId}~${k}`, tvgId: '', origTvgId: g.tvgId, split: true })
+      out.push(sub)
+    }
+  }
+  return out
 }
 
 // ---------- Name normalising & matching ----------
@@ -194,6 +229,8 @@ export function prepareSources(sources) {
       alt.push(n.key + feedKey)
       if (/^itv1/.test(n.key)) alt.push('itv' + n.key.slice(4) + feedKey)
     }
+    // "4seven" / "5USA" are often listed as "Channel 4seven" / "Channel 5USA" in playlists
+    if (/^[0-9][a-z]/.test(n.key)) alt.push('channel' + n.key)
     // "Crime + Investigation" / "Crime and Investigation" / "Crime Investigation" are the same channel
     for (const k of [n.key, ...alt]) {
       const bare = k.replace(/(plus|and)/g, '')

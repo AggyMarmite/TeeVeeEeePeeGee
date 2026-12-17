@@ -8,7 +8,7 @@ const map = withEffective(JSON.parse(fs.readFileSync('mappings.json', 'utf8')).m
 const channels = JSON.parse(fs.readFileSync('data/channels.json', 'utf8'))
 const sources = prepareSources(JSON.parse(fs.readFileSync('out/sources.json', 'utf8')))
 const bySrc = new Map(sources.map(s => [s.k, s]))
-const groups = new Map(groupChannels(channels).map(g => [g.key, g]))
+const groups = new Map(groupChannels(channels, map).map(g => [g.key, g]))
 const xml = fs.readFileSync('out/guide.xml', 'utf8')
 
 const toMs = stamp => {

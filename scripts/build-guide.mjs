@@ -9,7 +9,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const effective = fs.existsSync('work/effective.json') ? JSON.parse(fs.readFileSync('work/effective.json', 'utf8')) : {}
 const mappings = withEffective(JSON.parse(fs.readFileSync('mappings.json', 'utf8')).map || {}, effective)
 const channels = JSON.parse(fs.readFileSync('data/channels.json', 'utf8'))
-const groups = new Map(groupChannels(channels).map(g => [g.key, g]))
+const groups = new Map(groupChannels(channels, mappings).map(g => [g.key, g]))
 const grabmap = fs.existsSync('work/grabmap.json') ? JSON.parse(fs.readFileSync('work/grabmap.json', 'utf8')) : {}
 const read = f => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '')
 const grabbed = read('work/grabbed.xml') + '\n' + read('work/epgshare.xml')
@@ -215,6 +215,24 @@ if (staleBad) {
   console.log(`${staleBad} source(s) sent nothing current — they'll be swapped out`)
 }
 // For the problem report (opens/closes GitHub issues): channels with a match but no listings, and sites that returned nothing
+// Corrected guide IDs for apps that can use them (Dingus): playlist channels that share a tvg-id
+// with a different channel, or that you gave their own ID in the matcher. A split-off channel is
+// only listed when its listings really differ from the main one (other source or time shift).
+{
+  const same = (a, b) => a && b && a.src === b.src && (a.offset || 0) === (b.offset || 0)
+  const list = []
+  for (const g of groups.values()) {
+    if (!g.origTvgId && !g.ownId) continue
+    const m = mappings[g.key]
+    if (!m?.src || !(status[g.key] > 0)) continue
+    if (g.split && same(m, mappings[g.origTvgId])) continue
+    for (const name of g.names) list.push({ name, from: g.origTvgId || '', to: g.key.startsWith('name:') ? g.key.slice(5) : g.key })
+  }
+  list.sort((a, b) => a.name.localeCompare(b.name))
+  fs.writeFileSync('out/overrides.json', JSON.stringify({ version: 1, note: 'Playlist channels whose guide ID should be replaced: match on name (and from = the playlist tvg-id), use to.', channels: list }, null, 1) + '\n')
+  console.log(`Guide ID corrections: ${list.length} channel(s)`)
+}
+
 // How long each channel has had no listings: after 3 days (or if config.closed lists it) it's
 // treated as probably closed — reported separately and without emails
 const nlPath = 'data/no-listings.json'
