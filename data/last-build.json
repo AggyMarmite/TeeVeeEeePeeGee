@@ -1,11 +1,11 @@
 {
- "built": "2026-12-17T08:34",
+ "built": "2026-12-17T08:38",
  "channels": 2389,
- "programmes": 199703,
+ "programmes": 199290,
  "noListings": 33,
  "withLogo": 2025,
- "xmlMB": 98.8,
- "gzMB": 13.1,
+ "xmlMB": 98.6,
+ "gzMB": 13,
  "bySite": {
   "epgshare01.online": [
    1493,
@@ -140,7 +140,7 @@
    "US2": {
     "channels": 228,
     "withListings": 228,
-    "programmes": 18785
+    "programmes": 18781
    },
    "US_LOCALS1": {
     "channels": 922,
