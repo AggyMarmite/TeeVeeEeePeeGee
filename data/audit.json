@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T08:23",
+ "built": "2026-12-17T08:27",
  "weakMatches": [
   {
    "ch": "UK| BBC 3 / CBBC HEVC",
@@ -1183,12 +1183,12 @@
    "Thu 10:35 Trivial Pursuit"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Thu 08:00 The King of Queens",
    "Thu 08:25 The King of Queens",
    "Thu 08:50 Everybody Loves Raymond",
    "Thu 09:15 Everybody Loves Raymond",
    "Thu 09:40 Everybody Loves Raymond",
-   "Thu 10:10 Frasier"
+   "Thu 10:10 Frasier",
+   "Thu 10:40 Frasier"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
    "Thu 07:50 Border Force America&apos;s Gatekeepers",

@@ -1,7 +1,7 @@
 {
- "built": "2026-12-17T08:23",
+ "built": "2026-12-17T08:27",
  "channels": 2387,
- "programmes": 200291,
+ "programmes": 200290,
  "noListings": 30,
  "withLogo": 2023,
  "xmlMB": 99.2,
@@ -131,12 +131,12 @@
    "UK1": {
     "channels": 28,
     "withListings": 23,
-    "programmes": 1320
+    "programmes": 1319
    },
    "US2": {
     "channels": 228,
     "withListings": 228,
-    "programmes": 18834
+    "programmes": 18833
    },
    "US_LOCALS1": {
     "channels": 922,
