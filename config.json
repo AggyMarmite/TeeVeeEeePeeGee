@@ -8,6 +8,8 @@
     "dazn.com",
     "directv.com",
     "tvinsider.com",
+    "entertainment.ie",
+    "tvireland.ie",
     "tv24.co.uk",
     "mytelly.co.uk"
   ],
@@ -21,7 +23,9 @@
   "maxConnections": 8,
   "siteRegions": {
     "directv.com": "US",
-    "tvinsider.com": "US"
+    "tvinsider.com": "US",
+    "entertainment.ie": "IE",
+    "tvireland.ie": "IE"
   },
   "skipGroups": [
     "24/7",
