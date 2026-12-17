@@ -255,6 +255,7 @@ function byCall(sources) {
 export function suggest(group, sources, opts = {}) {
   const { limit = 5, region = 'london', sitePriority = [], exclude = null } = opts
   const pref = region.toLowerCase().replace(/[^a-z]/g, '')
+  const prefRegion = regionFrom(pref) || 'london'
   let names = group.names.map(normalizeName).filter(n => n.key)
   if (!names.length) return []
   // If a tvg-id is shared by a channel and its +1, match the main channel
@@ -268,6 +269,8 @@ export function suggest(group, sources, opts = {}) {
   const callHits = new Set()
   for (const c of calls) for (const s of byCall(sources).get(c) || []) callHits.add(s)
   const idBase = tvgBase(group.tvgId)
+  // BBC One / ITV1: the region the channel names (if any) — must match exactly
+  const chReg = channelRegion(names)
   const results = new Map()
   for (const src of sources) {
     if (!src._key) continue
@@ -312,7 +315,23 @@ export function suggest(group, sources, opts = {}) {
       const alike = best || names.some(n => dice(src._key, n.key) >= 0.5 || src._key.includes(n.key) || n.key.includes(src._key))
       best = Math.max(best, alike ? 95 : 60)
     }
+    // Same BBC One / ITV1 region as the channel names: a match even when the guide abbreviates it ("BBC One EMidHD")
+    if (chReg?.region) {
+      const sr = sourceRegion(src)
+      if (sr && sr.base === chReg.base && sr.region === chReg.region) {
+        const want = names[0].offset || 0
+        if ((src._offset || 0) === want) { if (best < 96) { best = 96; off = 0 } }
+        else if (!src._offset && best < 94) { best = 94; off = want } // +1 channel from the main listing, an hour later
+      }
+    }
     if (!best) continue
+    if (chReg) {
+      const sr = sourceRegion(src)
+      if (sr && sr.base === chReg.base) {
+        if (chReg.region) best = sr.region === chReg.region ? Math.max(best, 96) : Math.min(best, 40)
+        else if (sr.region && sr.region !== prefRegion) best = Math.min(best, 79) // no region named: yours (London) only, never another region automatically
+      }
+    }
     // Prefer UK/English feeds unless the channel itself is e.g. "DE: …"
     const cc = names[0].cc || groupCc
     if (src.r) best -= cc && src.r.toLowerCase() === cc ? -2 : 6
@@ -332,6 +351,60 @@ export function suggest(group, sources, opts = {}) {
     if (!prev || prev.score < best) results.set(src.k, { src, score: best, offset: off })
   }
   return [...results.values()].sort((a, b) => b.score - a.score).slice(0, limit)
+}
+
+// ---------- BBC One / ITV1 regions ----------
+// A channel that names a region ("BBC One East Midlands", "ITV Granada") must get exactly that region's
+// listings — not a near one (East Midlands ≠ East). Short forms used by guides count as the same region.
+const UK_REGIONS = [
+  ['yorkshirelincolnshire', ['eastyorkshireandlincolnshire', 'eastyorkshirelincolnshire', 'yorkshireandlincolnshire', 'yorkshirelincolnshire', 'yorkshirelincs', 'yorkslincs', 'ykandli', 'ykli', 'yandl', 'yl']],
+  ['eastmidlands', ['eastmidlands', 'eastmid', 'emidlands', 'emid']],
+  ['westmidlands', ['westmidlands', 'westmid', 'wmidlands', 'wmid', 'wm']],
+  ['southeast', ['southeast', 'seast', 'se']],
+  ['southwest', ['southwest', 'swest', 'sw']],
+  ['northeast', ['northeastandcumbria', 'northeastcumbria', 'northeast', 'neast', 'ne']],
+  ['northwest', ['northwest', 'nwest', 'nw']],
+  ['northernireland', ['northernireland', 'ni']],
+  ['channelislands', ['channelislands', 'channel']],
+  ['westcountry', ['westcountry']],
+  ['borderscotland', ['borderscotland']],
+  ['borderengland', ['borderengland', 'border']],
+  ['tynetees', ['tynetees', 'tyne']],
+  ['granada', ['granada']], ['meridian', ['meridian']], ['anglia', ['anglia']], ['central', ['central']],
+  ['london', ['london', 'lon']], ['scotland', ['scotland', 'scot']], ['wales', ['wales', 'cymru']],
+  ['yorkshire', ['yorkshire', 'yorks', 'yks']], ['oxford', ['oxford', 'oxf']], ['cambridge', ['cambridge', 'cambs']],
+  ['south', ['south']], ['east', ['east']], ['west', ['west']], ['north', ['north']]
+]
+const REGION_SYNONYMS = UK_REGIONS.flatMap(([canon, syns]) => syns.map(s => [s, canon])).sort((a, b) => b[0].length - a[0].length)
+function regionFrom(rest, exact = false) {
+  rest = (rest || '').toLowerCase().replace(/[^a-z0-9]/g, '').replace(/(plus1|hd|sd)+$/, '')
+  if (!rest) return null
+  for (const [syn, canon] of REGION_SYNONYMS) {
+    if (rest === syn) return canon
+    // longer forms may be followed by a sub-region ("Meridian West", "West Country West"); short ones must be exact
+    if (!exact && syn.length >= 4 && rest.startsWith(syn)) return canon
+  }
+  return null
+}
+function regionalBase(key) {
+  const m = key.match(/^(bbcone|bbc1|itv1|itv)(.*)$/)
+  if (!m || /^(2|3|4|be|quiz|plus|x)/.test(m[2]) && !regionFrom(m[2])) return null
+  return { base: m[1].startsWith('bbc') ? 'bbcone' : 'itv1', rest: m[2] }
+}
+export function channelRegion(names) {
+  for (const n of names) {
+    const r = regionalBase(n.key)
+    if (r) return { base: r.base, region: regionFrom(r.rest) }
+  }
+  return null
+}
+function sourceRegion(src) {
+  const xb = src._x || ''
+  const base = xb === 'bbcone' ? 'bbcone' : xb === 'itv1' ? 'itv1' : regionalBase(src._key)?.base
+  if (!base) return null
+  const feed = (src.f || '').replace(/^\d+/, '')
+  const region = feed ? regionFrom(feed, true) || regionFrom(feed) : regionFrom(regionalBase(src._key)?.rest || '')
+  return { base, region }
 }
 
 export const AUTO_THRESHOLD = 80
