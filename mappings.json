@@ -204,7 +204,7 @@
    }
   },
   "BBCOneNorthernIreland.uk": {
-   "src": "tvireland.ie|en|1770/bbc-one-northern-ireland-hd",
+   "src": "sky.com|en|GB#1098",
    "auto": true,
    "backup": {
     "src": "tv24.co.uk|en|bbc1-northern-ireland"
@@ -222,10 +222,10 @@
    }
   },
   "BBCOneSouthEast.uk": {
-   "src": "freeview.co.uk|en|64265#4163",
+   "src": "sky.com|en|GB#3008",
    "auto": true,
    "backup": {
-    "src": "mytelly.co.uk|en|16/bbc-one-south-east"
+    "src": "freeview.co.uk|en|64269#4172"
    }
   },
   "BBCOneWales.uk": {
@@ -1048,7 +1048,10 @@
    }
   },
   "ITV1Wales.uk": {
-   "src": "sky.com|en|GB#6501"
+   "src": "sky.com|en|GB#6501",
+   "backup": {
+    "src": "freeview.co.uk|en|64416#8269"
+   }
   },
   "ITV2.uk": {
    "src": "sky.com|en|GB#6532",
@@ -1071,19 +1074,36 @@
     "src": "virgintvgo.virginmedia.com|en|1599"
    }
   },
+  "ITVAnglia.uk": {
+   "src": "sky.com|en|GB#1217",
+   "auto": true,
+   "backup": {
+    "src": "tv24.co.uk|en|itv-anglia-west-hd"
+   }
+  },
   "ITVBe.uk": {
    "src": "sky.com|en|GB#3026",
    "auto": true
   },
+  "ITVCentral.uk": {
+   "src": "freeview.co.uk|en|64336#8262",
+   "auto": true,
+   "backup": {
+    "src": "tv24.co.uk|en|itv-central-east-hd"
+   }
+  },
   "ITVGranada.uk": {
-   "src": "sky.com|en|GB#1043",
+   "src": "sky.com|en|GB#6505",
    "auto": true,
    "backup": {
     "src": "tv24.co.uk|en|itv1-granada"
    }
   },
   "ITVWales.uk": {
-   "src": "sky.com|en|GB#6501"
+   "src": "sky.com|en|GB#6501",
+   "backup": {
+    "src": "freeview.co.uk|en|64416#8269"
+   }
   },
   "JusticeCentral.us": {
    "src": "epgshare01.online|en|US2#Justice.Central.HD.us2",
@@ -7938,6 +7958,13 @@
     "src": "freeview.co.uk|en|64257#4352"
    }
   },
+  "name:UK-BBCI| BBC ONE CHANNEL ISLANDS": {
+   "src": "sky.com|en|GB#3018",
+   "auto": true,
+   "backup": {
+    "src": "freeview.co.uk|en|64334#4174"
+   }
+  },
   "name:UK-BBCI| BBC ONE EAST": {
    "src": "sky.com|en|GB#3006",
    "auto": true,
@@ -7946,14 +7973,18 @@
    }
   },
   "name:UK-BBCI| BBC ONE EAST MIDLANDS": {
-   "src": "sky.com|en|GB#3006",
+   "src": "sky.com|en|GB#3005",
    "auto": true,
    "backup": {
     "src": "tv24.co.uk|en|bbc-one-east-midlands-hd"
    }
   },
   "name:UK-BBCI| BBC ONE EAST YORKSHIRE & LINCOLNSHIRE": {
-   "src": "mytelly.co.uk|en|2375/bbc-one-yorkshire-lincolnshire-hd"
+   "src": "sky.com|en|GB#3004",
+   "backup": {
+    "src": "mytelly.co.uk|en|2375/bbc-one-yorkshire-lincolnshire-hd",
+    "manual": true
+   }
   },
   "name:UK-BBCI| BBC ONE LONDON": {
    "src": "virgintvgo.virginmedia.com|en|2192",
@@ -7969,6 +8000,20 @@
     "src": "virgintvgo.virginmedia.com|en|2250"
    }
   },
+  "name:UK-BBCI| BBC ONE NORTH EAST & CUMBRIA": {
+   "src": "sky.com|en|GB#3009",
+   "auto": true,
+   "backup": {
+    "src": "freeview.co.uk|en|64368#4169"
+   }
+  },
+  "name:UK-BBCI| BBC ONE NORTH WEST": {
+   "src": "sky.com|en|GB#3007",
+   "auto": true,
+   "backup": {
+    "src": "freeview.co.uk|en|64376#4168"
+   }
+  },
   "name:UK-BBCI| BBC ONE SCOTLAND": {
    "src": "virgintvgo.virginmedia.com|en|2249",
    "auto": true,
@@ -7980,21 +8025,21 @@
    "src": "freeview.co.uk|en|64265#4163",
    "auto": true,
    "backup": {
-    "src": "mytelly.co.uk|en|15/bbc-one-south"
+    "src": "sky.com|en|GB#3011"
    }
   },
   "name:UK-BBCI| BBC ONE SOUTH EAST": {
-   "src": "freeview.co.uk|en|64265#4163",
+   "src": "sky.com|en|GB#3008",
    "auto": true,
    "backup": {
-    "src": "mytelly.co.uk|en|16/bbc-one-south-east"
+    "src": "freeview.co.uk|en|64269#4172"
    }
   },
   "name:UK-BBCI| BBC ONE SOUTH WEST": {
-   "src": "freeview.co.uk|en|64265#4163",
+   "src": "sky.com|en|GB#3014",
    "auto": true,
    "backup": {
-    "src": "mytelly.co.uk|en|17/bbc-one-south-west"
+    "src": "freeview.co.uk|en|64328#4162"
    }
   },
   "name:UK-BBCI| BBC ONE WALES": {
@@ -8008,14 +8053,21 @@
    "src": "freeview.co.uk|en|64320#4161",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#BBC.One.West.HD.uk"
+    "src": "sky.com|en|GB#3001"
    }
   },
   "name:UK-BBCI| BBC ONE WEST MIDLANDS": {
-   "src": "freeview.co.uk|en|64320#4161",
+   "src": "sky.com|en|GB#3003",
    "auto": true,
    "backup": {
     "src": "tv24.co.uk|en|bbc-one-west-midlands-hd"
+   }
+  },
+  "name:UK-BBCI| BBC ONE YORKSHIRE": {
+   "src": "sky.com|en|GB#3017",
+   "auto": true,
+   "backup": {
+    "src": "tv24.co.uk|en|bbc-one-yorkshire"
    }
   },
   "name:UK-BBCI| BBC PARLIAMENT": {
@@ -8884,7 +8936,10 @@
    }
   },
   "name:UK| BBC ONE EAST W": {
-   "src": "sky.com|en|GB#3006"
+   "src": "sky.com|en|GB#3006",
+   "backup": {
+    "src": "freeview.co.uk|en|64300#4173"
+   }
   },
   "name:UK| BBC ONE NI HEVC": {
    "src": "sky.com|en|GB#1098",
@@ -8896,18 +8951,25 @@
   "name:UK| BBC ONE NORTH EAST& CAM": {
    "src": null
   },
+  "name:UK| BBC ONE NORTH WEST": {
+   "src": "sky.com|en|GB#3007",
+   "auto": true,
+   "backup": {
+    "src": "freeview.co.uk|en|64376#4168"
+   }
+  },
   "name:UK| BBC ONE SCOT": {
    "src": "sky.com|en|GB#2082",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#BBC.One.ScotHD.uk"
+    "src": "freeview.co.uk|en|64392#4220"
    }
   },
   "name:UK| BBC ONE SCOT HD": {
    "src": "sky.com|en|GB#2082",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#BBC.One.ScotHD.uk"
+    "src": "freeview.co.uk|en|64392#4220"
    }
   },
   "name:UK| BBC ONE SCOTLAND HEVC": {
@@ -8918,10 +8980,10 @@
    }
   },
   "name:UK| BBC ONE SOUTH WEST": {
-   "src": "freeview.co.uk|en|64265#4163",
+   "src": "sky.com|en|GB#3014",
    "auto": true,
    "backup": {
-    "src": "mytelly.co.uk|en|17/bbc-one-south-west"
+    "src": "freeview.co.uk|en|64328#4162"
    }
   },
   "name:UK| BBC ONE WALES": {
@@ -8942,11 +9004,11 @@
    "src": "freeview.co.uk|en|64320#4161",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#BBC.One.West.HD.uk"
+    "src": "sky.com|en|GB#3001"
    }
   },
   "name:UK| BBC ONE WEST MIDLANDS": {
-   "src": "freeview.co.uk|en|64320#4161",
+   "src": "sky.com|en|GB#3003",
    "auto": true,
    "backup": {
     "src": "tv24.co.uk|en|bbc-one-west-midlands-hd"
@@ -8959,10 +9021,17 @@
    }
   },
   "name:UK| BBC ONE YORKS": {
-   "src": "epgshare01.online|en|UK1#BBC.One.Yorks.HD.uk",
+   "src": "freeview.co.uk|en|64357#4170",
    "auto": true,
    "backup": {
-    "src": "freeview.co.uk|en|64357#4170"
+    "src": "sky.com|en|GB#3017"
+   }
+  },
+  "name:UK| BBC ONE YORKSHIRE": {
+   "src": "sky.com|en|GB#3017",
+   "auto": true,
+   "backup": {
+    "src": "tv24.co.uk|en|bbc-one-yorkshire"
    }
   },
   "name:UK| BBC RADIO 1": {
@@ -9374,6 +9443,15 @@
     "src": "freeview.co.uk|en|64257#25920"
    }
   },
+  "name:UK| ITV +1 CENTRAL WEST": {
+   "src": "freeview.co.uk|en|64336#8262",
+   "offset": 1,
+   "auto": true,
+   "backup": {
+    "src": "tv24.co.uk|en|itv1-central",
+    "offset": 1
+   }
+  },
   "name:UK| ITV +1 GRANADA": {
    "src": "freeview.co.uk|en|64376#8367",
    "backup": {
@@ -9396,9 +9474,9 @@
    }
   },
   "name:UK| ITV 1 WEST COUNTRY WEST FHD": {
-   "src": "mytelly.co.uk|en|48/itv1-west-country",
+   "src": "freeview.co.uk|en|64320#8268",
    "backup": {
-    "src": "mytelly.co.uk|en|2044/itv1-west-country-hd",
+    "src": "mytelly.co.uk|en|48/itv1-west-country",
     "manual": true
    }
   },
@@ -9464,16 +9542,37 @@
     "src": "sky.com|en|GB#3063"
    }
   },
+  "name:UK| ITV CENTRAL WEST": {
+   "src": "freeview.co.uk|en|64336#8262",
+   "auto": true,
+   "backup": {
+    "src": "tv24.co.uk|en|itv1-central"
+   }
+  },
   "name:UK| ITV LONDON": {
    "src": "player.ee.co.uk|en|dvb://233a..2045",
    "backup": {
     "src": "sky.com|en|GB#1043"
    }
   },
-  "name:UK| ITV MERIDIAN WEST": {
-   "src": "mytelly.co.uk|en|1654/itv1-meridian-hd",
+  "name:UK| ITV MERIDIAN NORTH FHD": {
+   "src": "sky.com|en|GB#6502",
+   "auto": true,
    "backup": {
-    "src": "mytelly.co.uk|en|42/itv1-meridian",
+    "src": "tv24.co.uk|en|itv-meridian-north-hd"
+   }
+  },
+  "name:UK| ITV MERIDIAN SOUTH FHD": {
+   "src": "sky.com|en|GB#6502",
+   "auto": true,
+   "backup": {
+    "src": "tv24.co.uk|en|itv-meridan-south-hd"
+   }
+  },
+  "name:UK| ITV MERIDIAN WEST": {
+   "src": "sky.com|en|GB#6502",
+   "backup": {
+    "src": "mytelly.co.uk|en|1654/itv1-meridian-hd",
     "manual": true
    }
   },
@@ -9485,7 +9584,10 @@
    }
   },
   "name:UK| ITV WALES HEVC": {
-   "src": "sky.com|en|GB#6501"
+   "src": "sky.com|en|GB#6501",
+   "backup": {
+    "src": "freeview.co.uk|en|64416#8269"
+   }
   },
   "name:UK| ITV1 BORDER SCOTLAND FHD": {
    "src": "sky.com|en|GB#3063",
@@ -9505,7 +9607,7 @@
    "src": "player.ee.co.uk|en|dvb://233a..2045",
    "auto": true,
    "backup": {
-    "src": "mytelly.co.uk|en|49/itv1-london"
+    "src": "sky.com|en|GB#1043"
    }
   },
   "name:UK| LEGEND": {
@@ -11985,6 +12087,20 @@
     "src": "virgintvgo.virginmedia.com|en|2250"
    }
   },
+  "UK| ITV 1": {
+   "src": "freeview.co.uk|en|64350#8283",
+   "auto": true,
+   "backup": {
+    "src": "tv24.co.uk|en|itv-yorkshire-east-hd"
+   }
+  },
+  "UK| ITV 1~itvyorkshirewest": {
+   "src": "freeview.co.uk|en|64350#8283",
+   "auto": true,
+   "backup": {
+    "src": "tv24.co.uk|en|itv-yorkshire-west-hd"
+   }
+  },
   "UK| SKY CINEMA ACTION": {
    "src": "sky.com|en|GB#4014",
    "auto": true,
@@ -12000,7 +12116,7 @@
    }
   },
   "ukBBC1 East Midlands": {
-   "src": "sky.com|en|GB#3006",
+   "src": "sky.com|en|GB#3005",
    "auto": true,
    "backup": {
     "src": "tv24.co.uk|en|bbc-one-east-midlands-hd"

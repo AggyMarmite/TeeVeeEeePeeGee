@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T22:47",
+ "built": "2026-12-17T22:51",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -18,18 +18,6 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
-  },
-  {
-   "ch": "UK| BBC ONE NORTHERN IRELAND FHD",
-   "src": "BBC One Northern Ireland HD · tvireland.ie NorthernIreland IE",
-   "score": 89,
-   "auto": true
-  },
-  {
-   "ch": "UK| BBC ONE SOUTH EAST",
-   "src": "BBC ONE South · freeview.co.uk South",
-   "score": 85,
-   "auto": true
   },
   {
    "ch": "UK| TNT ULTIMATE 4K+ [LIVE-EVENT]",
@@ -86,22 +74,10 @@
    "auto": true
   },
   {
-   "ch": "UK| ITV WALES HD",
-   "src": "ITV1 Wales HD · sky.com Wales",
-   "score": 59,
-   "auto": false
-  },
-  {
-   "ch": "UK| ITV 1 Granada FHD",
-   "src": "ITV1 HD · sky.com London",
-   "score": 88,
+   "ch": "UK| ITV CENTRAL EAST",
+   "src": "ITV1 · freeview.co.uk Central",
+   "score": 94,
    "auto": true
-  },
-  {
-   "ch": "UK| ITV WALES",
-   "src": "ITV1 Wales HD · sky.com Wales",
-   "score": 59,
-   "auto": false
   },
   {
    "ch": "US| CBS 9 LOS ANGELES CA (KCAL)",
@@ -900,6 +876,30 @@
    "src": "WOLO-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
+  },
+  {
+   "ch": "US| ABC 4 BATTLE CREEK MI (WOTV)",
+   "src": "WOTV-DT · epgshare01.online US_LOCALS1 US",
+   "score": 88,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 15 FLORENCE SC (WPDE)",
+   "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
+   "score": 88,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 10 (WPLG) MIAMI",
+   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
+   "score": 88,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 18 MIAMI FL (WSVN-D2)",
+   "src": "WSVN-DT · epgshare01.online US_LOCALS1 US",
+   "score": 85,
+   "auto": true
   }
  ],
  "sharedIds": [],
@@ -959,11 +959,11 @@
  ],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1465,
+   "+0000": 1464,
    "-0500": 32
   },
   "sky.com": {
-   "+0000": 414
+   "+0000": 432
   },
   "directv.com": {
    "+0000": 265
@@ -972,13 +972,13 @@
    "+0000": 29
   },
   "freeview.co.uk": {
-   "+0000": 63
-  },
-  "tvireland.ie": {
-   "+0000": 5
+   "+0000": 64
   },
   "virgintvgo.virginmedia.com": {
    "+0000": 39
+  },
+  "tvireland.ie": {
+   "+0000": 4
   },
   "player.ee.co.uk": {
    "+0000": 6
@@ -1053,12 +1053,12 @@
    "Fri 02:30 KTLA 5 News at 6:30"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Thu 22:00 New: Epstein: Secrets, Power...",
    "Thu 22:50 New: Epstein: Secrets, Power...",
    "Thu 23:40 Gogglebox",
    "Fri 00:45 Top Guns: Inside the RAF",
    "Fri 01:45 Ramsay&apos;s Kitchen Nightmares USA",
-   "Fri 02:35 I&apos;m Your Man"
+   "Fri 02:35 I&apos;m Your Man",
+   "Fri 04:20 Kirstie and Phil&apos;s Love It or..."
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
    "Thu 22:00 QI XL",
@@ -1103,7 +1103,7 @@
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1232,
+  "weakMatches": 1218,
   "sharedIds": 0,
   "stale": 3,
   "gaps": 3,
