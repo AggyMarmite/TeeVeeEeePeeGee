@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T23:13",
+ "built": "2026-12-17T01:52",
  "weakMatches": [
   {
    "ch": "UK| BBC 3 / CBBC HEVC",
@@ -123,7 +123,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -465,7 +465,7 @@
   },
   {
    "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -711,7 +711,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-CD · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -1065,28 +1065,12 @@
    ]
   }
  ],
- "stale": [
-  {
-   "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
-   "hoursAhead": 3,
-   "src": "directv.com"
-  }
- ],
+ "stale": [],
  "gaps": [
   {
-   "ch": "UK| BBC PARLIAMENT",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "TV| ESPN+ 1 ᴿᴬᵂ",
-   "hours": 7,
+   "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
+   "hours": 70,
    "src": "directv.com"
-  },
-  {
-   "ch": "UK-BBCI| BBC PARLIAMENT",
-   "hours": 6,
-   "src": "virgintvgo.virginmedia.com"
   },
   {
    "ch": "US| PBS HD",
@@ -1094,7 +1078,23 @@
    "src": "tvinsider.com"
   }
  ],
- "overlaps": [],
+ "overlaps": [
+  {
+   "ch": "UK| BBC ONE SCOTLAND HD",
+   "overlaps": 3,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK-BBCI| BBC ONE SCOTLAND",
+   "overlaps": 3,
+   "src": "virgintvgo.virginmedia.com"
+  },
+  {
+   "ch": "UK| BBC ONE SCOTLAND HEVC",
+   "overlaps": 3,
+   "src": "virgintvgo.virginmedia.com"
+  }
+ ],
  "badTimes": [
   {
    "ch": "TV| TASTEMADE HOME ᴿᴬᵂ",
@@ -1110,120 +1110,117 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1449,
+   "+0000": 1448,
    "-0500": 32
   },
   "sky.com": {
-   "+0000": 400
+   "+0000": 399
   },
   "directv.com": {
-   "+0000": 265
+   "+0000": 262
   },
   "tvinsider.com": {
    "+0000": 28
   },
   "freeview.co.uk": {
-   "+0000": 63
+   "+0000": 61
   },
   "virgintvgo.virginmedia.com": {
-   "+0000": 44
+   "+0000": 43
   },
   "player.ee.co.uk": {
    "+0000": 6
-  },
-  "dazn.com": {
-   "+0000": 9
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Wed 22:40 The Duchess",
-   "Thu 00:20 The Famous Finish Line",
-   "Thu 01:05 Weather for the Week Ahead",
    "Thu 01:10 Joins BBC News",
    "Thu 06:00 Breakfast",
-   "Thu 09:30 Morning Live"
+   "Thu 09:30 Morning Live",
+   "Thu 10:45 Animal Park",
+   "Thu 11:30 Homes Under the Hammer",
+   "Thu 12:15 Bargain Hunt"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Wed 23:00 ITV News London",
-   "Wed 23:15 Live Free or Die Hard",
    "Thu 01:25 Shop on TV",
    "Thu 03:00 Tonight",
    "Thu 03:25 Unwind with ITV",
-   "Thu 03:50 It&apos;s a Wonderful Life"
+   "Thu 03:50 It&apos;s a Wonderful Life",
+   "Thu 06:00 Good Morning Britain",
+   "Thu 10:00 This Morning"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Wed 23:00 Sky Sports News",
    "Thu 00:00 Live NBA: Wizards @ Celtics",
    "Thu 02:30 Sky Sports News",
    "Thu 03:00 Sky Sports News",
    "Thu 04:00 Sky Sports News",
-   "Thu 05:00 Sky Sports News"
+   "Thu 05:00 Sky Sports News",
+   "Thu 06:00 Sky Sports News"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Wed 23:00 Darts Gold: Part v Harrington",
-   "Wed 23:15 Darts Gold: Priestley v Deller",
-   "Wed 23:30 Wld Champs Final: Taylor v RVB 07&apos;",
-   "Thu 00:00 The Rise Of MVG (2013)",
    "Thu 00:30 World Darts Championship",
-   "Thu 04:30 Darts Gold: Taylor v Smith"
+   "Thu 04:30 Darts Gold: Taylor v Smith",
+   "Thu 04:45 Darts Gold: Lewis v Anderson",
+   "Thu 05:00 PDC Classics 2023",
+   "Thu 05:30 Gary Anderson: Back2Back Champion",
+   "Thu 06:00 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Wed 23:00 News 4 NY at 6",
-   "Wed 23:30 NBC Nightly News With Tom Llamas",
-   "Thu 00:00 News 4 NY at 7",
-   "Thu 00:30 New York Live Tonight",
-   "Thu 01:00 Frosty the Snowman",
-   "Thu 01:30 Shrek the Halls"
+   "Thu 01:30 Shrek the Halls",
+   "Thu 02:00 Dolly Parton&apos;s Mountain Magic Christmas",
+   "Thu 04:00 News 4 NY at 11",
+   "Thu 04:34 The Tonight Show Starring Jimmy Fallon",
+   "Thu 05:35 Late Night With Seth Meyers",
+   "Thu 06:34 News 4 NY at 11"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Wed 23:00 Live: SportsCenter",
-   "Wed 23:30 Live: NBA Countdown",
-   "Thu 00:00 Live: NBA Basketball",
+   "Thu 00:12 Live: NBA Basketball",
    "Thu 02:35 Live: NBA Basketball",
    "Thu 05:05 Live: SportsCenter With Scott Van Pelt",
-   "Thu 06:00 Live: SportsCenter With Scott Van Pelt"
+   "Thu 06:00 Live: SportsCenter With Scott Van Pelt",
+   "Thu 07:00 SportsCenter With Scott Van Pelt",
+   "Thu 08:00 NBA Basketball"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Wed 23:00 Live: The Lead With Jake Tapper",
-   "Thu 00:00 Live: Erin Burnett OutFront",
    "Thu 01:00 Live: Anderson Cooper 360",
    "Thu 02:00 Live: The Source With Kaitlan Collins",
    "Thu 03:00 Live: CNN NewsNight With Abby Phillip",
-   "Thu 04:00 Laura Coates Live"
+   "Thu 04:00 Laura Coates Live",
+   "Thu 05:00 Live: The Story Is With Elex Michaelson",
+   "Thu 06:00 Live: The Story Is With Elex Michaelson"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Wed 23:00 KTLA 5 News at 3",
-   "Thu 00:00 KTLA 5 News at 4",
    "Thu 01:00 KTLA 5 News at 5",
    "Thu 02:00 KTLA 5 News at 6",
    "Thu 02:30 KTLA 5 News at 6:30",
-   "Thu 03:00 KTLA 5 News at 7"
+   "Thu 03:00 KTLA 5 News at 7",
+   "Thu 03:30 L.A. Unscripted",
+   "Thu 04:00 World&apos;s Funniest Moments: Christmas"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Wed 23:00 Gogglebox Festive Special",
-   "Thu 00:30 8 Out of 10 Cats Does Countdown",
    "Thu 01:30 Ramsay&apos;s Kitchen Nightmares USA",
    "Thu 02:25 Sydney Harbour Cops",
    "Thu 03:20 Sydney Harbour Cops",
-   "Thu 04:15 Sydney Harbour Cops"
+   "Thu 04:15 Sydney Harbour Cops",
+   "Thu 05:10 A Place in the Sun",
+   "Thu 05:35 Find It, Fix It, Flog It"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Wed 23:00 Taskmaster",
-   "Thu 00:00 Mock the Week",
-   "Thu 00:40 Would I Lie To You?",
    "Thu 01:20 Would I Lie To You?",
    "Thu 02:00 Battle in the Box",
-   "Thu 03:00 Top Gear"
+   "Thu 03:00 Top Gear",
+   "Thu 04:00 Teleshopping",
+   "Thu 06:00 Teleshopping",
+   "Thu 07:00 Top Gear"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
   "weakMatches": 1206,
   "sharedIds": 22,
-  "stale": 1,
-  "gaps": 4,
-  "overlaps": 0,
+  "stale": 0,
+  "gaps": 2,
+  "overlaps": 3,
   "badTimes": 2,
   "offsets": 0
  }
