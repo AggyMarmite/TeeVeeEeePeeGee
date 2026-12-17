@@ -200,7 +200,7 @@ fs.mkdirSync('out', { recursive: true })
 fs.writeFileSync('work/logo-candidates.json', JSON.stringify(logoCands))
 fs.writeFileSync('out/guide.xml', xml)
 fs.writeFileSync('out/guide.xml.gz', zlib.gzipSync(xml, { level: 9 }))
-fs.writeFileSync('out/status.json', JSON.stringify({ built: new Date().toISOString(), counts: status, logos, backupInUse: Object.keys(effective).filter(k => effective[k].onBackup && status[k] > 0) }))
+fs.writeFileSync('out/status.json', JSON.stringify({ built: new Date().toISOString(), counts: status, logos, backupInUse: Object.keys(effective).filter(k => effective[k].onBackup && status[k] > 0), usingSrc: Object.fromEntries(Object.entries(effective).filter(([k, e]) => e.onBackup && status[k] > 0).map(([k, e]) => [k, e.src])) }))
 const empty = Object.values(status).filter(n => n === 0).length
 // For the problem report (opens/closes GitHub issues): channels with a match but no listings, and sites that returned nothing
 fs.writeFileSync('data/problems.json', JSON.stringify({

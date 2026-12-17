@@ -15,8 +15,10 @@ const usable = k => byKey.has(k) && !bad.has(k)
 const effective = {}
 for (const [k, m] of Object.entries(mappings)) {
   if (!m || !m.src) continue
-  const onBackup = !usable(m.src) && m.backup && usable(m.backup.src)
-  effective[k] = onBackup ? { src: m.backup.src, offset: m.backup.offset, onBackup: true } : { src: m.src, offset: m.offset }
+  if (usable(m.src) || !(m.backup || m.fallback)) effective[k] = { src: m.src, offset: m.offset }
+  else if (m.backup && usable(m.backup.src)) effective[k] = { src: m.backup.src, offset: m.backup.offset, onBackup: true }
+  else if (m.fallback && usable(m.fallback.src)) effective[k] = { src: m.fallback.src, offset: m.fallback.offset, onBackup: true }
+  else effective[k] = { src: m.src, offset: m.offset }
 }
 fs.writeFileSync('work/effective.json', JSON.stringify(effective))
 const wanted = [...new Set(Object.values(effective).map(e => e.src))].sort()

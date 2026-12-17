@@ -217,10 +217,15 @@ function rowHtml(g) {
     match = src
       ? `<div class="match ${onBackup ? 'none' : warn ? 'bad' : 'ok'}">${onBackup ? '✗ your pick (no listings) · ' : warn ? '⚠ no listings · ' : m.auto ? '✓ auto · ' : '✓ '}${esc(srcLabel(src))}${offLabel(m.offset)}</div>`
       : `<div class="match bad">⚠ source no longer available</div>`
+    const using = onBackup && S.status.usingSrc?.[g.key]
+    if (using && using !== m.backup?.src) {
+      const u = S.byKey.get(using)
+      match += `<div class="match backup">↪ using next best match: ${esc(u ? srcLabel(u) : using.split('|')[0])}</div>`
+    }
     if (m.backup) {
       const b = S.byKey.get(m.backup.src)
       const label = esc(b ? srcLabel(b) : m.backup.src.split('|')[0]) + offLabel(m.backup.offset)
-      match += onBackup
+      match += onBackup && (!using || using === m.backup.src)
         ? `<div class="match backup">↪ using backup: ${label}</div>`
         : `<div class="match none">Backup${m.backup.manual ? ' (yours)' : ''}: ${label}</div>`
     }

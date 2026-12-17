@@ -130,18 +130,24 @@ jobs:
       - name: Build guide
         run: node scripts/build-guide.mjs
 
-      - name: Second pass — replace sources with moved-channel notices, foreign or empty listings
+      - name: More passes — replace sources with moved-channel notices, foreign or empty listings
         if: hashFiles('work/bad-changed') != ''
         run: |
-          node scripts/auto-match.mjs
-          node scripts/make-grab-list.mjs
           DAYS=$(node -p "require('./config.json').days || 3")
           CONN=$(node -p "require('./config.json').maxConnections || 8")
-          if [ "$(cat work/count)" != "0" ]; then
-            (cd .epg && npm run grab --- --channels=../work/channels.xml --output=../work/grabbed.xml --days=$DAYS --maxConnections=$CONN --timeout=30000)
-          fi
-          node scripts/epgshare.mjs listings
-          node scripts/build-guide.mjs
+          # main → backup → next good match: up to 3 more tries before a channel is reported
+          for pass in 2 3 4; do
+            [ -f work/bad-changed ] || break
+            rm work/bad-changed
+            echo "Pass $pass"
+            node scripts/auto-match.mjs
+            node scripts/make-grab-list.mjs
+            if [ "$(cat work/count)" != "0" ]; then
+              (cd .epg && npm run grab --- --channels=../work/channels.xml --output=../work/grabbed.xml --days=$DAYS --maxConnections=$CONN --timeout=30000)
+            fi
+            node scripts/epgshare.mjs listings
+            node scripts/build-guide.mjs
+          done
 
       - name: Copy logos onto the guide site (avoids hosts blocked in the UK)
         continue-on-error: true

@@ -62,6 +62,15 @@ for (const g of groups) {
 for (const g of groups) {
   const cur = map[g.key]
   if (!cur || !cur.src) continue
+  // Last resort: when the main source AND the backup both have no listings, use the next
+  // good match (by tvg-id or name) without touching your picks; cleared once either works
+  const failing = k => !k || bad.has(k) || !sources.some(s => s.k === k)
+  if (failing(cur.src) && failing(cur.backup?.src)) {
+    const next = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 12, exclude: avoid })
+      .find(s => s.src.k !== cur.src && s.src.k !== cur.backup?.src && s.score >= AUTO_THRESHOLD)
+    const fb = next ? { src: next.src.k, ...(next.offset ? { offset: next.offset } : {}) } : undefined
+    if (JSON.stringify(fb) !== JSON.stringify(cur.fallback)) { if (fb) cur.fallback = fb; else delete cur.fallback; backups++ }
+  } else if (cur.fallback) { delete cur.fallback; backups++ }
   if (cur.backup?.manual && cur.backup.src !== cur.src) continue
   // prefer a backup on a different site, so one site going down doesn't take out both
   const site = k => k.split('|')[0]
