@@ -252,9 +252,9 @@ const item = k => ({ name: nameOf[k] || k, key: k })
 const byName = (a, b) => a.name.localeCompare(b.name)
 fs.writeFileSync('data/problems.json', JSON.stringify({
   // only channels still in your playlist (old matches for removed channels aren't a problem)
-  noListings: emptyKeys.filter(k => !isClosed(k)).map(item).sort(byName),
+  noListings: emptyKeys.filter(k => !isClosed(k)).map(k => ({ ...item(k), since: since[k] })).sort(byName),
   probablyClosed: emptyKeys.filter(isClosed).map(k => ({ ...item(k), since: since[k].slice(0, 10) })).sort(byName),
-  deadSites: Object.entries(bySite).filter(([, [ok, bad]]) => ok === 0 && bad > 0).map(([site, [, bad]]) => `${site} (${bad} channels)`).sort()
+  deadSites: Object.entries(bySite).filter(([, [ok, bad]]) => ok === 0 && bad > 0).map(([site]) => site).sort()
 }, null, 1) + '\n')
 fs.writeFileSync('data/last-build.json', JSON.stringify({ built: new Date().toISOString().slice(0, 16), channels: mapped, programmes: total, noListings: empty, withLogo: Object.keys(logos).length, xmlMB: +(Buffer.byteLength(xml) / 1048576).toFixed(1), gzMB: +(fs.statSync('out/guide.xml.gz').size / 1048576).toFixed(1), bySite, epgshare: fs.existsSync('work/epgshare-log.json') ? JSON.parse(read('work/epgshare-log.json')) : null }, null, 1) + '\n')
 console.log(`Guide: ${mapped} channels, ${total} programmes${empty ? `, ${empty} with no listings` : ''}`)
