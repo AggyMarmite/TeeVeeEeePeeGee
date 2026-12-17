@@ -2,11 +2,20 @@
  "version": 1,
  "map": {
   "3ABN.us": {
+   "src": "epgshare01.online|en|US2#3ABN.us2",
+   "auto": true
+  },
+  "3ABN.us~3abndaretodreamnetwork": {
+   "src": "epgshare01.online|en|US2#3ABN.Dare.to.Dream.Network.us2",
+   "auto": true
+  },
+  "3ABN.us~3abninternationalnetwork": {
    "src": "epgshare01.online|en|US2#3ABN.International.Network.us2",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US2#3ABN.us2"
-   }
+   "auto": true
+  },
+  "3ABN.us~3abnproclaimnetwork": {
+   "src": "epgshare01.online|en|US2#3ABN.Proclaim.Network.us2",
+   "auto": true
   },
   "5Action.uk": {
    "src": "sky.com|en|GB#1036",
@@ -55,10 +64,14 @@
    }
   },
   "AlJazeeraEnglish.uk": {
+   "src": "epgshare01.online|en|CA2#Al.Jazeera.English.ca2",
+   "auto": true
+  },
+  "AlJazeeraEnglish.uk~aljazeera": {
    "src": "sky.com|en|GB#1023",
    "auto": true,
    "backup": {
-    "src": "virgintvgo.virginmedia.com|en|1673"
+    "src": "epgshare01.online|en|UK1#Al.Jazeera.HD.uk"
    }
   },
   "AltitudeSports.us": {
@@ -422,6 +435,13 @@
     "src": "freeview.co.uk|en|64257#8384"
    }
   },
+  "Channel4.uk~channel4seven": {
+   "src": "sky.com|en|GB#3150",
+   "auto": true,
+   "backup": {
+    "src": "virgintvgo.virginmedia.com|en|1903"
+   }
+  },
   "Channel5.uk": {
    "src": "virgintvgo.virginmedia.com|en|1496",
    "auto": true,
@@ -550,6 +570,13 @@
    }
   },
   "DaveJaVu.uk": {
+   "src": "sky.com|en|GB#2320",
+   "auto": true,
+   "backup": {
+    "src": "freeview.co.uk|en|64257#34624"
+   }
+  },
+  "DaveJaVu.uk~dave": {
    "src": "sky.com|en|GB#3809",
    "auto": true,
    "backup": {
@@ -936,14 +963,14 @@
    "src": "epgshare01.online|en|UK1#High.Street.TV.4.uk",
    "auto": true
   },
-  "History2.uk": {
+  "History2.uk~skyhistory2": {
    "src": "sky.com|en|GB#1879",
    "auto": true,
    "backup": {
     "src": "virgintvgo.virginmedia.com|en|1853"
    }
   },
-  "HistoryChannel.uk": {
+  "HistoryChannel.uk~skyhistory": {
    "src": "sky.com|en|GB#4086",
    "auto": true,
    "backup": {
@@ -997,6 +1024,13 @@
    }
   },
   "InvestigationDiscovery.uk": {
+   "src": "tvireland.ie|en|1460/investigation-discovery",
+   "auto": true,
+   "backup": {
+    "src": "mytelly.co.uk|en|1460/investigation-discovery"
+   }
+  },
+  "InvestigationDiscovery.uk~id": {
    "src": "sky.com|en|GB#2413",
    "auto": true,
    "backup": {
@@ -1060,10 +1094,11 @@
   },
   "KCAL.us": {
    "src": "epgshare01.online|en|US_LOCALS1#KCAL-DT.us_locals1",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KGWC-DT.us_locals1"
-   }
+   "auto": true
+  },
+  "KCAL.us~cbs14kgwccasper": {
+   "src": "epgshare01.online|en|US_LOCALS1#KGWC-DT.us_locals1",
+   "auto": true
   },
   "KERA.us": {
    "src": "epgshare01.online|en|US_LOCALS1#KERA-DT.us_locals1",
@@ -1445,9 +1480,13 @@
   },
   "loc.ABC (WBBJ) Jackson, TN": {
    "src": "epgshare01.online|en|US_LOCALS1#WBBJ-DT.us_locals1",
+   "auto": true
+  },
+  "loc.ABC (WBBJ) Jackson, TN~abc7krcrchicoredding": {
+   "src": "epgshare01.online|en|US_LOCALS1#KRCR-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KRCR-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KRCR-LD.us_locals1"
    }
   },
   "loc.ABC (WBKO) Bowling Green, KY": {
@@ -1652,10 +1691,11 @@
   },
   "loc.ABC (WPLG) Miami, FL": {
    "src": "epgshare01.online|en|US_LOCALS1#WPLG-DT.us_locals1",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WSVN-DT.us_locals1"
-   }
+   "auto": true
+  },
+  "loc.ABC (WPLG) Miami, FL~abc18miamiflwsvnd2": {
+   "src": "epgshare01.online|en|US_LOCALS1#WSVN-DT.us_locals1",
+   "auto": true
   },
   "loc.ABC (WPVI) Philadelphia, PA": {
    "src": "epgshare01.online|en|US_LOCALS1#WPVI-DT.us_locals1",
@@ -2284,10 +2324,11 @@
   },
   "loc.CBS (WLFI) Lafayette, IN": {
    "src": "epgshare01.online|en|US_LOCALS1#WLFI-DT.us_locals1",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WECP-LD.us_locals1"
-   }
+   "auto": true
+  },
+  "loc.CBS (WLFI) Lafayette, IN~cbs18wecpldpanamacity": {
+   "src": "epgshare01.online|en|US_LOCALS1#WECP-LD.us_locals1",
+   "auto": true
   },
   "loc.CBS (WLKY) Louisville, KY": {
    "src": "epgshare01.online|en|US_LOCALS1#WLKY-DT.us_locals1",
@@ -2537,10 +2578,11 @@
   },
   "loc.CW (WCWN) Albany, NY": {
    "src": "epgshare01.online|en|US_LOCALS1#WCWN-DT.us_locals1",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WHDF-DT.us_locals1"
-   }
+   "auto": true
+  },
+  "loc.CW (WCWN) Albany, NY~cw15florencewhdf": {
+   "src": "epgshare01.online|en|US_LOCALS1#WHDF-DT.us_locals1",
+   "auto": true
   },
   "loc.CW (WKBD) Detroit, MI": {
    "src": "epgshare01.online|en|US_LOCALS1#WKBD-DT.us_locals1",
@@ -3132,6 +3174,10 @@
    "src": "epgshare01.online|en|US_LOCALS1#WPBI-LD.us_locals1",
    "auto": true
   },
+  "loc.FOX (WPBI-LD) Lafayette, IN~nbc16lafayettelawpbi": {
+   "src": "epgshare01.online|en|US_LOCALS1#WPBI-LD.us_locals1",
+   "auto": true
+  },
   "loc.FOX (WPFO) Portland, ME": {
    "src": "epgshare01.online|en|US_LOCALS1#WPFO-DT.us_locals1",
    "auto": true
@@ -3217,6 +3263,10 @@
    "auto": true
   },
   "loc.FOX (WTVC-DT2) Chattanooga, TN": {
+   "src": "epgshare01.online|en|US_LOCALS1#WTVC-DT.us_locals1",
+   "auto": true
+  },
+  "loc.FOX (WTVC-DT2) Chattanooga, TN~fox9chattanoogatnwtvc": {
    "src": "epgshare01.online|en|US_LOCALS1#WTVC-DT.us_locals1",
    "auto": true
   },
@@ -3864,6 +3914,10 @@
    "auto": true
   },
   "loc.NBC (WJAR) Cranston, RI": {
+   "src": "epgshare01.online|en|US_LOCALS1#WJAR-DT.us_locals1",
+   "auto": true
+  },
+  "loc.NBC (WJAR) Cranston, RI~nbc10providenceriwjar": {
    "src": "epgshare01.online|en|US_LOCALS1#WJAR-DT.us_locals1",
    "auto": true
   },
@@ -11320,6 +11374,13 @@
     "src": "virgintvgo.virginmedia.com|en|1801"
    }
   },
+  "SkyNews.uk~skynewsireland": {
+   "src": "sky.com|en|GB#4050",
+   "auto": true,
+   "backup": {
+    "src": "virgintvgo.virginmedia.com|en|1801"
+   }
+  },
   "SkyShowcase.uk": {
    "src": "virgintvgo.virginmedia.com|en|1548",
    "backup": {
@@ -11339,6 +11400,13 @@
   },
   "SkySportsArena.uk": {
    "src": "sky.com|en|GB#3858",
+   "backup": {
+    "src": "virgintvgo.virginmedia.com|en|1922"
+   }
+  },
+  "SkySportsArena.uk~skysportsplus": {
+   "src": "sky.com|en|GB#3839",
+   "auto": true,
    "backup": {
     "src": "virgintvgo.virginmedia.com|en|1922"
    }
@@ -12055,14 +12123,18 @@
   },
   "US-New England Sports Network": {
    "src": "directv.com|en|5900f38f-1973-4a53-9168-980fa39474ab",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|new-england-sports-network"
-   }
+   "auto": true
   },
   "US-New England Sports Network Plus": {
    "src": "directv.com|en|5900f38f-1973-4a53-9168-980fa39474ab",
    "auto": true
+  },
+  "US-New England Sports Network~nesn": {
+   "src": "directv.com|en|a758c1e7-0d3b-4c07-8b9f-e00850387cb9",
+   "auto": true,
+   "backup": {
+    "src": "tvinsider.com|en|new-england-sports-network"
+   }
   },
   "US-Newsy": {
    "src": "epgshare01.online|en|US2#Newsy.us2",
@@ -12077,10 +12149,11 @@
   },
   "US-PBS (KCTS) Seattle, WA": {
    "src": "tvinsider.com|en|pbs",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WNET-DT.us_locals1"
-   }
+   "auto": true
+  },
+  "US-PBS (KCTS) Seattle, WA~newyorkwnet": {
+   "src": "epgshare01.online|en|US_LOCALS1#WNET-DT.us_locals1",
+   "auto": true
   },
   "US-PBS Kids (KCTS-TV2) Seattle, WA": {
    "src": "epgshare01.online|en|US2#PBS.KIDS.HD.us2",
@@ -12271,6 +12344,13 @@
     "src": "directv.com|en|00fe3c8a-dade-497c-ba7a-67b32bcddbfa"
    }
   },
+  "USANetwork.us~usanetworkeast": {
+   "src": "epgshare01.online|en|US2#USA.Network.HD.us2",
+   "auto": true,
+   "backup": {
+    "src": "directv.com|en|00fe3c8a-dade-497c-ba7a-67b32bcddbfa"
+   }
+  },
   "UTV.uk": {
    "src": "sky.com|en|GB#6510",
    "auto": true,
@@ -12288,7 +12368,7 @@
   "ViaplaySports1.uk": {
    "src": "epgshare01.online|en|UK1#Premier.Sports.1.HD.uk"
   },
-  "ViaplaySports2.uk": {
+  "ViaplaySports2.uk~premiersports2": {
    "src": "epgshare01.online|en|UK1#Premier.Sports.2.HD.uk",
    "auto": true,
    "backup": {
@@ -12396,10 +12476,11 @@
   },
   "WNOL.us": {
    "src": "epgshare01.online|en|US_LOCALS1#WNOL-DT.us_locals1",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WLMT-DT.us_locals1"
-   }
+   "auto": true
+  },
+  "WNOL.us~cwwlmt30memphis": {
+   "src": "epgshare01.online|en|US_LOCALS1#WLMT-DT.us_locals1",
+   "auto": true
   },
   "WPBF.us": {
    "src": "epgshare01.online|en|US_LOCALS1#WPBF-DT.us_locals1",
@@ -12418,6 +12499,10 @@
    "auto": true
   },
   "WTIC.us": {
+   "src": "epgshare01.online|en|US_LOCALS1#WTIC-DT.us_locals1",
+   "auto": true
+  },
+  "WTIC.us~fox61hartfordctwtic": {
    "src": "epgshare01.online|en|US_LOCALS1#WTIC-DT.us_locals1",
    "auto": true
   },

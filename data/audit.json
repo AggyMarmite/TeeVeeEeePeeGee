@@ -1,6 +1,12 @@
 {
- "built": "2026-12-17T08:46",
+ "built": "2026-12-17T09:59",
  "weakMatches": [
+  {
+   "ch": "US| AL JAZEERA ENGLISH",
+   "src": "Al Jazeera English · epgshare01.online CA2 CA",
+   "score": 93,
+   "auto": true
+  },
   {
    "ch": "UK| BBC 3 / CBBC HEVC",
    "src": "BBC THREE · freeview.co.uk",
@@ -74,6 +80,12 @@
    "auto": false
   },
   {
+   "ch": "UK| INVESTIGATION DISCOVERY",
+   "src": "Investigation Discovery · tvireland.ie IE",
+   "score": 91,
+   "auto": true
+  },
+  {
    "ch": "UK| ITV WALES HD",
    "src": "ITV1 Wales HD · sky.com Wales",
    "score": 59,
@@ -92,9 +104,15 @@
    "auto": false
   },
   {
-   "ch": "US| CBS 14 (KGWC) CASPER",
+   "ch": "US| CBS 9 LOS ANGELES CA (KCAL)",
    "src": "KCAL-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
+   "auto": true
+  },
+  {
+   "ch": "US| CBS 14 (KGWC) CASPER",
+   "src": "KGWC-DT · epgshare01.online US_LOCALS1 US",
+   "score": 85,
    "auto": true
   },
   {
@@ -602,9 +620,15 @@
    "auto": true
   },
   {
-   "ch": "US| ABC 7 (KRCR) CHICO/REDDING",
+   "ch": "US| ABC 7 JACKSON TN (WBBJ)",
    "src": "WBBJ-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
+   "auto": true
+  },
+  {
+   "ch": "US| ABC 7 (KRCR) CHICO/REDDING",
+   "src": "KRCR-DT · epgshare01.online US_LOCALS1 US",
+   "score": 85,
    "auto": true
   },
   {
@@ -876,195 +900,9 @@
    "src": "WOLO-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
-  },
-  {
-   "ch": "US| ABC 4 BATTLE CREEK MI (WOTV)",
-   "src": "WOTV-DT · epgshare01.online US_LOCALS1 US",
-   "score": 88,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 15 FLORENCE SC (WPDE)",
-   "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
-   "score": 88,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 10 (WPLG) MIAMI",
-   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
-   "score": 88,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 6 PHILADELPHIA PA (WPVI)",
-   "src": "WPVI-DT · epgshare01.online US_LOCALS1 US",
-   "score": 88,
-   "auto": true
   }
  ],
- "sharedIds": [
-  {
-   "tvgId": "History2.uk",
-   "names": [
-    "UK| HISTORY 2 FHD",
-    "UK| SKY HISTORY 2 HEVC HD"
-   ]
-  },
-  {
-   "tvgId": "HistoryChannel.uk",
-   "names": [
-    "UK| HISTORY FHD",
-    "UK| SKY HISTORY HD",
-    "UK| SKY HISTORY HEVC HD"
-   ]
-  },
-  {
-   "tvgId": "InvestigationDiscovery.uk",
-   "names": [
-    "D+| ID",
-    "UK| INVESTIGATION DISCOVERY"
-   ]
-  },
-  {
-   "tvgId": "KCAL.us",
-   "names": [
-    "US| CBS 14 (KGWC) CASPER",
-    "US| CBS 9 LOS ANGELES CA (KCAL)"
-   ]
-  },
-  {
-   "tvgId": "loc.ABC (WBBJ) Jackson, TN",
-   "names": [
-    "US| ABC 7 (KRCR) CHICO/REDDING",
-    "US| ABC 7 JACKSON TN (WBBJ)"
-   ]
-  },
-  {
-   "tvgId": "loc.ABC (WPLG) Miami, FL",
-   "names": [
-    "US| ABC 10 (WPLG) MIAMI",
-    "US| ABC 18 MIAMI FL (WSVN-D2)"
-   ]
-  },
-  {
-   "tvgId": "loc.CBS (WLFI) Lafayette, IN",
-   "names": [
-    "US| CBS 18 (WECP-LD) PANAMA CITY",
-    "US| CBS 18 LAFAYETTE IN (WLFI)"
-   ]
-  },
-  {
-   "tvgId": "loc.CW (WCWN) Albany, NY",
-   "names": [
-    "US| CW 15 ALBANY NY (WCWN)",
-    "US| CW 15 FLORENCE (WHDF)"
-   ]
-  },
-  {
-   "tvgId": "loc.FOX (WPBI-LD) Lafayette, IN",
-   "names": [
-    "US| FOX 16 LAFAYETTE IN (WPBI)",
-    "US| NBC 16 LAFAYETTE LA (WPBI)"
-   ]
-  },
-  {
-   "tvgId": "loc.FOX (WTVC-DT2) Chattanooga, TN",
-   "names": [
-    "US| FOX 9 (WTVC-DT) CHATTANOOGA",
-    "US| FOX 9 CHATTANOOGA TN (WTVC)"
-   ]
-  },
-  {
-   "tvgId": "loc.NBC (KCWY) Casper, WY",
-   "names": [
-    "US| NBC 13 CASPER WY (KCWY)",
-    "US| NBC 13 CHEYENNE WY (KCHY)"
-   ]
-  },
-  {
-   "tvgId": "loc.NBC (WJAR) Cranston, RI",
-   "names": [
-    "US| NBC 10 (WJAR) RHODE ISLAND",
-    "US| NBC 10 PROVIDENCE RI (WJAR)"
-   ]
-  },
-  {
-   "tvgId": "NatGeo.uk",
-   "names": [
-    "UK| NAT GEO FHD",
-    "UK| NATIONAL GEO HEVC HD"
-   ]
-  },
-  {
-   "tvgId": "PremierSports2.uk",
-   "names": [
-    "IR| PREMIER SPORTS 2 FHD",
-    "UK| PREMIER SPORT 2 HD"
-   ]
-  },
-  {
-   "tvgId": "SkySportsArena.uk",
-   "names": [
-    "UK| SKY SPORTS +",
-    "UK| SKY SPORTS + FHD",
-    "UK| SKY SPORTS ARENA HEVC HD"
-   ]
-  },
-  {
-   "tvgId": "SkySportsF1.uk",
-   "names": [
-    "F1| SKY SPORTS F1",
-    "F1| SKY SPORTS F1 FHD",
-    "F1| SKY SPORTS F1 HD",
-    "F1-TV",
-    "UK| SKY SPORTS F1 HD"
-   ]
-  },
-  {
-   "tvgId": "uk.Eurosport 2 HD",
-   "names": [
-    "UK| EUROSPORT 2 FHD",
-    "UK| EUROVISION SPORT"
-   ]
-  },
-  {
-   "tvgId": "US-PBS (KCTS) Seattle, WA",
-   "names": [
-    "US| PBS HD",
-    "US| PBS NY | NEW YORK (WNET)"
-   ]
-  },
-  {
-   "tvgId": "ViaplaySports1.uk",
-   "names": [
-    "UK| PREMIER SPORT 1 FHD",
-    "UK| VIAPLAY 1 HEVC FHD",
-    "UK| VIAPLAY 1 HEVC HD"
-   ]
-  },
-  {
-   "tvgId": "ViaplaySports2.uk",
-   "names": [
-    "UK| PREMIER SPORTS 2 FHD",
-    "UK| VIAPLAY 2 HEVC FHD",
-    "UK| VIAPLAY 2 HEVC HD"
-   ]
-  },
-  {
-   "tvgId": "WNOL.us",
-   "names": [
-    "US| CW  (WLMT) 30 MEMPHIS",
-    "US| CW (WNOL) 38 NEW ORLEANS"
-   ]
-  },
-  {
-   "tvgId": "WTIC.us",
-   "names": [
-    "US| FOX 61 HARTFORD CT (WTIC)",
-    "US| FOX HARTFORD (WTIC)"
-   ]
-  }
- ],
+ "sharedIds": [],
  "stale": [],
  "gaps": [
   {
@@ -1100,14 +938,14 @@
  ],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1449,
+   "+0000": 1465,
    "-0500": 32
   },
   "sky.com": {
-   "+0000": 410
+   "+0000": 414
   },
   "directv.com": {
-   "+0000": 264
+   "+0000": 265
   },
   "tvinsider.com": {
    "+0000": 29
@@ -1116,7 +954,7 @@
    "+0000": 63
   },
   "tvireland.ie": {
-   "+0000": 4
+   "+0000": 5
   },
   "virgintvgo.virginmedia.com": {
    "+0000": 39
@@ -1130,12 +968,12 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Thu 06:00 Breakfast",
    "Thu 09:30 Morning Live",
    "Thu 10:45 Animal Park",
    "Thu 11:30 Homes Under the Hammer",
    "Thu 12:15 Bargain Hunt",
-   "Thu 13:00 BBC News at One"
+   "Thu 13:00 BBC News at One",
+   "Thu 14:00 Hamza&apos;s Hidden Wild Isles"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
    "Thu 06:00 Good Morning Britain",
@@ -1162,12 +1000,12 @@
    "Thu 12:30 Live World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Thu 08:30 New York Live Tonight",
-   "Thu 09:00 Early Today",
    "Thu 09:30 Today in New York",
    "Thu 10:00 Today in New York",
    "Thu 11:00 Today in New York @ 6AM",
-   "Thu 12:00 Today"
+   "Thu 12:00 Today",
+   "Thu 14:00 Today 3rd Hour",
+   "Thu 15:00 Today With Jenna & Sheinelle"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
    "Thu 08:00 NBA Basketball",
@@ -1178,66 +1016,66 @@
    "Thu 17:00 Live: The Pat McAfee Show"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Thu 08:00 CNN NewsNight With Abby Phillip",
    "Thu 09:00 Anderson Cooper 360",
    "Thu 10:00 Live: CNN Headline Express",
    "Thu 11:00 Live: CNN This Morning",
    "Thu 12:00 Live: CNN News Central",
-   "Thu 13:00 Live: CNN News Central"
+   "Thu 13:00 Live: CNN News Central",
+   "Thu 14:00 Live: Commerce Secretary Faces Congress"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Thu 08:35 The Big Bang Theory",
-   "Thu 09:05 The Big Bang Theory",
    "Thu 09:35 Two and a Half Men",
    "Thu 10:05 Scrabble",
    "Thu 10:35 Trivial Pursuit",
-   "Thu 11:05 Police 24/7"
+   "Thu 11:05 Police 24/7",
+   "Thu 11:30 Judy Justice",
+   "Thu 12:00 KTLA 5 Morning News at 4"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Thu 08:25 The King of Queens",
-   "Thu 08:50 Everybody Loves Raymond",
-   "Thu 09:15 Everybody Loves Raymond",
    "Thu 09:40 Everybody Loves Raymond",
    "Thu 10:10 Frasier",
-   "Thu 10:40 Frasier"
+   "Thu 10:40 Frasier",
+   "Thu 11:10 Frasier",
+   "Thu 11:40 Frasier",
+   "Thu 12:10 Ramsay&apos;s Kitchen Nightmares USA"
   ],
-  "UK| DAVE <- U&Dave HD · sky.com": [
-   "Thu 07:50 Border Force America&apos;s Gatekeepers",
-   "Thu 08:50 Border Force America&apos;s Gatekeepers",
-   "Thu 09:50 Rick Stein&apos;s Road to Mexico",
+  "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
+   "Thu 09:50 Border Force America&apos;s Gatekeepers",
    "Thu 10:50 Rick Stein&apos;s Road to Mexico",
-   "Thu 11:50 Hairy Bikers&apos; Best of British",
-   "Thu 12:50 Great Canal Journeys"
+   "Thu 11:50 Rick Stein&apos;s Road to Mexico",
+   "Thu 12:50 Hairy Bikers&apos; Best of British",
+   "Thu 13:50 Great Canal Journeys",
+   "Thu 14:50 Guy Martin vs the Robot Car"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Thu 08:00 Stargate Atlantis",
    "Thu 09:00 Stargate Atlantis",
    "Thu 10:00 The Office (US)",
    "Thu 10:30 The Office (US)",
    "Thu 11:00 Great Barrier Reef With David Attenborough",
-   "Thu 12:00 Wildlife ER"
+   "Thu 12:00 Wildlife ER",
+   "Thu 13:00 Hawaii Five-0"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Thu 08:00 Stargate Atlantis",
    "Thu 09:00 Stargate Atlantis",
    "Thu 10:00 The Office (US)",
    "Thu 10:30 The Office (US)",
    "Thu 11:00 Great Barrier Reef With David Attenborough",
-   "Thu 12:00 Wildlife ER"
+   "Thu 12:00 Wildlife ER",
+   "Thu 13:00 Hawaii Five-0"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Thu 08:00 Stargate Atlantis",
    "Thu 09:00 Stargate Atlantis",
    "Thu 10:00 The Office (US)",
    "Thu 10:30 The Office (US)",
    "Thu 11:00 Great Barrier Reef With David Attenborough",
-   "Thu 12:00 Wildlife ER"
+   "Thu 12:00 Wildlife ER",
+   "Thu 13:00 Hawaii Five-0"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1216,
-  "sharedIds": 22,
+  "weakMatches": 1232,
+  "sharedIds": 0,
   "stale": 0,
   "gaps": 2,
   "overlaps": 0,
