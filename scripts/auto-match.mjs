@@ -19,6 +19,7 @@ const avoidSites = new Set(config.avoidSites || [])
 const siteOf = k => k.split('|')[0]
 const avoid = new Set([...bad, ...sources.map(s => s.k).filter(k => avoidSites.has(siteOf(k)))])
 let moved = 0
+const noFallbackLog = []
 let added = 0
 let fixed = 0
 let skippedCount = 0
@@ -69,6 +70,7 @@ for (const g of groups) {
     const next = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 12, exclude: avoid })
       .find(s => s.src.k !== cur.src && s.src.k !== cur.backup?.src && s.score >= AUTO_THRESHOLD)
     const fb = next ? { src: next.src.k, ...(next.offset ? { offset: next.offset } : {}) } : undefined
+    if (!next && noFallbackLog.length < 25) noFallbackLog.push(`  ${g.names[0]}: ` + (suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 4 }).map(s => `${s.src.n} @${s.src.s}${avoid.has(s.src.k) ? ' (failing/avoided)' : ''} ${Math.round(s.score)}`).join(' | ') || 'no candidates'))
     if (JSON.stringify(fb) !== JSON.stringify(cur.fallback)) { if (fb) cur.fallback = fb; else delete cur.fallback; backups++ }
   } else if (cur.fallback) { delete cur.fallback; backups++ }
   if (cur.backup?.manual && cur.backup.src !== cur.src) continue
@@ -84,6 +86,7 @@ for (const g of groups) {
   backups++
 }
 
+if (noFallbackLog.length) console.log('No other good match for:\n' + noFallbackLog.join('\n'))
 if (added || fixed || backups) {
   const sorted = Object.fromEntries(Object.entries(map).sort(([a], [b]) => a.localeCompare(b)))
   fs.writeFileSync('mappings.json', JSON.stringify({ version: 1, map: sorted }, null, 1) + '\n')
