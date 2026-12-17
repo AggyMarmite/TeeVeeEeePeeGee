@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T01:52",
+ "built": "2026-12-17T08:01",
  "weakMatches": [
   {
    "ch": "UK| BBC 3 / CBBC HEVC",
@@ -1068,33 +1068,12 @@
  "stale": [],
  "gaps": [
   {
-   "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
-   "hours": 70,
-   "src": "directv.com"
-  },
-  {
    "ch": "US| PBS HD",
    "hours": 7,
    "src": "tvinsider.com"
   }
  ],
- "overlaps": [
-  {
-   "ch": "UK| BBC ONE SCOTLAND HD",
-   "overlaps": 3,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK-BBCI| BBC ONE SCOTLAND",
-   "overlaps": 3,
-   "src": "virgintvgo.virginmedia.com"
-  },
-  {
-   "ch": "UK| BBC ONE SCOTLAND HEVC",
-   "overlaps": 3,
-   "src": "virgintvgo.virginmedia.com"
-  }
- ],
+ "overlaps": [],
  "badTimes": [
   {
    "ch": "TV| TASTEMADE HOME ᴿᴬᵂ",
@@ -1110,108 +1089,111 @@
  "offsets": [],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1448,
+   "+0000": 1449,
    "-0500": 32
   },
   "sky.com": {
-   "+0000": 399
+   "+0000": 401
   },
   "directv.com": {
-   "+0000": 262
+   "+0000": 265
   },
   "tvinsider.com": {
    "+0000": 28
   },
   "freeview.co.uk": {
-   "+0000": 61
+   "+0000": 63
   },
   "virgintvgo.virginmedia.com": {
    "+0000": 43
   },
   "player.ee.co.uk": {
    "+0000": 6
+  },
+  "dazn.com": {
+   "+0000": 9
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Thu 01:10 Joins BBC News",
    "Thu 06:00 Breakfast",
    "Thu 09:30 Morning Live",
    "Thu 10:45 Animal Park",
    "Thu 11:30 Homes Under the Hammer",
-   "Thu 12:15 Bargain Hunt"
+   "Thu 12:15 Bargain Hunt",
+   "Thu 13:00 BBC News at One"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Thu 01:25 Shop on TV",
-   "Thu 03:00 Tonight",
-   "Thu 03:25 Unwind with ITV",
-   "Thu 03:50 It&apos;s a Wonderful Life",
    "Thu 06:00 Good Morning Britain",
-   "Thu 10:00 This Morning"
+   "Thu 10:00 This Morning",
+   "Thu 12:30 Loose Women",
+   "Thu 13:30 ITV Lunchtime News",
+   "Thu 13:35 ITV News London",
+   "Thu 13:45 The Super Mario Bros. Movie"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Thu 00:00 Live NBA: Wizards @ Celtics",
-   "Thu 02:30 Sky Sports News",
-   "Thu 03:00 Sky Sports News",
-   "Thu 04:00 Sky Sports News",
-   "Thu 05:00 Sky Sports News",
-   "Thu 06:00 Sky Sports News"
+   "Thu 07:00 Live 1st Test Day 1: SA v ENG",
+   "Thu 15:30 Live World Darts Championship",
+   "Thu 16:30 Sports Desk",
+   "Thu 17:00 Live: The Premier League Show",
+   "Thu 18:00 Live: The Premier League Show",
+   "Thu 19:00 Live EFL Cup: Fleetwood v Everton"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Thu 00:30 World Darts Championship",
-   "Thu 04:30 Darts Gold: Taylor v Smith",
-   "Thu 04:45 Darts Gold: Lewis v Anderson",
-   "Thu 05:00 PDC Classics 2023",
-   "Thu 05:30 Gary Anderson: Back2Back Champion",
-   "Thu 06:00 World Darts Championship"
+   "Thu 06:00 World Darts Championship",
+   "Thu 10:00 Darts Gold: Taylor v Smith",
+   "Thu 10:15 Darts Gold: Lewis v Anderson",
+   "Thu 10:30 World Darts Championship Hlts",
+   "Thu 11:30 World Darts Championship Hlts",
+   "Thu 12:30 Live World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Thu 01:30 Shrek the Halls",
-   "Thu 02:00 Dolly Parton&apos;s Mountain Magic Christmas",
-   "Thu 04:00 News 4 NY at 11",
-   "Thu 04:34 The Tonight Show Starring Jimmy Fallon",
-   "Thu 05:35 Late Night With Seth Meyers",
-   "Thu 06:34 News 4 NY at 11"
+   "Thu 07:39 Top Story With Tom Llamas",
+   "Thu 08:30 New York Live Tonight",
+   "Thu 09:00 Early Today",
+   "Thu 09:30 Today in New York",
+   "Thu 10:00 Today in New York",
+   "Thu 11:00 Today in New York @ 6AM"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Thu 00:12 Live: NBA Basketball",
-   "Thu 02:35 Live: NBA Basketball",
-   "Thu 05:05 Live: SportsCenter With Scott Van Pelt",
-   "Thu 06:00 Live: SportsCenter With Scott Van Pelt",
-   "Thu 07:00 SportsCenter With Scott Van Pelt",
-   "Thu 08:00 NBA Basketball"
+   "Thu 08:00 NBA Basketball",
+   "Thu 10:00 College Football",
+   "Thu 12:00 Live: SportsCenter",
+   "Thu 13:00 Live: Get Up",
+   "Thu 15:00 Live: First Take",
+   "Thu 17:00 Live: The Pat McAfee Show"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Thu 01:00 Live: Anderson Cooper 360",
-   "Thu 02:00 Live: The Source With Kaitlan Collins",
-   "Thu 03:00 Live: CNN NewsNight With Abby Phillip",
-   "Thu 04:00 Laura Coates Live",
-   "Thu 05:00 Live: The Story Is With Elex Michaelson",
-   "Thu 06:00 Live: The Story Is With Elex Michaelson"
+   "Thu 08:00 CNN NewsNight With Abby Phillip",
+   "Thu 09:00 Anderson Cooper 360",
+   "Thu 10:00 Live: CNN Headline Express",
+   "Thu 11:00 Live: CNN This Morning",
+   "Thu 12:00 Live: CNN News Central",
+   "Thu 13:00 Live: CNN News Central"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Thu 01:00 KTLA 5 News at 5",
-   "Thu 02:00 KTLA 5 News at 6",
-   "Thu 02:30 KTLA 5 News at 6:30",
-   "Thu 03:00 KTLA 5 News at 7",
-   "Thu 03:30 L.A. Unscripted",
-   "Thu 04:00 World&apos;s Funniest Moments: Christmas"
+   "Thu 07:35 Friends",
+   "Thu 08:05 Friends",
+   "Thu 08:35 The Big Bang Theory",
+   "Thu 09:05 The Big Bang Theory",
+   "Thu 09:35 Two and a Half Men",
+   "Thu 10:05 Scrabble"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Thu 01:30 Ramsay&apos;s Kitchen Nightmares USA",
-   "Thu 02:25 Sydney Harbour Cops",
-   "Thu 03:20 Sydney Harbour Cops",
-   "Thu 04:15 Sydney Harbour Cops",
-   "Thu 05:10 A Place in the Sun",
-   "Thu 05:35 Find It, Fix It, Flog It"
+   "Thu 08:00 The King of Queens",
+   "Thu 08:25 The King of Queens",
+   "Thu 08:50 Everybody Loves Raymond",
+   "Thu 09:15 Everybody Loves Raymond",
+   "Thu 09:40 Everybody Loves Raymond",
+   "Thu 10:10 Frasier"
   ],
   "UK| DAVE <- U&Dave HD · sky.com": [
-   "Thu 01:20 Would I Lie To You?",
-   "Thu 02:00 Battle in the Box",
-   "Thu 03:00 Top Gear",
-   "Thu 04:00 Teleshopping",
-   "Thu 06:00 Teleshopping",
-   "Thu 07:00 Top Gear"
+   "Thu 07:50 Border Force America&apos;s Gatekeepers",
+   "Thu 08:50 Border Force America&apos;s Gatekeepers",
+   "Thu 09:50 Rick Stein&apos;s Road to Mexico",
+   "Thu 10:50 Rick Stein&apos;s Road to Mexico",
+   "Thu 11:50 Hairy Bikers&apos; Best of British",
+   "Thu 12:50 Great Canal Journeys"
   ]
  },
  "doubleEscaped": 0,
@@ -1219,8 +1201,8 @@
   "weakMatches": 1206,
   "sharedIds": 22,
   "stale": 0,
-  "gaps": 2,
-  "overlaps": 3,
+  "gaps": 1,
+  "overlaps": 0,
   "badTimes": 2,
   "offsets": 0
  }

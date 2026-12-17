@@ -1,30 +1,30 @@
 {
- "built": "2026-12-17T01:52",
- "channels": 2392,
- "programmes": 209082,
- "noListings": 55,
- "withLogo": 2024,
- "xmlMB": 103.6,
- "gzMB": 13.7,
+ "built": "2026-12-17T08:01",
+ "channels": 2387,
+ "programmes": 200178,
+ "noListings": 33,
+ "withLogo": 2019,
+ "xmlMB": 99.3,
+ "gzMB": 13.1,
  "bySite": {
   "epgshare01.online": [
-   1492,
-   10
+   1493,
+   4
   ],
   "sky.com": [
-   440,
-   12
+   442,
+   0
   ],
   "tvinsider.com": [
    30,
    0
   ],
   "directv.com": [
-   262,
-   3
+   265,
+   0
   ],
   "freeview.co.uk": [
-   63,
+   65,
    0
   ],
   "tv24.co.uk": [
@@ -44,8 +44,8 @@
    0
   ],
   "dazn.com": [
-   0,
-   1
+   9,
+   0
   ]
  },
  "epgshare": {
@@ -53,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "Shaw Direct NBA 4 = Shaw.Direct.NBA.4.ca2",
-     "Red Hot Premium = Red.Hot.Premium.ca2",
-     "Stingray Franco Pop = Stingray.Franco.Pop.ca2",
-     "SLICE HD = SLICE.HD.ca2",
-     "Knowledge Network = Knowledge.Network.ca2",
-     "CBUFT-DT = CBUFT-DT.ca2"
+     "Telelatino Network = Telelatino.Network.ca2",
+     "CBVT-DT = CBVT-DT.ca2",
+     "KIRO 7 = KIRO.7.ca2",
+     "Stingray Kids’ Stuff = Stingray.Kids’.Stuff.ca2",
+     "MCTV/CTV Timmins = MCTV/CTV.Timmins.ca2",
+     "OMNI Calgary HD = OMNI.Calgary.HD.ca2"
     ]
    },
    "IE1": {
@@ -121,27 +121,27 @@
    "CA2": {
     "channels": 4,
     "withListings": 4,
-    "programmes": 326
+    "programmes": 302
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 149
+    "programmes": 135
    },
    "UK1": {
-    "channels": 29,
-    "withListings": 22,
-    "programmes": 1393
+    "channels": 27,
+    "withListings": 23,
+    "programmes": 1322
    },
    "US2": {
-    "channels": 229,
+    "channels": 228,
     "withListings": 228,
-    "programmes": 19584
+    "programmes": 18856
    },
    "US_LOCALS1": {
     "channels": 922,
     "withListings": 922,
-    "programmes": 96434
+    "programmes": 91098
    },
    "US_SPORTS1": {
     "channels": 22,
