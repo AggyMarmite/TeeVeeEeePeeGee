@@ -9673,7 +9673,7 @@
    "src": "sky.com|en|GB#2816",
    "auto": true,
    "backup": {
-    "src": "freeview.co.uk|en|64424#28737"
+    "src": "tv24.co.uk|en|rte1-network"
    }
   },
   "name:UK| RTE JR": {
@@ -9983,7 +9983,7 @@
    "src": "sky.com|en|GB#4034",
    "auto": true,
    "backup": {
-    "src": "freeview.co.uk|en|64424#28865"
+    "src": "tv24.co.uk|en|tg4"
    }
   },
   "name:UK| THAT'S TV": {
@@ -11848,7 +11848,7 @@
    "src": "sky.com|en|GB#1270",
    "auto": true,
    "backup": {
-    "src": "freeview.co.uk|en|64424#28801"
+    "src": "tv24.co.uk|en|rte-2"
    }
   },
   "uk.Sky Cinema Family": {
