@@ -86,12 +86,15 @@
     "mytelly.co.uk"
   ],
   "closed": [
-    "Sky Showcase",
     "Sky Replay",
-    "HGTV",
     "CITV",
     "Disney Channel",
     "RT UK",
     "Talk TV"
-  ]
+  ],
+  "replacedBy": {
+    "Sky Showcase": "Sky One",
+    "Sky Max": "Sky One",
+    "HGTV": "TLC"
+  }
 }

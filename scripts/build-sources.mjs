@@ -3,7 +3,7 @@
 // Usage: node scripts/build-sources.mjs <path-to-iptv-org-epg>
 import fs from 'node:fs'
 import path from 'node:path'
-import { isImgur } from '../site/shared.js'
+import { isImgur, normalizeName, tvgBase } from '../site/shared.js'
 
 const epgDir = process.argv[2] || '.epg'
 const config = JSON.parse(fs.readFileSync('config.json', 'utf8'))
@@ -23,6 +23,30 @@ const attr = (tag, name) => {
 // Channel logos from the iptv-org database (downloaded by the grabber's api:load)
 const logoDb = new Map()
 const logoFile = path.join(epgDir, 'temp', 'data', 'logos.json')
+
+// Closed channels and what replaced them, from the shared channel database, plus your own
+// list in config.replacedBy ({ "Old name": "New name" }) for closures the database doesn't cover
+{
+  const db = path.join(epgDir, 'temp', 'data', 'channels.json')
+  const today = new Date().toISOString().slice(0, 10)
+  const out = {}
+  if (fs.existsSync(db)) {
+    const list = JSON.parse(fs.readFileSync(db, 'utf8'))
+    const byId = new Map(list.map(c => [c.id, c]))
+    for (const c of list) {
+      if (!c.closed || c.closed > today) continue
+      const to = c.replaced_by ? byId.get(c.replaced_by.split('@')[0]) : null
+      out[tvgBase(c.id)] = { name: c.name, closed: c.closed, ...(to ? { to: { id: to.id, name: to.name } } : {}) }
+    }
+  }
+  for (const [from, to] of Object.entries(config.replacedBy || {})) {
+    const k = normalizeName(from).key
+    out[k] = { ...(out[k] || { name: from }), closed: out[k]?.closed || 'yes', to: { id: '', name: to } }
+  }
+  fs.mkdirSync('work', { recursive: true })
+  fs.writeFileSync('work/closed.json', JSON.stringify(out))
+  console.log(`Closed channels known: ${Object.keys(out).length} (${Object.values(out).filter(c => c.to).length} with a replacement)`)
+}
 if (fs.existsSync(logoFile)) {
   for (const l of JSON.parse(fs.readFileSync(logoFile, 'utf8'))) {
     if (!l.url || !l.channel) continue

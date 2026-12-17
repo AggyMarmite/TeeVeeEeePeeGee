@@ -2,7 +2,7 @@
 // source, under YOUR channel's tvg-id (so every app matches it automatically).
 import fs from 'node:fs'
 import zlib from 'node:zlib'
-import { badExpired, groupChannels, normalizeName, logoCandidates, withEffective } from '../site/shared.js'
+import { badExpired, tvgBase, groupChannels, normalizeName, logoCandidates, withEffective } from '../site/shared.js'
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
@@ -227,8 +227,9 @@ fs.writeFileSync(nlPath, JSON.stringify(Object.fromEntries(Object.entries(since)
 const config = JSON.parse(fs.readFileSync('config.json', 'utf8'))
 const closedNames = (config.closed || []).map(n => normalizeName(n).key)
 // UK/Irish channels only ("US| HGTV" is still on air)
-const closedMatch = n => { const x = normalizeName(n); return !['us', 'ca'].includes(x.cc) && closedNames.includes(x.key) }
-const isClosed = k => Date.now() - Date.parse(since[k]) > 3 * 86400e3 || (groups.get(k)?.names || [nameOf[k] || k]).some(closedMatch)
+const closedDb = fs.existsSync('work/closed.json') ? JSON.parse(fs.readFileSync('work/closed.json', 'utf8')) : {}
+const closedMatch = n => { const x = normalizeName(n); return !['us', 'ca'].includes(x.cc) && (closedNames.includes(x.key) || !!closedDb[x.key]) }
+const isClosed = k => Date.now() - Date.parse(since[k]) > 3 * 86400e3 || (groups.get(k)?.names || [nameOf[k] || k]).some(closedMatch) || (!!groups.get(k)?.tvgId && !!closedDb[tvgBase(groups.get(k).tvgId)] && !/\.(us|ca)$/i.test(groups.get(k).tvgId))
 const item = k => ({ name: nameOf[k] || k, key: k })
 const byName = (a, b) => a.name.localeCompare(b.name)
 fs.writeFileSync('data/problems.json', JSON.stringify({

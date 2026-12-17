@@ -168,7 +168,7 @@ function dice(a, b) {
   return (2 * inter) / (Math.max(a.length - 1, 1) + Math.max(b.length - 1, 1))
 }
 
-function tvgBase(id) {
+export function tvgBase(id) {
   return (id || '').toLowerCase().split('@')[0].replace(/\.(uk|gb|ie)$/, '').replace(/[^a-z0-9]/g, '')
 }
 

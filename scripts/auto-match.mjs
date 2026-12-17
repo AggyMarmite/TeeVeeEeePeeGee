@@ -2,7 +2,7 @@
 // suggestion is confident. Your own picks (and "no guide" choices) are never
 // changed. Auto matches are marked so they can be reviewed in the matcher.
 import fs from 'node:fs'
-import { badExpired, groupChannels, prepareSources, suggest, skipMatcher, AUTO_THRESHOLD } from '../site/shared.js'
+import { badExpired, groupChannels, normalizeName, prepareSources, suggest, skipMatcher, tvgBase, AUTO_THRESHOLD } from '../site/shared.js'
 
 const config = JSON.parse(fs.readFileSync('config.json', 'utf8'))
 const doc = JSON.parse(fs.readFileSync('mappings.json', 'utf8'))
@@ -19,6 +19,27 @@ const avoidSites = new Set(config.avoidSites || [])
 const siteOf = k => k.split('|')[0]
 const avoid = new Set([...bad, ...sources.map(s => s.k).filter(k => avoidSites.has(siteOf(k)))])
 let moved = 0
+
+// Channels that closed and what replaced them (from build-sources): a closed channel is matched
+// to its replacement's listings, e.g. Sky Showcase → Sky One
+const closed = fs.existsSync('work/closed.json') ? JSON.parse(fs.readFileSync('work/closed.json', 'utf8')) : {}
+function closedInfo(g) {
+  // UK/Irish channels only — "US| HGTV" is a different, still-running channel
+  const cc = normalizeName(g.names[0]).cc || (g.groups[0] ? normalizeName(g.groups[0] + ' x').cc : '')
+  if (cc && cc !== 'uk' && cc !== 'ie') return null
+  const keys = new Set([tvgBase(g.tvgId), ...g.names.map(n => normalizeName(n).key)])
+  for (const s of suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 3 })) if (s.score >= AUTO_THRESHOLD && s.src._x) keys.add(s.src._x)
+  for (const k of keys) if (k && closed[k]) return closed[k]
+  return null
+}
+let replaced = 0
+function replacementFor(g) {
+  const c = closedInfo(g)
+  if (!c || !c.to) return null
+  const target = { ...g, names: [c.to.name], tvgId: c.to.id }
+  const best = suggest(target, sources, { region: config.region, sitePriority: config.sites, limit: 1, exclude: avoid })[0]
+  return best && best.score >= AUTO_THRESHOLD ? best : null
+}
 const noFallbackLog = []
 let added = 0
 let fixed = 0
@@ -40,7 +61,7 @@ for (const g of groups) {
     }
     continue
   }
-  const best = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 1, exclude: avoid })[0]
+  const best = replacementFor(g) || suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 1, exclude: avoid })[0]
   if (!best || best.score < AUTO_THRESHOLD) {
     // an old auto pick that no longer passes today's rules (gone, wrong country, bad listings) is dropped
     if (cur && cur.src) {
@@ -67,7 +88,9 @@ for (const g of groups) {
   // good match (by tvg-id or name) without touching your picks; cleared once either works
   const failing = k => !k || bad.has(k) || !sources.some(s => s.k === k)
   if (failing(cur.src) && failing(cur.backup?.src)) {
-    const next = suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 12, exclude: avoid })
+    const rep = replacementFor(g)
+    if (rep) replaced++
+    const next = rep || suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 12, exclude: avoid })
       .find(s => s.src.k !== cur.src && s.src.k !== cur.backup?.src && s.score >= AUTO_THRESHOLD)
     const fb = next ? { src: next.src.k, ...(next.offset ? { offset: next.offset } : {}) } : undefined
     if (!next && noFallbackLog.length < 25) noFallbackLog.push(`  ${g.names[0]}: ` + (suggest(g, sources, { region: config.region, sitePriority: config.sites, limit: 4 }).map(s => `${s.src.n} @${s.src.s}${avoid.has(s.src.k) ? ' (failing/avoided)' : ''} ${Math.round(s.score)}`).join(' | ') || 'no candidates'))
@@ -92,4 +115,4 @@ if (added || fixed || backups) {
   fs.writeFileSync('mappings.json', JSON.stringify({ version: 1, map: sorted }, null, 1) + '\n')
 }
 const matched = Object.values(map).filter(m => m && m.src).length
-console.log(`Auto-match: ${added} new, ${fixed} re-matched, ${backups} backups updated, ${moved} moved off avoided sites — ${matched}/${groups.length - skippedCount} channels have a guide (${skippedCount} in 24/7, PPV or VOD groups skipped)`)
+console.log(`Auto-match: ${added} new, ${fixed} re-matched, ${backups} backups updated, ${moved} moved off avoided sites, ${replaced} closed channels on their replacement — ${matched}/${groups.length - skippedCount} channels have a guide (${skippedCount} in 24/7, PPV or VOD groups skipped)`)
