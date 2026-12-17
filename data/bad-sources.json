@@ -63,6 +63,10 @@
   "reason": "empty",
   "since": "2026-12-17T08:11"
  },
+ "epgshare01.online|en|UK1#HGTV.uk": {
+  "reason": "empty",
+  "since": "2026-12-17T08:16"
+ },
  "epgshare01.online|en|UK1#NBCNewsNowHD.uk": {
   "reason": "empty",
   "since": "2026-12-17T08:11"
@@ -74,6 +78,14 @@
  "epgshare01.online|en|UK1#PTV.Global.uk": {
   "reason": "empty",
   "since": "2026-12-17T08:11"
+ },
+ "epgshare01.online|en|UK1#Sky.Crime+1.uk": {
+  "reason": "empty",
+  "since": "2026-12-17T08:16"
+ },
+ "epgshare01.online|en|UK1#Sky.Replay.uk": {
+  "reason": "empty",
+  "since": "2026-12-17T08:16"
  },
  "epgshare01.online|en|UK1#SkyPremiere+1.uk": {
   "reason": "empty",

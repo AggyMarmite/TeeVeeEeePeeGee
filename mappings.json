@@ -4190,10 +4190,6 @@
    "src": "tvinsider.com|en|military-history",
    "auto": true
   },
-  "MLB Strike Zone - MLBSZ1": {
-   "src": "directv.com|en|47c10a14-e199-4bdf-82ef-78deb343d8d8",
-   "auto": true
-  },
   "MLBNetwork.us": {
    "src": "epgshare01.online|en|US2#MLB.Network.HD.us2",
    "auto": true,
@@ -5407,10 +5403,6 @@
    "src": "directv.com|en|95622e62-7b62-4eea-bf32-691abc764c77",
    "auto": true
   },
-  "name:TV| CHICAGO SPORTS NETWORK PLUS ᴿᴬᵂ": {
-   "src": "directv.com|en|4428ff9c-a80a-409f-8fa4-f5ed43a11891",
-   "auto": true
-  },
   "name:TV| CHICAGO SPORTS NETWORK ᴿᴬᵂ": {
    "src": "directv.com|en|1a6be6ca-c05f-4780-b4bc-4a2610291dc6",
    "auto": true,
@@ -6595,10 +6587,6 @@
    "backup": {
     "src": "directv.com|en|c8e2cc18-4320-4f21-8a59-68c2f33c0c05"
    }
-  },
-  "name:TV| MLB STRIKE ZONE ᴿᴬᵂ": {
-   "src": "directv.com|en|47c10a14-e199-4bdf-82ef-78deb343d8d8",
-   "auto": true
   },
   "name:TV| MODERN MARVELS ᴿᴬᵂ": {
    "src": "directv.com|en|3113dc10-422a-4139-b6d0-93fceb900d74",
@@ -9728,10 +9716,12 @@
    }
   },
   "name:UK| SKY CRIME +1": {
-   "src": "virgintvgo.virginmedia.com|en|1397",
+   "src": "sky.com|en|GB#1212",
+   "offset": 1,
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#Sky.Crime+1.uk"
+    "src": "virgintvgo.virginmedia.com|en|2083",
+    "offset": 1
    }
   },
   "name:UK| SKY CRIME HEVC FHD": {
@@ -9990,17 +9980,17 @@
    }
   },
   "name:UK| THAT'S TV": {
-   "src": "virgintvgo.virginmedia.com|en|2298",
+   "src": "freeview.co.uk|en|64409#32880",
    "auto": true,
    "backup": {
-    "src": "freeview.co.uk|en|64409#32880"
+    "src": "freeview.co.uk|en|64402#32882"
    }
   },
   "name:UK| THATS TV": {
-   "src": "virgintvgo.virginmedia.com|en|2298",
+   "src": "freeview.co.uk|en|64409#32880",
    "auto": true,
    "backup": {
-    "src": "freeview.co.uk|en|64409#32880"
+    "src": "freeview.co.uk|en|64402#32882"
    }
   },
   "name:UK| TIMES RADIO": {

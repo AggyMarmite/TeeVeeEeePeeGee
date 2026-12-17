@@ -1,18 +1,18 @@
 {
- "built": "2026-12-17T08:11",
- "channels": 2390,
- "programmes": 200094,
- "noListings": 36,
- "withLogo": 2018,
+ "built": "2026-12-17T08:17",
+ "channels": 2387,
+ "programmes": 200316,
+ "noListings": 30,
+ "withLogo": 2023,
  "xmlMB": 99.2,
  "gzMB": 13.1,
  "bySite": {
   "epgshare01.online": [
    1493,
-   3
+   5
   ],
   "sky.com": [
-   441,
+   442,
    0
   ],
   "tvinsider.com": [
@@ -21,23 +21,19 @@
   ],
   "directv.com": [
    264,
-   3
+   0
   ],
   "freeview.co.uk": [
-   63,
-   0
+   65,
+   2
   ],
   "tv24.co.uk": [
    0,
-   20
+   13
   ],
   "virgintvgo.virginmedia.com": [
    44,
-   3
-  ],
-  "mytelly.co.uk": [
-   3,
-   7
+   10
   ],
   "player.ee.co.uk": [
    6,
@@ -45,6 +41,10 @@
   ],
   "dazn.com": [
    9,
+   0
+  ],
+  "mytelly.co.uk": [
+   3,
    0
   ]
  },
@@ -129,14 +129,14 @@
     "programmes": 135
    },
    "UK1": {
-    "channels": 26,
+    "channels": 28,
     "withListings": 23,
     "programmes": 1321
    },
    "US2": {
     "channels": 228,
     "withListings": 228,
-    "programmes": 18846
+    "programmes": 18841
    },
    "US_LOCALS1": {
     "channels": 922,
