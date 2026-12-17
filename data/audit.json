@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T08:42",
+ "built": "2026-12-17T08:46",
  "weakMatches": [
   {
    "ch": "UK| BBC 3 / CBBC HEVC",
@@ -1208,6 +1208,30 @@
    "Thu 10:50 Rick Stein&apos;s Road to Mexico",
    "Thu 11:50 Hairy Bikers&apos; Best of British",
    "Thu 12:50 Great Canal Journeys"
+  ],
+  "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
+   "Thu 08:00 Stargate Atlantis",
+   "Thu 09:00 Stargate Atlantis",
+   "Thu 10:00 The Office (US)",
+   "Thu 10:30 The Office (US)",
+   "Thu 11:00 Great Barrier Reef With David Attenborough",
+   "Thu 12:00 Wildlife ER"
+  ],
+  "UK| SKY MAX <- Sky One HD · sky.com": [
+   "Thu 08:00 Stargate Atlantis",
+   "Thu 09:00 Stargate Atlantis",
+   "Thu 10:00 The Office (US)",
+   "Thu 10:30 The Office (US)",
+   "Thu 11:00 Great Barrier Reef With David Attenborough",
+   "Thu 12:00 Wildlife ER"
+  ],
+  "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
+   "Thu 08:00 Stargate Atlantis",
+   "Thu 09:00 Stargate Atlantis",
+   "Thu 10:00 The Office (US)",
+   "Thu 10:30 The Office (US)",
+   "Thu 11:00 Great Barrier Reef With David Attenborough",
+   "Thu 12:00 Wildlife ER"
   ]
  },
  "doubleEscaped": 0,
