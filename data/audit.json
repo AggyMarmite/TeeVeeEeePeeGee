@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T09:59",
+ "built": "2026-12-17T10:04",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -976,12 +976,12 @@
    "Thu 14:00 Hamza&apos;s Hidden Wild Isles"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Thu 06:00 Good Morning Britain",
    "Thu 10:00 This Morning",
    "Thu 12:30 Loose Women",
    "Thu 13:30 ITV Lunchtime News",
    "Thu 13:35 ITV News London",
-   "Thu 13:45 The Super Mario Bros. Movie"
+   "Thu 13:45 The Super Mario Bros. Movie",
+   "Thu 15:30 Celebrity Lingo"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
    "Thu 07:00 Live 1st Test Day 1: SA v ENG",
@@ -992,36 +992,36 @@
    "Thu 19:00 Live EFL Cup: Fleetwood v Everton"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Thu 06:00 World Darts Championship",
    "Thu 10:00 Darts Gold: Taylor v Smith",
    "Thu 10:15 Darts Gold: Lewis v Anderson",
    "Thu 10:30 World Darts Championship Hlts",
    "Thu 11:30 World Darts Championship Hlts",
-   "Thu 12:30 Live World Darts Championship"
+   "Thu 12:30 Live World Darts Championship",
+   "Thu 16:30 Darts Gold: Taylor v Smith"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Thu 09:30 Today in New York",
    "Thu 10:00 Today in New York",
    "Thu 11:00 Today in New York @ 6AM",
    "Thu 12:00 Today",
    "Thu 14:00 Today 3rd Hour",
-   "Thu 15:00 Today With Jenna & Sheinelle"
+   "Thu 15:00 Today With Jenna & Sheinelle",
+   "Thu 16:00 News 4 NY at 11AM"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Thu 08:00 NBA Basketball",
    "Thu 10:00 College Football",
    "Thu 12:00 Live: SportsCenter",
    "Thu 13:00 Live: Get Up",
    "Thu 15:00 Live: First Take",
-   "Thu 17:00 Live: The Pat McAfee Show"
+   "Thu 17:00 Live: The Pat McAfee Show",
+   "Thu 19:00 Live: Big Day With Peter Schrager"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Thu 09:00 Anderson Cooper 360",
    "Thu 10:00 Live: CNN Headline Express",
    "Thu 11:00 Live: CNN This Morning",
    "Thu 12:00 Live: CNN News Central",
    "Thu 13:00 Live: CNN News Central",
-   "Thu 14:00 Live: Commerce Secretary Faces Congress"
+   "Thu 14:00 Live: Commerce Secretary Faces Congress",
+   "Thu 17:00 Live: Inside Politics With Dana Bash"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
    "Thu 09:35 Two and a Half Men",
@@ -1048,28 +1048,36 @@
    "Thu 14:50 Guy Martin vs the Robot Car"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Thu 09:00 Stargate Atlantis",
    "Thu 10:00 The Office (US)",
    "Thu 10:30 The Office (US)",
    "Thu 11:00 Great Barrier Reef With David Attenborough",
    "Thu 12:00 Wildlife ER",
-   "Thu 13:00 Hawaii Five-0"
+   "Thu 13:00 Hawaii Five-0",
+   "Thu 14:00 Hawaii Five-0"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Thu 09:00 Stargate Atlantis",
    "Thu 10:00 The Office (US)",
    "Thu 10:30 The Office (US)",
    "Thu 11:00 Great Barrier Reef With David Attenborough",
    "Thu 12:00 Wildlife ER",
-   "Thu 13:00 Hawaii Five-0"
+   "Thu 13:00 Hawaii Five-0",
+   "Thu 14:00 Hawaii Five-0"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Thu 09:00 Stargate Atlantis",
    "Thu 10:00 The Office (US)",
    "Thu 10:30 The Office (US)",
    "Thu 11:00 Great Barrier Reef With David Attenborough",
    "Thu 12:00 Wildlife ER",
-   "Thu 13:00 Hawaii Five-0"
+   "Thu 13:00 Hawaii Five-0",
+   "Thu 14:00 Hawaii Five-0"
+  ],
+  "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
+   "Thu 10:00 Kirstie&apos;s Handmade Christmas",
+   "Thu 11:00 Chateau DIY at Christmas",
+   "Thu 12:00 A Place in the Sun",
+   "Thu 13:00 A Place in the Sun",
+   "Thu 14:00 A Place in the Sun",
+   "Thu 15:00 Kirstie&apos;s Handmade Christmas"
   ]
  },
  "doubleEscaped": 0,
