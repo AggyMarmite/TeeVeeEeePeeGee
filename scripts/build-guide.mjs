@@ -148,6 +148,7 @@ if (fs.existsSync('work/sources-full.json')) for (const c of JSON.parse(fs.readF
 }
 const bySite = {}
 const nameOf = {}
+let staleBad = 0
 let total = 0
 for (const [key, m] of Object.entries(mappings).sort()) {
   if (!m || !m.src) continue
@@ -177,6 +178,12 @@ for (const [key, m] of Object.entries(mappings).sort()) {
     progXml.push('  ' + out.trim())
   }
   status[key] = kept
+  // a source that sends nothing current (only old programmes, or nothing at all) counts as empty,
+  // so the next pass moves this channel on to its backup / next good match
+  if (!kept && programmes.size && !bad[m.src]) {
+    bad[m.src] = { reason: 'empty', since: new Date().toISOString().slice(0, 16) }
+    staleBad++
+  }
   const site = m.src.split('|')[0]
   bySite[site] = bySite[site] || [0, 0]
   bySite[site][kept ? 0 : 1]++
@@ -202,6 +209,11 @@ fs.writeFileSync('out/guide.xml', xml)
 fs.writeFileSync('out/guide.xml.gz', zlib.gzipSync(xml, { level: 9 }))
 fs.writeFileSync('out/status.json', JSON.stringify({ built: new Date().toISOString(), counts: status, logos, backupInUse: Object.keys(effective).filter(k => effective[k].onBackup && status[k] > 0), usingSrc: Object.fromEntries(Object.entries(effective).filter(([k, e]) => e.onBackup && status[k] > 0).map(([k, e]) => [k, e.src])) }))
 const empty = Object.values(status).filter(n => n === 0).length
+if (staleBad) {
+  fs.writeFileSync(badPath, JSON.stringify(Object.fromEntries(Object.entries(bad).sort()), null, 1) + '\n')
+  fs.writeFileSync('work/bad-changed', String((Number(fs.existsSync('work/bad-changed') ? fs.readFileSync('work/bad-changed', 'utf8') : 0) || 0) + staleBad))
+  console.log(`${staleBad} source(s) sent nothing current — they'll be swapped out`)
+}
 // For the problem report (opens/closes GitHub issues): channels with a match but no listings, and sites that returned nothing
 fs.writeFileSync('data/problems.json', JSON.stringify({
   // only channels still in your playlist (old matches for removed channels aren't a problem)
