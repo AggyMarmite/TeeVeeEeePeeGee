@@ -1,14 +1,14 @@
 {
- "built": "2026-12-17T23:05",
- "channels": 2435,
- "programmes": 165106,
+ "built": "2026-12-18T05:49",
+ "channels": 2240,
+ "programmes": 190752,
  "noListings": 24,
- "withLogo": 2064,
- "xmlMB": 81.9,
- "gzMB": 11.3,
+ "withLogo": 2089,
+ "xmlMB": 95,
+ "gzMB": 13.7,
  "bySite": {
   "epgshare01.online": [
-   1514,
+   1541,
    5
   ],
   "sky.com": [
@@ -16,11 +16,7 @@
    0
   ],
   "tvinsider.com": [
-   31,
-   0
-  ],
-  "directv.com": [
-   264,
+   73,
    0
   ],
   "freeview.co.uk": [
@@ -33,11 +29,11 @@
   ],
   "virgintvgo.virginmedia.com": [
    40,
-   6
+   2
   ],
   "tvireland.ie": [
    4,
-   0
+   4
   ],
   "player.ee.co.uk": [
    6,
@@ -57,12 +53,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "Telelatino Network = Telelatino.Network.ca2",
-     "CBVT-DT = CBVT-DT.ca2",
-     "KIRO 7 = KIRO.7.ca2",
-     "Stingray Kids’ Stuff = Stingray.Kids’.Stuff.ca2",
-     "MCTV/CTV Timmins = MCTV/CTV.Timmins.ca2",
-     "OMNI Calgary HD = OMNI.Calgary.HD.ca2"
+     "WSBK-DT = WSBK-DT.ca2",
+     "CTV Halifax HD = CTV.Halifax.HD.ca2",
+     "NBA LEAGUE PASS HD 0 = NBA.LEAGUE.PASS.HD.0.ca2",
+     "Stingray Flashback ’70s = Stingray.Flashback.’70s.ca2",
+     "Golf Channel = Golf.Channel.ca2",
+     "CTV Edmonton HD = CTV.Edmonton.HD.ca2"
     ]
    },
    "IE1": {
@@ -79,34 +75,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "Racing TV HD = Racing.TV.HD.uk",
-     "TNT Sports 3 HD = TNT.Sports.3.HD.uk",
-     "NickelodeonHD = NickelodeonHD.uk",
-     "Islam Channel = Islam.Channel.uk",
-     "BFBS Radio = BFBS.Radio.uk",
-     "SkySp+ = SkySp+.uk"
+     "Sky News HD = Sky.News.HD.uk",
+     "Box Hits = Box.Hits.uk",
+     "Classic Rock = Classic.Rock.uk",
+     "XXXpublicpikups = XXXpublicpikups.uk",
+     "QUEST HD = QUEST.HD.uk",
+     "BBC R Ulster = BBC.R.Ulster.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "Starz Encore HD = Starz.Encore.HD.us2",
-     "Cinemax Spanish HD = Cinemax.Spanish.HD.us2",
-     "MGM+ Marquee HD = MGM+.Marquee.HD.us2",
-     "America’s Test Kitchen = America’s.Test.Kitchen.us2",
-     "Baby TV US = Baby.TV.US.us2",
-     "BabyFirst TV = BabyFirst.TV.us2"
+     "Newsmax TV HD = Newsmax.TV.HD.us2",
+     "Total Crime = Total.Crime.us2",
+     "Animal Planet HD (Pacific) = Animal.Planet.HD.(Pacific).us2",
+     "DIRECTV Lifetime = DIRECTV.Lifetime.us2",
+     "Space City Home Network HD = Space.City.Home.Network.HD.us2",
+     "HBO Comedy HD = HBO.Comedy.HD.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "K29EY-D = K29EY-D.us_locals1",
-     "WJBK-DT = WJBK-DT.us_locals1",
-     "K30DK-D = K30DK-D.us_locals1",
-     "KUFM-DT = KUFM-DT.us_locals1",
-     "WTWO-DT = WTWO-DT.us_locals1",
-     "KAUZ-DT = KAUZ-DT.us_locals1"
+     "WMUM-DT = WMUM-DT.us_locals1",
+     "WIVB-DT = WIVB-DT.us_locals1",
+     "K27HP-D = K27HP-D.us_locals1",
+     "WNEM-DT = WNEM-DT.us_locals1",
+     "WBXZ-LD = WBXZ-LD.us_locals1",
+     "WWJ-DT = WWJ-DT.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,27 +121,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 428
+    "programmes": 391
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 146
+    "programmes": 130
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 981
+    "programmes": 1281
    },
    "US2": {
-    "channels": 235,
-    "withListings": 235,
-    "programmes": 15627
+    "channels": 240,
+    "withListings": 240,
+    "programmes": 20379
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 73771
+    "programmes": 92470
    },
    "US_SPORTS1": {
     "channels": 22,

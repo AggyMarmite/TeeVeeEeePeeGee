@@ -36,10 +36,10 @@
    }
   },
   "AandE.us": {
-   "src": "directv.com|en|6e1ae46f-40ab-44ee-b20e-d4508363a65e",
+   "src": "tvinsider.com|en|ae",
    "auto": true,
    "backup": {
-    "src": "tvinsider.com|en|ae"
+    "src": "epgshare01.online|en|US2#A.and.E.HD.East.us2"
    }
   },
   "ACCNetwork.us": {
@@ -149,11 +149,8 @@
    }
   },
   "BabyFirstTV.us": {
-   "src": "directv.com|en|dc38a660-5e22-4813-8495-72b44dabedb2",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|babyfirst"
-   }
+   "src": "tvinsider.com|en|babyfirst",
+   "auto": true
   },
   "BabyTV.uk": {
    "src": "sky.com|en|GB#3645",
@@ -367,11 +364,8 @@
    "src": "sky.com|en|GB#1336"
   },
   "BuzzrTV.us": {
-   "src": "directv.com|en|848b354b-681b-482b-a86b-bd4368b7c84e",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|buzzr"
-   }
+   "src": "tvinsider.com|en|buzzr",
+   "auto": true
   },
   "ca.KTLA Los Angeles, CA": {
    "src": "epgshare01.online|en|US_LOCALS1#KTLA-DT.us_locals1",
@@ -456,10 +450,6 @@
     "src": "tvinsider.com|en|charge"
    }
   },
-  "CheddarNews.us": {
-   "src": "directv.com|en|95622e62-7b62-4eea-bf32-691abc764c77",
-   "auto": true
-  },
   "CleoTV.us": {
    "src": "epgshare01.online|en|US2#Cleo.TV.HD.us2",
    "auto": true,
@@ -514,10 +504,10 @@
    }
   },
   "ComedyCentral.us": {
-   "src": "directv.com|en|6aec9a4e-7824-4869-b75f-fb1c648d207e",
+   "src": "epgshare01.online|en|US2#Comedy.Central.HD.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#Comedy.Central.HD.us2"
+    "src": "directv.com|en|4b524e42-aee7-448b-968a-a05f83bebe49"
    }
   },
   "Comet.us": {
@@ -622,10 +612,6 @@
     "src": "sky.com|en|GB#2407"
    }
   },
-  "DiscoveryLife.us": {
-   "src": "directv.com|en|5372d13d-fe7d-4b4f-b1e9-b28435f3a7c7",
-   "auto": true
-  },
   "DiscoveryScience.uk": {
    "src": "virgintvgo.virginmedia.com|en|231",
    "auto": true,
@@ -722,6 +708,9 @@
    "backup": {
     "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
     "manual": true
+   },
+   "fallback": {
+    "src": "tvireland.ie|en|1745/eurosport-2-hd"
    }
   },
   "FaithTV.us": {
@@ -733,10 +722,6 @@
   },
   "FamilyEntertainment.us": {
    "src": "tvinsider.com|en|fetv",
-   "auto": true
-  },
-  "Fanduel.us": {
-   "src": "directv.com|en|29f35d32-a695-40de-9fbb-56d5c0204822",
    "auto": true
   },
   "Film4.uk": {
@@ -772,18 +757,12 @@
    "auto": true
   },
   "FoxSports1.us": {
-   "src": "directv.com|en|454a64a1-89a7-415b-a315-c3c3ac505198",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|fox-sports-1"
-   }
+   "src": "tvinsider.com|en|fox-sports-1",
+   "auto": true
   },
   "FoxSports2.us": {
-   "src": "directv.com|en|bfc46e01-73b9-4571-8357-f8298d2b2ced",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|fox-sports-2"
-   }
+   "src": "tvinsider.com|en|fox-sports-2",
+   "auto": true
   },
   "Freeform.us": {
    "src": "epgshare01.online|en|US2#Freeform.HD.us2",
@@ -821,11 +800,8 @@
    }
   },
   "FYI.us": {
-   "src": "directv.com|en|6d1cd9b3-d125-4e87-a37f-0309c1459f8a",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|fyi"
-   }
+   "src": "tvinsider.com|en|fyi",
+   "auto": true
   },
   "GACFamily.us": {
    "src": "epgshare01.online|en|US2#Great.American.Family.HD.us2",
@@ -902,13 +878,6 @@
     "src": "directv.com|en|e70487a5-cc3f-479e-9271-882db3d66ae9"
    }
   },
-  "Hallmark.us": {
-   "src": "directv.com|en|af8acf8a-7195-4f03-8a19-6f59ba859129",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|hallmark-plus"
-   }
-  },
   "HallmarkFamily.us": {
    "src": "epgshare01.online|en|US2#Hallmark.Family.us2",
    "auto": true,
@@ -924,11 +893,8 @@
    }
   },
   "HeroesAndIconsTV.us": {
-   "src": "directv.com|en|6107dde2-4d9f-4c2e-9cb7-75e49ce72ea9",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|heroes-icons"
-   }
+   "src": "tvinsider.com|en|heroes-icons",
+   "auto": true
   },
   "HGTV.uk": {
    "src": "virgintvgo.virginmedia.com|en|244",
@@ -941,11 +907,8 @@
    }
   },
   "HGTV.us": {
-   "src": "directv.com|en|b7669e3c-2916-4b8c-b40d-6266e791ab57",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|hgtv"
-   }
+   "src": "tvinsider.com|en|hgtv",
+   "auto": true
   },
   "HighStreet1.uk": {
    "src": "sky.com|en|GB#3580",
@@ -990,10 +953,6 @@
    "backup": {
     "src": "directv.com|en|8d1c72f6-99db-4279-a5b2-183f92c53a61"
    }
-  },
-  "HopeChannel.us": {
-   "src": "directv.com|en|c8173e6e-bf8f-492d-a992-c3b4baf8d799",
-   "auto": true
   },
   "IdealWorld.uk": {
    "src": "sky.com|en|GB#1101",
@@ -1212,10 +1171,10 @@
    "auto": true
   },
   "loc.ABC (KAKE) Wichita, KS": {
-   "src": "epgshare01.online|en|US_LOCALS1#KAKE-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KAKE-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KAKE-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KAKE-DT.us_locals1"
    }
   },
   "loc.ABC (KATC) Lafayette, LA": {
@@ -1322,10 +1281,10 @@
    "auto": true
   },
   "loc.ABC (KLKN) Lincoln, NE": {
-   "src": "epgshare01.online|en|US_LOCALS1#KLKN-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KLKN-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KLKN-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KLKN-DT.us_locals1"
    }
   },
   "loc.ABC (KLTV) Tyler, TX": {
@@ -1428,10 +1387,10 @@
    "auto": true
   },
   "loc.ABC (KTUL) Tulsa, OK": {
-   "src": "epgshare01.online|en|US_LOCALS1#KTUL-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KTUL-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KTUL-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KTUL-LD.us_locals1"
    }
   },
   "loc.ABC (KTVX) Salt Lake City, UT": {
@@ -1545,10 +1504,10 @@
    "auto": true
   },
   "loc.ABC (WCTI) New Bern, NC": {
-   "src": "epgshare01.online|en|US_LOCALS1#FOX.(WCTI-TV2).New.Bern,.NC.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WCTI-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WCTI-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#FOX.(WCTI-TV2).New.Bern,.NC.us_locals1"
    }
   },
   "loc.ABC (WCVB) Boston, MA": {
@@ -1599,10 +1558,10 @@
    "auto": true
   },
   "loc.ABC (WHSV) Harrisonburg, VA": {
-   "src": "epgshare01.online|en|US_LOCALS1#WHSV-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WHSV-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WHSV-CD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WHSV-DT.us_locals1"
    }
   },
   "loc.ABC (WHTM) Harrisburg, PA": {
@@ -2212,10 +2171,10 @@
    "auto": true
   },
   "loc.CBS (WCBS) New York, NY": {
-   "src": "epgshare01.online|en|US_LOCALS1#WCBS-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WCBS-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WCBS-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WCBS-DT.us_locals1"
    }
   },
   "loc.CBS (WCCO) Minneapolis, MN": {
@@ -2271,10 +2230,10 @@
    "auto": true
   },
   "loc.CBS (WHBF) Rock Island, Il": {
-   "src": "epgshare01.online|en|US_LOCALS1#WHBF-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WHBF-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WHBF-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WHBF-DT.us_locals1"
    }
   },
   "loc.CBS (WHIO) Dayton, OH": {
@@ -2402,10 +2361,10 @@
    "auto": true
   },
   "loc.CBS (WOIO) Cleveland, OH": {
-   "src": "epgshare01.online|en|US_LOCALS1#WOIO-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WOIO-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WOIO-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WOIO-DT.us_locals1"
    }
   },
   "loc.CBS (WOWK) Huntington, WV": {
@@ -2529,10 +2488,10 @@
    "auto": true
   },
   "loc.CBS (WWTV) Cadillac, MI": {
-   "src": "epgshare01.online|en|US_LOCALS1#WWTV-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WWTV-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WWTV-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WWTV-DT.us_locals1"
    }
   },
   "loc.CBS (WYOU) Scranton, PA": {
@@ -2628,10 +2587,10 @@
    "auto": true
   },
   "loc.CW (WNLO) Buffalo, NY": {
-   "src": "epgshare01.online|en|US_LOCALS1#WNLO-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WNLO-CD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WNLO-CD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WNLO-DT.us_locals1"
    }
   },
   "loc.CW (WNNE-DT2) Plattsburg, NY": {
@@ -2770,10 +2729,10 @@
    "auto": true
   },
   "loc.FOX (KFXL) Lincoln, NE": {
-   "src": "epgshare01.online|en|US_LOCALS1#KFXL-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KFXL-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KFXL-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KFXL-LD.us_locals1"
    }
   },
   "loc.FOX (KFXO) Bend, OR": {
@@ -2805,10 +2764,10 @@
    "auto": true
   },
   "loc.FOX (KJTV) Lubbock, TX": {
-   "src": "epgshare01.online|en|US_LOCALS1#KJTV-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KJTV-CD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KJTV-CD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KJTV-DT.us_locals1"
    }
   },
   "loc.FOX (KKFX) Santa Barbara, CA": {
@@ -3135,10 +3094,10 @@
    "auto": true
   },
   "loc.FOX (WHSV-DT2) Harrisonburg, VA": {
-   "src": "epgshare01.online|en|US_LOCALS1#WHSV-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WHSV-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WHSV-CD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WHSV-DT.us_locals1"
    }
   },
   "loc.FOX (WICZ) Binghamton, NY": {
@@ -3306,10 +3265,10 @@
    "auto": true
   },
   "loc.FOX (WTXF) Philadelphia, PA": {
-   "src": "epgshare01.online|en|US_LOCALS1#WTXF-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WTXF-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WTXF-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WTXF-LD.us_locals1"
    }
   },
   "loc.FOX (WUHF) Rochester, NY": {
@@ -3843,10 +3802,10 @@
    "auto": true
   },
   "loc.NBC (WCYB) Bristol, VA": {
-   "src": "epgshare01.online|en|US_LOCALS1#WCYB-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WCYB-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WCYB-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WCYB-LD.us_locals1"
    }
   },
   "loc.NBC (WDAM) Laurel, MS": {
@@ -4029,10 +3988,10 @@
    "auto": true
   },
   "loc.NBC (WNYT) Albany, NY": {
-   "src": "epgshare01.online|en|US_LOCALS1#WNYT-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WNYT-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WNYT-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WNYT-LD.us_locals1"
    }
   },
   "loc.NBC (WOAI) San Antonio, TX": {
@@ -4140,10 +4099,10 @@
    "auto": true
   },
   "loc.NBC (WVIR) Charlottesville, VA": {
-   "src": "epgshare01.online|en|US_LOCALS1#WVIR-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WVIR-CD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WVIR-CD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WVIR-DT.us_locals1"
    }
   },
   "loc.NBC (WVIT) W. Hartford, CT": {
@@ -4221,10 +4180,7 @@
   },
   "LoveNature.ca": {
    "src": "epgshare01.online|en|CA2#Love.Nature.ca2",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|22f9cdd5-fcae-4f86-af5e-ce4105209af6"
-   }
+   "auto": true
   },
   "LoveWorld.us": {
    "src": "sky.com|en|GB#1228",
@@ -4318,18 +4274,12 @@
    "auto": true
   },
   "MTV.us": {
-   "src": "directv.com|en|6bb1b774-c06c-44e1-a316-5d41c63229e0",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|mtv"
-   }
+   "src": "tvinsider.com|en|mtv",
+   "auto": true
   },
   "MTV2.us": {
-   "src": "directv.com|en|4ec976b6-089d-45b5-ab45-89a88778f27e",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|mtv2"
-   }
+   "src": "tvinsider.com|en|mtv2",
+   "auto": true
   },
   "MTVClassic.us": {
    "src": "epgshare01.online|en|US2#MTV.Classic.us2",
@@ -4414,10 +4364,10 @@
    }
   },
   "name:AZ| TUCSON-DOUGLAS| UNIMÁS 3 KFTU-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KFTU-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KFTU-CD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KFTU-CD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KFTU-DT.us_locals1"
    }
   },
   "name:AZ| TUCSON| UNIVISION 46 KUVE-DT": {
@@ -4455,14 +4405,6 @@
    "backup": {
     "src": "directv.com|en|5a24a595-c58b-4144-9a95-928f1c648d91"
    }
-  },
-  "name:CL| ESPN 3": {
-   "src": "directv.com|en|ae8449d2-f57d-436a-936d-414a232dbf5a",
-   "auto": true
-  },
-  "name:CL| ESPN 4": {
-   "src": "directv.com|en|2a52c1df-ee7e-4525-a7a8-05eb32f748b6",
-   "auto": true
   },
   "name:CL| GOLF CHANNEL": {
    "src": "epgshare01.online|en|CA2#Golf.Channel.HD.ca2",
@@ -4678,7 +4620,7 @@
    "src": "dazn.com|de|893cxtl671ey1jf0o6na51es0",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|eurosport-2-hd"
+    "src": "tvireland.ie|en|1745/eurosport-2-hd"
    }
   },
   "name:FR| GOLF CHANNEL HD": {
@@ -4689,17 +4631,17 @@
    }
   },
   "name:GA| ATLANTA| UNIMÁS 34.2 WUVG-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#WUVG-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WUVG-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WUVG-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WUVG-DT.us_locals1"
    }
   },
   "name:GA| ATLANTA| UNIVISION 34 WUVG": {
-   "src": "epgshare01.online|en|US_LOCALS1#WUVG-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WUVG-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WUVG-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WUVG-DT.us_locals1"
    }
   },
   "name:GR| EUROSPORT 1": {
@@ -4932,7 +4874,7 @@
    "src": "dazn.com|de|893cxtl671ey1jf0o6na51es0",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|eurosport-2-hd"
+    "src": "tvireland.ie|en|1745/eurosport-2-hd"
    }
   },
   "name:NM| ALBUQUERQUE-SANTA FE| UNIVISION 14 KLUZ": {
@@ -4972,17 +4914,17 @@
    "auto": true
   },
   "name:OK| OKLAHOMA CITY| UNIMÁS 36.2 KUOK": {
-   "src": "epgshare01.online|en|US_LOCALS1#KUOK-CD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KUOK-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KUOK-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KUOK-CD.us_locals1"
    }
   },
   "name:OK| OKLAHOMA CITY| UNIVISION 36 KUOK-CD": {
-   "src": "epgshare01.online|en|US_LOCALS1#KUOK-CD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KUOK-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KUOK-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KUOK-CD.us_locals1"
    }
   },
   "name:OK| TULSA| UNIMÁS 25.2 KUTU-CD": {
@@ -5015,7 +4957,7 @@
    "src": "dazn.com|de|893cxtl671ey1jf0o6na51es0",
    "auto": true,
    "backup": {
-    "src": "tv24.co.uk|en|eurosport-2-hd"
+    "src": "tvireland.ie|en|1745/eurosport-2-hd"
    }
   },
   "name:RO| EUROSPORT 1 HD": {
@@ -5050,30 +4992,22 @@
    "src": "epgshare01.online|en|US_LOCALS1#WLLC-LD.us_locals1",
    "auto": true
   },
-  "name:TV| 20/20 ᴿᴬᵂ": {
-   "src": "directv.com|en|0ceb396e-86d0-417f-99a2-5de1f3366743",
-   "auto": true
-  },
-  "name:TV| 50 CENT ACTION CHANNEL ᴿᴬᵂ": {
-   "src": "directv.com|en|fc7ce5c3-e076-4ef7-ba8d-148abf978c18",
-   "auto": true
-  },
   "name:TV| A&E ᴿᴬᵂ": {
-   "src": "directv.com|en|6e1ae46f-40ab-44ee-b20e-d4508363a65e",
+   "src": "tvinsider.com|en|ae",
    "auto": true,
    "backup": {
-    "src": "tvinsider.com|en|ae"
+    "src": "epgshare01.online|en|US2#A.and.E.HD.East.us2"
    }
   },
   "name:TV| A3 NEW YORK 02 WCBS CBS NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US_LOCALS1#WCBS-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WCBS-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WCBS-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WCBS-DT.us_locals1"
    }
   },
   "name:TV| A3 NEW YORK 02 WCBS CBS ᴿᴬᵂ": {
-   "src": "directv.com|en|50e4be08-7078-44c8-90ed-f4608a6aa7cf",
+   "src": "epgshare01.online|en|US_LOCALS1#WCBS-LD.us_locals1",
    "auto": true,
    "backup": {
     "src": "epgshare01.online|en|US_LOCALS1#WCBS-DT.us_locals1"
@@ -5084,36 +5018,23 @@
    "auto": true
   },
   "name:TV| A3 NEW YORK 04 WNBC NBC ᴿᴬᵂ": {
-   "src": "directv.com|en|ae6eb561-5bd5-42c4-9bae-e959e1254e63",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WNBC-DT.us_locals1"
-   }
+   "src": "epgshare01.online|en|US_LOCALS1#WNBC-DT.us_locals1",
+   "auto": true
   },
   "name:TV| A3 NEW YORK 05 WNYW FOX NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#WNYW-DT.us_locals1",
    "auto": true
   },
   "name:TV| A3 NEW YORK 05 WNYW FOX ᴿᴬᵂ": {
-   "src": "directv.com|en|7da4298b-c078-4dbd-9542-c3313901e5b0",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WNYW-DT.us_locals1"
-   }
+   "src": "epgshare01.online|en|US_LOCALS1#WNYW-DT.us_locals1",
+   "auto": true
   },
   "name:TV| A3 NEW YORK 07 WABC ABC NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#WABC-DT.us_locals1",
    "auto": true
   },
   "name:TV| A3 NEW YORK 07 WABC ABC ᴿᴬᵂ": {
-   "src": "directv.com|en|9dffdf10-1e03-437c-870b-78f6bf7730d8",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WABC-DT.us_locals1"
-   }
-  },
-  "name:TV| ABC LOCALISH ᴿᴬᵂ": {
-   "src": "directv.com|en|ad9ce34d-98c0-45a4-8368-d58549960c7c",
+   "src": "epgshare01.online|en|US_LOCALS1#WABC-DT.us_locals1",
    "auto": true
   },
   "name:TV| ABC NEWS LIVE ᴿᴬᵂ": {
@@ -5144,39 +5065,12 @@
     "src": "directv.com|en|a368c1d1-d258-4e80-9448-b9ef3a8271c7"
    }
   },
-  "name:TV| ACORN TV MYSTERIES ᴿᴬᵂ": {
-   "src": "directv.com|en|ed793a11-6a85-44ce-a008-9f131d774ce1",
-   "auto": true
-  },
-  "name:TV| ALIEN NATION BY DUST ᴿᴬᵂ": {
-   "src": "directv.com|en|35c1d4c8-f63e-4943-83fe-cfcae3f93772",
-   "auto": true
-  },
-  "name:TV| ALL REALITY WETV ᴿᴬᵂ": {
-   "src": "directv.com|en|a9969673-8fa5-4be6-8b38-1aab17e159e4",
-   "auto": true
-  },
-  "name:TV| ALL WOMEN'S SPORTS ᴿᴬᵂ": {
-   "src": "directv.com|en|af4124bc-4b69-4d70-9174-ef8e4d468e7c",
-   "auto": true
-  },
-  "name:TV| ALTITUDE SPORTS ALTERNATE ᴿᴬᵂ": {
-   "src": "directv.com|en|2723937d-fe56-4ebb-bdb2-047118a55418",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|abe39072-98ac-490b-92c7-724c21ed66ad"
-   }
-  },
   "name:TV| ALTITUDE SPORTS ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Altitude.Sports.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|7b4405c7-5cdd-4248-a399-1859e74652ab"
    }
-  },
-  "name:TV| ALWAYS FUNNY ᴿᴬᵂ": {
-   "src": "directv.com|en|06963d58-2ceb-4d2a-b386-96eea710ce77",
-   "auto": true
   },
   "name:TV| AMC ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#AMC.HD.us2",
@@ -5185,28 +5079,12 @@
     "src": "directv.com|en|4b1c3363-8495-4f3d-a319-b0a9e1ab0697"
    }
   },
-  "name:TV| AMERICA'S FUNNIEST HOME VIDEOS ᴿᴬᵂ": {
-   "src": "directv.com|en|2fcdc200-1c9d-46dd-be94-fb38cc603d84",
-   "auto": true
-  },
-  "name:TV| AMERICA'S GOT TALENT ᴿᴬᵂ": {
-   "src": "directv.com|en|24a3f97c-f708-47b4-a285-44c9bd116913",
-   "auto": true
-  },
   "name:TV| AMERICA'S TEST KITCHEN ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#America’s.Test.Kitchen.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|d2c29c81-ef23-4218-9098-942d46d2a209"
    }
-  },
-  "name:TV| AMERICAN HEROES ᴿᴬᵂ": {
-   "src": "directv.com|en|bca90090-7f85-4e55-ba11-ae184874a02d",
-   "auto": true
-  },
-  "name:TV| ANGER MANAGEMENT ᴿᴬᵂ": {
-   "src": "directv.com|en|441ad820-0396-45b8-bc3f-1ea2be87bf6c",
-   "auto": true
   },
   "name:TV| ANIMAL PLANET ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Animal.Planet.HD.us2",
@@ -5215,24 +5093,12 @@
     "src": "directv.com|en|7a69165d-3a82-4674-9103-b2b30962e10e"
    }
   },
-  "name:TV| ARE WE THERE YET ᴿᴬᵂ": {
-   "src": "directv.com|en|8a26be7e-df40-4be0-9a0c-50f2013c03a2",
-   "auto": true
-  },
-  "name:TV| ARIRANG TV ᴿᴬᵂ": {
-   "src": "directv.com|en|87e79461-6524-45b1-b0ef-9c01ac1e7f08",
-   "auto": true
-  },
   "name:TV| ASPIRE (HD) ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#ASPiRE.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|181271ae-0aa6-4974-83e2-c80759427ae3"
    }
-  },
-  "name:TV| AT HOME WITH FAMILY HANDYMAN ᴿᴬᵂ": {
-   "src": "directv.com|en|3dab84d2-4086-4b4f-8cdc-e1b75a2820ba",
-   "auto": true
   },
   "name:TV| ATLANTA, GA WABE PBS 30 A3 HD ATLANTA ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#WABE-DT.us_locals1",
@@ -5265,10 +5131,6 @@
    "src": "epgshare01.online|en|US_LOCALS1#WXIA-DT.us_locals1",
    "auto": true
   },
-  "name:TV| AX MEN ᴿᴬᵂ": {
-   "src": "directv.com|en|16853a87-5925-44a9-a45a-e780c3a6cc5c",
-   "auto": true
-  },
   "name:TV| AXS TV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#AXS.TV.us2",
    "auto": true,
@@ -5277,11 +5139,8 @@
    }
   },
   "name:TV| BABYFIRST ᴿᴬᵂ": {
-   "src": "directv.com|en|dc38a660-5e22-4813-8495-72b44dabedb2",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|babyfirst"
-   }
+   "src": "tvinsider.com|en|babyfirst",
+   "auto": true
   },
   "name:TV| BBC AMERICA ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#BBC.America.HD.us2",
@@ -5291,18 +5150,7 @@
    }
   },
   "name:TV| BBC NEWS ᴿᴬᵂ": {
-   "src": "directv.com|en|38fa4074-8901-45d1-be15-2fcaf7e54f24",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|bbc-news"
-   }
-  },
-  "name:TV| BEACH DAY ᴿᴬᵂ": {
-   "src": "directv.com|en|a546b6ea-66b0-41c1-bdef-f85a070d5777",
-   "auto": true
-  },
-  "name:TV| BEIN SPORTS XTRA ᴿᴬᵂ": {
-   "src": "directv.com|en|be076527-86af-4537-a165-56839e0eea0b",
+   "src": "tvinsider.com|en|bbc-news",
    "auto": true
   },
   "name:TV| BET HER ᴿᴬᵂ": {
@@ -5318,26 +5166,6 @@
    "backup": {
     "src": "directv.com|en|89c5c432-4596-47ef-a801-1b0308ba6994"
    }
-  },
-  "name:TV| BET WEST ᴿᴬᵂ": {
-   "src": "directv.com|en|4acb50cc-b347-45c1-941c-50d65fb25271",
-   "auto": true
-  },
-  "name:TV| BIG 12 ᴿᴬᵂ": {
-   "src": "directv.com|en|bcb689af-ff7b-48fa-bd72-3cadd3c89ad8",
-   "auto": true
-  },
-  "name:TV| BIG TEN NETWORK OVERFLOW 2 ᴿᴬᵂ": {
-   "src": "directv.com|en|c62eb2bb-9bf9-4a14-a7c6-488c000257ff",
-   "auto": true
-  },
-  "name:TV| BIG TEN NETWORK OVERFLOW 3 ᴿᴬᵂ": {
-   "src": "directv.com|en|31586baa-0f1e-482a-a6e6-b055cf02c106",
-   "auto": true
-  },
-  "name:TV| BIG TEN NETWORK OVERFLOW 4 ᴿᴬᵂ": {
-   "src": "directv.com|en|622d354a-dd46-4cb5-904d-f5d81bb4f2bc",
-   "auto": true
   },
   "name:TV| BILLIARD TV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Billiard.TV.us2",
@@ -5366,20 +5194,12 @@
    "src": "epgshare01.online|en|US_LOCALS1#WSKG-DT.us_locals1",
    "auto": true
   },
-  "name:TV| BIZARRE FOODS WITH ANDREW ZIMMERN ᴿᴬᵂ": {
-   "src": "directv.com|en|72febb98-29b7-4254-b909-9521218e9be5",
-   "auto": true
-  },
   "name:TV| BLOOMBERG TV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Bloomberg.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|9d556827-6bb0-4e70-b843-1ae390321e74"
    }
-  },
-  "name:TV| BOB ROSS CHANNEL ᴿᴬᵂ": {
-   "src": "directv.com|en|bf1a99c3-b0cb-4eae-92a1-1714086a64f7",
-   "auto": true
   },
   "name:TV| BOOMERANG ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Boomerang.us2",
@@ -5430,26 +5250,8 @@
     "src": "directv.com|en|3f31ce5a-dac9-4ada-acb3-b9016c4c2bb5"
    }
   },
-  "name:TV| BRAVO VAULT ᴿᴬᵂ": {
-   "src": "directv.com|en|df40034e-34cf-48a3-afe2-53140915973b",
-   "auto": true
-  },
-  "name:TV| BTN ᴿᴬᵂ": {
-   "src": "directv.com|en|9a1380bd-3201-4fdd-a46e-c71a0453c87a",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|dd2088cf-9555-45bc-914b-5ed4d4c7bb88"
-   }
-  },
   "name:TV| BUZZR ᴿᴬᵂ": {
-   "src": "directv.com|en|848b354b-681b-482b-a86b-bd4368b7c84e",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|buzzr"
-   }
-  },
-  "name:TV| CAR CHASE CHANNEL ᴿᴬᵂ": {
-   "src": "directv.com|en|525f0ba1-85aa-4e7b-9f72-bc3c5a842280",
+   "src": "tvinsider.com|en|buzzr",
    "auto": true
   },
   "name:TV| CARTOON NETWORK ᴿᴬᵂ": {
@@ -5490,17 +5292,6 @@
    "src": "epgshare01.online|en|US_LOCALS1#WTVC-DT.us_locals1",
    "auto": true
   },
-  "name:TV| CHEDDAR NEWS ᴿᴬᵂ": {
-   "src": "directv.com|en|95622e62-7b62-4eea-bf32-691abc764c77",
-   "auto": true
-  },
-  "name:TV| CHICAGO SPORTS NETWORK ᴿᴬᵂ": {
-   "src": "directv.com|en|1a6be6ca-c05f-4780-b4bc-4a2610291dc6",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|6a1a59a4-a7c2-4d19-9284-02d62b6e2776"
-   }
-  },
   "name:TV| CHICAGO, IL WBBM CBS 2 A3 HD CHICAGO ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#WBBM-DT.us_locals1",
    "auto": true
@@ -5540,10 +5331,10 @@
    }
   },
   "name:TV| CINEMAX EAST ᴿᴬᵂ": {
-   "src": "directv.com|en|577da2f8-1c59-4297-8956-c24d30b1d967",
+   "src": "epgshare01.online|en|US2#Cinemax.HD.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#Cinemax.HD.us2"
+    "src": "directv.com|en|6a2752b0-1ce4-494f-9788-7931e8222025"
    }
   },
   "name:TV| CINEMAX HITS ᴿᴬᵂ": {
@@ -5561,10 +5352,10 @@
    }
   },
   "name:TV| CINEMAX WEST ᴿᴬᵂ": {
-   "src": "directv.com|en|0e9a6483-c7e1-4cb1-9e51-dda1ead5b966",
+   "src": "epgshare01.online|en|US2#Cinemax.HD.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#Cinemax.HD.us2"
+    "src": "directv.com|en|6a2752b0-1ce4-494f-9788-7931e8222025"
    }
   },
   "name:TV| CLEO TV ᴿᴬᵂ": {
@@ -5595,14 +5386,6 @@
     "src": "directv.com|en|519a0379-3e00-4a61-8581-56f5bf7488a2"
    }
   },
-  "name:TV| CNNI ᴿᴬᵂ": {
-   "src": "directv.com|en|7f7c3e96-628e-43df-bb90-7307f3878140",
-   "auto": true
-  },
-  "name:TV| COLD CASE FILES ᴿᴬᵂ": {
-   "src": "directv.com|en|2c6c500b-89fe-4d0e-aaa8-71f181b8575c",
-   "auto": true
-  },
   "name:TV| COMEDY CENTRAL ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Comedy.Central.HD.us2",
    "auto": true,
@@ -5611,15 +5394,11 @@
    }
   },
   "name:TV| COMEDY CENTRAL WEST ᴿᴬᵂ": {
-   "src": "directv.com|en|6aec9a4e-7824-4869-b75f-fb1c648d207e",
+   "src": "epgshare01.online|en|US2#Comedy.Central.HD.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#Comedy.Central.HD.us2"
+    "src": "directv.com|en|4b524e42-aee7-448b-968a-a05f83bebe49"
    }
-  },
-  "name:TV| COMEDY DYNAMICS ᴿᴬᵂ": {
-   "src": "directv.com|en|c0562e14-c7b8-48a7-8cd8-b587629ccebc",
-   "auto": true
   },
   "name:TV| COMEDY TV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Comedy.TV.HD.us2",
@@ -5628,20 +5407,12 @@
     "src": "directv.com|en|6bc2e297-8940-4561-9071-994328392946"
    }
   },
-  "name:TV| CONFESS BY NOSEY ᴿᴬᵂ": {
-   "src": "directv.com|en|15ef47e7-1b5e-4cf2-be5e-dedc55dfdaf8",
-   "auto": true
-  },
   "name:TV| COOKING CHANNEL ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Cooking.Channel.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|9d882605-20d3-4ff3-b6e1-03139d4f1e11"
    }
-  },
-  "name:TV| COSMIC FRONTIERS ᴿᴬᵂ": {
-   "src": "directv.com|en|539834dd-b156-4cde-bb2d-04152dc009f9",
-   "auto": true
   },
   "name:TV| COURT TV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Court.TV.us2",
@@ -5650,24 +5421,12 @@
     "src": "directv.com|en|202c9e76-c1ca-40f0-ace1-89b626ae1ca2"
    }
   },
-  "name:TV| COWBOY CHANNEL ᴿᴬᵂ": {
-   "src": "directv.com|en|8f4c4f53-92ad-4430-9d67-fe21808384af",
-   "auto": true
-  },
   "name:TV| COZI TV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#COZI.TV.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|c725c691-7980-4353-8580-c261fb6900b8"
    }
-  },
-  "name:TV| CRIME 360 ᴿᴬᵂ": {
-   "src": "directv.com|en|56e7cb5d-eb7c-42a6-b584-099f8380bc09",
-   "auto": true
-  },
-  "name:TV| CRIME SCENES ᴿᴬᵂ": {
-   "src": "directv.com|en|7b4b945b-8877-4aa3-b194-e352c209f1c7",
-   "auto": true
   },
   "name:TV| CSPAN 2 ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#CSPAN2.us2",
@@ -5714,20 +5473,12 @@
    "src": "epgshare01.online|en|US_LOCALS1#WFAA-DT.us_locals1",
    "auto": true
   },
-  "name:TV| DANCE MOMS BY LIFETIME ᴿᴬᵂ": {
-   "src": "directv.com|en|34dfe608-a177-4151-9d6d-73e4b4e7d9f0",
-   "auto": true
-  },
   "name:TV| DANGER TV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#DangerTV.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|bf9fb7ff-a761-44d6-8c7a-288f7fd928c4"
    }
-  },
-  "name:TV| DATELINE 24/7 ᴿᴬᵂ": {
-   "src": "directv.com|en|0e77933e-f60b-4e10-b546-03aa4e2d5ef7",
-   "auto": true
   },
   "name:TV| DAVENPORT, IA KQIN PBS 36 A3 HD LOS ANGELES ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#KQIN-DT.us_locals1",
@@ -5738,10 +5489,10 @@
    "auto": true
   },
   "name:TV| DAVENPORT, IA WHBF CBS 4 A3 HD LOS ANGELES ᶜᶦᵗʸ ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US_LOCALS1#WHBF-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WHBF-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WHBF-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WHBF-DT.us_locals1"
    }
   },
   "name:TV| DAVENPORT, IA WQAD ABC 8 A3 HD LOS ANGELES ᶜᶦᵗʸ ᴿᴬᵂ": {
@@ -5760,18 +5511,7 @@
    }
   },
   "name:TV| DAYSTAR ᴿᴬᵂ": {
-   "src": "directv.com|en|5972cb2f-63d7-47fb-bec3-e1f956f15ceb",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|daystar"
-   }
-  },
-  "name:TV| DAZN RINGSIDE ᴿᴬᵂ": {
-   "src": "directv.com|en|ccc1eee8-8654-4e42-87a0-a8de1cee9fe3",
-   "auto": true
-  },
-  "name:TV| DEAL ZONE ᴿᴬᵂ": {
-   "src": "directv.com|en|0bc3e62a-7fc8-41dc-97a3-09279d6c1a52",
+   "src": "tvinsider.com|en|daystar",
    "auto": true
   },
   "name:TV| DENVER, CO KBDI PBS 12 A3 HD (D11) DENVER ᶜᶦᵗʸ ᴿᴬᵂ": {
@@ -5844,21 +5584,6 @@
     "src": "directv.com|en|429ccc87-fcaf-4a61-8bff-fcb4299eef8d"
    }
   },
-  "name:TV| DISCOVERY LIFE ᴿᴬᵂ": {
-   "src": "directv.com|en|5372d13d-fe7d-4b4f-b1e9-b28435f3a7c7",
-   "auto": true
-  },
-  "name:TV| DISCOVERY ᴿᴬᵂ": {
-   "src": "directv.com|en|4d2c2d58-cb18-44fe-8f9b-96637b1aac60",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|discovery-plus"
-   }
-  },
-  "name:TV| DISCOVERY TURBO ᴿᴬᵂ": {
-   "src": "directv.com|en|32f60ebb-2e14-4265-b5bf-1c63f1d58f7c",
-   "auto": true
-  },
   "name:TV| DISNEY CHANNEL ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Disney.Channel.HD.us2",
    "auto": true,
@@ -5880,36 +5605,9 @@
     "src": "directv.com|en|b7c1fb6b-0eb7-4fa9-b7e0-1005f699fbb6"
    }
   },
-  "name:TV| DOCUMENTARY+ ᴿᴬᵂ": {
-   "src": "directv.com|en|d2d0ba03-cbf0-40ec-a604-010a95390a9e",
-   "auto": true
-  },
-  "name:TV| DOG WHISPERER ᴿᴬᵂ": {
-   "src": "directv.com|en|6b0c9b83-a93d-4516-bba9-02bf5d5c06b2",
-   "auto": true
-  },
-  "name:TV| DOVE TV ᴿᴬᵂ": {
-   "src": "directv.com|en|197dee36-1b7f-4796-8332-f6565aa389a3",
-   "auto": true
-  },
-  "name:TV| DRAFTKINGS ᴿᴬᵂ": {
-   "src": "directv.com|en|d1a19b75-96ab-4546-8cf5-82abe21c553c",
-   "auto": true
-  },
-  "name:TV| DUCK DYNASTY ᴿᴬᵂ": {
-   "src": "directv.com|en|45c79610-0f58-4ab3-a9b7-d1b2c2a54bc3",
-   "auto": true
-  },
-  "name:TV| E! KEEPING UP ᴿᴬᵂ": {
-   "src": "directv.com|en|1814ce60-55e6-4379-a7dc-01d0d669dcd4",
-   "auto": true
-  },
   "name:TV| E! ᴿᴬᵂ": {
-   "src": "directv.com|en|1538b39f-3303-44d0-a98f-dbfb77ce13df",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|e"
-   }
+   "src": "tvinsider.com|en|e",
+   "auto": true
   },
   "name:TV| EARTHX ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#EarthX.us2",
@@ -5917,14 +5615,6 @@
    "backup": {
     "src": "directv.com|en|a8ed3781-bab6-4379-b811-5c4a8182c7b5"
    }
-  },
-  "name:TV| EBONY TV ᴿᴬᵂ": {
-   "src": "directv.com|en|4ce170e6-9219-42f3-8b02-ad3a5b851e81",
-   "auto": true
-  },
-  "name:TV| EL REY REBEL ᴿᴬᵂ": {
-   "src": "directv.com|en|1e160544-00bc-4b3c-88df-455fb4af26e2",
-   "auto": true
   },
   "name:TV| ESPN ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#ESPN.HD.us2",
@@ -5934,40 +5624,22 @@
    }
   },
   "name:TV| ESPN+ 1 ᴿᴬᵂ": {
-   "src": "directv.com|en|3a81415c-9855-4c7d-866f-5852a636e8d5",
+   "src": "epgshare01.online|en|US2#ESPN.HD.us2",
+   "offset": 1,
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#ESPN.HD.us2",
+    "src": "directv.com|en|2c66bc77-c723-46fb-a602-50730b111b39",
     "offset": 1
    }
   },
   "name:TV| ESPN+ 2 ᴿᴬᵂ": {
-   "src": "directv.com|en|20be2ce7-2069-47a6-9965-e45e302e142e",
+   "src": "epgshare01.online|en|US2#ESPN.HD.us2",
+   "offset": 2,
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#ESPN.HD.us2",
+    "src": "directv.com|en|2c66bc77-c723-46fb-a602-50730b111b39",
     "offset": 2
    }
-  },
-  "name:TV| ESPN+ 3 ᴿᴬᵂ": {
-   "src": "directv.com|en|ae8449d2-f57d-436a-936d-414a232dbf5a",
-   "auto": true
-  },
-  "name:TV| ESPN+ 4 ᴿᴬᵂ": {
-   "src": "directv.com|en|2a52c1df-ee7e-4525-a7a8-05eb32f748b6",
-   "auto": true
-  },
-  "name:TV| ESPN+ 5 ᴿᴬᵂ": {
-   "src": "directv.com|en|e81e1c93-a8c5-4f40-8193-7795ab6a5cbb",
-   "auto": true
-  },
-  "name:TV| ESPN+ 6 ᴿᴬᵂ": {
-   "src": "directv.com|en|3cc8d07b-8366-4c4a-8839-3940e7bcafaf",
-   "auto": true
-  },
-  "name:TV| ESPN+ 7 ᴿᴬᵂ": {
-   "src": "directv.com|en|9327d69a-3362-49b4-b131-9aa12fe541f6",
-   "auto": true
   },
   "name:TV| ESPN2 ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#ESPN2.HD.us2",
@@ -6017,10 +5689,6 @@
    "src": "epgshare01.online|en|US_LOCALS1#KVAL-DT.us_locals1",
    "auto": true
   },
-  "name:TV| FAIL ARMY ᴿᴬᵂ": {
-   "src": "directv.com|en|5b2cc61c-32c8-42db-8c2e-ec527e55f1fa",
-   "auto": true
-  },
   "name:TV| FAMILY ENTERTAINMENT TELEVISION ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Family.Entertainment.Television.us2",
    "auto": true,
@@ -6028,20 +5696,12 @@
     "src": "directv.com|en|927bdde6-1594-4fd6-9216-b62832020831"
    }
   },
-  "name:TV| FAMILY FEUD (STEVE HARVEY) ᴿᴬᵂ": {
-   "src": "directv.com|en|f4616bcd-507f-4083-8ed3-122a5dec2fcf",
-   "auto": true
-  },
   "name:TV| FAMILY MOVIE CLASSICS ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Family.Movie.Classics.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|d4791ed5-5e7e-4596-bbe6-1884f80bf100"
    }
-  },
-  "name:TV| FANDUEL TV ᴿᴬᵂ": {
-   "src": "directv.com|en|29f35d32-a695-40de-9fbb-56d5c0204822",
-   "auto": true
   },
   "name:TV| FIGHT NETWORK ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Fight.Network.us2",
@@ -6064,13 +5724,6 @@
     "src": "directv.com|en|8ee8d3ba-e481-47d7-9651-21b39b1ca140"
    }
   },
-  "name:TV| FOX BUSINESS NETWORK ᴿᴬᵂ": {
-   "src": "directv.com|en|84df7371-69e0-49be-a058-bf2f6e8bac84",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|d6bf4706-2005-419a-a168-bb7bc464d20f"
-   }
-  },
   "name:TV| FOX NEWS CHANNEL ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Fox.News.Channel.HD.us2",
    "auto": true,
@@ -6086,25 +5739,11 @@
    }
   },
   "name:TV| FOX SPORTS 1 ᴿᴬᵂ": {
-   "src": "directv.com|en|454a64a1-89a7-415b-a315-c3c3ac505198",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|fox-sports-1"
-   }
-  },
-  "name:TV| FOX SPORTS 2 ᴿᴬᵂ": {
-   "src": "directv.com|en|bfc46e01-73b9-4571-8357-f8298d2b2ced",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|fox-sports-2"
-   }
-  },
-  "name:TV| FOX SPORTS ᴿᴬᵂ": {
-   "src": "directv.com|en|9f07c24a-045f-42b4-90a7-fee624e62356",
+   "src": "tvinsider.com|en|fox-sports-1",
    "auto": true
   },
-  "name:TV| FOX WEATHER ᴿᴬᵂ": {
-   "src": "directv.com|en|3eb71a0d-48b1-459a-be81-c229062bb18c",
+  "name:TV| FOX SPORTS 2 ᴿᴬᵂ": {
+   "src": "tvinsider.com|en|fox-sports-2",
    "auto": true
   },
   "name:TV| FREEFORM ᴿᴬᵂ": {
@@ -6112,13 +5751,6 @@
    "auto": true,
    "backup": {
     "src": "directv.com|en|4cec7218-4a47-45b9-9f4a-64c050dd9479"
-   }
-  },
-  "name:TV| FUEL TV ᴿᴬᵂ": {
-   "src": "directv.com|en|cff1891b-b09a-4b79-9d89-28754383976e",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|29f35d32-a695-40de-9fbb-56d5c0204822"
    }
   },
   "name:TV| FUSE ᴿᴬᵂ": {
@@ -6150,18 +5782,8 @@
    }
   },
   "name:TV| FYI ᴿᴬᵂ": {
-   "src": "directv.com|en|6d1cd9b3-d125-4e87-a37f-0309c1459f8a",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|fyi"
-   }
-  },
-  "name:TV| GALAVISION ᴿᴬᵂ": {
-   "src": "directv.com|en|187cc33f-28cc-404d-b2ab-c2b317a982f0",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|851e06c6-a83a-4d33-a19d-bb726a9a955f"
-   }
+   "src": "tvinsider.com|en|fyi",
+   "auto": true
   },
   "name:TV| GAME SHOW NETWORK ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Game.Show.Network.HD.us2",
@@ -6170,31 +5792,12 @@
     "src": "directv.com|en|11cc055c-6f49-4c2e-b391-f96b7ac8e7d7"
    }
   },
-  "name:TV| GEM SHOPPING NETWORK ᴿᴬᵂ": {
-   "src": "directv.com|en|e499c4cf-6b9b-483f-b1fa-cbd0d79a81bf",
-   "auto": true
-  },
-  "name:TV| GHOSTS ARE REAL ᴿᴬᵂ": {
-   "src": "directv.com|en|fb00926e-50d3-48f0-825f-92d0be19713e",
-   "auto": true
-  },
   "name:TV| GOLF CHANNEL ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Golf.Channel.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|198f2a0b-7546-4986-8444-fb1a8b029e82"
    }
-  },
-  "name:TV| GOLFPASS ᴿᴬᵂ": {
-   "src": "directv.com|en|27133a31-573d-4d7b-bb3c-fcf2d7e46360",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|golfpass"
-   }
-  },
-  "name:TV| GOTRAVELER ᴿᴬᵂ": {
-   "src": "directv.com|en|700a3608-e13e-42f3-8c19-bf2fe96cc94d",
-   "auto": true
   },
   "name:TV| GREAT AMERICAN FAMILY ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Great.American.Family.HD.us2",
@@ -6209,10 +5812,6 @@
    "backup": {
     "src": "directv.com|en|d4e0c914-4a66-4aa8-9c6b-26a6ba499dcf"
    }
-  },
-  "name:TV| GREAT ᴿᴬᵂ": {
-   "src": "directv.com|en|f2826647-aa15-443d-9242-a05526e580aa",
-   "auto": true
   },
   "name:TV| GREEN BAY, WI WBAY ABC 2 A3 HD GREENBAY ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#WBAY-DT.us_locals1",
@@ -6257,10 +5856,6 @@
     "src": "directv.com|en|e70487a5-cc3f-479e-9271-882db3d66ae9"
    }
   },
-  "name:TV| GUSTO TV ᴿᴬᵂ": {
-   "src": "directv.com|en|ea82c4aa-5081-46b9-8328-f9a7501f8f7c",
-   "auto": true
-  },
   "name:TV| HALLMARK CHANNEL ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Hallmark.Channel.HD.us2",
    "auto": true,
@@ -6297,18 +5892,12 @@
    }
   },
   "name:TV| HBO HITS EAST ᴿᴬᵂ": {
-   "src": "directv.com|en|51cfd7f4-0f6e-4c9b-b2ec-646afb3f7d93",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US2#HBO.Hits.us2"
-   }
+   "src": "epgshare01.online|en|US2#HBO.Hits.us2",
+   "auto": true
   },
   "name:TV| HBO HITS WEST ᴿᴬᵂ": {
-   "src": "directv.com|en|5f50d25a-3283-4d8d-8cfd-adb8b999c0b3",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US2#HBO.Hits.us2"
-   }
+   "src": "epgshare01.online|en|US2#HBO.Hits.us2",
+   "auto": true
   },
   "name:TV| HBO LATINO ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#HBO.Latino.HD.us2",
@@ -6331,19 +5920,8 @@
     "src": "directv.com|en|0ec985b3-ff79-4bca-8a07-09a164888201"
    }
   },
-  "name:TV| HERSPHERE ᴿᴬᵂ": {
-   "src": "directv.com|en|c0c3cea1-a0fc-4ea0-831c-11a9487cd38c",
-   "auto": true
-  },
   "name:TV| HGTV ᴿᴬᵂ": {
-   "src": "directv.com|en|b7669e3c-2916-4b8c-b40d-6266e791ab57",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|hgtv"
-   }
-  },
-  "name:TV| HISTORY & WARFARE ᴿᴬᵂ": {
-   "src": "directv.com|en|6ba0f00a-e4f9-4ad7-8bc0-58c1b1be2d5c",
+   "src": "tvinsider.com|en|hgtv",
    "auto": true
   },
   "name:TV| HISTORY ᴿᴬᵂ": {
@@ -6367,40 +5945,12 @@
     "src": "directv.com|en|a58a86bb-07f4-4c61-bdd0-eb61afa1d82b"
    }
   },
-  "name:TV| HORROR BY ALTER ᴿᴬᵂ": {
-   "src": "directv.com|en|8584c42f-762d-4a54-8912-f1166a61131c",
-   "auto": true
-  },
-  "name:TV| HOW TO ᴿᴬᵂ": {
-   "src": "directv.com|en|605b59bf-b596-44f8-9cc6-ce69d80657e3",
-   "auto": true
-  },
-  "name:TV| I (ALMOST) GOT AWAY WITH IT ᴿᴬᵂ": {
-   "src": "directv.com|en|58dae6c5-d0e2-4069-9350-5fd26f538f93",
-   "auto": true
-  },
-  "name:TV| I24 NEWS ᴿᴬᵂ": {
-   "src": "directv.com|en|8a5c075e-1969-453b-b5f9-9108243c7816",
-   "auto": true
-  },
-  "name:TV| ICE ROAD TRUCKERS ᴿᴬᵂ": {
-   "src": "directv.com|en|b6b9e4bb-503a-492c-88f5-4de71aedaae8",
-   "auto": true
-  },
   "name:TV| IFC ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#IFC.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|9e89d8ee-9678-4378-988f-09665f91f1c2"
    }
-  },
-  "name:TV| IN TOUCH + ᴿᴬᵂ": {
-   "src": "directv.com|en|17915df7-392d-458c-a52d-f15761031840",
-   "auto": true
-  },
-  "name:TV| INFAST ᴿᴬᵂ": {
-   "src": "directv.com|en|f662c708-ff11-4649-a1af-b43850b13c33",
-   "auto": true
   },
   "name:TV| INSP ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#INSP.HD.us2",
@@ -6409,20 +5959,12 @@
     "src": "directv.com|en|3c6a1eea-d513-4ed7-b467-dcde66069d31"
    }
   },
-  "name:TV| INSP WESTERN BOUND ᴿᴬᵂ": {
-   "src": "directv.com|en|b475c9ac-c6cc-4e9e-833d-d64ae67bc28a",
-   "auto": true
-  },
   "name:TV| INVESTIGATION DISCOVERY ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Investigation.Discovery.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|1dd9b3b8-12fe-4821-9cef-0f5adbd4b0e5"
    }
-  },
-  "name:TV| INWONDER ᴿᴬᵂ": {
-   "src": "directv.com|en|45c0b1b4-190f-4b09-beb8-e264ec62980a",
-   "auto": true
   },
   "name:TV| JACKSON, TN WBBJ ABC 7 A3 HD NASHVILLE ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#WBBJ-DT.us_locals1",
@@ -6444,20 +5986,12 @@
    "src": "epgshare01.online|en|US_LOCALS1#WNBJ-LD.us_locals1",
    "auto": true
   },
-  "name:TV| JAMIE OLIVER ᴿᴬᵂ": {
-   "src": "directv.com|en|26cde0b9-26f2-4b0d-b505-ac7e75f89529",
-   "auto": true
-  },
   "name:TV| JEWELRY TELEVISION ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Jewelry.Television.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|e320dc82-26db-4e64-8548-f9180bd7f0c3"
    }
-  },
-  "name:TV| JOEL OSTEEN ᴿᴬᵂ": {
-   "src": "directv.com|en|51b72650-121d-42fa-842c-3b87b040b05a",
-   "auto": true
   },
   "name:TV| JUSTICE CENTRAL ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Justice.Central.HD.us2",
@@ -6506,10 +6040,6 @@
    "src": "epgshare01.online|en|US_LOCALS1#KVHP-DT.us_locals1",
    "auto": true
   },
-  "name:TV| LET'S MAKE A DEAL ᴿᴬᵂ": {
-   "src": "directv.com|en|6037ae8a-1207-4e0a-8284-da0155266094",
-   "auto": true
-  },
   "name:TV| LEXINGTON, KY WDKY FOX 56 A3 HD PHOENIX ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#WDKY-DT.us_locals1",
    "auto": true
@@ -6537,10 +6067,6 @@
     "src": "directv.com|en|128de99f-f5e8-4eda-8c34-989e743b8c09"
    }
   },
-  "name:TV| LIONSGATE COLLECTION ᴿᴬᵂ": {
-   "src": "directv.com|en|01d53c03-2779-480d-a5cc-635c8acede24",
-   "auto": true
-  },
   "name:TV| LITTLE ROCK, AR KARK NBC 4 A3 HD HOUSTON ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#KARK-DT.us_locals1",
    "auto": true
@@ -6557,10 +6083,6 @@
    "src": "epgshare01.online|en|US_LOCALS1#KTHV-DT.us_locals1",
    "auto": true
   },
-  "name:TV| LIVING WITH EVIL ᴿᴬᵂ": {
-   "src": "directv.com|en|cb6822da-03bc-42b4-bf41-d63b2ba29fa6",
-   "auto": true
-  },
   "name:TV| LMN ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#LMN.HD.us2",
    "auto": true,
@@ -6575,14 +6097,6 @@
     "src": "directv.com|en|14ec4f80-2045-4d80-8bf4-36a57123d642"
    }
   },
-  "name:TV| LOOLOO KIDS ᴿᴬᵂ": {
-   "src": "directv.com|en|2a20c19d-ae2c-4b15-8b6c-24223a4c4d40",
-   "auto": true
-  },
-  "name:TV| LOVE AFTER LOCKUP ᴿᴬᵂ": {
-   "src": "directv.com|en|5b8593ee-d7b2-4e25-91f1-5c68cc7f71ba",
-   "auto": true
-  },
   "name:TV| LOVE KILLS ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Love.Kills.us2",
    "auto": true,
@@ -6591,11 +6105,8 @@
    }
   },
   "name:TV| LOVE NATURE ᴿᴬᵂ": {
-   "src": "directv.com|en|22f9cdd5-fcae-4f86-af5e-ce4105209af6",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|CA2#Love.Nature.ca2"
-   }
+   "src": "epgshare01.online|en|CA2#Love.Nature.ca2",
+   "auto": true
   },
   "name:TV| MACON, GA  WGXA-D2 ABC 25 A3 HD SILVER SPRING ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#WGXA-DT.us_locals1",
@@ -6617,34 +6128,12 @@
    "src": "epgshare01.online|en|US_LOCALS1#WMUM-DT.us_locals1",
    "auto": true
   },
-  "name:TV| MADISON SQUARE GARDEN ᴿᴬᵂ": {
-   "src": "directv.com|en|ad7c110d-65a0-43b0-93f1-29d695c10901",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|be2fe9b9-6477-4971-aec7-70c0f5370952"
-   }
-  },
-  "name:TV| MAGELLANTV WILDEST ᴿᴬᵂ": {
-   "src": "directv.com|en|3d9c81e7-7124-4de1-a978-a013a4d40947",
-   "auto": true
-  },
   "name:TV| MAGNOLIA NETWORK ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Magnolia.Network.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|1303fc1c-3394-4985-9bea-efa21366241a"
    }
-  },
-  "name:TV| MASN ᴿᴬᵂ": {
-   "src": "directv.com|en|8e4f3326-9bf2-46df-a128-92df7f3e8919",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|f7b1faf6-5a72-45f5-a8e6-c9f267b2a4c3"
-   }
-  },
-  "name:TV| MEATEATER ᴿᴬᵂ": {
-   "src": "directv.com|en|77cf4af2-7b83-4838-a30a-c7be89f60fa2",
-   "auto": true
   },
   "name:TV| METV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#MeTV.Plus.us2",
@@ -6664,35 +6153,12 @@
    "src": "epgshare01.online|en|US_LOCALS1#WPLG-DT.us_locals1",
    "auto": true
   },
-  "name:TV| MILITARY HEROES ᴿᴬᵂ": {
-   "src": "directv.com|en|07e6d416-6d4c-4a0f-8848-e49bb6f8e25f",
-   "auto": true
-  },
-  "name:TV| MILLION DOLLAR LISTING VAULT ᴿᴬᵂ": {
-   "src": "directv.com|en|6ab5f785-6071-4a16-80b0-03d0020a2d26",
-   "auto": true
-  },
   "name:TV| MLB NETWORK ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#MLB.Network.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|c8e2cc18-4320-4f21-8a59-68c2f33c0c05"
    }
-  },
-  "name:TV| MODERN MARVELS ᴿᴬᵂ": {
-   "src": "directv.com|en|3113dc10-422a-4139-b6d0-93fceb900d74",
-   "auto": true
-  },
-  "name:TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ": {
-   "src": "directv.com|en|ab074342-55eb-4db8-bbe4-f5b15b17e737",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|cfaf4c6b-fc72-4b3a-af5d-be8074adfbe1"
-   }
-  },
-  "name:TV| MOVIE FAVORITES BY LIFETIME ᴿᴬᵂ": {
-   "src": "directv.com|en|009ae0d4-8a1e-4f96-8abd-56afe53f9c30",
-   "auto": true
   },
   "name:TV| MOVIESPHERE GOLD ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#MovieSphere.Gold.us2",
@@ -6701,20 +6167,12 @@
     "src": "directv.com|en|76cdc7a8-0db8-45e5-956b-e6bc0032a912"
    }
   },
-  "name:TV| MOVIESPHERE ᴿᴬᵂ": {
-   "src": "directv.com|en|0fa300f0-8f01-48ea-96fd-3009ce524321",
-   "auto": true
-  },
   "name:TV| MS NOW ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#MS.NOW.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|84ab9eb1-aa33-4a2f-96f6-feba0ce713a4"
    }
-  },
-  "name:TV| MSG ALT-1 ᴿᴬᵂ": {
-   "src": "directv.com|en|5e2df6ea-3021-4cd5-a3bb-8710e97fa73f",
-   "auto": true
   },
   "name:TV| MSG ALT-2 ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#MSG2.HD.us2",
@@ -6723,49 +6181,17 @@
     "src": "directv.com|en|9c6e69b3-e20b-490f-a382-109a9798642c"
    }
   },
-  "name:TV| MSG ALT-3 ᴿᴬᵂ": {
-   "src": "directv.com|en|6e57ff28-45ae-4136-926e-f2bcb4cf4921",
-   "auto": true
-  },
-  "name:TV| MSG SPORTSNET ᴿᴬᵂ": {
-   "src": "directv.com|en|2f03db29-3914-4b6e-a37b-ba2b34811ff8",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|2640bccd-4920-433e-be0e-a4e013a56248"
-   }
-  },
   "name:TV| MTV ᴿᴬᵂ": {
-   "src": "directv.com|en|6bb1b774-c06c-44e1-a316-5d41c63229e0",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|mtv"
-   }
-  },
-  "name:TV| MTV WEST ᴿᴬᵂ": {
-   "src": "directv.com|en|e3190daa-5f8a-41e8-b8ff-0d9eae7bb347",
+   "src": "tvinsider.com|en|mtv",
    "auto": true
   },
   "name:TV| MTV2 ᴿᴬᵂ": {
-   "src": "directv.com|en|4ec976b6-089d-45b5-ab45-89a88778f27e",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|mtv2"
-   }
-  },
-  "name:TV| MYSTERIOUS WORLDS ᴿᴬᵂ": {
-   "src": "directv.com|en|86e6ea74-3167-4294-82b2-681b7ee90502",
-   "auto": true
-  },
-  "name:TV| MYTHBUSTERS ᴿᴬᵂ": {
-   "src": "directv.com|en|46735643-b251-441d-bec8-c1daa2971135",
+   "src": "tvinsider.com|en|mtv2",
    "auto": true
   },
   "name:TV| NAT GEO WILD ᴿᴬᵂ": {
-   "src": "directv.com|en|9c05f5fd-529d-4e3a-8683-33003c243914",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|nat-geo-wild"
-   }
+   "src": "tvinsider.com|en|nat-geo-wild",
+   "auto": true
   },
   "name:TV| NATIONAL GEOGRAPHIC ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#National.Geographic.HD.us2",
@@ -6774,29 +6200,11 @@
     "src": "directv.com|en|47cdf02d-0661-4250-9b8e-c11b8902e1cb"
    }
   },
-  "name:TV| NBA FAST CHANNEL ᴿᴬᵂ": {
-   "src": "directv.com|en|522ea921-5c82-4044-a93d-99d4750c8c77",
-   "auto": true
-  },
   "name:TV| NBA TV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#NBA.TV.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|5cb6a6db-9440-40c2-8759-6f3475f9b6ea"
-   }
-  },
-  "name:TV| NBC NEWS NOW ᴿᴬᵂ": {
-   "src": "directv.com|en|13037afa-9397-4f2a-b015-069621319ced",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|nbc-news-now"
-   }
-  },
-  "name:TV| NBC SPORTS BAY AREA PLUS ALTERNATE ᴿᴬᵂ": {
-   "src": "directv.com|en|737ccfce-e1c3-4d1c-a731-7905e0035c8f",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|9398568f-571d-44a5-aeaa-4235dc874ae1"
    }
   },
   "name:TV| NBC SPORTS BAY AREA ᴿᴬᵂ": {
@@ -6813,10 +6221,6 @@
     "src": "directv.com|en|0a0b9eee-e635-4d0c-a901-4b9d20cc3f14"
    }
   },
-  "name:TV| NBC SPORTS CALIFORNIA PLUS 2 ᴿᴬᵂ": {
-   "src": "directv.com|en|16e41d2f-f7e1-4a11-b655-a71de3b6d027",
-   "auto": true
-  },
   "name:TV| NBC SPORTS CALIFORNIA PLUS ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#NBC.Sports.California.Plus.us2",
    "auto": true,
@@ -6831,42 +6235,29 @@
     "src": "directv.com|en|b9a635df-c9a1-459a-b714-a6ca56d137a3"
    }
   },
-  "name:TV| NESN PLUS ᴿᴬᵂ": {
-   "src": "directv.com|en|5900f38f-1973-4a53-9168-980fa39474ab",
-   "auto": true
-  },
   "name:TV| NEW YORK, NY WEDW PBS 49 A3 HD NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#WEDW-DT.us_locals1",
    "auto": true
   },
   "name:TV| NEW YORK, NY WEDW PBS 49 A3 ᴿᴬᵂ": {
-   "src": "directv.com|en|10bac3e0-2cea-4b9f-a473-ed3efffbea5f",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WEDW-DT.us_locals1"
-   }
+   "src": "epgshare01.online|en|US_LOCALS1#WEDW-DT.us_locals1",
+   "auto": true
   },
   "name:TV| NEW YORK, NY WNET PBS 13 A3 HD NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#WNET-DT.us_locals1",
    "auto": true
   },
   "name:TV| NEW YORK, NY WNET PBS 13 A3 ᴿᴬᵂ": {
-   "src": "directv.com|en|261f8679-5d40-4769-88e5-642b787db3b7",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WNET-DT.us_locals1"
-   }
+   "src": "epgshare01.online|en|US_LOCALS1#WNET-DT.us_locals1",
+   "auto": true
   },
   "name:TV| NEW YORK, NY WNJN PBS 50 A3 HD NEW YORK ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#WNJN-DT.us_locals1",
    "auto": true
   },
   "name:TV| NEW YORK, NY WNJN PBS 50 A3 ᴿᴬᵂ": {
-   "src": "directv.com|en|16ac1489-3d4d-4e7e-8f2b-f2d0b4664a90",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WNJN-DT.us_locals1"
-   }
+   "src": "epgshare01.online|en|US_LOCALS1#WNJN-DT.us_locals1",
+   "auto": true
   },
   "name:TV| NEWSMAX TV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Newsmax.TV.HD.us2",
@@ -6918,10 +6309,10 @@
    }
   },
   "name:TV| NICKELODEON EAST ᴿᴬᵂ": {
-   "src": "directv.com|en|18ee6c13-d93a-4f79-bd02-21bd18b052a3",
+   "src": "epgshare01.online|en|US2#Nickelodeon.HD.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#Nickelodeon.HD.us2"
+    "src": "tvinsider.com|en|nickelodeon"
    }
   },
   "name:TV| NICKTOONS ᴿᴬᵂ": {
@@ -6930,10 +6321,6 @@
    "backup": {
     "src": "directv.com|en|41a3b6f2-8fbd-416d-9c61-b150d4006711"
    }
-  },
-  "name:TV| NOSEY ᴿᴬᵂ": {
-   "src": "directv.com|en|171d9bb5-236b-4d9b-9c29-c9e5dc823d9b",
-   "auto": true
   },
   "name:TV| OUTDOOR CHANNEL ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Outdoor.Channel.HD.us2",
@@ -6950,15 +6337,11 @@
    }
   },
   "name:TV| OWN ᴿᴬᵂ": {
-   "src": "directv.com|en|58e441dc-f9fe-41a5-af33-aac1f03d3ed1",
+   "src": "tvinsider.com|en|own",
    "auto": true,
    "backup": {
-    "src": "tvinsider.com|en|own"
+    "src": "directv.com|en|535fb7d4-b50b-42b0-a465-96b1d7b06799"
    }
-  },
-  "name:TV| OXYGEN TRUE CRIME ARCHIVES ᴿᴬᵂ": {
-   "src": "directv.com|en|9ebb3bd2-af94-436d-8123-4add71872f98",
-   "auto": true
   },
   "name:TV| OXYGEN TRUE CRIME ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Oxygen.True.Crime.HD.us2",
@@ -6975,18 +6358,12 @@
    }
   },
   "name:TV| PARAMOUNT+ WITH SHOWTIME EAST ᴿᴬᵂ": {
-   "src": "directv.com|en|0bba36e4-7802-43c0-ad3f-cc0ff064a518",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US2#Paramount+.with.Showtime.HD.us2"
-   }
+   "src": "epgshare01.online|en|US2#Paramount+.with.Showtime.HD.us2",
+   "auto": true
   },
   "name:TV| PARAMOUNT+ WITH SHOWTIME WEST ᴿᴬᵂ": {
-   "src": "directv.com|en|1c4e1fec-a588-42e2-b068-e04ad332824c",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US2#Paramount+.with.Showtime.HD.us2"
-   }
+   "src": "epgshare01.online|en|US2#Paramount+.with.Showtime.HD.us2",
+   "auto": true
   },
   "name:TV| PBS KIDS ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#PBS.KIDS.HD.us2",
@@ -6995,32 +6372,12 @@
     "src": "directv.com|en|46c15402-92e9-4aee-9b2d-e8512c33696a"
    }
   },
-  "name:TV| PICKLEBALL TV ᴿᴬᵂ": {
-   "src": "directv.com|en|d351ef21-b01e-434f-acec-712e62b6d093",
-   "auto": true
-  },
-  "name:TV| PLAYERS TV ᴿᴬᵂ": {
-   "src": "directv.com|en|01aead45-ac59-49b6-9ee0-a513c60e373f",
-   "auto": true
-  },
-  "name:TV| POKERGO ᴿᴬᵂ": {
-   "src": "directv.com|en|3d550255-c27b-4d12-b681-343bcbaa7fe5",
-   "auto": true
-  },
   "name:TV| POP ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#POP.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|2fb0e133-7cd4-4817-bbc3-9698566f491e"
    }
-  },
-  "name:TV| PORTLANDIA ᴿᴬᵂ": {
-   "src": "directv.com|en|1db98d7f-4a0f-44e8-9ec3-08313505fb3e",
-   "auto": true
-  },
-  "name:TV| POWERNATION ᴿᴬᵂ": {
-   "src": "directv.com|en|f1e6988c-8273-4356-9d41-23dd1eb7e667",
-   "auto": true
   },
   "name:TV| PUREFLIX TV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Pure.Flix.TV.us2",
@@ -7035,10 +6392,6 @@
    "backup": {
     "src": "directv.com|en|8a176c5d-4164-4ccc-992b-072d6c8eb1fb"
    }
-  },
-  "name:TV| PURSUIT UP ᴿᴬᵂ": {
-   "src": "directv.com|en|54097e9b-de62-4618-be26-12f73cf6c484",
-   "auto": true
   },
   "name:TV| QVC ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#QVC.HD.us2",
@@ -7068,24 +6421,12 @@
     "src": "directv.com|en|21e41317-1a4e-4302-b43e-b916fa1e7534"
    }
   },
-  "name:TV| RACING AMERICA ᴿᴬᵂ": {
-   "src": "directv.com|en|d8e10041-feec-44fa-983f-dd8ae07323fe",
-   "auto": true
-  },
-  "name:TV| REAL HOUSEWIVES VAULT ᴿᴬᵂ": {
-   "src": "directv.com|en|c641c3d4-7d95-4f74-b0f5-703356eef6c2",
-   "auto": true
-  },
   "name:TV| RECIPE TV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Recipe.TV.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|4bd216f2-8d04-416d-92ed-ed9c394a227c"
    }
-  },
-  "name:TV| RED BULL TV ᴿᴬᵂ": {
-   "src": "directv.com|en|6fe20dc1-9103-4569-a42c-d887dddf14a3",
-   "auto": true
   },
   "name:TV| REELZCHANNEL ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#ReelzChannel.HD.us2",
@@ -7107,18 +6448,6 @@
    "backup": {
     "src": "directv.com|en|33b33049-4d09-4ad9-8c25-b1862f8a7600"
    }
-  },
-  "name:TV| RIG TV ᴿᴬᵂ": {
-   "src": "directv.com|en|48e1a675-8d4b-472e-bcde-159312ae7ce5",
-   "auto": true
-  },
-  "name:TV| RVTV ᴿᴬᵂ": {
-   "src": "directv.com|en|822d6157-1ee8-4175-b749-270fdc0e4289",
-   "auto": true
-  },
-  "name:TV| RYZ SPORTS ᴿᴬᵂ": {
-   "src": "directv.com|en|d0e60163-66ce-449c-a34b-a0cd7c39be94",
-   "auto": true
   },
   "name:TV| SALT LAKE CITY, UT KJZZ IND 14 A3 HD PHILADELPHIA ᶜᶦᵗʸ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US_LOCALS1#KJZZ-DT.us_locals1",
@@ -7178,21 +6507,6 @@
     "src": "epgshare01.online|en|US_LOCALS1#KTVU-LD.us_locals1"
    }
   },
-  "name:TV| SAY YES TO THE DRESS ᴿᴬᵂ": {
-   "src": "directv.com|en|ebb2a922-67e6-4067-ad83-bba5a293a77c",
-   "auto": true
-  },
-  "name:TV| SCIENCE ᴿᴬᵂ": {
-   "src": "directv.com|en|5bc45a0d-29b8-4cdc-a0b2-c694a29c51f2",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|96c2990a-a4f4-4009-8076-a62ee28ae061"
-   }
-  },
-  "name:TV| SCIENTOLOGY NETWORK ᴿᴬᵂ": {
-   "src": "directv.com|en|336feaf4-0c3f-4b91-b903-81d2694ba296",
-   "auto": true
-  },
   "name:TV| SCRIPPS NEWS ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Scripps.News.us2",
    "auto": true,
@@ -7201,10 +6515,10 @@
    }
   },
   "name:TV| SEATTLE, WA KBTC PBS 28 A3 HD SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US_LOCALS1#KBTC-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KBTC-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KBTC-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KBTC-DT.us_locals1"
    }
   },
   "name:TV| SEATTLE, WA KCPQ FOX 13 A3 HD SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ": {
@@ -7297,15 +6611,11 @@
    }
   },
   "name:TV| SMITHSONIAN CHANNEL ᴿᴬᵂ": {
-   "src": "directv.com|en|b7dd0c3c-d22b-4a6b-b360-dcaf56deab7f",
+   "src": "tvinsider.com|en|smithsonian-channel",
    "auto": true,
    "backup": {
-    "src": "tvinsider.com|en|smithsonian-channel"
+    "src": "epgshare01.online|en|CA2#Smithsonian.Channel.ca2"
    }
-  },
-  "name:TV| SNL VAULT ᴿᴬᵂ": {
-   "src": "directv.com|en|1354ac42-cf21-4578-82df-9e35c0657718",
-   "auto": true
   },
   "name:TV| SOMOS NOVELAS ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Somos.Novelas.us2",
@@ -7313,21 +6623,6 @@
    "backup": {
     "src": "directv.com|en|63ba40e0-454c-4cbf-a485-cd7412cda1d5"
    }
-  },
-  "name:TV| SPECTRUM SPORTSNET ᴿᴬᵂ": {
-   "src": "directv.com|en|8c4620bb-bdd2-4917-b94a-b7e9484a8239",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|8daed9b5-1b79-4654-b395-d6be84e12ff4"
-   }
-  },
-  "name:TV| SPEEDVISION ᴿᴬᵂ": {
-   "src": "directv.com|en|d1351812-e633-4da7-8fbf-972d52d869b5",
-   "auto": true
-  },
-  "name:TV| SPORTS ILLUSTRATED ᴿᴬᵂ": {
-   "src": "directv.com|en|245d033a-2b77-410b-9428-ad59e3f8b104",
-   "auto": true
   },
   "name:TV| SPORTSGRID ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#SportsGrid.us2",
@@ -7341,20 +6636,6 @@
    "auto": true,
    "backup": {
     "src": "directv.com|en|35c1ba7e-1007-4171-a7a1-a04912e8149f"
-   }
-  },
-  "name:TV| SPORTSNET NEW YORK ᴿᴬᵂ": {
-   "src": "directv.com|en|78673916-6fd6-45cd-b5f2-fdad66eb8288",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|b5452e9c-1d13-42ed-9723-794d26e77530"
-   }
-  },
-  "name:TV| SPORTSNET PITTSBURGH ALTERNATE ᴿᴬᵂ": {
-   "src": "directv.com|en|7ae9a96c-cda3-42da-9851-bfb916ae4c39",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|c8a0f8af-2f39-468e-9609-ee41139046bc"
    }
   },
   "name:TV| SPRINGFIELD, MA WGBY PBS 57 A3 HD DETROIT ᶜᶦᵗʸ ᴿᴬᵂ": {
@@ -7397,16 +6678,9 @@
    "src": "epgshare01.online|en|US_LOCALS1#KTVI-DT.us_locals1",
    "auto": true
   },
-  "name:TV| STADIUM STREAM ᴿᴬᵂ": {
-   "src": "directv.com|en|d21c2609-c765-4efd-a9d3-d739d4a42289",
-   "auto": true
-  },
   "name:TV| START TV ᴿᴬᵂ": {
-   "src": "directv.com|en|d833c43a-5f3c-45a1-9c4d-2861c71da177",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|start-tv"
-   }
+   "src": "tvinsider.com|en|start-tv",
+   "auto": true
   },
   "name:TV| STARZ CINEMA ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Starz.Cinema.HD.us2",
@@ -7423,10 +6697,10 @@
    }
   },
   "name:TV| STARZ EAST ᴿᴬᵂ": {
-   "src": "directv.com|en|2b37e536-052a-4969-b5c9-2bc1455d8c51",
+   "src": "epgshare01.online|en|US2#Starz.HD.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#Starz.HD.us2"
+    "src": "tvinsider.com|en|starz"
    }
   },
   "name:TV| STARZ EDGE ᴿᴬᵂ": {
@@ -7479,10 +6753,10 @@
    }
   },
   "name:TV| STARZ ENCORE WEST ᴿᴬᵂ": {
-   "src": "directv.com|en|3db92850-0314-4bd9-a517-7af91523d3ea",
+   "src": "epgshare01.online|en|US2#Starz.Encore.HD.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#Starz.Encore.HD.us2"
+    "src": "directv.com|en|92f13716-7093-49a7-8f6a-335f0b30e9e4"
    }
   },
   "name:TV| STARZ ENCORE WESTERNS ᴿᴬᵂ": {
@@ -7500,17 +6774,14 @@
    }
   },
   "name:TV| STARZ KIDS & FAMILY ᴿᴬᵂ": {
-   "src": "directv.com|en|a159f96b-b98b-4772-af97-dff13b11a0d2",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|starz-kids-family"
-   }
+   "src": "tvinsider.com|en|starz-kids-family",
+   "auto": true
   },
   "name:TV| STARZ WEST ᴿᴬᵂ": {
-   "src": "directv.com|en|17b336f5-9ead-4b76-8526-54bc8688e6e9",
+   "src": "epgshare01.online|en|US2#Starz.HD.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#Starz.HD.us2"
+    "src": "tvinsider.com|en|starz"
    }
   },
   "name:TV| STORIES BY AMC ᴿᴬᵂ": {
@@ -7526,18 +6797,6 @@
    "backup": {
     "src": "directv.com|en|a26e1629-c5c5-4bd1-a44d-a911bde51139"
    }
-  },
-  "name:TV| SUPERMARKET SWEEP ᴿᴬᵂ": {
-   "src": "directv.com|en|aac0e9ef-e46b-4207-943f-75519c3d64d9",
-   "auto": true
-  },
-  "name:TV| SWEET ESCAPES ᴿᴬᵂ": {
-   "src": "directv.com|en|9007fc14-113d-4e1e-bf32-abc1a8777d1d",
-   "auto": true
-  },
-  "name:TV| SWERVE COMBAT ᴿᴬᵂ": {
-   "src": "directv.com|en|f90768ab-a273-4808-9460-30818f1839f9",
-   "auto": true
   },
   "name:TV| SYFYHD ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Syfy.HD.us2",
@@ -7574,27 +6833,12 @@
     "src": "directv.com|en|6d38dc98-d69c-4449-8de3-f4c5a4216a93"
    }
   },
-  "name:TV| TBS WEST ᴿᴬᵂ": {
-   "src": "directv.com|en|385801f7-606a-457d-8116-e1a73cf77484",
-   "auto": true
-  },
-  "name:TV| TCM ᴿᴬᵂ": {
-   "src": "directv.com|en|6b20b8de-3094-48f4-ad7b-4eecc2f8d48a",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|ae82036e-3af0-4f54-8a86-bb9c433ba8f4"
-   }
-  },
   "name:TV| TEENNICK ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Teen.Nick.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|d920e05c-e03f-449c-962a-a16bea9fb5a3"
    }
-  },
-  "name:TV| TENNIS CHANNEL 2 ᴿᴬᵂ": {
-   "src": "directv.com|en|2ad8b4d0-8c6f-4360-84e5-79f5f1874aee",
-   "auto": true
   },
   "name:TV| TENNIS CHANNEL ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Tennis.Channel.HD.us2",
@@ -7604,11 +6848,8 @@
    }
   },
   "name:TV| THE DESIGN NETWORK ᴿᴬᵂ": {
-   "src": "directv.com|en|f6dbe792-f9fd-4cb7-a8f2-4e9cc342700e",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|the-design-network"
-   }
+   "src": "tvinsider.com|en|the-design-network",
+   "auto": true
   },
   "name:TV| THE FIRST ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#The.First.us2",
@@ -7617,47 +6858,15 @@
     "src": "directv.com|en|80c25768-273c-4298-a307-a6255e60cf7f"
    }
   },
-  "name:TV| THE JIM ROME SHOW ᴿᴬᵂ": {
-   "src": "directv.com|en|d72fbe30-8ad9-48b4-8f51-90991572ae1e",
-   "auto": true
-  },
-  "name:TV| THE MASKED SINGER ᴿᴬᵂ": {
-   "src": "directv.com|en|968a5a0c-8c2f-4f18-a0c0-3b9be518bbbe",
-   "auto": true
-  },
-  "name:TV| THE MLB CHANNEL ᴿᴬᵂ": {
-   "src": "directv.com|en|ab1de666-b3c5-45df-8f5d-4d2555683a89",
-   "auto": true
-  },
   "name:TV| THE MOVIE CHANNEL EAST ᴿᴬᵂ": {
-   "src": "directv.com|en|3078897a-8da3-4a0f-b5e1-19aac06a1c0d",
+   "src": "epgshare01.online|en|US2#The.Movie.Channel.HD.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#The.Movie.Channel.HD.us2"
+    "src": "tvinsider.com|en|the-movie-channel"
    }
-  },
-  "name:TV| THE MOVIE CHANNEL XTRA ᴿᴬᵂ": {
-   "src": "directv.com|en|15d23b4b-a9df-4094-ba16-cebfca650cd1",
-   "auto": true
-  },
-  "name:TV| THE PET COLLECTIVE ᴿᴬᵂ": {
-   "src": "directv.com|en|1a3d9bbb-6fa6-4db0-9e48-00c80d1fd8c6",
-   "auto": true
-  },
-  "name:TV| THE PRICE IS RIGHT: DREW CAREY ᴿᴬᵂ": {
-   "src": "directv.com|en|6543ae89-5bf4-4bb8-83b9-916c55a8b59b",
-   "auto": true
-  },
-  "name:TV| THE PRICE IS RIGHT: THE BARKER ERA ᴿᴬᵂ": {
-   "src": "directv.com|en|b13da9ab-076b-4009-a367-38a282ea78da",
-   "auto": true
   },
   "name:TV| THE REPAIR SHOP ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#The.Repair.Shop.us2",
-   "auto": true
-  },
-  "name:TV| THE WALKING DEAD UNIVERSE ᴿᴬᵂ": {
-   "src": "directv.com|en|03c898d9-9054-4f99-a772-1470e1e9846b",
    "auto": true
   },
   "name:TV| THE WEATHER CHANNEL ᴿᴬᵂ": {
@@ -7674,23 +6883,8 @@
     "src": "directv.com|en|c546d353-7526-4d4d-9cf3-e7afefad7f44"
    }
   },
-  "name:TV| THREE STOOGES ᴿᴬᵂ": {
-   "src": "directv.com|en|aa7407ef-0ee4-4141-89bb-8e22016507ac",
-   "auto": true
-  },
-  "name:TV| TINY HOUSE NATION ᴿᴬᵂ": {
-   "src": "directv.com|en|45f5b2a9-2318-41e2-a471-e2f2efcdcfa7",
-   "auto": true
-  },
   "name:TV| TLC ᴿᴬᵂ": {
-   "src": "directv.com|en|37a0a48a-3ca8-465f-8c4e-cbce36dd0ff3",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|tlc"
-   }
-  },
-  "name:TV| TNA ᴿᴬᵂ": {
-   "src": "directv.com|en|b2dfe3d3-4fc3-4112-baa1-2c7ba0b3970d",
+   "src": "tvinsider.com|en|tlc",
    "auto": true
   },
   "name:TV| TNT ᴿᴬᵂ": {
@@ -7700,24 +6894,9 @@
     "src": "directv.com|en|3c10db4e-98ac-40c0-a301-661504f60588"
    }
   },
-  "name:TV| TNT WEST ᴿᴬᵂ": {
-   "src": "directv.com|en|fb089f4f-0b1a-481c-adb1-d624884f51f2",
-   "auto": true
-  },
-  "name:TV| TODAY ALL DAY ᴿᴬᵂ": {
-   "src": "directv.com|en|8f6ceea8-50d7-46b3-9c25-4b61598f94d9",
-   "auto": true
-  },
-  "name:TV| TORQUE BY HISTORY ᴿᴬᵂ": {
-   "src": "directv.com|en|e8e77841-c3ec-4442-8458-d08231e89f73",
-   "auto": true
-  },
   "name:TV| TRAVEL CHANNEL ᴿᴬᵂ": {
-   "src": "directv.com|en|088ffb78-2fed-4ebb-bf13-bf009d0700d7",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|travel-channel"
-   }
+   "src": "tvinsider.com|en|travel-channel",
+   "auto": true
   },
   "name:TV| TRIBECA FESTIVAL+ ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Tribeca.Festival.+.us2",
@@ -7725,10 +6904,6 @@
    "backup": {
     "src": "directv.com|en|23f4235e-4486-4e4e-a73d-1164b9b54f55"
    }
-  },
-  "name:TV| TRUE CRMZ ᴿᴬᵂ": {
-   "src": "directv.com|en|9ee1bd46-2998-4f53-861d-9314a7584ff5",
-   "auto": true
   },
   "name:TV| TRUTV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#truTV.HD.us2",
@@ -7759,10 +6934,10 @@
    }
   },
   "name:TV| UNIMAS WEST ᴿᴬᵂ": {
-   "src": "directv.com|en|dad499f5-14e2-43f8-a98a-333022817223",
+   "src": "epgshare01.online|en|US2#UniMas.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#UniMas.us2"
+    "src": "tvinsider.com|en|unimas"
    }
   },
   "name:TV| UNIVERSO ᴿᴬᵂ": {
@@ -7773,14 +6948,7 @@
    }
   },
   "name:TV| UNIVISION EAST ᴿᴬᵂ": {
-   "src": "directv.com|en|94f35e95-f0d6-4967-874e-234e4ceaae8c",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|univision"
-   }
-  },
-  "name:TV| UNXPLAINED ZONE ᴿᴬᵂ": {
-   "src": "directv.com|en|ce445d73-10fd-4bdd-a147-18571f90a0bf",
+   "src": "tvinsider.com|en|univision",
    "auto": true
   },
   "name:TV| UPTV ᴿᴬᵂ": {
@@ -7805,15 +6973,11 @@
    }
   },
   "name:TV| VICE ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US2#Vice.HD.us2",
+   "src": "epgshare01.online|en|US2#Vice.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|01a62748-de51-4c3d-b4ad-1167e6983492"
    }
-  },
-  "name:TV| WAYPOINT TV ᴿᴬᵂ": {
-   "src": "directv.com|en|6ddbad2d-436e-4d64-8754-16d598c5edb0",
-   "auto": true
   },
   "name:TV| WE TV ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#WE.tv.HD.us2",
@@ -7838,39 +7002,8 @@
    "src": "epgshare01.online|en|US_LOCALS1#WTRF-DT.us_locals1",
    "auto": true
   },
-  "name:TV| WILLOW 2 ᴿᴬᵂ": {
-   "src": "directv.com|en|42fb56a2-5a5a-456c-8846-71f0941d0ea5",
-   "auto": true
-  },
   "name:TV| WILLOW ᴿᴬᵂ": {
-   "src": "directv.com|en|c17cd3d2-0549-44f3-845b-0f39eb194ce4",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|willow"
-   }
-  },
-  "name:TV| WILLOW SPORTS ᴿᴬᵂ": {
-   "src": "directv.com|en|90a0ccfd-61b9-4904-999a-c97a9befe3cc",
-   "auto": true
-  },
-  "name:TV| WIRED2FISH TV ᴿᴬᵂ": {
-   "src": "directv.com|en|98e9d25c-ff7e-49e4-b5ba-6bbce1476194",
-   "auto": true
-  },
-  "name:TV| WOMEN'S SPORTS NETWORK ᴿᴬᵂ": {
-   "src": "directv.com|en|812f6dbf-9b5a-4f45-9af8-d1723d847dfe",
-   "auto": true
-  },
-  "name:TV| YAHOO FINANCE ᴿᴬᵂ": {
-   "src": "directv.com|en|f4fb0d15-77c9-4ef8-b86c-1500ae958250",
-   "auto": true
-  },
-  "name:TV| YES ᴿᴬᵂ": {
-   "src": "directv.com|en|d78f51a2-e4a7-4c3e-86c9-1f6f4361d2fb",
-   "auto": true
-  },
-  "name:TV| YU-GI-OH! ᴿᴬᵂ": {
-   "src": "directv.com|en|76b0b447-3a1e-451b-a415-84cc8cfd41dd",
+   "src": "tvinsider.com|en|willow",
    "auto": true
   },
   "name:TX| AUSTIN| UNIMÁS 31 KTFO-CD": {
@@ -7894,10 +7027,10 @@
    "auto": true
   },
   "name:TX| DALLAS-FORT WORTH| UNIVISION 23 KUVN-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KUVN-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KUVN-CD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KUVN-CD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KUVN-DT.us_locals1"
    }
   },
   "name:TX| EL PASO| UNIMÁS 65 KTFN": {
@@ -8510,14 +7643,14 @@
    }
   },
   "name:UK-NOWTV| SKY GREATS FHD": {
-   "src": "epgshare01.online|en|UK1#Sky.Greats.HD.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Greats.uk",
    "auto": true,
    "backup": {
     "src": "sky.com|en|GB#4015"
    }
   },
   "name:UK-NOWTV| SKY GREATS HD": {
-   "src": "epgshare01.online|en|UK1#Sky.Greats.HD.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Greats.uk",
    "auto": true,
    "backup": {
     "src": "sky.com|en|GB#4015"
@@ -8625,14 +7758,14 @@
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
    }
   },
   "name:UK-NOWTV| SKY SPORTS ACTION HD": {
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
    }
   },
   "name:UK-NOWTV| SKY SPORTS CRICKET FHD": {
@@ -8818,17 +7951,17 @@
    }
   },
   "name:UK-NOWTV| SKYADVENTURE FHD": {
-   "src": "epgshare01.online|en|UK1#SkyAdventureHD.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Adventure.uk",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#Sky.Adventure.uk"
+    "src": "epgshare01.online|en|UK1#SkyAdventureHD.uk"
    }
   },
   "name:UK-NOWTV| SKYADVENTURE HD": {
-   "src": "epgshare01.online|en|UK1#SkyAdventureHD.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Adventure.uk",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#Sky.Adventure.uk"
+    "src": "epgshare01.online|en|UK1#SkyAdventureHD.uk"
    }
   },
   "name:UK-NOWTV| SKYANIMATION FHD": {
@@ -10002,6 +9135,9 @@
    "backup": {
     "src": "mytelly.co.uk|en|919/sky-replay",
     "manual": true
+   },
+   "fallback": {
+    "src": "tvireland.ie|en|919/sky-replay"
    }
   },
   "name:UK| SKY SHOWCASE": {
@@ -10038,7 +9174,7 @@
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
    }
   },
   "name:UK| SKY SPORTS BOX OFFICE HD": {
@@ -10438,14 +9574,6 @@
     "src": "tvinsider.com|en|discovery"
    }
   },
-  "name:US| DISCOVERY TURBO": {
-   "src": "directv.com|en|32f60ebb-2e14-4265-b5bf-1c63f1d58f7c",
-   "auto": true
-  },
-  "name:US| EL REY REBEL HD": {
-   "src": "directv.com|en|1e160544-00bc-4b3c-88df-455fb4af26e2",
-   "auto": true
-  },
   "name:US| FOX 5 SAN DIEGO CA (KSWB)": {
    "src": "epgshare01.online|en|US_LOCALS1#KSWB-DT.us_locals1",
    "auto": true
@@ -10468,10 +9596,6 @@
     "src": "directv.com|en|6e4cfd3d-56dd-4463-8f48-9620c2e6ab5d"
    }
   },
-  "name:US| FOX WEATHER": {
-   "src": "directv.com|en|3eb71a0d-48b1-459a-be81-c229062bb18c",
-   "auto": true
-  },
   "name:US| HSN": {
    "src": "tvinsider.com|en|hsn",
    "auto": true
@@ -10488,13 +9612,6 @@
    "auto": true,
    "backup": {
     "src": "directv.com|en|4ee999b9-4089-478e-91cc-05440acc38b9"
-   }
-  },
-  "name:US| MASN": {
-   "src": "directv.com|en|8e4f3326-9bf2-46df-a128-92df7f3e8919",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|f7b1faf6-5a72-45f5-a8e6-c9f267b2a4c3"
    }
   },
   "name:US| MAV TV": {
@@ -10646,10 +9763,6 @@
    "src": "epgshare01.online|en|US_LOCALS1#WQED-DT.us_locals1",
    "auto": true
   },
-  "name:US| POWERNATION HD": {
-   "src": "directv.com|en|f1e6988c-8273-4356-9d41-23dd1eb7e667",
-   "auto": true
-  },
   "name:US| REAL AMERICA'S VOICE": {
    "src": "epgshare01.online|en|US2#Real.Americas.Voice.us2",
    "auto": true,
@@ -10701,17 +9814,11 @@
   },
   "name:US| TELEMUNDO": {
    "src": "tvinsider.com|en|telemundo",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|81eb963b-d26c-4a45-a525-1bdcd7655dda"
-   }
+   "auto": true
   },
   "name:US| TELEMUNDO (EAST)": {
-   "src": "directv.com|en|81eb963b-d26c-4a45-a525-1bdcd7655dda",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|telemundo"
-   }
+   "src": "tvinsider.com|en|telemundo",
+   "auto": true
   },
   "name:US| TELEMUNDO (KBLR) NORTH LAS VEGAS": {
    "src": "epgshare01.online|en|US_LOCALS1#KBLR-DT.us_locals1",
@@ -11010,10 +10117,6 @@
    "src": "epgshare01.online|en|US2#Westerns.Plus.us2",
    "auto": true
   },
-  "name:US| YAHOO FINANCE": {
-   "src": "directv.com|en|f4fb0d15-77c9-4ef8-b86c-1500ae958250",
-   "auto": true
-  },
   "name:US|MYTV 20 (WMYD) Detroit": {
    "src": "epgshare01.online|en|US_LOCALS1#WMYD-DT.us_locals1",
    "auto": true
@@ -11053,11 +10156,8 @@
    }
   },
   "national-geographic-wild": {
-   "src": "directv.com|en|9c05f5fd-529d-4e3a-8683-33003c243914",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|nat-geo-wild"
-   }
+   "src": "tvinsider.com|en|nat-geo-wild",
+   "auto": true
   },
   "NBC10WCAU.us": {
    "src": "epgshare01.online|en|US_LOCALS1#WCAU-DT.us_locals1",
@@ -11213,10 +10313,6 @@
    "src": "epgshare01.online|en|US2#PixL.us2",
    "auto": true
   },
-  "PokerGo.us": {
-   "src": "directv.com|en|3d550255-c27b-4d12-b681-343bcbaa7fe5",
-   "auto": true
-  },
   "Pop.uk": {
    "src": "freeview.co.uk|en|64257#16272",
    "auto": true,
@@ -11304,10 +10400,6 @@
    "backup": {
     "src": "directv.com|en|4bd216f2-8d04-416d-92ed-ed9c394a227c"
    }
-  },
-  "RedBullTV.us": {
-   "src": "directv.com|en|6fe20dc1-9103-4569-a42c-d887dddf14a3",
-   "auto": true
   },
   "RETROplex.us": {
    "src": "epgshare01.online|en|US2#RetroPlex.HD.us2",
@@ -11526,7 +10618,7 @@
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
    }
   },
   "SkySportsArena.uk": {
@@ -11625,10 +10717,10 @@
    }
   },
   "SmithsonianChannel.us": {
-   "src": "directv.com|en|b7dd0c3c-d22b-4a6b-b360-dcaf56deab7f",
+   "src": "tvinsider.com|en|smithsonian-channel",
    "auto": true,
    "backup": {
-    "src": "tvinsider.com|en|smithsonian-channel"
+    "src": "epgshare01.online|en|CA2#Smithsonian.Channel.ca2"
    }
   },
   "SoYummy.us": {
@@ -11636,13 +10728,6 @@
    "auto": true,
    "backup": {
     "src": "directv.com|en|0582fc73-558a-4294-afe6-4eb211b9594b"
-   }
-  },
-  "SpectrumSportsNet.us": {
-   "src": "directv.com|en|8c4620bb-bdd2-4917-b94a-b7e9484a8239",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|8daed9b5-1b79-4654-b395-d6be84e12ff4"
    }
   },
   "SportsBoston.us": {
@@ -11711,10 +10796,6 @@
    "backup": {
     "src": "virgintvgo.virginmedia.com|en|213"
    }
-  },
-  "TheCowboyChannel.us": {
-   "src": "directv.com|en|8f4c4f53-92ad-4430-9d67-fe21808384af",
-   "auto": true
   },
   "TheJewelryChannel.uk": {
    "src": "sky.com|en|GB#1113",
@@ -11796,11 +10877,8 @@
    "auto": true
   },
   "TravelChannel.us": {
-   "src": "directv.com|en|088ffb78-2fed-4ebb-bf13-bf009d0700d7",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|travel-channel"
-   }
+   "src": "tvinsider.com|en|travel-channel",
+   "auto": true
   },
   "TRTWorld.tr": {
    "src": "sky.com|en|GB#5237",
@@ -11919,7 +10997,7 @@
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
    }
   },
   "uk.868 BT Sport 2 HD": {
@@ -12019,6 +11097,9 @@
    "backup": {
     "src": "mytelly.co.uk|en|1434/eurosport-1-hd",
     "manual": true
+   },
+   "fallback": {
+    "src": "tvireland.ie|en|1434/eurosport-1-hd"
    }
   },
   "uk.Eurosport 2": {
@@ -12029,6 +11110,9 @@
    "backup": {
     "src": "mytelly.co.uk|en|1745/eurosport-2-hd",
     "manual": true
+   },
+   "fallback": {
+    "src": "tvireland.ie|en|1745/eurosport-2-hd"
    }
   },
   "uk.Eurosport 2 HD~eurovisionsport": {
@@ -12188,10 +11272,10 @@
    "auto": true
   },
   "US-Cartoon Network USA - Pacific Feed": {
-   "src": "directv.com|en|2c8f5f1d-ca3e-44a3-80ee-a30bf8060aa2",
+   "src": "epgshare01.online|en|US2#Cartoon.Network.HD.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#Cartoon.Network.HD.us2"
+    "src": "directv.com|en|544994e6-90f7-4d23-a475-7261ef9e0f03"
    }
   },
   "US-CBS Sports Network USA": {
@@ -12222,34 +11306,12 @@
     "src": "directv.com|en|4b524e42-aee7-448b-968a-a05f83bebe49"
    }
   },
-  "US-Discovery Channel (US) - Eastern Feed": {
-   "src": "directv.com|en|4d2c2d58-cb18-44fe-8f9b-96637b1aac60",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|discovery-plus"
-   }
-  },
   "US-Disney - Pacific Feed": {
-   "src": "directv.com|en|e0811c53-5460-4731-a8dd-1e3e3543a4c1",
+   "src": "epgshare01.online|en|US2#Disney.Channel.HD.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#Disney.Channel.HD.us2"
+    "src": "directv.com|en|8ef7ede4-94b2-44c3-bced-ecf138fe1c9b"
    }
-  },
-  "US-Fox Business": {
-   "src": "directv.com|en|84df7371-69e0-49be-a058-bf2f6e8bac84",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|d6bf4706-2005-419a-a168-bb7bc464d20f"
-   }
-  },
-  "US-Fox Sports North": {
-   "src": "directv.com|en|9f07c24a-045f-42b4-90a7-fee624e62356",
-   "auto": true
-  },
-  "US-Fox Sports South": {
-   "src": "directv.com|en|9f07c24a-045f-42b4-90a7-fee624e62356",
-   "auto": true
   },
   "US-Lifetime Movies - East": {
    "src": "tvinsider.com|en|lmn",
@@ -12266,37 +11328,19 @@
    "src": "epgshare01.online|en|US2#MOTORTREND.HD.us2",
    "auto": true
   },
-  "US-NBC Sports Chicago": {
-   "src": "directv.com|en|1a6be6ca-c05f-4780-b4bc-4a2610291dc6",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|6a1a59a4-a7c2-4d19-9284-02d62b6e2776"
-   }
-  },
-  "US-New England Sports Network": {
-   "src": "directv.com|en|5900f38f-1973-4a53-9168-980fa39474ab",
-   "auto": true
-  },
-  "US-New England Sports Network Plus": {
-   "src": "directv.com|en|5900f38f-1973-4a53-9168-980fa39474ab",
-   "auto": true
-  },
   "US-New England Sports Network~nesn": {
-   "src": "directv.com|en|a758c1e7-0d3b-4c07-8b9f-e00850387cb9",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|new-england-sports-network"
-   }
+   "src": "tvinsider.com|en|new-england-sports-network",
+   "auto": true
   },
   "US-Newsy": {
    "src": "epgshare01.online|en|US2#Newsy.us2",
    "auto": true
   },
   "US-Oprah Winfrey Network USA Eastern": {
-   "src": "directv.com|en|58e441dc-f9fe-41a5-af33-aac1f03d3ed1",
+   "src": "tvinsider.com|en|own",
    "auto": true,
    "backup": {
-    "src": "tvinsider.com|en|own"
+    "src": "directv.com|en|535fb7d4-b50b-42b0-a465-96b1d7b06799"
    }
   },
   "US-PBS (KCTS) Seattle, WA": {
@@ -12333,18 +11377,8 @@
    }
   },
   "US-TLC USA - Eastern": {
-   "src": "directv.com|en|37a0a48a-3ca8-465f-8c4e-cbce36dd0ff3",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|tlc"
-   }
-  },
-  "US-Turner Classic Movies USA": {
-   "src": "directv.com|en|6b20b8de-3094-48f4-ad7b-4eecc2f8d48a",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|ae82036e-3af0-4f54-8a86-bb9c433ba8f4"
-   }
+   "src": "tvinsider.com|en|tlc",
+   "auto": true
   },
   "US-WFN-World Fishing Network HD": {
    "src": "tvinsider.com|en|world-fishing-network",
@@ -12373,17 +11407,10 @@
    "auto": true
   },
   "us.Nickelodeon USA - Pacific Feed": {
-   "src": "directv.com|en|63c40d47-aab6-4ba9-b1ad-de7a646e4ce9",
+   "src": "epgshare01.online|en|US2#Nickelodeon.HD.us2",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#Nickelodeon.HD.us2"
-   }
-  },
-  "us.SNY Sportsnet NY": {
-   "src": "directv.com|en|78673916-6fd6-45cd-b5f2-fdad66eb8288",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|b5452e9c-1d13-42ed-9723-794d26e77530"
+    "src": "tvinsider.com|en|nickelodeon"
    }
   },
   "us.The Fight Network (United States) SDTV": {
@@ -12405,13 +11432,6 @@
    "auto": true,
    "backup": {
     "src": "directv.com|en|3f31ce5a-dac9-4ada-acb3-b9016c4c2bb5"
-   }
-  },
-  "US| DISCOVERY WEST HD": {
-   "src": "directv.com|en|4d2c2d58-cb18-44fe-8f9b-96637b1aac60",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|935e3fe1-7db2-4757-9cd3-17250f1b01c9"
    }
   },
   "US| DISNEY XD WEST HD": {
@@ -12436,22 +11456,16 @@
    }
   },
   "US| HGTV WEST HD": {
-   "src": "directv.com|en|b7669e3c-2916-4b8c-b40d-6266e791ab57",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|hgtv"
-   }
+   "src": "tvinsider.com|en|hgtv",
+   "auto": true
   },
   "US| OXYGEN WEST HD": {
    "src": "tvinsider.com|en|oxygen",
    "auto": true
   },
   "US| SMITHSONIAN CHANNEL WEST HD": {
-   "src": "directv.com|en|b7dd0c3c-d22b-4a6b-b360-dcaf56deab7f",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|smithsonian-channel"
-   }
+   "src": "tvinsider.com|en|smithsonian-channel",
+   "auto": true
   },
   "US| SYFY WEST HD": {
    "src": "epgshare01.online|en|US2#Syfy.HD.us2",
@@ -12460,20 +11474,9 @@
     "src": "directv.com|en|7d83b2a7-c1d8-4052-82ea-5624a19667d9"
    }
   },
-  "US| TBS WEST HD": {
-   "src": "directv.com|en|385801f7-606a-457d-8116-e1a73cf77484",
-   "auto": true
-  },
-  "US| TNT WEST HD": {
-   "src": "directv.com|en|fb089f4f-0b1a-481c-adb1-d624884f51f2",
-   "auto": true
-  },
   "US| TRAVEL CHANNEL WEST HD": {
-   "src": "directv.com|en|088ffb78-2fed-4ebb-bf13-bf009d0700d7",
-   "auto": true,
-   "backup": {
-    "src": "tvinsider.com|en|travel-channel"
-   }
+   "src": "tvinsider.com|en|travel-channel",
+   "auto": true
   },
   "US| TRUTV WEST HD": {
    "src": "epgshare01.online|en|US2#truTV.HD.us2",
@@ -12528,7 +11531,7 @@
    }
   },
   "ViceOnTV.us": {
-   "src": "epgshare01.online|en|US2#Vice.HD.us2",
+   "src": "epgshare01.online|en|US2#Vice.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|01a62748-de51-4c3d-b4ad-1167e6983492"
@@ -12593,10 +11596,10 @@
    "auto": true
   },
   "WGAL.us": {
-   "src": "epgshare01.online|en|US_LOCALS1#WGAL-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WGAL-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WGAL-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WGAL-DT.us_locals1"
    }
   },
   "WGBH.us": {

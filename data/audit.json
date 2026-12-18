@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T23:05",
+ "built": "2026-12-18T05:49",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -50,6 +50,12 @@
    "auto": false
   },
   {
+   "ch": "US| COMEDY CENTRAL WEST HD",
+   "src": "Comedy Central HD · epgshare01.online US2 US",
+   "score": 86,
+   "auto": true
+  },
+  {
    "ch": "US| DISCOVERY CHANNEL EAST",
    "src": "Discovery Channel HD · epgshare01.online US2 US",
    "score": 86,
@@ -60,6 +66,12 @@
    "src": "ESPN HD · epgshare01.online US2 US",
    "score": 93,
    "auto": true
+  },
+  {
+   "ch": "UK| EUROSPORT 2 HD",
+   "src": "Eurosport 2 HD · tvireland.ie UK IE",
+   "score": 90,
+   "auto": false
   },
   {
    "ch": "D+| HGTV",
@@ -183,7 +195,7 @@
   },
   {
    "ch": "US| ABC 10 WICHITA KS (KAKE)",
-   "src": "KAKE-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KAKE-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -339,7 +351,7 @@
   },
   {
    "ch": "US| ABC 8 LINCOLN NE (KLKN)",
-   "src": "KLKN-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KLKN-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -489,7 +501,7 @@
   },
   {
    "ch": "US| ABC 8 TULSA OK (KTUL)",
-   "src": "KTUL-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTUL-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -651,7 +663,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
+   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -723,7 +735,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -888,37 +900,10 @@
    "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
-  },
-  {
-   "ch": "US| ABC 10 (WPLG) MIAMI",
-   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
-   "score": 88,
-   "auto": true
-  },
-  {
-   "ch": "US| ABC 18 MIAMI FL (WSVN-D2)",
-   "src": "WSVN-DT · epgshare01.online US_LOCALS1 US",
-   "score": 85,
-   "auto": true
   }
  ],
  "sharedIds": [],
  "stale": [
-  {
-   "ch": "TV| BIG TEN NETWORK OVERFLOW 2 ᴿᴬᵂ",
-   "hoursAhead": 12,
-   "src": "directv.com"
-  },
-  {
-   "ch": "TV| BIG TEN NETWORK OVERFLOW 3 ᴿᴬᵂ",
-   "hoursAhead": 12,
-   "src": "directv.com"
-  },
-  {
-   "ch": "TV| BIG TEN NETWORK OVERFLOW 4 ᴿᴬᵂ",
-   "hoursAhead": 12,
-   "src": "directv.com"
-  },
   {
    "ch": "UK| TALK TV FHD",
    "hoursAhead": 7,
@@ -932,29 +917,9 @@
  ],
  "gaps": [
   {
-   "ch": "DE| SKY SPORT BUNDESLIGA 1 HD",
-   "hours": 7,
-   "src": "sky.com"
-  },
-  {
-   "ch": "DE| SKY SPORT BUNDESLIGA 2 HD",
-   "hours": 9,
-   "src": "sky.com"
-  },
-  {
-   "ch": "DE| SKY SPORT BUNDESLIGA 3 HD",
-   "hours": 8,
-   "src": "sky.com"
-  },
-  {
-   "ch": "DE| SKY SPORT BUNDESLIGA 4 HD",
-   "hours": 10,
-   "src": "sky.com"
-  },
-  {
-   "ch": "DE| SKY SPORT BUNDESLIGA 5 HD",
-   "hours": 10,
-   "src": "sky.com"
+   "ch": "US| CBS HD",
+   "hours": 6,
+   "src": "tvinsider.com"
   },
   {
    "ch": "UK| UFC HD",
@@ -968,7 +933,7 @@
   },
   {
    "ch": "US| PBS HD",
-   "hours": 7,
+   "hours": 8,
    "src": "tvinsider.com"
   }
  ],
@@ -976,7 +941,7 @@
  "badTimes": [
   {
    "ch": "TV| TASTEMADE HOME ᴿᴬᵂ",
-   "bad": 1,
+   "bad": 2,
    "src": "epgshare01.online"
   },
   {
@@ -994,17 +959,14 @@
  ],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1470,
-   "-0500": 32
+   "+0000": 1498,
+   "-0500": 31
   },
   "sky.com": {
    "+0000": 432
   },
-  "directv.com": {
-   "+0000": 264
-  },
   "tvinsider.com": {
-   "+0000": 29
+   "+0000": 71
   },
   "freeview.co.uk": {
    "+0000": 64
@@ -1027,124 +989,124 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Thu 22:40 The Departed",
-   "Fri 01:00 Weather for the Week Ahead",
    "Fri 01:05 Joins BBC News",
    "Fri 06:00 Breakfast",
    "Fri 09:30 Morning Live",
-   "Fri 10:45 Animal Park"
+   "Fri 10:45 Animal Park",
+   "Fri 11:30 Homes Under the Hammer",
+   "Fri 12:15 Bargain Hunt"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Thu 23:00 ITV News London",
-   "Thu 23:15 Accidental Tourist",
-   "Fri 00:10 Shop on TV",
-   "Fri 03:00 The Last to Disappear",
-   "Fri 03:55 The Last to Disappear",
-   "Fri 04:45 Unwind with ITV"
+   "Fri 04:45 Unwind with ITV",
+   "Fri 06:00 Good Morning Britain",
+   "Fri 10:00 This Morning",
+   "Fri 12:30 Loose Women",
+   "Fri 13:30 ITV Lunchtime News",
+   "Fri 13:40 ITV News London"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Thu 23:00 Sky Sports News",
-   "Fri 00:00 Live NFL 49ers @ Chargers",
    "Fri 05:15 Sky Sports News",
    "Fri 06:00 Sky Sports News",
    "Fri 07:00 Sky Sports Breakfast",
-   "Fri 07:30 Live 1st Test Day 2: SA v ENG"
+   "Fri 07:30 Live 1st Test Day 2: SA v ENG",
+   "Fri 15:30 Live World Darts Championship",
+   "Fri 16:30 Total Football"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Thu 23:00 Darts Gold: Taylor v Smith",
-   "Thu 23:15 Darts Gold: Lewis v Anderson",
-   "Thu 23:30 PDC Classics 2023",
-   "Fri 00:00 Gary Anderson: Back2Back Champion",
-   "Fri 00:30 World Darts Championship",
-   "Fri 04:30 Darts Gold: Van Gerwen v Barneveld"
+   "Fri 05:30 Rob Cross: A Year To Remember 2018",
+   "Fri 06:00 World Darts Championship",
+   "Fri 10:00 Darts Gold: Van Gerwen v Barneveld",
+   "Fri 10:15 Darts Gold: Lloyd v Van Barneveld",
+   "Fri 10:30 World Darts Championship Hlts",
+   "Fri 11:30 World Darts Championship Hlts"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Thu 23:00 News 4 NY at 6",
-   "Thu 23:30 NBC Nightly News With Tom Llamas",
-   "Fri 00:00 News 4 NY at 7",
-   "Fri 00:30 New York Live Tonight",
-   "Fri 01:00 Rudolph the Red-Nosed Reindeer",
-   "Fri 02:15 Dig"
+   "Fri 05:35 Late Night With Seth Meyers",
+   "Fri 06:34 News 4 NY at 11",
+   "Fri 07:09 NBC Nightly News With Tom Llamas",
+   "Fri 07:44 Top Story With Tom Llamas",
+   "Fri 08:35 New York Live Tonight",
+   "Fri 09:05 Early Today"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Thu 23:00 Live: SportsCenter",
-   "Thu 23:30 Live: Women&apos;s College Volleyball",
-   "Fri 01:30 Live: NCAA Women&apos;s Volleyball Studio",
-   "Fri 02:00 Live: Women&apos;s College Volleyball",
-   "Fri 04:00 Live: SportsCenter",
-   "Fri 04:30 Live: SportsCenter"
+   "Fri 05:30 Live: SportsCenter",
+   "Fri 06:30 SportsCenter",
+   "Fri 07:30 SportsCenter",
+   "Fri 08:30 SportsCenter",
+   "Fri 09:00 SportsCenter",
+   "Fri 10:00 SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Thu 23:00 Live: The Lead With Jake Tapper",
-   "Fri 00:00 Live: Erin Burnett OutFront",
-   "Fri 01:00 Live: Anderson Cooper 360",
-   "Fri 02:00 Live: The Source With Kaitlan Collins",
-   "Fri 03:00 Live: CNN NewsNight With Abby Phillip",
-   "Fri 04:00 Laura Coates Live"
+   "Fri 05:00 Live: The Story Is With Elex Michaelson",
+   "Fri 06:00 Live: The Story Is With Elex Michaelson",
+   "Fri 07:00 Anderson Cooper 360",
+   "Fri 08:00 CNN NewsNight With Abby Phillip",
+   "Fri 09:00 Anderson Cooper 360",
+   "Fri 10:00 Live: CNN Headline Express"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Thu 23:00 KTLA 5 News at 3",
-   "Fri 00:00 KTLA 5 News at 4",
-   "Fri 01:00 KTLA 5 News at 5",
-   "Fri 02:00 KTLA 5 News at 6",
-   "Fri 02:30 KTLA 5 News at 6:30",
-   "Fri 03:00 KTLA 5 News at 7"
+   "Fri 05:00 The Light of Christmas With the Tabernacle Choir",
+   "Fri 06:00 KTLA 5 News at 10",
+   "Fri 06:45 KTLA 5 Sports Final",
+   "Fri 07:00 KTLA 5 News at 11",
+   "Fri 07:35 Friends",
+   "Fri 08:05 Friends"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Thu 22:50 New: Epstein: Secrets, Power...",
-   "Thu 23:40 Gogglebox",
-   "Fri 00:45 Top Guns: Inside the RAF",
-   "Fri 01:45 Ramsay&apos;s Kitchen Nightmares USA",
-   "Fri 02:35 I&apos;m Your Man",
-   "Fri 04:20 Kirstie and Phil&apos;s Love It or..."
+   "Fri 05:45 Secrets of the Christmas Market",
+   "Fri 06:40 Cheers",
+   "Fri 07:05 Cheers",
+   "Fri 07:35 The King of Queens",
+   "Fri 08:00 The King of Queens",
+   "Fri 08:25 The King of Queens"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Thu 23:00 Have I Got a Bit More News for You",
-   "Fri 00:00 Taskmaster",
-   "Fri 01:00 Mock the Week",
-   "Fri 01:40 Would I Lie To You?",
-   "Fri 02:20 Would I Lie To You?",
-   "Fri 03:00 Battle in the Box"
+   "Fri 05:00 Teleshopping",
+   "Fri 07:00 Teleshopping",
+   "Fri 08:10 Top Gear",
+   "Fri 09:00 Border Force America&apos;s Gatekeepers",
+   "Fri 10:00 Border Force America&apos;s Gatekeepers",
+   "Fri 11:00 Rick Stein&apos;s Road to Mexico"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Thu 21:00 Mission: Impossible - Rogue Nation",
-   "Thu 23:20 Josh Widdicombe: Not My Cup...",
-   "Fri 00:35 A Very Brassic Christmas",
-   "Fri 02:00 New: Sports Funniest Moments 2026",
-   "Fri 04:00 New: Good Girls",
-   "Fri 05:00 S.W.A.T."
+   "Fri 05:00 S.W.A.T.",
+   "Fri 06:00 Mornings with Jones and Melbourne",
+   "Fri 06:30 Mornings with Jones and Melbourne",
+   "Fri 07:00 Mornings with Jones and Melbourne",
+   "Fri 07:30 Mornings with Jones and Melbourne",
+   "Fri 08:00 Stargate Atlantis"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Thu 21:00 Mission: Impossible - Rogue Nation",
-   "Thu 23:20 Josh Widdicombe: Not My Cup...",
-   "Fri 00:35 A Very Brassic Christmas",
-   "Fri 02:00 New: Sports Funniest Moments 2026",
-   "Fri 04:00 New: Good Girls",
-   "Fri 05:00 S.W.A.T."
+   "Fri 05:00 S.W.A.T.",
+   "Fri 06:00 Mornings with Jones and Melbourne",
+   "Fri 06:30 Mornings with Jones and Melbourne",
+   "Fri 07:00 Mornings with Jones and Melbourne",
+   "Fri 07:30 Mornings with Jones and Melbourne",
+   "Fri 08:00 Stargate Atlantis"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Thu 21:00 Mission: Impossible - Rogue Nation",
-   "Thu 23:20 Josh Widdicombe: Not My Cup...",
-   "Fri 00:35 A Very Brassic Christmas",
-   "Fri 02:00 New: Sports Funniest Moments 2026",
-   "Fri 04:00 New: Good Girls",
-   "Fri 05:00 S.W.A.T."
+   "Fri 05:00 S.W.A.T.",
+   "Fri 06:00 Mornings with Jones and Melbourne",
+   "Fri 06:30 Mornings with Jones and Melbourne",
+   "Fri 07:00 Mornings with Jones and Melbourne",
+   "Fri 07:30 Mornings with Jones and Melbourne",
+   "Fri 08:00 Stargate Atlantis"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Thu 23:00 The Pope&apos;s Exorcist",
-   "Fri 01:00 Prue and Sandi&apos;s South African...",
-   "Fri 02:00 Nordic Train at Christmas",
-   "Fri 03:00 Gogglebox",
-   "Fri 04:00 Gogglebox",
-   "Fri 05:00 Teleshopping"
+   "Fri 05:00 Teleshopping",
+   "Fri 06:00 Teleshopping",
+   "Fri 09:00 Find It, Fix It, Flog It",
+   "Fri 09:15 Countdown",
+   "Fri 10:00 Kirstie&apos;s Handmade Christmas",
+   "Fri 11:00 Chateau DIY at Christmas"
   ]
  },
- "doubleEscaped": 1,
+ "doubleEscaped": 2,
  "counts": {
-  "weakMatches": 1218,
+  "weakMatches": 1243,
   "sharedIds": 0,
-  "stale": 5,
-  "gaps": 8,
+  "stale": 2,
+  "gaps": 4,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 1
