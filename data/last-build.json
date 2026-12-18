@@ -1,14 +1,14 @@
 {
- "built": "2026-12-18T05:49",
- "channels": 2240,
- "programmes": 190752,
+ "built": "2026-12-18T13:09",
+ "channels": 2432,
+ "programmes": 186169,
  "noListings": 24,
- "withLogo": 2089,
- "xmlMB": 95,
- "gzMB": 13.7,
+ "withLogo": 2062,
+ "xmlMB": 92.4,
+ "gzMB": 13.4,
  "bySite": {
   "epgshare01.online": [
-   1541,
+   1514,
    5
   ],
   "sky.com": [
@@ -16,7 +16,11 @@
    0
   ],
   "tvinsider.com": [
-   73,
+   31,
+   0
+  ],
+  "directv.com": [
+   261,
    0
   ],
   "freeview.co.uk": [
@@ -121,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 391
+    "programmes": 431
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 130
+    "programmes": 137
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1281
+    "programmes": 1158
    },
    "US2": {
-    "channels": 240,
-    "withListings": 240,
-    "programmes": 20379
+    "channels": 235,
+    "withListings": 235,
+    "programmes": 18205
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 92470
+    "programmes": 82926
    },
    "US_SPORTS1": {
     "channels": 22,

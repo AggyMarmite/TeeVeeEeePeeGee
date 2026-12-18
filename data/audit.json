@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T05:49",
+ "built": "2026-12-18T13:09",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -48,12 +48,6 @@
    "src": "BBC FOUR · freeview.co.uk UK",
    "score": 0,
    "auto": false
-  },
-  {
-   "ch": "US| COMEDY CENTRAL WEST HD",
-   "src": "Comedy Central HD · epgshare01.online US2 US",
-   "score": 86,
-   "auto": true
   },
   {
    "ch": "US| DISCOVERY CHANNEL EAST",
@@ -900,18 +894,24 @@
    "src": "WPDE-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
+  },
+  {
+   "ch": "US| ABC 10 (WPLG) MIAMI",
+   "src": "WPLG-DT · epgshare01.online US_LOCALS1 US",
+   "score": 88,
+   "auto": true
   }
  ],
  "sharedIds": [],
  "stale": [
   {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 7,
+   "hoursAhead": 6,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 7,
+   "hoursAhead": 6,
    "src": "i.mjh.nz"
   }
  ],
@@ -959,14 +959,17 @@
  ],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1498,
+   "+0000": 1471,
    "-0500": 31
   },
   "sky.com": {
    "+0000": 432
   },
+  "directv.com": {
+   "+0000": 261
+  },
   "tvinsider.com": {
-   "+0000": 71
+   "+0000": 29
   },
   "freeview.co.uk": {
    "+0000": 64
@@ -989,121 +992,121 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Fri 01:05 Joins BBC News",
-   "Fri 06:00 Breakfast",
-   "Fri 09:30 Morning Live",
-   "Fri 10:45 Animal Park",
-   "Fri 11:30 Homes Under the Hammer",
-   "Fri 12:15 Bargain Hunt"
+   "Fri 13:00 BBC News at One",
+   "Fri 14:00 Hope Street",
+   "Fri 15:30 Planet Earth Live",
+   "Fri 15:45 The Marvellous Miniature Workshop",
+   "Fri 16:30 The Finish Line",
+   "Fri 17:15 Pointless"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Fri 04:45 Unwind with ITV",
-   "Fri 06:00 Good Morning Britain",
-   "Fri 10:00 This Morning",
    "Fri 12:30 Loose Women",
    "Fri 13:30 ITV Lunchtime News",
-   "Fri 13:40 ITV News London"
+   "Fri 13:40 ITV News London",
+   "Fri 13:50 Johnny English",
+   "Fri 15:30 Celebrity Lingo",
+   "Fri 16:00 Tipping Point"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Fri 05:15 Sky Sports News",
-   "Fri 06:00 Sky Sports News",
-   "Fri 07:00 Sky Sports Breakfast",
    "Fri 07:30 Live 1st Test Day 2: SA v ENG",
    "Fri 15:30 Live World Darts Championship",
-   "Fri 16:30 Total Football"
+   "Fri 16:30 Total Football",
+   "Fri 17:00 Live: The Premier League Show",
+   "Fri 18:00 Live: The Premier League Show",
+   "Fri 19:00 Sports Centre"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Fri 05:30 Rob Cross: A Year To Remember 2018",
-   "Fri 06:00 World Darts Championship",
-   "Fri 10:00 Darts Gold: Van Gerwen v Barneveld",
-   "Fri 10:15 Darts Gold: Lloyd v Van Barneveld",
-   "Fri 10:30 World Darts Championship Hlts",
-   "Fri 11:30 World Darts Championship Hlts"
+   "Fri 12:30 Live World Darts Championship",
+   "Fri 16:30 Darts Gold: Van Gerwen v Barneveld",
+   "Fri 16:45 Darts Gold: Lloyd v Van Barneveld",
+   "Fri 17:00 PDC Classics 2023",
+   "Fri 17:30 Rob Cross: A Year To Remember 2018",
+   "Fri 18:00 World Darts Championship Hlts"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Fri 05:35 Late Night With Seth Meyers",
-   "Fri 06:34 News 4 NY at 11",
-   "Fri 07:09 NBC Nightly News With Tom Llamas",
-   "Fri 07:44 Top Story With Tom Llamas",
-   "Fri 08:35 New York Live Tonight",
-   "Fri 09:05 Early Today"
+   "Fri 12:00 Today",
+   "Fri 14:00 Today 3rd Hour",
+   "Fri 15:00 Today With Jenna & Sheinelle",
+   "Fri 16:00 News 4 NY at 11AM",
+   "Fri 16:30 New York Live",
+   "Fri 17:00 NBC News Daily"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Fri 05:30 Live: SportsCenter",
-   "Fri 06:30 SportsCenter",
-   "Fri 07:30 SportsCenter",
-   "Fri 08:30 SportsCenter",
-   "Fri 09:00 SportsCenter",
-   "Fri 10:00 SportsCenter"
+   "Fri 13:00 Live: Get Up",
+   "Fri 15:00 Live: First Take",
+   "Fri 16:00 Live: College Football",
+   "Fri 19:30 Live: College Football",
+   "Fri 23:00 Live: College GameDay",
+   "Sat 01:00 Live: College Football Playoff Kickoff"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Fri 05:00 Live: The Story Is With Elex Michaelson",
-   "Fri 06:00 Live: The Story Is With Elex Michaelson",
-   "Fri 07:00 Anderson Cooper 360",
-   "Fri 08:00 CNN NewsNight With Abby Phillip",
-   "Fri 09:00 Anderson Cooper 360",
-   "Fri 10:00 Live: CNN Headline Express"
+   "Fri 13:00 Live: CNN News Central",
+   "Fri 14:00 Live: CNN News Central",
+   "Fri 15:00 Live: The Situation Room",
+   "Fri 16:00 Live: The Situation Room",
+   "Fri 17:00 Live: Inside Politics With Dana Bash",
+   "Fri 18:00 Live: CNN News Central"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Fri 05:00 The Light of Christmas With the Tabernacle Choir",
-   "Fri 06:00 KTLA 5 News at 10",
-   "Fri 06:45 KTLA 5 Sports Final",
-   "Fri 07:00 KTLA 5 News at 11",
-   "Fri 07:35 Friends",
-   "Fri 08:05 Friends"
+   "Fri 13:00 KTLA 5 Morning News at 5",
+   "Fri 14:00 KTLA 5 Morning News at 6",
+   "Fri 15:00 KTLA 5 Morning News at 7",
+   "Fri 17:00 KTLA 5 Morning News at 9",
+   "Fri 18:00 KTLA 5 Morning News at 10",
+   "Fri 19:00 KTLA 5 Morning News at 11"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Fri 05:45 Secrets of the Christmas Market",
-   "Fri 06:40 Cheers",
-   "Fri 07:05 Cheers",
-   "Fri 07:35 The King of Queens",
-   "Fri 08:00 The King of Queens",
-   "Fri 08:25 The King of Queens"
+   "Fri 13:05 Channel 4 News Summary",
+   "Fri 13:10 Sun, Sea and Selling Houses",
+   "Fri 14:10 Jamie&apos;s Cook-Ahead Christmas",
+   "Fri 15:10 Countdown",
+   "Fri 16:00 A Place in the Sun",
+   "Fri 17:00 Chateau DIY at Christmas"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Fri 05:00 Teleshopping",
-   "Fri 07:00 Teleshopping",
-   "Fri 08:10 Top Gear",
-   "Fri 09:00 Border Force America&apos;s Gatekeepers",
-   "Fri 10:00 Border Force America&apos;s Gatekeepers",
-   "Fri 11:00 Rick Stein&apos;s Road to Mexico"
+   "Fri 13:00 Hairy Bikers&apos; Best of British",
+   "Fri 14:00 Top Gear",
+   "Fri 15:00 Guy Martin: Arctic Warrior",
+   "Fri 16:00 Guy Martin: Arctic Warrior",
+   "Fri 17:00 Rick Stein&apos;s Road to Mexico",
+   "Fri 18:00 Rick Stein&apos;s Road to Mexico"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Fri 05:00 S.W.A.T.",
-   "Fri 06:00 Mornings with Jones and Melbourne",
-   "Fri 06:30 Mornings with Jones and Melbourne",
-   "Fri 07:00 Mornings with Jones and Melbourne",
-   "Fri 07:30 Mornings with Jones and Melbourne",
-   "Fri 08:00 Stargate Atlantis"
+   "Fri 13:00 Hawaii Five-0",
+   "Fri 14:00 Hawaii Five-0",
+   "Fri 15:00 S.W.A.T.",
+   "Fri 16:00 S.W.A.T.",
+   "Fri 17:00 Nativity!",
+   "Fri 19:00 New: Sports Funniest Moments 2026"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Fri 05:00 S.W.A.T.",
-   "Fri 06:00 Mornings with Jones and Melbourne",
-   "Fri 06:30 Mornings with Jones and Melbourne",
-   "Fri 07:00 Mornings with Jones and Melbourne",
-   "Fri 07:30 Mornings with Jones and Melbourne",
-   "Fri 08:00 Stargate Atlantis"
+   "Fri 13:00 Hawaii Five-0",
+   "Fri 14:00 Hawaii Five-0",
+   "Fri 15:00 S.W.A.T.",
+   "Fri 16:00 S.W.A.T.",
+   "Fri 17:00 Nativity!",
+   "Fri 19:00 New: Sports Funniest Moments 2026"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Fri 05:00 S.W.A.T.",
-   "Fri 06:00 Mornings with Jones and Melbourne",
-   "Fri 06:30 Mornings with Jones and Melbourne",
-   "Fri 07:00 Mornings with Jones and Melbourne",
-   "Fri 07:30 Mornings with Jones and Melbourne",
-   "Fri 08:00 Stargate Atlantis"
+   "Fri 13:00 Hawaii Five-0",
+   "Fri 14:00 Hawaii Five-0",
+   "Fri 15:00 S.W.A.T.",
+   "Fri 16:00 S.W.A.T.",
+   "Fri 17:00 Nativity!",
+   "Fri 19:00 New: Sports Funniest Moments 2026"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Fri 05:00 Teleshopping",
-   "Fri 06:00 Teleshopping",
-   "Fri 09:00 Find It, Fix It, Flog It",
-   "Fri 09:15 Countdown",
-   "Fri 10:00 Kirstie&apos;s Handmade Christmas",
-   "Fri 11:00 Chateau DIY at Christmas"
+   "Fri 13:00 A Place in the Sun",
+   "Fri 14:00 A Place in the Sun",
+   "Fri 15:00 Kirstie&apos;s Handmade Christmas",
+   "Fri 16:00 A Place in the Sun",
+   "Fri 16:30 Come Dine with Me",
+   "Fri 17:00 Come Dine with Me"
   ]
  },
- "doubleEscaped": 2,
+ "doubleEscaped": 1,
  "counts": {
-  "weakMatches": 1243,
+  "weakMatches": 1222,
   "sharedIds": 0,
   "stale": 2,
   "gaps": 4,
