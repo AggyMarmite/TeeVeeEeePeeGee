@@ -1,11 +1,11 @@
 {
- "built": "2026-12-19T00:48",
- "channels": 2432,
- "programmes": 209464,
+ "built": "2026-12-19T09:33",
+ "channels": 2433,
+ "programmes": 196373,
  "noListings": 24,
- "withLogo": 2062,
- "xmlMB": 103.8,
- "gzMB": 15.1,
+ "withLogo": 2063,
+ "xmlMB": 97.7,
+ "gzMB": 14.3,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   4,
+   5,
    0
   ],
   "dazn.com": [
@@ -57,12 +57,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "WSBK-DT = WSBK-DT.ca2",
-     "CTV Halifax HD = CTV.Halifax.HD.ca2",
-     "NBA LEAGUE PASS HD 0 = NBA.LEAGUE.PASS.HD.0.ca2",
-     "Stingray Flashback ’70s = Stingray.Flashback.’70s.ca2",
-     "Golf Channel = Golf.Channel.ca2",
-     "CTV Edmonton HD = CTV.Edmonton.HD.ca2"
+     "NBA League Pass HD 10 = NBA.League.Pass.HD.10.ca2",
+     "Crave3 HD = Crave3.HD.ca2",
+     "DTour HD = DTour.HD.ca2",
+     "STARZ 1 West HD = STARZ.1.West.HD.ca2",
+     "WBZ = WBZ.ca2",
+     "Stingray Jammin’ = Stingray.Jammin’.ca2"
     ]
    },
    "IE1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 423
+    "programmes": 408
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 138
+    "programmes": 128
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1361
+    "programmes": 1226
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 20193
+    "programmes": 19164
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 93342
+    "programmes": 87798
    },
    "US_SPORTS1": {
     "channels": 22,

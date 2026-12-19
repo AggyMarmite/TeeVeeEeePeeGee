@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T00:48",
+ "built": "2026-12-19T09:33",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -905,13 +905,23 @@
  "sharedIds": [],
  "stale": [
   {
+   "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
+   "hoursAhead": 15,
+   "src": "i.mjh.nz"
+  },
+  {
+   "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
+   "hoursAhead": 18,
+   "src": "directv.com"
+  },
+  {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 9,
+   "hoursAhead": 5,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 9,
+   "hoursAhead": 5,
    "src": "i.mjh.nz"
   }
  ],
@@ -940,6 +950,11 @@
    "ch": "IR| RTE JUNIOR",
    "hours": 5,
    "src": "tvireland.ie"
+  },
+  {
+   "ch": "UK| EUROVISION SPORT",
+   "hours": 6,
+   "src": "i.mjh.nz"
   },
   {
    "ch": "US| PBS HD",
@@ -990,136 +1005,136 @@
   "tvireland.ie": {
    "+0000": 4
   },
+  "i.mjh.nz": {
+   "+0000": 5
+  },
   "player.ee.co.uk": {
    "+0000": 6
   },
   "dazn.com": {
    "+0000": 9
-  },
-  "i.mjh.nz": {
-   "+0000": 4
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sat 01:05 Weather for the Week Ahead",
-   "Sat 01:10 Joins BBC News",
    "Sat 06:00 Breakfast",
    "Sat 09:45 Saturday Kitchen",
    "Sat 11:15 Nigella&apos;s Amsterdam Christmas",
-   "Sat 12:15 Homes Under the Hammer"
+   "Sat 12:15 Homes Under the Hammer",
+   "Sat 12:45 The Football Interview",
+   "Sat 13:00 BBC Weekend News"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sat 01:10 Shop on TV",
-   "Sat 03:00 The Last to Disappear",
-   "Sat 03:55 The Last to Disappear",
-   "Sat 04:45 Unwind with ITV",
-   "Sat 06:00 James Martin&apos;s French Adventure",
-   "Sat 06:30 Uncle Buck"
+   "Sat 09:30 James Martin&apos;s Saturday Morning",
+   "Sat 12:00 EFL Live: Birmingham City v...",
+   "Sat 14:55 Harry Kane: Record Breaker",
+   "Sat 15:20 ITV Evening News",
+   "Sat 15:35 ITV News London",
+   "Sat 15:45 Celebrity Catchphrase"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sat 00:00 Sky Sports News",
-   "Sat 01:00 Sky Sports News",
-   "Sat 02:00 Sky Sports News",
-   "Sat 03:00 Sky Sports News",
-   "Sat 04:00 Sky Sports News",
-   "Sat 05:00 Sky Sports News"
+   "Sat 07:30 Live 1st Test Day3: SA v ENG",
+   "Sat 12:30 Live EFL: Birmingham v West Ham",
+   "Sat 14:30 Live World Darts Championship",
+   "Sat 16:30 Soccer Saturday Live Scores",
+   "Sat 17:00 Live SNF: Liverpool v Spurs",
+   "Sat 19:45 Live World Darts Championship"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sat 00:30 World Darts Championship",
-   "Sat 04:30 Darts Gold: Part v Wade",
-   "Sat 04:45 Darts Gold: Van Gerwen v Anderson",
-   "Sat 05:00 PDC Classics 2023",
-   "Sat 05:30 Peter Wright: Double Champ 20 & 22",
-   "Sat 06:00 World Darts Championship"
+   "Sat 06:00 World Darts Championship",
+   "Sat 10:00 Darts Gold: Part v Wade",
+   "Sat 10:15 Darts Gold: Van Gerwen v Anderson",
+   "Sat 10:30 World Darts Championship Hlts",
+   "Sat 11:30 World Darts Championship Hlts",
+   "Sat 12:30 Live World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sat 00:30 New York Live Tonight",
-   "Sat 01:00 Sing Your Heart Out",
-   "Sat 02:01 Dateline NBC",
-   "Sat 04:00 News 4 NY at 11",
-   "Sat 04:34 The Tonight Show Starring Jimmy Fallon",
-   "Sat 05:35 Late Night With Seth Meyers"
+   "Sat 09:30 Natural Blood Pressure Management",
+   "Sat 10:00 1st Look",
+   "Sat 10:30 Open House Outrageous",
+   "Sat 11:00 Saturday Today in New York",
+   "Sat 12:00 Saturday Today",
+   "Sat 13:30 Saturday Today in New York"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Fri 23:00 Live: College GameDay",
-   "Sat 01:00 Live: College Football Playoff Kickoff",
-   "Sat 01:10 Live: College Football",
-   "Sat 04:40 Live: College Football Playoff Postgame",
-   "Sat 04:50 Live: SportsCenter With Scott Van Pelt",
-   "Sat 06:00 SportsCenter With Scott Van Pelt"
+   "Sat 09:00 College Football",
+   "Sat 11:00 SportsCenter With Scott Van Pelt",
+   "Sat 12:00 Live: SportsCenter",
+   "Sat 14:00 Live: College GameDay",
+   "Sat 17:00 Live: College Football Playoff Kickoff",
+   "Sat 17:10 Live: College Football"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sat 00:00 Live: Erin Burnett OutFront",
-   "Sat 01:00 Live: Anderson Cooper 360",
-   "Sat 02:00 Live: The Source With Kaitlan Collins",
-   "Sat 03:00 Live: CNN NewsNight With Abby Phillip",
-   "Sat 04:00 Laura Coates Live",
-   "Sat 05:00 Live: The Story Is With Elex Michaelson"
+   "Sat 09:00 Anderson Cooper 360",
+   "Sat 10:00 CNN Newsroom Live",
+   "Sat 11:00 CNN This Morning Weekend",
+   "Sat 12:00 CNN This Morning Weekend",
+   "Sat 13:00 First of All With Victor Blackwell",
+   "Sat 14:00 Live: Smerconish"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sat 00:00 KTLA 5 News at 4",
-   "Sat 01:00 KTLA 5 News at 5",
-   "Sat 02:00 KTLA 5 News at 6",
-   "Sat 02:30 KTLA 5 News at 6:30",
-   "Sat 03:00 KTLA 5 News at 7",
-   "Sat 03:30 L.A. Unscripted"
+   "Sat 09:05 The Big Bang Theory",
+   "Sat 09:35 Two and a Half Men",
+   "Sat 10:05 Scrabble",
+   "Sat 10:35 Trivial Pursuit",
+   "Sat 11:01 The Aging Brain",
+   "Sat 11:31 Operation Smile"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sat 00:05 Violent Night",
-   "Sat 02:15 Ramsay&apos;s Kitchen Nightmares USA",
-   "Sat 03:00 Four in a Bed",
-   "Sat 03:25 Four in a Bed",
-   "Sat 03:55 Four in a Bed",
-   "Sat 04:20 Four in a Bed"
+   "Sat 09:15 Frasier",
+   "Sat 09:40 Frasier",
+   "Sat 10:10 Frasier",
+   "Sat 10:40 The Simpsons",
+   "Sat 11:10 The Simpsons",
+   "Sat 11:40 The Simpsons"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Sat 00:00 Taskmaster",
-   "Sat 01:00 Mock the Week",
-   "Sat 01:40 Would I Lie To You?",
-   "Sat 02:20 Would I Lie To You?",
-   "Sat 03:00 Guy Martin: Proper Jobs",
-   "Sat 04:00 Taskmaster"
+   "Sat 09:30 Train Rescue Down Under",
+   "Sat 10:35 Train Rescue Down Under",
+   "Sat 11:35 Would I Lie To You?",
+   "Sat 12:15 Would I Lie To You?",
+   "Sat 12:55 Would I Lie To You?",
+   "Sat 13:35 Would I Lie To You?"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Sat 00:30 The Burbs (1989)",
-   "Sat 02:30 New: Back",
-   "Sat 03:00 New: Back",
-   "Sat 03:30 New: Grimsburg",
-   "Sat 04:00 New: Good Girls",
-   "Sat 05:00 S.W.A.T."
+   "Sat 08:00 Prancer: A Christmas Tale",
+   "Sat 10:05 Pip and Posy&apos;s Christmas...",
+   "Sat 10:30 Football&apos;s Funniest Moments",
+   "Sat 12:30 Live WSL: A. Villa v London City",
+   "Sat 14:45 Soccer Saturday Build Up",
+   "Sat 15:00 Soccer Saturday Live Scores"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Sat 00:30 The Burbs (1989)",
-   "Sat 02:30 New: Back",
-   "Sat 03:00 New: Back",
-   "Sat 03:30 New: Grimsburg",
-   "Sat 04:00 New: Good Girls",
-   "Sat 05:00 S.W.A.T."
+   "Sat 08:00 Prancer: A Christmas Tale",
+   "Sat 10:05 Pip and Posy&apos;s Christmas...",
+   "Sat 10:30 Football&apos;s Funniest Moments",
+   "Sat 12:30 Live WSL: A. Villa v London City",
+   "Sat 14:45 Soccer Saturday Build Up",
+   "Sat 15:00 Soccer Saturday Live Scores"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Sat 00:30 The Burbs (1989)",
-   "Sat 02:30 New: Back",
-   "Sat 03:00 New: Back",
-   "Sat 03:30 New: Grimsburg",
-   "Sat 04:00 New: Good Girls",
-   "Sat 05:00 S.W.A.T."
+   "Sat 08:00 Prancer: A Christmas Tale",
+   "Sat 10:05 Pip and Posy&apos;s Christmas...",
+   "Sat 10:30 Football&apos;s Funniest Moments",
+   "Sat 12:30 Live WSL: A. Villa v London City",
+   "Sat 14:45 Soccer Saturday Build Up",
+   "Sat 15:00 Soccer Saturday Live Scores"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Sat 00:05 Gogglebox",
-   "Sat 01:05 999: On the Front Line",
-   "Sat 02:05 8 Out of 10 Cats Does Countdown",
-   "Sat 03:05 Gogglebox Festive Special",
-   "Sat 04:35 Teleshopping",
-   "Sat 06:00 Teleshopping"
+   "Sat 09:30 A Place in the Sun",
+   "Sat 10:30 A Place in the Sun",
+   "Sat 11:30 Come Dine with Me",
+   "Sat 12:00 Come Dine with Me",
+   "Sat 12:30 Come Dine with Me",
+   "Sat 13:00 Come Dine with Me"
   ]
  },
- "doubleEscaped": 1,
+ "doubleEscaped": 3,
  "counts": {
-  "weakMatches": 1222,
+  "weakMatches": 1225,
   "sharedIds": 0,
-  "stale": 2,
-  "gaps": 6,
+  "stale": 4,
+  "gaps": 7,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 1
