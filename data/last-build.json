@@ -1,11 +1,11 @@
 {
- "built": "2026-12-18T13:09",
+ "built": "2026-12-19T00:48",
  "channels": 2432,
- "programmes": 186169,
+ "programmes": 209464,
  "noListings": 24,
  "withLogo": 2062,
- "xmlMB": 92.4,
- "gzMB": 13.4,
+ "xmlMB": 103.8,
+ "gzMB": 15.1,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -79,34 +79,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "Sky News HD = Sky.News.HD.uk",
-     "Box Hits = Box.Hits.uk",
-     "Classic Rock = Classic.Rock.uk",
-     "XXXpublicpikups = XXXpublicpikups.uk",
-     "QUEST HD = QUEST.HD.uk",
-     "BBC R Ulster = BBC.R.Ulster.uk"
+     "SkyPremiereHD = SkyPremiereHD.uk",
+     "alibi+1 = alibi+1.uk",
+     "Disc.History+1 = Disc.History+1.uk",
+     "Panjab Radio = Panjab.Radio.uk",
+     "Vox Africa = Vox.Africa.uk",
+     "Racing TV = Racing.TV.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "Newsmax TV HD = Newsmax.TV.HD.us2",
-     "Total Crime = Total.Crime.us2",
-     "Animal Planet HD (Pacific) = Animal.Planet.HD.(Pacific).us2",
-     "DIRECTV Lifetime = DIRECTV.Lifetime.us2",
-     "Space City Home Network HD = Space.City.Home.Network.HD.us2",
-     "HBO Comedy HD = HBO.Comedy.HD.us2"
+     "Mexicanal = Mexicanal.us2",
+     "NBC Sports Philadelphia Plus = NBC.Sports.Philadelphia.Plus.us2",
+     "MBC America = MBC.America.us2",
+     "RACER Network HD = RACER.Network.HD.us2",
+     "NBC Sports California HD = NBC.Sports.California.SAT.us2",
+     "Bandamax = Bandamax.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "WMUM-DT = WMUM-DT.us_locals1",
-     "WIVB-DT = WIVB-DT.us_locals1",
-     "K27HP-D = K27HP-D.us_locals1",
-     "WNEM-DT = WNEM-DT.us_locals1",
-     "WBXZ-LD = WBXZ-LD.us_locals1",
-     "WWJ-DT = WWJ-DT.us_locals1"
+     "WEDE-CD = WEDE-CD.us_locals1",
+     "WCVI-DT = WCVI-DT.us_locals1",
+     "KGRQ-LD = KGRQ-LD.us_locals1",
+     "KAGW-CD = KAGW-CD.us_locals1",
+     "KPXL-DT = KPXL-DT.us_locals1",
+     "WFFF-DT = WFFF-DT.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 431
+    "programmes": 423
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 137
+    "programmes": 138
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1158
+    "programmes": 1361
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 18205
+    "programmes": 20193
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 82926
+    "programmes": 93342
    },
    "US_SPORTS1": {
     "channels": 22,
