@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T09:33",
+ "built": "2026-12-19T17:16",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -906,22 +906,22 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 15,
+   "hoursAhead": 8,
    "src": "i.mjh.nz"
   },
   {
    "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
-   "hoursAhead": 18,
+   "hoursAhead": 10,
    "src": "directv.com"
   },
   {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 5,
+   "hoursAhead": 6,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 5,
+   "hoursAhead": 6,
    "src": "i.mjh.nz"
   }
  ],
@@ -1017,119 +1017,119 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sat 06:00 Breakfast",
-   "Sat 09:45 Saturday Kitchen",
-   "Sat 11:15 Nigella&apos;s Amsterdam Christmas",
-   "Sat 12:15 Homes Under the Hammer",
-   "Sat 12:45 The Football Interview",
-   "Sat 13:00 BBC Weekend News"
+   "Sat 15:45 Final Score",
+   "Sat 17:40 BBC Weekend News",
+   "Sat 17:50 BBC London",
+   "Sat 18:00 Alan Carr&apos;s Picture Slam",
+   "Sat 18:45 Strictly Come Dancing",
+   "Sat 21:10 Michael McIntyre&apos;s The Wheel"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sat 09:30 James Martin&apos;s Saturday Morning",
-   "Sat 12:00 EFL Live: Birmingham City v...",
-   "Sat 14:55 Harry Kane: Record Breaker",
-   "Sat 15:20 ITV Evening News",
-   "Sat 15:35 ITV News London",
-   "Sat 15:45 Celebrity Catchphrase"
+   "Sat 16:45 Elf",
+   "Sat 18:30 New: Heart Christmas Live",
+   "Sat 20:05 New: Celebrity Win Win with...",
+   "Sat 21:10 Mistletoe Murders",
+   "Sat 22:05 Mistletoe Murders",
+   "Sat 23:00 English Football League Highlights"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sat 07:30 Live 1st Test Day3: SA v ENG",
-   "Sat 12:30 Live EFL: Birmingham v West Ham",
-   "Sat 14:30 Live World Darts Championship",
-   "Sat 16:30 Soccer Saturday Live Scores",
    "Sat 17:00 Live SNF: Liverpool v Spurs",
-   "Sat 19:45 Live World Darts Championship"
+   "Sat 19:45 Live World Darts Championship",
+   "Sat 23:00 Live NFL Seahawks @ Eagles",
+   "Sun 01:30 Sky Sports News",
+   "Sun 02:00 Sky Sports News",
+   "Sun 03:00 Sky Sports News"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sat 06:00 World Darts Championship",
-   "Sat 10:00 Darts Gold: Part v Wade",
-   "Sat 10:15 Darts Gold: Van Gerwen v Anderson",
-   "Sat 10:30 World Darts Championship Hlts",
-   "Sat 11:30 World Darts Championship Hlts",
-   "Sat 12:30 Live World Darts Championship"
+   "Sat 17:00 PDC Classics 2023",
+   "Sat 17:30 Peter Wright: Double Champ 20 & 22",
+   "Sat 18:00 World Darts Championship Hlts",
+   "Sat 19:00 Live World Darts Championship",
+   "Sat 23:00 Darts Gold: Part v Wade",
+   "Sat 23:15 Darts Gold: Van Gerwen v Anderson"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sat 09:30 Natural Blood Pressure Management",
-   "Sat 10:00 1st Look",
-   "Sat 10:30 Open House Outrageous",
-   "Sat 11:00 Saturday Today in New York",
-   "Sat 12:00 Saturday Today",
-   "Sat 13:30 Saturday Today in New York"
+   "Sat 17:00 The Coach Harbaugh Show",
+   "Sat 17:30 Live: Premier League Soccer",
+   "Sat 19:30 Live: PNC Championship Golf",
+   "Sat 22:30 Live: Golf Central Postgame",
+   "Sat 23:00 News 4 New York at 6 Weekend",
+   "Sat 23:30 NBC Nightly News With Tom Llamas"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sat 09:00 College Football",
-   "Sat 11:00 SportsCenter With Scott Van Pelt",
-   "Sat 12:00 Live: SportsCenter",
-   "Sat 14:00 Live: College GameDay",
-   "Sat 17:00 Live: College Football Playoff Kickoff",
-   "Sat 17:10 Live: College Football"
+   "Sat 17:10 Live: College Football",
+   "Sat 20:40 Live: College Football Playoff Postgame",
+   "Sat 20:50 Live: College Football Scoreboard",
+   "Sat 21:00 Live: College Basketball",
+   "Sat 23:00 College Basketball Live Scoreboard",
+   "Sat 23:30 Live: College Basketball"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sat 09:00 Anderson Cooper 360",
-   "Sat 10:00 CNN Newsroom Live",
-   "Sat 11:00 CNN This Morning Weekend",
-   "Sat 12:00 CNN This Morning Weekend",
-   "Sat 13:00 First of All With Victor Blackwell",
-   "Sat 14:00 Live: Smerconish"
+   "Sat 17:00 The Arena: Saturday",
+   "Sat 18:00 CNN Newsroom With Fredricka Whitfield",
+   "Sat 19:00 CNN Newsroom With Fredricka Whitfield",
+   "Sat 20:00 CNN Newsroom With Fredricka Whitfield",
+   "Sat 21:00 CNN Newsroom",
+   "Sat 22:00 CNN Newsroom"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sat 09:05 The Big Bang Theory",
-   "Sat 09:35 Two and a Half Men",
-   "Sat 10:05 Scrabble",
-   "Sat 10:35 Trivial Pursuit",
-   "Sat 11:01 The Aging Brain",
-   "Sat 11:31 Operation Smile"
+   "Sat 17:00 KTLA 5 Morning News at 9",
+   "Sat 18:00 KTLA 5 Morning News at 10",
+   "Sat 18:30 Live: College Basketball",
+   "Sat 20:30 Live: College Basketball",
+   "Sat 22:30 Two and a Half Men",
+   "Sat 23:00 The Big Bang Theory"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sat 09:15 Frasier",
-   "Sat 09:40 Frasier",
-   "Sat 10:10 Frasier",
-   "Sat 10:40 The Simpsons",
-   "Sat 11:10 The Simpsons",
-   "Sat 11:40 The Simpsons"
+   "Sat 15:45 A Christmas Carol",
+   "Sat 17:50 Channel 4 News",
+   "Sat 18:20 New: Santaland: Countdown to...",
+   "Sat 19:15 Europe&apos;s Secret Christmas Markets",
+   "Sat 20:10 Alpine Train at Christmas",
+   "Sat 21:10 New: Bettany Hughes&apos; Lost..."
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Sat 09:30 Train Rescue Down Under",
-   "Sat 10:35 Train Rescue Down Under",
-   "Sat 11:35 Would I Lie To You?",
-   "Sat 12:15 Would I Lie To You?",
-   "Sat 12:55 Would I Lie To You?",
-   "Sat 13:35 Would I Lie To You?"
+   "Sat 16:50 Would I Lie To You?",
+   "Sat 17:30 Would I Lie To You?",
+   "Sat 18:10 Would I Lie To You?",
+   "Sat 18:50 Would I Lie To You?",
+   "Sat 19:30 Would I Lie To You?",
+   "Sat 20:05 Red Dwarf"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Sat 08:00 Prancer: A Christmas Tale",
-   "Sat 10:05 Pip and Posy&apos;s Christmas...",
-   "Sat 10:30 Football&apos;s Funniest Moments",
-   "Sat 12:30 Live WSL: A. Villa v London City",
-   "Sat 14:45 Soccer Saturday Build Up",
-   "Sat 15:00 Soccer Saturday Live Scores"
+   "Sat 17:00 The Heist Before Christmas",
+   "Sat 18:30 The Hunger Games",
+   "Sat 21:10 London Has Fallen",
+   "Sat 23:05 Planes, Trains and Automobiles",
+   "Sun 01:00 New: The Office Movers",
+   "Sun 01:30 New: The Office Movers"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Sat 08:00 Prancer: A Christmas Tale",
-   "Sat 10:05 Pip and Posy&apos;s Christmas...",
-   "Sat 10:30 Football&apos;s Funniest Moments",
-   "Sat 12:30 Live WSL: A. Villa v London City",
-   "Sat 14:45 Soccer Saturday Build Up",
-   "Sat 15:00 Soccer Saturday Live Scores"
+   "Sat 17:00 The Heist Before Christmas",
+   "Sat 18:30 The Hunger Games",
+   "Sat 21:10 London Has Fallen",
+   "Sat 23:05 Planes, Trains and Automobiles",
+   "Sun 01:00 New: The Office Movers",
+   "Sun 01:30 New: The Office Movers"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Sat 08:00 Prancer: A Christmas Tale",
-   "Sat 10:05 Pip and Posy&apos;s Christmas...",
-   "Sat 10:30 Football&apos;s Funniest Moments",
-   "Sat 12:30 Live WSL: A. Villa v London City",
-   "Sat 14:45 Soccer Saturday Build Up",
-   "Sat 15:00 Soccer Saturday Live Scores"
+   "Sat 17:00 The Heist Before Christmas",
+   "Sat 18:30 The Hunger Games",
+   "Sat 21:10 London Has Fallen",
+   "Sat 23:05 Planes, Trains and Automobiles",
+   "Sun 01:00 New: The Office Movers",
+   "Sun 01:30 New: The Office Movers"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Sat 09:30 A Place in the Sun",
-   "Sat 10:30 A Place in the Sun",
-   "Sat 11:30 Come Dine with Me",
-   "Sat 12:00 Come Dine with Me",
-   "Sat 12:30 Come Dine with Me",
-   "Sat 13:00 Come Dine with Me"
+   "Sat 17:00 A Place in the Sun",
+   "Sat 18:00 A Place in the Sun",
+   "Sat 19:00 A Place in the Sun",
+   "Sat 20:00 Grand Designs: House of the Year",
+   "Sat 21:00 Grand Designs",
+   "Sat 22:00 Violent Night"
   ]
  },
- "doubleEscaped": 3,
+ "doubleEscaped": 2,
  "counts": {
   "weakMatches": 1225,
   "sharedIds": 0,
