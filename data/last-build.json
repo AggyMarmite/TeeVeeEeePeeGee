@@ -1,11 +1,11 @@
 {
- "built": "2026-12-19T21:35",
- "channels": 2433,
- "programmes": 163520,
+ "built": "2026-12-20T05:28",
+ "channels": 2432,
+ "programmes": 209067,
  "noListings": 24,
- "withLogo": 2063,
- "xmlMB": 81.3,
- "gzMB": 11.8,
+ "withLogo": 2062,
+ "xmlMB": 103.4,
+ "gzMB": 14.2,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   5,
+   4,
    0
   ],
   "dazn.com": [
@@ -79,34 +79,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "SkyPremiereHD = SkyPremiereHD.uk",
-     "alibi+1 = alibi+1.uk",
-     "Disc.History+1 = Disc.History+1.uk",
-     "Panjab Radio = Panjab.Radio.uk",
-     "Vox Africa = Vox.Africa.uk",
-     "Racing TV = Racing.TV.uk"
+     "Sky Witness+1 = Sky.Witness+1.uk",
+     "True Crime Xtra = True.Crime.Xtra.uk",
+     "EarthxTV HD = EarthxTV.HD.uk",
+     "Tiny Pop = Tiny.Pop.uk",
+     "Adult Channel = Adult.Channel.uk",
+     "U and Dave ja vu = U.and.Dave.ja.vu.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "Mexicanal = Mexicanal.us2",
-     "NBC Sports Philadelphia Plus = NBC.Sports.Philadelphia.Plus.us2",
-     "MBC America = MBC.America.us2",
-     "RACER Network HD = RACER.Network.HD.us2",
-     "NBC Sports California HD = NBC.Sports.California.SAT.us2",
-     "Bandamax = Bandamax.us2"
+     "S-channel = S-channel.us2",
+     "NBA League Pass 9 HD = NBA.League.Pass.9.HD.us2",
+     "FlixFling Now = FlixFling.Now.us2",
+     "Adult On Demand = Adult.On.Demand.us2",
+     "GOD TV = GOD.TV.us2",
+     "ReelzChannel HD = ReelzChannel.HD.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "WEDE-CD = WEDE-CD.us_locals1",
-     "WCVI-DT = WCVI-DT.us_locals1",
-     "KGRQ-LD = KGRQ-LD.us_locals1",
-     "KAGW-CD = KAGW-CD.us_locals1",
-     "KPXL-DT = KPXL-DT.us_locals1",
-     "WFFF-DT = WFFF-DT.us_locals1"
+     "K45BF-D = K45BF-D.us_locals1",
+     "WWJE-DT = WWJE-DT.us_locals1",
+     "K21JC-D = K21JC-D.us_locals1",
+     "KVUE-DT = KVUE-DT.us_locals1",
+     "WDKT-LD = WDKT-LD.us_locals1",
+     "WAWD-DT = WAWD-DT.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 415
+    "programmes": 405
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 129
+    "programmes": 112
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1006
+    "programmes": 1306
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 15914
+    "programmes": 20191
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 70733
+    "programmes": 92545
    },
    "US_SPORTS1": {
     "channels": 22,

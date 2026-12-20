@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T21:35",
+ "built": "2026-12-20T05:28",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -189,7 +189,7 @@
   },
   {
    "ch": "US| ABC 10 WICHITA KS (KAKE)",
-   "src": "KAKE-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KAKE-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -345,7 +345,7 @@
   },
   {
    "ch": "US| ABC 8 LINCOLN NE (KLKN)",
-   "src": "KLKN-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KLKN-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -477,7 +477,7 @@
   },
   {
    "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -495,7 +495,7 @@
   },
   {
    "ch": "US| ABC 8 TULSA OK (KTUL)",
-   "src": "KTUL-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTUL-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -609,7 +609,7 @@
   },
   {
    "ch": "US| ABC 7 (KRCR) CHICO/REDDING",
-   "src": "KRCR-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KRCR-LD · epgshare01.online US_LOCALS1 US",
    "score": 85,
    "auto": true
   },
@@ -657,7 +657,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
+   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -711,7 +711,7 @@
   },
   {
    "ch": "US| ABC 9 ORLANDO FL (WFTV)",
-   "src": "WFTV-DT · epgshare01.online US_LOCALS1 US",
+   "src": "WFTV-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -905,16 +905,6 @@
  "sharedIds": [],
  "stale": [
   {
-   "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 3,
-   "src": "i.mjh.nz"
-  },
-  {
-   "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
-   "hoursAhead": 6,
-   "src": "directv.com"
-  },
-  {
    "ch": "UK| TALK TV FHD",
    "hoursAhead": 8,
    "src": "i.mjh.nz"
@@ -926,16 +916,6 @@
   }
  ],
  "gaps": [
-  {
-   "ch": "US| CBS HD",
-   "hours": 6,
-   "src": "tvinsider.com"
-  },
-  {
-   "ch": "TV| AMERICA'S TEST KITCHEN ᴿᴬᵂ",
-   "hours": 10,
-   "src": "epgshare01.online"
-  },
   {
    "ch": "US| MAV TV",
    "hours": 5,
@@ -958,7 +938,7 @@
   },
   {
    "ch": "US| PBS HD",
-   "hours": 8,
+   "hours": 7,
    "src": "tvinsider.com"
   }
  ],
@@ -984,8 +964,8 @@
  ],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1470,
-   "-0500": 32
+   "+0000": 1471,
+   "-0500": 31
   },
   "sky.com": {
    "+0000": 432
@@ -1005,136 +985,136 @@
   "tvireland.ie": {
    "+0000": 4
   },
-  "i.mjh.nz": {
-   "+0000": 5
-  },
   "player.ee.co.uk": {
    "+0000": 6
   },
   "dazn.com": {
    "+0000": 9
+  },
+  "i.mjh.nz": {
+   "+0000": 4
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sat 21:10 Michael McIntyre&apos;s The Wheel",
-   "Sat 22:10 BBC Weekend News",
-   "Sat 22:25 Match of the Day",
-   "Sat 23:35 I Am Legend",
-   "Sun 01:10 Weather for the Week Ahead",
-   "Sun 01:15 Joins BBC News"
+   "Sun 01:15 Joins BBC News",
+   "Sun 06:00 BBC News",
+   "Sun 08:20 Match of the Day",
+   "Sun 09:30 Animal Park",
+   "Sun 10:15 My Life at Christmas with Anita Rani",
+   "Sun 11:15 Homes Under the Hammer"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sat 21:10 Mistletoe Murders",
-   "Sat 22:05 Mistletoe Murders",
-   "Sat 23:00 English Football League Highlights",
-   "Sun 00:20 Shop on TV",
-   "Sun 03:00 Grantchester",
-   "Sun 03:50 The Last to Disappear"
+   "Sun 04:45 Unwind with ITV",
+   "Sun 06:00 James Martin&apos;s French Adventure",
+   "Sun 06:30 Santa Claus - The Movie",
+   "Sun 08:20 Ainsley&apos;s Festive Flavours 2026",
+   "Sun 09:25 ITV News",
+   "Sun 09:30 Love Your Weekend with Alan Titchmarsh"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sat 19:45 Live World Darts Championship",
-   "Sat 23:00 Live NFL Seahawks @ Eagles",
-   "Sun 01:30 Sky Sports News",
-   "Sun 02:00 Sky Sports News",
-   "Sun 03:00 Sky Sports News",
-   "Sun 04:00 Sky Sports News"
+   "Sun 05:00 Sky Sports News",
+   "Sun 06:00 Sky Sports News",
+   "Sun 07:00 Sky Sports Breakfast",
+   "Sun 07:30 Live 1st Test Day4: SA v ENG",
+   "Sun 13:00 Live PL: Nott&apos;m Forest v Everton",
+   "Sun 16:00 Live PL: Arsenal v Manchester Utd"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sat 19:00 Live World Darts Championship",
-   "Sat 23:00 Darts Gold: Part v Wade",
-   "Sat 23:15 Darts Gold: Van Gerwen v Anderson",
-   "Sat 23:30 PDC Classics 2023",
-   "Sun 00:00 Peter Wright: Double Champ 20 & 22",
-   "Sun 00:30 World Darts Championship"
+   "Sun 00:30 World Darts Championship",
+   "Sun 05:30 Gerwyn Price: Welsh Glory 2021",
+   "Sun 06:00 World Darts Championship",
+   "Sun 10:00 Darts Gold:Painter v Van der Voort",
+   "Sun 10:15 Darts Gold: Chisnall v Wright",
+   "Sun 10:30 World Darts Championship Hlts"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sat 19:30 Live: PNC Championship Golf",
-   "Sat 22:30 Live: Golf Central Postgame",
-   "Sat 23:00 News 4 New York at 6 Weekend",
-   "Sat 23:30 NBC Nightly News With Tom Llamas",
-   "Sun 00:00 Operation Smile",
-   "Sun 00:30 1st Look"
+   "Sun 04:29 Saturday Night Live",
+   "Sun 06:03 1st Look",
+   "Sun 06:32 George to the Rescue",
+   "Sun 07:02 1st Look",
+   "Sun 07:31 Open House NYC",
+   "Sun 08:01 Open House NYC"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sat 21:00 Live: College Basketball",
-   "Sat 23:00 College Basketball Live Scoreboard",
-   "Sat 23:30 Live: College Basketball",
-   "Sun 01:30 Live: Women&apos;s College Basketball",
-   "Sun 03:30 College Basketball Live Scoreboard",
-   "Sun 04:00 Live: Women&apos;s College Basketball"
+   "Sun 04:00 Live: Women&apos;s College Basketball",
+   "Sun 06:00 Live: SportsCenter",
+   "Sun 07:00 Live: SportsCenter",
+   "Sun 08:00 College Football",
+   "Sun 10:00 College Football",
+   "Sun 12:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sat 21:00 CNN Newsroom",
-   "Sat 22:00 CNN Newsroom",
-   "Sat 23:00 CNN Newsroom",
-   "Sun 00:00 CNN Newsroom",
-   "Sun 01:00 10 Years of New Year&apos;s Eve Live",
-   "Sun 02:00 Dolly Parton: The Songs That Shaped Us"
+   "Sun 05:00 Vegas: The Story of Sin City",
+   "Sun 06:00 Vegas: The Story of Sin City",
+   "Sun 07:00 The Story of Late Night",
+   "Sun 08:00 The Story of Late Night",
+   "Sun 09:00 CNN Newsroom Live",
+   "Sun 10:00 CNN Newsroom Live"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sat 20:30 Live: College Basketball",
-   "Sat 22:30 Two and a Half Men",
-   "Sat 23:00 The Big Bang Theory",
-   "Sat 23:30 The Big Bang Theory",
-   "Sun 00:00 Friends",
-   "Sun 00:30 L.A. Unscripted"
+   "Sun 04:00 The Christmas Caroler Challenge",
+   "Sun 06:00 KTLA 5 News at 10",
+   "Sun 06:45 KTLA 5 Sports Final",
+   "Sun 07:00 KTLA 5 News at 11",
+   "Sun 07:35 KTLA 5 Sports Final",
+   "Sun 08:05 The Silver and Black Show"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sat 21:10 New: Bettany Hughes&apos; Lost...",
-   "Sat 22:10 Die Hard",
-   "Sun 00:50 Sexy Beast",
-   "Sun 02:25 Ramsay&apos;s 24 Hours to Hell and Back",
-   "Sun 03:10 The Dog House at Christmas",
-   "Sun 04:05 A Place in the Sun"
+   "Sun 05:05 The Simpsons",
+   "Sun 05:30 The Simpsons",
+   "Sun 05:55 The Simpsons",
+   "Sun 06:20 The Simpsons",
+   "Sun 06:45 The Simpsons",
+   "Sun 07:10 Cheers"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Sat 21:20 Red Dwarf",
-   "Sat 22:00 This Time with Alan Partridge",
-   "Sat 22:40 This Time with Alan Partridge",
-   "Sat 23:20 This Time with Alan Partridge",
-   "Sun 00:00 Not Going Out",
-   "Sun 00:40 Not Going Out"
+   "Sun 05:00 Teleshopping",
+   "Sun 07:00 Teleshopping",
+   "Sun 08:35 Top Gear",
+   "Sun 09:25 Top Gear: India Special",
+   "Sun 11:20 Top Gear",
+   "Sun 13:00 Red Bull Soapbox Race 2017: London"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Sat 21:10 London Has Fallen",
-   "Sat 23:05 Planes, Trains and Automobiles",
-   "Sun 01:00 New: The Office Movers",
-   "Sun 01:30 New: The Office Movers",
-   "Sun 02:00 New: Dynamo Vs Houdini",
-   "Sun 03:00 New: S.W.A.T. Exiles"
+   "Sun 05:00 The Ultimate Xmas Movies",
+   "Sun 06:00 Christmas At The Movies",
+   "Sun 07:00 The Simpsons",
+   "Sun 07:30 Christmas Carole",
+   "Sun 09:00 Agatha Raisin",
+   "Sun 11:00 Nativity!"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Sat 21:10 London Has Fallen",
-   "Sat 23:05 Planes, Trains and Automobiles",
-   "Sun 01:00 New: The Office Movers",
-   "Sun 01:30 New: The Office Movers",
-   "Sun 02:00 New: Dynamo Vs Houdini",
-   "Sun 03:00 New: S.W.A.T. Exiles"
+   "Sun 05:00 The Ultimate Xmas Movies",
+   "Sun 06:00 Christmas At The Movies",
+   "Sun 07:00 The Simpsons",
+   "Sun 07:30 Christmas Carole",
+   "Sun 09:00 Agatha Raisin",
+   "Sun 11:00 Nativity!"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Sat 21:10 London Has Fallen",
-   "Sat 23:05 Planes, Trains and Automobiles",
-   "Sun 01:00 New: The Office Movers",
-   "Sun 01:30 New: The Office Movers",
-   "Sun 02:00 New: Dynamo Vs Houdini",
-   "Sun 03:00 New: S.W.A.T. Exiles"
+   "Sun 05:00 The Ultimate Xmas Movies",
+   "Sun 06:00 Christmas At The Movies",
+   "Sun 07:00 The Simpsons",
+   "Sun 07:30 Christmas Carole",
+   "Sun 09:00 Agatha Raisin",
+   "Sun 11:00 Nativity!"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Sat 21:00 Grand Designs",
-   "Sat 22:00 Violent Night",
-   "Sun 00:15 24 Hours in Police Custody",
-   "Sun 01:20 Celebrity Gogglebox",
-   "Sun 02:20 999: On the Front Line",
-   "Sun 03:20 24 Hours in A&E"
+   "Sun 04:20 Teleshopping",
+   "Sun 06:00 Teleshopping",
+   "Sun 09:00 Four in a Bed",
+   "Sun 09:30 Four in a Bed",
+   "Sun 10:00 Four in a Bed",
+   "Sun 10:30 Four in a Bed"
   ]
  },
  "doubleEscaped": 2,
  "counts": {
-  "weakMatches": 1225,
+  "weakMatches": 1224,
   "sharedIds": 0,
-  "stale": 4,
-  "gaps": 7,
+  "stale": 2,
+  "gaps": 5,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 1
