@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T05:28",
+ "built": "2026-12-20T12:46",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -905,13 +905,18 @@
  "sharedIds": [],
  "stale": [
   {
+   "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
+   "hoursAhead": 12,
+   "src": "i.mjh.nz"
+  },
+  {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 8,
+   "hoursAhead": 5,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 8,
+   "hoursAhead": 5,
    "src": "i.mjh.nz"
   }
  ],
@@ -930,11 +935,6 @@
    "ch": "IR| RTE JUNIOR",
    "hours": 5,
    "src": "tvireland.ie"
-  },
-  {
-   "ch": "UK| EUROVISION SPORT",
-   "hours": 6,
-   "src": "i.mjh.nz"
   },
   {
    "ch": "US| PBS HD",
@@ -985,136 +985,136 @@
   "tvireland.ie": {
    "+0000": 4
   },
+  "i.mjh.nz": {
+   "+0000": 5
+  },
   "player.ee.co.uk": {
    "+0000": 6
   },
   "dazn.com": {
    "+0000": 9
-  },
-  "i.mjh.nz": {
-   "+0000": 4
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sun 01:15 Joins BBC News",
-   "Sun 06:00 BBC News",
-   "Sun 08:20 Match of the Day",
-   "Sun 09:30 Animal Park",
-   "Sun 10:15 My Life at Christmas with Anita Rani",
-   "Sun 11:15 Homes Under the Hammer"
+   "Sun 12:15 Bargain Hunt",
+   "Sun 13:00 BBC Weekend News",
+   "Sun 13:10 Weather for the Week Ahead",
+   "Sun 13:15 Songs of Praise",
+   "Sun 13:50 The Great British Sewing Bee",
+   "Sun 14:50 Wild London"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sun 04:45 Unwind with ITV",
-   "Sun 06:00 James Martin&apos;s French Adventure",
-   "Sun 06:30 Santa Claus - The Movie",
-   "Sun 08:20 Ainsley&apos;s Festive Flavours 2026",
-   "Sun 09:25 ITV News",
-   "Sun 09:30 Love Your Weekend with Alan Titchmarsh"
+   "Sun 12:00 Inside M&S at Christmas (2026)",
+   "Sun 13:00 ITV News",
+   "Sun 13:15 The Grinch",
+   "Sun 14:55 Fred Claus",
+   "Sun 17:10 ITV News",
+   "Sun 17:30 The Chase Celebrity Special"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sun 05:00 Sky Sports News",
-   "Sun 06:00 Sky Sports News",
-   "Sun 07:00 Sky Sports Breakfast",
    "Sun 07:30 Live 1st Test Day4: SA v ENG",
    "Sun 13:00 Live PL: Nott&apos;m Forest v Everton",
-   "Sun 16:00 Live PL: Arsenal v Manchester Utd"
+   "Sun 16:00 Live PL: Arsenal v Manchester Utd",
+   "Sun 19:30 Live World Darts Championship",
+   "Sun 23:00 Live NFL Broncos @ Raiders",
+   "Mon 00:30 Live Football Night In America"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sun 00:30 World Darts Championship",
-   "Sun 05:30 Gerwyn Price: Welsh Glory 2021",
-   "Sun 06:00 World Darts Championship",
-   "Sun 10:00 Darts Gold:Painter v Van der Voort",
-   "Sun 10:15 Darts Gold: Chisnall v Wright",
-   "Sun 10:30 World Darts Championship Hlts"
+   "Sun 12:30 Live World Darts Championship",
+   "Sun 16:30 Darts Gold:Painter v Van der Voort",
+   "Sun 16:45 Darts Gold: Chisnall v Wright",
+   "Sun 17:00 PDC Classics 2023",
+   "Sun 17:30 Gerwyn Price: Welsh Glory 2021",
+   "Sun 18:00 World Darts Championship Hlts"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sun 04:29 Saturday Night Live",
-   "Sun 06:03 1st Look",
-   "Sun 06:32 George to the Rescue",
-   "Sun 07:02 1st Look",
-   "Sun 07:31 Open House NYC",
-   "Sun 08:01 Open House NYC"
+   "Sun 12:00 Sunday Today in New York",
+   "Sun 13:00 Sunday Today With Willie Geist",
+   "Sun 14:00 Open House Outrageous",
+   "Sun 14:30 Sunday Today in New York",
+   "Sun 15:30 Meet the Press",
+   "Sun 16:30 Live: Premier League Soccer"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sun 04:00 Live: Women&apos;s College Basketball",
-   "Sun 06:00 Live: SportsCenter",
-   "Sun 07:00 Live: SportsCenter",
-   "Sun 08:00 College Football",
-   "Sun 10:00 College Football",
-   "Sun 12:00 Live: SportsCenter"
+   "Sun 12:00 Live: SportsCenter",
+   "Sun 13:00 Live: SportsCenter",
+   "Sun 14:00 Live: SportsCenter",
+   "Sun 15:00 Live: Sunday NFL Countdown",
+   "Sun 18:00 Live: WTGL Golf",
+   "Sun 20:00 Live: College Basketball"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sun 05:00 Vegas: The Story of Sin City",
-   "Sun 06:00 Vegas: The Story of Sin City",
-   "Sun 07:00 The Story of Late Night",
-   "Sun 08:00 The Story of Late Night",
-   "Sun 09:00 CNN Newsroom Live",
-   "Sun 10:00 CNN Newsroom Live"
+   "Sun 12:00 CNN This Morning Weekend",
+   "Sun 13:00 Inside Politics With Manu Raju",
+   "Sun 14:00 State of the Union With Jake Tapper and Dana Bash",
+   "Sun 15:00 Fareed Zakaria GPS",
+   "Sun 16:00 Inside Politics With Manu Raju",
+   "Sun 17:00 State of the Union With Jake Tapper and Dana Bash"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sun 04:00 The Christmas Caroler Challenge",
-   "Sun 06:00 KTLA 5 News at 10",
-   "Sun 06:45 KTLA 5 Sports Final",
-   "Sun 07:00 KTLA 5 News at 11",
-   "Sun 07:35 KTLA 5 Sports Final",
-   "Sun 08:05 The Silver and Black Show"
+   "Sun 12:00 Bathroom Makeover",
+   "Sun 13:00 Police 24/7",
+   "Sun 13:30 Inside California Politics",
+   "Sun 14:00 KTLA 5 Morning News at 6",
+   "Sun 15:00 KTLA 5 Morning News at 7",
+   "Sun 17:00 KTLA 5 Morning News at 9"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sun 05:05 The Simpsons",
-   "Sun 05:30 The Simpsons",
-   "Sun 05:55 The Simpsons",
-   "Sun 06:20 The Simpsons",
-   "Sun 06:45 The Simpsons",
-   "Sun 07:10 Cheers"
+   "Sun 11:00 Live: Sunday Brunch",
+   "Sun 14:00 Deck the Halls",
+   "Sun 15:50 Arthur Christmas",
+   "Sun 17:55 Channel 4 News",
+   "Sun 18:25 Hamleys: Top 100 Toys of All Time",
+   "Sun 19:45 The Great Christmas Bake Off"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Sun 05:00 Teleshopping",
-   "Sun 07:00 Teleshopping",
-   "Sun 08:35 Top Gear",
-   "Sun 09:25 Top Gear: India Special",
    "Sun 11:20 Top Gear",
-   "Sun 13:00 Red Bull Soapbox Race 2017: London"
+   "Sun 13:00 Red Bull Soapbox Race 2017: London",
+   "Sun 16:00 Our Guy in India",
+   "Sun 17:00 Would I Lie To You?",
+   "Sun 17:40 Would I Lie To You?",
+   "Sun 18:20 Would I Lie To You?"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Sun 05:00 The Ultimate Xmas Movies",
-   "Sun 06:00 Christmas At The Movies",
-   "Sun 07:00 The Simpsons",
-   "Sun 07:30 Christmas Carole",
-   "Sun 09:00 Agatha Raisin",
-   "Sun 11:00 Nativity!"
+   "Sun 11:00 Nativity!",
+   "Sun 13:00 A Boy Called Christmas",
+   "Sun 15:00 Paddington",
+   "Sun 17:00 Paddington 2",
+   "Sun 19:00 National Lampoon&apos;s Christmas Vacation",
+   "Sun 21:00 New: Dynamo Vs Houdini"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Sun 05:00 The Ultimate Xmas Movies",
-   "Sun 06:00 Christmas At The Movies",
-   "Sun 07:00 The Simpsons",
-   "Sun 07:30 Christmas Carole",
-   "Sun 09:00 Agatha Raisin",
-   "Sun 11:00 Nativity!"
+   "Sun 11:00 Nativity!",
+   "Sun 13:00 A Boy Called Christmas",
+   "Sun 15:00 Paddington",
+   "Sun 17:00 Paddington 2",
+   "Sun 19:00 National Lampoon&apos;s Christmas Vacation",
+   "Sun 21:00 New: Dynamo Vs Houdini"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Sun 05:00 The Ultimate Xmas Movies",
-   "Sun 06:00 Christmas At The Movies",
-   "Sun 07:00 The Simpsons",
-   "Sun 07:30 Christmas Carole",
-   "Sun 09:00 Agatha Raisin",
-   "Sun 11:00 Nativity!"
+   "Sun 11:00 Nativity!",
+   "Sun 13:00 A Boy Called Christmas",
+   "Sun 15:00 Paddington",
+   "Sun 17:00 Paddington 2",
+   "Sun 19:00 National Lampoon&apos;s Christmas Vacation",
+   "Sun 21:00 New: Dynamo Vs Houdini"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Sun 04:20 Teleshopping",
-   "Sun 06:00 Teleshopping",
-   "Sun 09:00 Four in a Bed",
-   "Sun 09:30 Four in a Bed",
-   "Sun 10:00 Four in a Bed",
-   "Sun 10:30 Four in a Bed"
+   "Sun 12:30 Four in a Bed",
+   "Sun 13:00 Four in a Bed",
+   "Sun 13:30 Four in a Bed",
+   "Sun 14:00 The Dog House at Christmas",
+   "Sun 15:00 Kirstie and Phil&apos;s Love It or...",
+   "Sun 16:00 A Place in the Sun"
   ]
  },
- "doubleEscaped": 2,
+ "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1224,
+  "weakMatches": 1225,
   "sharedIds": 0,
-  "stale": 2,
-  "gaps": 5,
+  "stale": 3,
+  "gaps": 4,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 1
