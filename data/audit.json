@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T12:46",
+ "built": "2026-12-20T19:29",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -906,17 +906,17 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 12,
+   "hoursAhead": 6,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 5,
+   "hoursAhead": 11,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 5,
+   "hoursAhead": 11,
    "src": "i.mjh.nz"
   }
  ],
@@ -997,116 +997,116 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sun 12:15 Bargain Hunt",
-   "Sun 13:00 BBC Weekend News",
-   "Sun 13:10 Weather for the Week Ahead",
-   "Sun 13:15 Songs of Praise",
-   "Sun 13:50 The Great British Sewing Bee",
-   "Sun 14:50 Wild London"
+   "Sun 19:00 Antiques Roadshow",
+   "Sun 20:00 The Other Bennet Sister",
+   "Sun 20:30 The Other Bennet Sister",
+   "Sun 21:00 Death in Paradise",
+   "Sun 22:30 BBC Weekend News",
+   "Sun 22:55 BBC London"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sun 12:00 Inside M&S at Christmas (2026)",
-   "Sun 13:00 ITV News",
-   "Sun 13:15 The Grinch",
-   "Sun 14:55 Fred Claus",
-   "Sun 17:10 ITV News",
-   "Sun 17:30 The Chase Celebrity Special"
+   "Sun 18:30 The Royal Variety Performance 2026",
+   "Sun 21:10 ITV News",
+   "Sun 21:25 The Fall Guy",
+   "Sun 23:45 Mistletoe Murders",
+   "Mon 00:30 Mistletoe Murders",
+   "Mon 01:15 Shop on TV"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sun 07:30 Live 1st Test Day4: SA v ENG",
-   "Sun 13:00 Live PL: Nott&apos;m Forest v Everton",
    "Sun 16:00 Live PL: Arsenal v Manchester Utd",
    "Sun 19:30 Live World Darts Championship",
    "Sun 23:00 Live NFL Broncos @ Raiders",
-   "Mon 00:30 Live Football Night In America"
+   "Mon 00:30 Live Football Night In America",
+   "Mon 01:10 Live: NFL Lions @ Vikings",
+   "Mon 04:45 NFL Sunday Plus GM1 Highlights"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sun 12:30 Live World Darts Championship",
-   "Sun 16:30 Darts Gold:Painter v Van der Voort",
-   "Sun 16:45 Darts Gold: Chisnall v Wright",
-   "Sun 17:00 PDC Classics 2023",
-   "Sun 17:30 Gerwyn Price: Welsh Glory 2021",
-   "Sun 18:00 World Darts Championship Hlts"
+   "Sun 19:00 Live World Darts Championship",
+   "Sun 23:00 Darts Gold:Painter v Van der Voort",
+   "Sun 23:15 Darts Gold: Chisnall v Wright",
+   "Sun 23:30 PDC Classics 2023",
+   "Mon 00:00 Gerwyn Price: Welsh Glory 2021",
+   "Mon 00:30 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sun 12:00 Sunday Today in New York",
-   "Sun 13:00 Sunday Today With Willie Geist",
-   "Sun 14:00 Open House Outrageous",
-   "Sun 14:30 Sunday Today in New York",
-   "Sun 15:30 Meet the Press",
-   "Sun 16:30 Live: Premier League Soccer"
+   "Sun 18:30 Live: PNC Championship Golf",
+   "Sun 21:30 FIS Freestyle Skiing & Snowboarding World Cup",
+   "Sun 23:00 News 4 New York at 6 Weekend",
+   "Sun 23:30 NBC Nightly News With Tom Llamas",
+   "Mon 00:00 Live: Football Night in America",
+   "Mon 01:15 Live: NFL Football"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sun 12:00 Live: SportsCenter",
-   "Sun 13:00 Live: SportsCenter",
-   "Sun 14:00 Live: SportsCenter",
-   "Sun 15:00 Live: Sunday NFL Countdown",
    "Sun 18:00 Live: WTGL Golf",
-   "Sun 20:00 Live: College Basketball"
+   "Sun 20:00 Live: College Basketball",
+   "Sun 22:00 Live: Women&apos;s College Basketball",
+   "Mon 00:00 College Basketball Live Scoreboard",
+   "Mon 00:30 Live: Women&apos;s College Basketball",
+   "Mon 02:30 College Basketball Live Scoreboard"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sun 12:00 CNN This Morning Weekend",
-   "Sun 13:00 Inside Politics With Manu Raju",
-   "Sun 14:00 State of the Union With Jake Tapper and Dana Bash",
-   "Sun 15:00 Fareed Zakaria GPS",
-   "Sun 16:00 Inside Politics With Manu Raju",
-   "Sun 17:00 State of the Union With Jake Tapper and Dana Bash"
+   "Sun 19:00 CNN Newsroom With Fredricka Whitfield",
+   "Sun 20:00 CNN Newsroom With Fredricka Whitfield",
+   "Sun 21:00 CNN Newsroom With Fredricka Whitfield",
+   "Sun 22:00 CNN Newsroom",
+   "Sun 23:00 CNN Newsroom",
+   "Mon 00:00 CNN Newsroom"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sun 12:00 Bathroom Makeover",
-   "Sun 13:00 Police 24/7",
-   "Sun 13:30 Inside California Politics",
-   "Sun 14:00 KTLA 5 Morning News at 6",
-   "Sun 15:00 KTLA 5 Morning News at 7",
-   "Sun 17:00 KTLA 5 Morning News at 9"
+   "Sun 19:00 In Touch With Dr. Charles Stanley",
+   "Sun 20:00 Jack Hibbs -- Real Life",
+   "Sun 20:30 Operation Smile",
+   "Sun 21:00 Cosmetic Surgery Awake",
+   "Sun 21:30 Lung Cancer from Asbestos?",
+   "Sun 22:00 Jack Hanna&apos;s Into the Wild"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sun 11:00 Live: Sunday Brunch",
-   "Sun 14:00 Deck the Halls",
-   "Sun 15:50 Arthur Christmas",
-   "Sun 17:55 Channel 4 News",
    "Sun 18:25 Hamleys: Top 100 Toys of All Time",
-   "Sun 19:45 The Great Christmas Bake Off"
+   "Sun 19:45 The Great Christmas Bake Off",
+   "Sun 21:00 New: Our Scottish Hotel at...",
+   "Sun 22:00 Die Hard 2",
+   "Mon 00:30 Bridge of Spies",
+   "Mon 03:00 Ramsay&apos;s 24 Hours to Hell and Back"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Sun 11:20 Top Gear",
-   "Sun 13:00 Red Bull Soapbox Race 2017: London",
-   "Sun 16:00 Our Guy in India",
-   "Sun 17:00 Would I Lie To You?",
-   "Sun 17:40 Would I Lie To You?",
-   "Sun 18:20 Would I Lie To You?"
+   "Sun 19:00 Cornwall with Simon Reeve",
+   "Sun 20:00 Our Guy in Latvia",
+   "Sun 21:00 World&apos;s Most Dangerous Roads",
+   "Sun 22:00 Have I Got a Bit More News for You",
+   "Sun 23:00 QI",
+   "Sun 23:35 Mock the Week"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Sun 11:00 Nativity!",
-   "Sun 13:00 A Boy Called Christmas",
-   "Sun 15:00 Paddington",
-   "Sun 17:00 Paddington 2",
    "Sun 19:00 National Lampoon&apos;s Christmas Vacation",
-   "Sun 21:00 New: Dynamo Vs Houdini"
+   "Sun 21:00 New: Dynamo Vs Houdini",
+   "Sun 22:00 The Hunger Games: Catching Fire",
+   "Mon 00:40 New: S.W.A.T. Exiles",
+   "Mon 01:35 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
+   "Mon 02:30 New: Saturday Night Live"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Sun 11:00 Nativity!",
-   "Sun 13:00 A Boy Called Christmas",
-   "Sun 15:00 Paddington",
-   "Sun 17:00 Paddington 2",
    "Sun 19:00 National Lampoon&apos;s Christmas Vacation",
-   "Sun 21:00 New: Dynamo Vs Houdini"
+   "Sun 21:00 New: Dynamo Vs Houdini",
+   "Sun 22:00 The Hunger Games: Catching Fire",
+   "Mon 00:40 New: S.W.A.T. Exiles",
+   "Mon 01:35 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
+   "Mon 02:30 New: Saturday Night Live"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Sun 11:00 Nativity!",
-   "Sun 13:00 A Boy Called Christmas",
-   "Sun 15:00 Paddington",
-   "Sun 17:00 Paddington 2",
    "Sun 19:00 National Lampoon&apos;s Christmas Vacation",
-   "Sun 21:00 New: Dynamo Vs Houdini"
+   "Sun 21:00 New: Dynamo Vs Houdini",
+   "Sun 22:00 The Hunger Games: Catching Fire",
+   "Mon 00:40 New: S.W.A.T. Exiles",
+   "Mon 01:35 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
+   "Mon 02:30 New: Saturday Night Live"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Sun 12:30 Four in a Bed",
-   "Sun 13:00 Four in a Bed",
-   "Sun 13:30 Four in a Bed",
-   "Sun 14:00 The Dog House at Christmas",
-   "Sun 15:00 Kirstie and Phil&apos;s Love It or...",
-   "Sun 16:00 A Place in the Sun"
+   "Sun 19:00 A Place in the Sun",
+   "Sun 20:00 The Dog House at Christmas",
+   "Sun 21:00 The Great Christmas Bake Off",
+   "Sun 22:20 Celebrity Gogglebox",
+   "Sun 23:20 Gogglebox Festive Special",
+   "Mon 00:50 I&apos;m Your Man"
   ]
  },
  "doubleEscaped": 0,
