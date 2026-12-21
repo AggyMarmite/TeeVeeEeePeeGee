@@ -1,11 +1,11 @@
 {
- "built": "2026-12-21T00:38",
- "channels": 2432,
- "programmes": 215426,
- "noListings": 26,
- "withLogo": 2064,
- "xmlMB": 106.5,
- "gzMB": 13.4,
+ "built": "2026-12-21T11:01",
+ "channels": 2433,
+ "programmes": 199849,
+ "noListings": 24,
+ "withLogo": 2063,
+ "xmlMB": 98.9,
+ "gzMB": 12.1,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -37,18 +37,18 @@
   ],
   "tvireland.ie": [
    4,
-   6
+   4
   ],
   "player.ee.co.uk": [
    6,
    0
   ],
-  "dazn.com": [
-   9,
+  "i.mjh.nz": [
+   5,
    0
   ],
-  "i.mjh.nz": [
-   2,
+  "dazn.com": [
+   9,
    0
   ]
  },
@@ -57,12 +57,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "KOMO-DT = KOMO-DT.ca2",
-     "The Fight Network = The.Fight.Network.ca2",
-     "Stingray Le Palmarès = Stingray.Le.Palmarès.ca2",
-     "Showcase Canada HD = Showcase.Canada.HD.ca2",
-     "Odyssey Greek TV = Odyssey.Greek.TV.ca2",
-     "APTN Languages = APTN.Languages.ca2"
+     "Stingray Alternative = Stingray.Alternative.ca2",
+     "MCTV/CTV North Bay = MCTV/CTV.North.Bay.ca2",
+     "TSC = TSC.ca2",
+     "Investigation HD = Investigation.HD.ca2",
+     "Stingray Easy Listening = Stingray.Easy.Listening.ca2",
+     "SET - Asia International Canada = SET.-.Asia.International.Canada.ca2"
     ]
    },
    "IE1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 407
+    "programmes": 404
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 111
+    "programmes": 104
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1373
+    "programmes": 1230
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 20456
+    "programmes": 19104
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 93410
+    "programmes": 90207
    },
    "US_SPORTS1": {
     "channels": 22,
