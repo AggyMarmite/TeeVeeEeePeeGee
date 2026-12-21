@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T11:01",
+ "built": "2026-12-21T21:15",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -906,17 +906,17 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 14,
+   "hoursAhead": 4,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 8,
+   "hoursAhead": 9,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 8,
+   "hoursAhead": 9,
    "src": "i.mjh.nz"
   }
  ],
@@ -987,116 +987,116 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Mon 10:30 Animal Park",
-   "Mon 11:15 Homes Under the Hammer",
-   "Mon 12:15 Bargain Hunt",
-   "Mon 13:00 BBC News at One",
-   "Mon 14:00 Kung Fu Panda",
-   "Mon 15:30 Nativity Rocks!"
+   "Mon 21:00 Cracking Job Gromit: Aardman at 50",
+   "Mon 22:00 BBC News at Ten",
+   "Mon 22:30 BBC London",
+   "Mon 22:40 Gavin & Stacey",
+   "Tue 00:15 Have I Got News for You",
+   "Tue 00:45 Weather for the Week Ahead"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Mon 10:00 This Morning",
-   "Mon 12:30 Loose Women",
-   "Mon 13:30 ITV Lunchtime News",
-   "Mon 13:35 ITV News London",
-   "Mon 13:40 Chitty Chitty Bang Bang",
-   "Mon 16:25 Tipping Point: Best Ever Finals"
+   "Mon 21:00 Accidental Tourist",
+   "Mon 22:00 ITV News at Ten",
+   "Mon 22:10 ITV News London",
+   "Mon 22:15 Mistletoe Murders",
+   "Mon 23:10 Mistletoe Murders",
+   "Tue 00:00 Shop on TV"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Mon 08:00 Live BBL Melbourne.S v Brisbane.H",
-   "Mon 12:00 Lunchtime Live",
-   "Mon 12:30 Live World Darts Championship",
-   "Mon 16:30 Sports Desk",
-   "Mon 17:00 Live: The Premier League Show",
-   "Mon 18:00 Live: The Premier League Show"
+   "Mon 18:30 Live MNF: Chelsea v Aston Villa",
+   "Mon 22:00 Live World Darts Championship",
+   "Mon 23:00 Sky Sports News",
+   "Mon 23:30 Live NBA: Knicks @ Cavaliers",
+   "Tue 01:00 Live: NFL Patriots @ Chiefs",
+   "Tue 04:30 Sky Sports News"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Mon 10:30 World Darts Championship Hlts",
-   "Mon 11:30 World Darts Championship Hlts",
-   "Mon 12:30 Live World Darts Championship",
-   "Mon 16:30 Darts Gold: Van Gerwen v Lewis",
-   "Mon 16:45 Darts Gold: Taylor v Mardle",
-   "Mon 17:00 PDC Classics 2023"
+   "Mon 19:00 Live World Darts Championship",
+   "Mon 23:00 Darts Gold: Van Gerwen v Lewis",
+   "Mon 23:15 Darts Gold: Taylor v Mardle",
+   "Mon 23:30 PDC Classics 2023",
+   "Tue 00:00 The Greatest Leg - 2023 Final",
+   "Tue 00:30 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Mon 11:00 Today in New York @ 6AM",
-   "Mon 12:00 Today",
-   "Mon 14:00 Today 3rd Hour",
-   "Mon 15:00 Today With Jenna & Sheinelle",
-   "Mon 16:00 News 4 NY at 11AM",
-   "Mon 16:30 New York Live"
+   "Mon 21:00 News 4 NY at 4",
+   "Mon 21:30 News 4 NY at 4:30",
+   "Mon 22:00 News 4 NY at 5",
+   "Mon 22:30 News 4 NY at 5:30",
+   "Mon 23:00 News 4 NY at 6",
+   "Mon 23:30 NBC Nightly News With Tom Llamas"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Mon 11:00 SportsCenter",
-   "Mon 12:00 Live: SportsCenter",
-   "Mon 13:00 Live: Get Up",
-   "Mon 15:00 Live: First Take",
-   "Mon 16:00 Live: College Football",
-   "Mon 19:30 Live: College Football"
+   "Mon 19:30 Live: College Football",
+   "Mon 23:00 Live: Monday Night Countdown",
+   "Tue 01:00 Live: Monday Night Kickoff",
+   "Tue 01:15 Live: NFL Football",
+   "Tue 04:15 Live: Monday Night Postgame",
+   "Tue 04:30 Live: SportsCenter With Scott Van Pelt"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Mon 11:00 Live: CNN This Morning",
-   "Mon 12:00 Live: CNN News Central",
-   "Mon 13:00 Live: CNN News Central",
-   "Mon 14:00 Live: CNN News Central",
-   "Mon 15:00 Live: The Situation Room",
-   "Mon 16:00 Live: The Situation Room"
+   "Mon 21:00 Live: The Arena With Kasie Hunt",
+   "Mon 22:00 Live: The Lead With Jake Tapper",
+   "Mon 23:00 Live: The Lead With Jake Tapper",
+   "Tue 00:00 Live: Erin Burnett OutFront",
+   "Tue 01:00 Live: Anderson Cooper 360",
+   "Tue 02:00 Live: The Source With Kaitlan Collins"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Mon 10:05 The Hill Sunday With Chris Stirewalt",
-   "Mon 11:05 Police 24/7",
-   "Mon 11:30 Judy Justice",
-   "Mon 12:00 KTLA 5 Morning News at 4",
-   "Mon 12:30 KTLA 5 Morning News at 4:30",
-   "Mon 13:00 KTLA 5 Morning News at 5"
+   "Mon 21:00 KTLA 5 News at 1",
+   "Mon 22:00 Off the Clock",
+   "Mon 23:00 KTLA 5 News at 3",
+   "Tue 00:00 KTLA 5 News at 4",
+   "Tue 01:00 Live: College Basketball",
+   "Tue 03:00 KTLA 5 News at 7"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Mon 10:35 Everybody Loves Raymond",
-   "Mon 11:05 Frasier",
-   "Mon 11:35 Frasier",
-   "Mon 12:05 Frasier",
-   "Mon 12:35 Frasier",
-   "Mon 13:05 Channel 4 News Summary"
+   "Mon 21:00 New: Inside Aunt Bessie&apos;s at...",
+   "Mon 22:00 New: Top Guns: Inside the RAF",
+   "Mon 23:00 New: Social Workers on the...",
+   "Tue 00:10 24 Hours in A&E",
+   "Tue 01:15 New: Escort Boys",
+   "Tue 02:05 Joyland"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Mon 09:25 Top Gear: Africa Special",
-   "Mon 12:00 Top Gear",
-   "Mon 13:00 Top Gear",
-   "Mon 14:00 Red Bull Soapbox Race 2015: London",
-   "Mon 16:00 Our Guy in Latvia",
-   "Mon 17:00 Rick Stein&apos;s Spanish Christmas"
+   "Mon 20:40 Would I Lie To You?",
+   "Mon 21:20 Would I Lie To You?",
+   "Mon 22:00 QI XL",
+   "Mon 23:00 Have I Got a Bit More News for You",
+   "Tue 00:00 Would I Lie To You?",
+   "Tue 00:40 Would I Lie To You?"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Mon 10:15 The Unofficial Science Of Home Alone",
-   "Mon 11:45 Babe",
-   "Mon 13:30 Bad Tidings",
-   "Mon 15:00 Tinsel Town",
-   "Mon 17:00 Uncle Buck",
-   "Mon 19:00 Jumanji"
+   "Mon 21:00 New: Dynamo Vs Houdini",
+   "Mon 22:00 The Hunger Games: Mockingjay Pt1",
+   "Tue 00:15 Safe (2012)",
+   "Tue 02:15 Rose Matafeo: Horndog",
+   "Tue 03:30 Starstruck",
+   "Tue 04:00 Starstruck"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Mon 10:15 The Unofficial Science Of Home Alone",
-   "Mon 11:45 Babe",
-   "Mon 13:30 Bad Tidings",
-   "Mon 15:00 Tinsel Town",
-   "Mon 17:00 Uncle Buck",
-   "Mon 19:00 Jumanji"
+   "Mon 21:00 New: Dynamo Vs Houdini",
+   "Mon 22:00 The Hunger Games: Mockingjay Pt1",
+   "Tue 00:15 Safe (2012)",
+   "Tue 02:15 Rose Matafeo: Horndog",
+   "Tue 03:30 Starstruck",
+   "Tue 04:00 Starstruck"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Mon 10:15 The Unofficial Science Of Home Alone",
-   "Mon 11:45 Babe",
-   "Mon 13:30 Bad Tidings",
-   "Mon 15:00 Tinsel Town",
-   "Mon 17:00 Uncle Buck",
-   "Mon 19:00 Jumanji"
+   "Mon 21:00 New: Dynamo Vs Houdini",
+   "Mon 22:00 The Hunger Games: Mockingjay Pt1",
+   "Tue 00:15 Safe (2012)",
+   "Tue 02:15 Rose Matafeo: Horndog",
+   "Tue 03:30 Starstruck",
+   "Tue 04:00 Starstruck"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Mon 11:00 Chateau DIY at Christmas",
-   "Mon 12:00 A Place in the Sun",
-   "Mon 13:00 A Place in the Sun",
-   "Mon 14:00 A Place in the Sun",
-   "Mon 15:00 Kirstie&apos;s Handmade Christmas",
-   "Mon 16:00 A Place in the Sun"
+   "Mon 21:00 Our Scottish Hotel at Christmas",
+   "Mon 22:00 24 Hours in Police Custody",
+   "Mon 23:05 Sexy Beast",
+   "Tue 00:50 Skyclimber: Scaling the Eiffel...",
+   "Tue 02:25 Alpine Train at Christmas",
+   "Tue 03:25 Gogglebox Festive Special"
   ]
  },
  "doubleEscaped": 0,
