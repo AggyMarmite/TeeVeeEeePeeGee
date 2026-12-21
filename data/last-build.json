@@ -1,11 +1,11 @@
 {
- "built": "2026-12-20T19:29",
- "channels": 2433,
- "programmes": 172350,
- "noListings": 24,
- "withLogo": 2063,
- "xmlMB": 85.6,
- "gzMB": 11.4,
+ "built": "2026-12-21T00:38",
+ "channels": 2432,
+ "programmes": 215426,
+ "noListings": 26,
+ "withLogo": 2064,
+ "xmlMB": 106.5,
+ "gzMB": 13.4,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -37,18 +37,18 @@
   ],
   "tvireland.ie": [
    4,
-   4
+   6
   ],
   "player.ee.co.uk": [
    6,
    0
   ],
-  "i.mjh.nz": [
-   5,
-   0
-  ],
   "dazn.com": [
    9,
+   0
+  ],
+  "i.mjh.nz": [
+   2,
    0
   ]
  },
@@ -79,34 +79,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "Sky Witness+1 = Sky.Witness+1.uk",
-     "True Crime Xtra = True.Crime.Xtra.uk",
-     "EarthxTV HD = EarthxTV.HD.uk",
-     "Tiny Pop = Tiny.Pop.uk",
-     "Adult Channel = Adult.Channel.uk",
-     "U and Dave ja vu = U.and.Dave.ja.vu.uk"
+     "Iran Intl HD = Iran.Intl.HD.uk",
+     "Heart Sussex = Heart.Sussex.uk",
+     "Khushkhabri = Khushkhabri.uk",
+     "BBC Two Wal HD = BBC.Two.Wal.HD.uk",
+     "COLORS HD = COLORS.HD.uk",
+     "ComedyXtra = ComedyXtra.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "S-channel = S-channel.us2",
-     "NBA League Pass 9 HD = NBA.League.Pass.9.HD.us2",
-     "FlixFling Now = FlixFling.Now.us2",
-     "Adult On Demand = Adult.On.Demand.us2",
-     "GOD TV = GOD.TV.us2",
-     "ReelzChannel HD = ReelzChannel.HD.us2"
+     "Movie Hub Action = Movie.Hub.Action.us2",
+     "Starz Comedy HD = Starz.Comedy.HD.us2",
+     "NASA Plus = NASA.Plus.us2",
+     "VGN TV = VGN.TV.us2",
+     "Telefe Internacional = Telefe.Internacional.us2",
+     "BET HD = BET.HD.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "K45BF-D = K45BF-D.us_locals1",
-     "WWJE-DT = WWJE-DT.us_locals1",
-     "K21JC-D = K21JC-D.us_locals1",
-     "KVUE-DT = KVUE-DT.us_locals1",
-     "WDKT-LD = WDKT-LD.us_locals1",
-     "WAWD-DT = WAWD-DT.us_locals1"
+     "KFLU-LD = KFLU-LD.us_locals1",
+     "KRID-LD = KRID-LD.us_locals1",
+     "WVUX-LD = WVUX-LD.us_locals1",
+     "K42DJ-D = K42DJ-D.us_locals1",
+     "WPPT-DT = WPPT-DT.us_locals1",
+     "KNVN-DT = KNVN-DT.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 409
+    "programmes": 407
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 116
+    "programmes": 111
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1059
+    "programmes": 1373
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 16763
+    "programmes": 20456
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 75706
+    "programmes": 93410
    },
    "US_SPORTS1": {
     "channels": 22,

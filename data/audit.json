@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T19:29",
+ "built": "2026-12-21T00:38",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -135,7 +135,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -345,7 +345,7 @@
   },
   {
    "ch": "US| ABC 8 LINCOLN NE (KLKN)",
-   "src": "KLKN-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KLKN-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -477,7 +477,7 @@
   },
   {
    "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -657,7 +657,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
+   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -729,7 +729,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-CD · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -855,7 +855,7 @@
   },
   {
    "ch": "US| ABC 8 PORTLAND ME (WMTW)",
-   "src": "WMTW-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WMTW-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -903,34 +903,8 @@
   }
  ],
  "sharedIds": [],
- "stale": [
-  {
-   "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 6,
-   "src": "i.mjh.nz"
-  },
-  {
-   "ch": "UK| TALK TV FHD",
-   "hoursAhead": 11,
-   "src": "i.mjh.nz"
-  },
-  {
-   "ch": "UK| TALK TV HD",
-   "hoursAhead": 11,
-   "src": "i.mjh.nz"
-  }
- ],
+ "stale": [],
  "gaps": [
-  {
-   "ch": "US| MAV TV",
-   "hours": 5,
-   "src": "tvinsider.com"
-  },
-  {
-   "ch": "US| MAV TV HD",
-   "hours": 5,
-   "src": "tvinsider.com"
-  },
   {
    "ch": "IR| RTE JUNIOR",
    "hours": 5,
@@ -964,8 +938,8 @@
  ],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1471,
-   "-0500": 31
+   "+0000": 1470,
+   "-0500": 32
   },
   "sky.com": {
    "+0000": 432
@@ -985,136 +959,136 @@
   "tvireland.ie": {
    "+0000": 4
   },
-  "i.mjh.nz": {
-   "+0000": 5
-  },
   "player.ee.co.uk": {
    "+0000": 6
   },
   "dazn.com": {
    "+0000": 9
+  },
+  "i.mjh.nz": {
+   "+0000": 2
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sun 19:00 Antiques Roadshow",
-   "Sun 20:00 The Other Bennet Sister",
-   "Sun 20:30 The Other Bennet Sister",
-   "Sun 21:00 Death in Paradise",
-   "Sun 22:30 BBC Weekend News",
-   "Sun 22:55 BBC London"
+   "Mon 00:50 The Graham Norton Show",
+   "Mon 01:40 Weather for the Week Ahead",
+   "Mon 01:45 Joins BBC News",
+   "Mon 06:00 Breakfast",
+   "Mon 09:30 Morning Live",
+   "Mon 10:30 Animal Park"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sun 18:30 The Royal Variety Performance 2026",
-   "Sun 21:10 ITV News",
-   "Sun 21:25 The Fall Guy",
-   "Sun 23:45 Mistletoe Murders",
    "Mon 00:30 Mistletoe Murders",
-   "Mon 01:15 Shop on TV"
+   "Mon 01:15 Shop on TV",
+   "Mon 03:00 Motorsport UK",
+   "Mon 03:50 Unwind with ITV",
+   "Mon 05:05 Mistletoe Murders",
+   "Mon 06:00 Good Morning Britain"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sun 16:00 Live PL: Arsenal v Manchester Utd",
-   "Sun 19:30 Live World Darts Championship",
-   "Sun 23:00 Live NFL Broncos @ Raiders",
    "Mon 00:30 Live Football Night In America",
    "Mon 01:10 Live: NFL Lions @ Vikings",
-   "Mon 04:45 NFL Sunday Plus GM1 Highlights"
+   "Mon 04:45 NFL Sunday Plus GM1 Highlights",
+   "Mon 05:00 Sky Sports News",
+   "Mon 06:00 Sky Sports News",
+   "Mon 07:00 Sky Sports Breakfast"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sun 19:00 Live World Darts Championship",
-   "Sun 23:00 Darts Gold:Painter v Van der Voort",
-   "Sun 23:15 Darts Gold: Chisnall v Wright",
-   "Sun 23:30 PDC Classics 2023",
-   "Mon 00:00 Gerwyn Price: Welsh Glory 2021",
-   "Mon 00:30 World Darts Championship"
+   "Mon 00:30 World Darts Championship",
+   "Mon 04:30 Darts Gold: Van Gerwen v Lewis",
+   "Mon 04:45 Darts Gold: Taylor v Mardle",
+   "Mon 05:00 PDC Classics 2023",
+   "Mon 05:30 The Greatest Leg - 2023 Final",
+   "Mon 06:00 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sun 18:30 Live: PNC Championship Golf",
-   "Sun 21:30 FIS Freestyle Skiing & Snowboarding World Cup",
-   "Sun 23:00 News 4 New York at 6 Weekend",
-   "Sun 23:30 NBC Nightly News With Tom Llamas",
    "Mon 00:00 Live: Football Night in America",
-   "Mon 01:15 Live: NFL Football"
+   "Mon 01:15 Live: NFL Football",
+   "Mon 04:30 News 4 NY at 11:30",
+   "Mon 05:00 Sports Final",
+   "Mon 05:30 1st Look",
+   "Mon 06:00 Open House Outrageous"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sun 18:00 Live: WTGL Golf",
-   "Sun 20:00 Live: College Basketball",
-   "Sun 22:00 Live: Women&apos;s College Basketball",
-   "Mon 00:00 College Basketball Live Scoreboard",
    "Mon 00:30 Live: Women&apos;s College Basketball",
-   "Mon 02:30 College Basketball Live Scoreboard"
+   "Mon 02:30 College Basketball Live Scoreboard",
+   "Mon 03:00 Live: Women&apos;s College Basketball",
+   "Mon 05:00 Live: SportsCenter With Scott Van Pelt",
+   "Mon 06:00 Live: SportsCenter",
+   "Mon 07:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sun 19:00 CNN Newsroom With Fredricka Whitfield",
-   "Sun 20:00 CNN Newsroom With Fredricka Whitfield",
-   "Sun 21:00 CNN Newsroom With Fredricka Whitfield",
-   "Sun 22:00 CNN Newsroom",
-   "Sun 23:00 CNN Newsroom",
-   "Mon 00:00 CNN Newsroom"
+   "Mon 00:00 CNN Newsroom",
+   "Mon 01:00 The Whole Story With Anderson Cooper",
+   "Mon 02:00 The Salisbury Poisonings: A Spy Next Door",
+   "Mon 04:00 The Whole Story With Anderson Cooper",
+   "Mon 05:00 Eclipsing Power: Musk, Bezos and the New Space Race",
+   "Mon 06:00 Zuckerberg: Facebook and the Cost of Connection"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sun 19:00 In Touch With Dr. Charles Stanley",
-   "Sun 20:00 Jack Hibbs -- Real Life",
-   "Sun 20:30 Operation Smile",
-   "Sun 21:00 Cosmetic Surgery Awake",
-   "Sun 21:30 Lung Cancer from Asbestos?",
-   "Sun 22:00 Jack Hanna&apos;s Into the Wild"
+   "Mon 00:30 The Big Bang Theory",
+   "Mon 01:00 KTLA 5 News at 5",
+   "Mon 02:00 KTLA 5 News at 6",
+   "Mon 02:30 KTLA 5 News at 6:30",
+   "Mon 03:00 Police 24/7: On the Beat",
+   "Mon 03:30 The Wizard of Oz"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sun 18:25 Hamleys: Top 100 Toys of All Time",
-   "Sun 19:45 The Great Christmas Bake Off",
-   "Sun 21:00 New: Our Scottish Hotel at...",
-   "Sun 22:00 Die Hard 2",
    "Mon 00:30 Bridge of Spies",
-   "Mon 03:00 Ramsay&apos;s 24 Hours to Hell and Back"
+   "Mon 03:00 Ramsay&apos;s 24 Hours to Hell and Back",
+   "Mon 03:50 Grand Designs",
+   "Mon 04:45 Find It, Fix It, Flog It",
+   "Mon 04:55 The Simpsons",
+   "Mon 05:20 The Simpsons"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Sun 19:00 Cornwall with Simon Reeve",
-   "Sun 20:00 Our Guy in Latvia",
-   "Sun 21:00 World&apos;s Most Dangerous Roads",
-   "Sun 22:00 Have I Got a Bit More News for You",
-   "Sun 23:00 QI",
-   "Sun 23:35 Mock the Week"
+   "Mon 00:20 Mock the Week",
+   "Mon 01:00 Live at the Apollo",
+   "Mon 02:00 QI XL",
+   "Mon 03:00 Taskmaster",
+   "Mon 03:50 Taskmaster",
+   "Mon 05:00 Teleshopping"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Sun 19:00 National Lampoon&apos;s Christmas Vacation",
-   "Sun 21:00 New: Dynamo Vs Houdini",
    "Sun 22:00 The Hunger Games: Catching Fire",
    "Mon 00:40 New: S.W.A.T. Exiles",
    "Mon 01:35 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
-   "Mon 02:30 New: Saturday Night Live"
+   "Mon 02:30 New: Saturday Night Live",
+   "Mon 04:00 Starstruck",
+   "Mon 04:30 Starstruck"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Sun 19:00 National Lampoon&apos;s Christmas Vacation",
-   "Sun 21:00 New: Dynamo Vs Houdini",
    "Sun 22:00 The Hunger Games: Catching Fire",
    "Mon 00:40 New: S.W.A.T. Exiles",
    "Mon 01:35 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
-   "Mon 02:30 New: Saturday Night Live"
+   "Mon 02:30 New: Saturday Night Live",
+   "Mon 04:00 Starstruck",
+   "Mon 04:30 Starstruck"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Sun 19:00 National Lampoon&apos;s Christmas Vacation",
-   "Sun 21:00 New: Dynamo Vs Houdini",
    "Sun 22:00 The Hunger Games: Catching Fire",
    "Mon 00:40 New: S.W.A.T. Exiles",
    "Mon 01:35 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
-   "Mon 02:30 New: Saturday Night Live"
+   "Mon 02:30 New: Saturday Night Live",
+   "Mon 04:00 Starstruck",
+   "Mon 04:30 Starstruck"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Sun 19:00 A Place in the Sun",
-   "Sun 20:00 The Dog House at Christmas",
-   "Sun 21:00 The Great Christmas Bake Off",
-   "Sun 22:20 Celebrity Gogglebox",
    "Sun 23:20 Gogglebox Festive Special",
-   "Mon 00:50 I&apos;m Your Man"
+   "Mon 00:50 I&apos;m Your Man",
+   "Mon 02:55 8 Out of 10 Cats Does Countdown",
+   "Mon 04:00 The Dog House at Christmas",
+   "Mon 05:00 Teleshopping",
+   "Mon 06:00 Teleshopping"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1225,
+  "weakMatches": 1226,
   "sharedIds": 0,
-  "stale": 3,
-  "gaps": 4,
+  "stale": 0,
+  "gaps": 2,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 1
