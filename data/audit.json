@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T02:51",
+ "built": "2026-12-22T10:36",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -905,13 +905,18 @@
  "sharedIds": [],
  "stale": [
   {
+   "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
+   "hoursAhead": 14,
+   "src": "i.mjh.nz"
+  },
+  {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 7,
+   "hoursAhead": 8,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 7,
+   "hoursAhead": 8,
    "src": "i.mjh.nz"
   }
  ],
@@ -970,135 +975,135 @@
   "tvireland.ie": {
    "+0000": 4
   },
+  "i.mjh.nz": {
+   "+0000": 5
+  },
   "player.ee.co.uk": {
    "+0000": 6
   },
   "dazn.com": {
    "+0000": 9
-  },
-  "i.mjh.nz": {
-   "+0000": 4
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Tue 00:50 Joins BBC News",
-   "Tue 06:00 Breakfast",
-   "Tue 09:30 Morning Live",
    "Tue 10:30 Animal Park",
    "Tue 11:15 Homes Under the Hammer",
-   "Tue 12:15 Bargain Hunt"
+   "Tue 12:15 Bargain Hunt",
+   "Tue 13:00 BBC News at One",
+   "Tue 14:00 The Repair Shop",
+   "Tue 14:55 Kung Fu Panda 2"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Tue 00:00 Shop on TV",
-   "Tue 03:00 The Last to Disappear",
-   "Tue 03:50 Unwind with ITV",
-   "Tue 05:05 Mistletoe Murders",
-   "Tue 06:00 Good Morning Britain",
-   "Tue 10:00 This Morning"
+   "Tue 10:00 This Morning",
+   "Tue 12:30 Loose Women",
+   "Tue 13:30 ITV Lunchtime News",
+   "Tue 13:35 ITV News London",
+   "Tue 13:45 It&apos;s a Wonderful Life",
+   "Tue 16:15 In for a Penny: Christmas Crackers"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Tue 01:00 Live: NFL Patriots @ Chiefs",
-   "Tue 04:30 Sky Sports News",
-   "Tue 05:00 Sky Sports News",
-   "Tue 06:00 Sky Sports News",
-   "Tue 07:00 Sky Sports Breakfast",
-   "Tue 08:00 My Icon: Michael Holding"
+   "Tue 08:10 Live BBL Sydney.S v Melbourne.R",
+   "Tue 11:45 My Icon: Ebony Rainford-Brent",
+   "Tue 12:00 Lunchtime Live",
+   "Tue 12:30 Live World Darts Championship",
+   "Tue 16:30 Live Women&apos;s 3rd ODI: SA v IND",
+   "Tue 19:00 Live World Darts Championship"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Tue 00:30 World Darts Championship",
-   "Tue 04:30 Darts Gold: Taylor v Barneveld",
-   "Tue 04:45 Darts Gold: Taylor v Mardle",
-   "Tue 05:00 PDC Classics 2023",
-   "Tue 05:30 30 Years of the PDC World Champs&apos;",
-   "Tue 06:00 World Darts Championship"
+   "Tue 10:30 World Darts Championship Hlts",
+   "Tue 11:30 World Darts Championship Hlts",
+   "Tue 12:30 Live World Darts Championship",
+   "Tue 16:30 Darts Gold: Taylor v Barneveld",
+   "Tue 16:45 Darts Gold: Van Gerwen v Barneveld",
+   "Tue 17:00 PDC Classics 2023"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Tue 02:00 Saturday Night Live",
-   "Tue 04:00 News 4 NY at 11",
-   "Tue 04:34 The Tonight Show Starring Jimmy Fallon",
-   "Tue 05:35 Late Night With Seth Meyers",
-   "Tue 06:34 News 4 NY at 11",
-   "Tue 07:09 NBC Nightly News With Tom Llamas"
+   "Tue 10:05 Today in New York",
+   "Tue 11:00 Today in New York @ 6AM",
+   "Tue 12:00 Today",
+   "Tue 14:00 Today 3rd Hour",
+   "Tue 15:00 Today With Jenna & Sheinelle",
+   "Tue 16:00 News 4 NY at 11AM"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Tue 01:15 Live: NFL Football",
-   "Tue 04:15 Live: Monday Night Postgame",
-   "Tue 04:30 Live: SportsCenter With Scott Van Pelt",
-   "Tue 05:30 Live: SportsCenter",
-   "Tue 06:30 Live: SportsCenter",
-   "Tue 07:30 SportsCenter"
+   "Tue 10:00 College Football",
+   "Tue 12:00 Live: SportsCenter",
+   "Tue 13:00 Live: Get Up",
+   "Tue 15:00 Live: First Take",
+   "Tue 17:00 Live: The Pat McAfee Show",
+   "Tue 18:30 Live: College Football"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Tue 02:00 Live: The Source With Kaitlan Collins",
-   "Tue 03:00 Live: CNN NewsNight With Abby Phillip",
-   "Tue 04:00 Live: The Story Is With Elex Michaelson",
-   "Tue 05:00 Live: The Story Is With Elex Michaelson",
-   "Tue 06:00 Live: The Story Is With Elex Michaelson",
-   "Tue 07:00 Anderson Cooper 360"
+   "Tue 10:00 Live: CNN Headline Express",
+   "Tue 11:00 Live: CNN This Morning",
+   "Tue 12:00 Live: CNN News Central",
+   "Tue 13:00 Live: CNN News Central",
+   "Tue 14:00 Live: CNN News Central",
+   "Tue 15:00 Live: The Situation Room"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Tue 01:00 Live: College Basketball",
-   "Tue 03:00 KTLA 5 News at 7",
-   "Tue 03:30 L.A. Unscripted",
-   "Tue 04:00 Friends",
-   "Tue 04:30 Friends",
-   "Tue 05:00 Holiday Lights Spectacular 2026"
+   "Tue 10:35 Trivial Pursuit",
+   "Tue 11:05 Police 24/7",
+   "Tue 11:30 Judy Justice",
+   "Tue 12:00 KTLA 5 Morning News at 4",
+   "Tue 12:30 KTLA 5 Morning News at 4:30",
+   "Tue 13:00 KTLA 5 Morning News at 5"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Tue 02:05 Joyland",
-   "Tue 04:10 Ramsay&apos;s 24 Hours to Hell and Back",
-   "Tue 05:00 Couples Come Dine with Me",
-   "Tue 05:50 Hollyoaks Omnibus",
-   "Tue 07:00 Cheers",
-   "Tue 07:25 Cheers"
+   "Tue 10:35 Everybody Loves Raymond",
+   "Tue 11:05 Frasier",
+   "Tue 11:35 Frasier",
+   "Tue 12:05 Frasier",
+   "Tue 12:35 Frasier",
+   "Tue 13:05 Channel 4 News Summary"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Tue 02:40 Would I Lie To You?",
-   "Tue 03:25 Meet the Richardsons",
-   "Tue 03:55 Meet the Richardsons",
-   "Tue 04:30 Meet the Richardsons",
-   "Tue 05:00 Teleshopping",
-   "Tue 07:00 Teleshopping"
+   "Tue 09:45 Top Gear",
+   "Tue 10:45 Top Gear",
+   "Tue 11:50 Top Gear: Polar Challenge",
+   "Tue 12:55 Top Gear: Bolivia Special",
+   "Tue 14:35 Red Bull Soapbox Race",
+   "Tue 16:35 Gavin and Stacey"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Tue 02:15 Rose Matafeo: Horndog",
-   "Tue 03:30 Starstruck",
-   "Tue 04:00 Starstruck",
-   "Tue 04:30 The Ultimate Adventure Movies",
-   "Tue 05:30 Monkey Life",
-   "Tue 06:00 The Nation&apos;s Favourite Christmas Carols"
+   "Tue 10:20 The Simpsons",
+   "Tue 10:45 The Simpsons Xmas",
+   "Tue 11:15 Pets On A Train",
+   "Tue 13:15 The Heist Before Christmas",
+   "Tue 14:45 Genie",
+   "Tue 16:45 This Is Christmas"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Tue 02:15 Rose Matafeo: Horndog",
-   "Tue 03:30 Starstruck",
-   "Tue 04:00 Starstruck",
-   "Tue 04:30 The Ultimate Adventure Movies",
-   "Tue 05:30 Monkey Life",
-   "Tue 06:00 The Nation&apos;s Favourite Christmas Carols"
+   "Tue 10:20 The Simpsons",
+   "Tue 10:45 The Simpsons Xmas",
+   "Tue 11:15 Pets On A Train",
+   "Tue 13:15 The Heist Before Christmas",
+   "Tue 14:45 Genie",
+   "Tue 16:45 This Is Christmas"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Tue 02:15 Rose Matafeo: Horndog",
-   "Tue 03:30 Starstruck",
-   "Tue 04:00 Starstruck",
-   "Tue 04:30 The Ultimate Adventure Movies",
-   "Tue 05:30 Monkey Life",
-   "Tue 06:00 The Nation&apos;s Favourite Christmas Carols"
+   "Tue 10:20 The Simpsons",
+   "Tue 10:45 The Simpsons Xmas",
+   "Tue 11:15 Pets On A Train",
+   "Tue 13:15 The Heist Before Christmas",
+   "Tue 14:45 Genie",
+   "Tue 16:45 This Is Christmas"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Tue 02:25 Alpine Train at Christmas",
-   "Tue 03:25 Gogglebox Festive Special",
-   "Tue 04:40 Find It, Fix It, Flog It",
-   "Tue 05:00 Teleshopping",
-   "Tue 06:00 Teleshopping",
-   "Tue 09:00 Find It, Fix It, Flog It"
+   "Tue 10:00 Kirstie&apos;s Handmade Christmas",
+   "Tue 11:00 Chateau DIY at Christmas",
+   "Tue 12:00 A Place in the Sun",
+   "Tue 13:00 A Place in the Sun",
+   "Tue 14:00 A Place in the Sun",
+   "Tue 15:00 Kirstie&apos;s Handmade Christmas"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1224,
+  "weakMatches": 1225,
   "sharedIds": 0,
-  "stale": 2,
+  "stale": 3,
   "gaps": 2,
   "overlaps": 0,
   "badTimes": 2,
