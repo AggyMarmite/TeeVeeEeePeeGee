@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T21:15",
+ "built": "2026-12-22T02:51",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -345,7 +345,7 @@
   },
   {
    "ch": "US| ABC 8 LINCOLN NE (KLKN)",
-   "src": "KLKN-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KLKN-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -537,7 +537,7 @@
   },
   {
    "ch": "US| ABC 18 BUTTE MT (KWYB)",
-   "src": "KWYB-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KWYB-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -711,7 +711,7 @@
   },
   {
    "ch": "US| ABC 9 ORLANDO FL (WFTV)",
-   "src": "WFTV-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WFTV-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -729,7 +729,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-CD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -905,18 +905,13 @@
  "sharedIds": [],
  "stale": [
   {
-   "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 4,
-   "src": "i.mjh.nz"
-  },
-  {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 9,
+   "hoursAhead": 7,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 9,
+   "hoursAhead": 7,
    "src": "i.mjh.nz"
   }
  ],
@@ -936,7 +931,7 @@
  "badTimes": [
   {
    "ch": "TV| TASTEMADE HOME ᴿᴬᵂ",
-   "bad": 2,
+   "bad": 1,
    "src": "epgshare01.online"
   },
   {
@@ -975,135 +970,135 @@
   "tvireland.ie": {
    "+0000": 4
   },
-  "i.mjh.nz": {
-   "+0000": 5
-  },
   "player.ee.co.uk": {
    "+0000": 6
   },
   "dazn.com": {
    "+0000": 9
+  },
+  "i.mjh.nz": {
+   "+0000": 4
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Mon 21:00 Cracking Job Gromit: Aardman at 50",
-   "Mon 22:00 BBC News at Ten",
-   "Mon 22:30 BBC London",
-   "Mon 22:40 Gavin & Stacey",
-   "Tue 00:15 Have I Got News for You",
-   "Tue 00:45 Weather for the Week Ahead"
+   "Tue 00:50 Joins BBC News",
+   "Tue 06:00 Breakfast",
+   "Tue 09:30 Morning Live",
+   "Tue 10:30 Animal Park",
+   "Tue 11:15 Homes Under the Hammer",
+   "Tue 12:15 Bargain Hunt"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Mon 21:00 Accidental Tourist",
-   "Mon 22:00 ITV News at Ten",
-   "Mon 22:10 ITV News London",
-   "Mon 22:15 Mistletoe Murders",
-   "Mon 23:10 Mistletoe Murders",
-   "Tue 00:00 Shop on TV"
+   "Tue 00:00 Shop on TV",
+   "Tue 03:00 The Last to Disappear",
+   "Tue 03:50 Unwind with ITV",
+   "Tue 05:05 Mistletoe Murders",
+   "Tue 06:00 Good Morning Britain",
+   "Tue 10:00 This Morning"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Mon 18:30 Live MNF: Chelsea v Aston Villa",
-   "Mon 22:00 Live World Darts Championship",
-   "Mon 23:00 Sky Sports News",
-   "Mon 23:30 Live NBA: Knicks @ Cavaliers",
    "Tue 01:00 Live: NFL Patriots @ Chiefs",
-   "Tue 04:30 Sky Sports News"
+   "Tue 04:30 Sky Sports News",
+   "Tue 05:00 Sky Sports News",
+   "Tue 06:00 Sky Sports News",
+   "Tue 07:00 Sky Sports Breakfast",
+   "Tue 08:00 My Icon: Michael Holding"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Mon 19:00 Live World Darts Championship",
-   "Mon 23:00 Darts Gold: Van Gerwen v Lewis",
-   "Mon 23:15 Darts Gold: Taylor v Mardle",
-   "Mon 23:30 PDC Classics 2023",
-   "Tue 00:00 The Greatest Leg - 2023 Final",
-   "Tue 00:30 World Darts Championship"
+   "Tue 00:30 World Darts Championship",
+   "Tue 04:30 Darts Gold: Taylor v Barneveld",
+   "Tue 04:45 Darts Gold: Taylor v Mardle",
+   "Tue 05:00 PDC Classics 2023",
+   "Tue 05:30 30 Years of the PDC World Champs&apos;",
+   "Tue 06:00 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Mon 21:00 News 4 NY at 4",
-   "Mon 21:30 News 4 NY at 4:30",
-   "Mon 22:00 News 4 NY at 5",
-   "Mon 22:30 News 4 NY at 5:30",
-   "Mon 23:00 News 4 NY at 6",
-   "Mon 23:30 NBC Nightly News With Tom Llamas"
+   "Tue 02:00 Saturday Night Live",
+   "Tue 04:00 News 4 NY at 11",
+   "Tue 04:34 The Tonight Show Starring Jimmy Fallon",
+   "Tue 05:35 Late Night With Seth Meyers",
+   "Tue 06:34 News 4 NY at 11",
+   "Tue 07:09 NBC Nightly News With Tom Llamas"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Mon 19:30 Live: College Football",
-   "Mon 23:00 Live: Monday Night Countdown",
-   "Tue 01:00 Live: Monday Night Kickoff",
    "Tue 01:15 Live: NFL Football",
    "Tue 04:15 Live: Monday Night Postgame",
-   "Tue 04:30 Live: SportsCenter With Scott Van Pelt"
+   "Tue 04:30 Live: SportsCenter With Scott Van Pelt",
+   "Tue 05:30 Live: SportsCenter",
+   "Tue 06:30 Live: SportsCenter",
+   "Tue 07:30 SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Mon 21:00 Live: The Arena With Kasie Hunt",
-   "Mon 22:00 Live: The Lead With Jake Tapper",
-   "Mon 23:00 Live: The Lead With Jake Tapper",
-   "Tue 00:00 Live: Erin Burnett OutFront",
-   "Tue 01:00 Live: Anderson Cooper 360",
-   "Tue 02:00 Live: The Source With Kaitlan Collins"
+   "Tue 02:00 Live: The Source With Kaitlan Collins",
+   "Tue 03:00 Live: CNN NewsNight With Abby Phillip",
+   "Tue 04:00 Live: The Story Is With Elex Michaelson",
+   "Tue 05:00 Live: The Story Is With Elex Michaelson",
+   "Tue 06:00 Live: The Story Is With Elex Michaelson",
+   "Tue 07:00 Anderson Cooper 360"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Mon 21:00 KTLA 5 News at 1",
-   "Mon 22:00 Off the Clock",
-   "Mon 23:00 KTLA 5 News at 3",
-   "Tue 00:00 KTLA 5 News at 4",
    "Tue 01:00 Live: College Basketball",
-   "Tue 03:00 KTLA 5 News at 7"
+   "Tue 03:00 KTLA 5 News at 7",
+   "Tue 03:30 L.A. Unscripted",
+   "Tue 04:00 Friends",
+   "Tue 04:30 Friends",
+   "Tue 05:00 Holiday Lights Spectacular 2026"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Mon 21:00 New: Inside Aunt Bessie&apos;s at...",
-   "Mon 22:00 New: Top Guns: Inside the RAF",
-   "Mon 23:00 New: Social Workers on the...",
-   "Tue 00:10 24 Hours in A&E",
-   "Tue 01:15 New: Escort Boys",
-   "Tue 02:05 Joyland"
+   "Tue 02:05 Joyland",
+   "Tue 04:10 Ramsay&apos;s 24 Hours to Hell and Back",
+   "Tue 05:00 Couples Come Dine with Me",
+   "Tue 05:50 Hollyoaks Omnibus",
+   "Tue 07:00 Cheers",
+   "Tue 07:25 Cheers"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Mon 20:40 Would I Lie To You?",
-   "Mon 21:20 Would I Lie To You?",
-   "Mon 22:00 QI XL",
-   "Mon 23:00 Have I Got a Bit More News for You",
-   "Tue 00:00 Would I Lie To You?",
-   "Tue 00:40 Would I Lie To You?"
+   "Tue 02:40 Would I Lie To You?",
+   "Tue 03:25 Meet the Richardsons",
+   "Tue 03:55 Meet the Richardsons",
+   "Tue 04:30 Meet the Richardsons",
+   "Tue 05:00 Teleshopping",
+   "Tue 07:00 Teleshopping"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Mon 21:00 New: Dynamo Vs Houdini",
-   "Mon 22:00 The Hunger Games: Mockingjay Pt1",
-   "Tue 00:15 Safe (2012)",
    "Tue 02:15 Rose Matafeo: Horndog",
    "Tue 03:30 Starstruck",
-   "Tue 04:00 Starstruck"
+   "Tue 04:00 Starstruck",
+   "Tue 04:30 The Ultimate Adventure Movies",
+   "Tue 05:30 Monkey Life",
+   "Tue 06:00 The Nation&apos;s Favourite Christmas Carols"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Mon 21:00 New: Dynamo Vs Houdini",
-   "Mon 22:00 The Hunger Games: Mockingjay Pt1",
-   "Tue 00:15 Safe (2012)",
    "Tue 02:15 Rose Matafeo: Horndog",
    "Tue 03:30 Starstruck",
-   "Tue 04:00 Starstruck"
+   "Tue 04:00 Starstruck",
+   "Tue 04:30 The Ultimate Adventure Movies",
+   "Tue 05:30 Monkey Life",
+   "Tue 06:00 The Nation&apos;s Favourite Christmas Carols"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Mon 21:00 New: Dynamo Vs Houdini",
-   "Mon 22:00 The Hunger Games: Mockingjay Pt1",
-   "Tue 00:15 Safe (2012)",
    "Tue 02:15 Rose Matafeo: Horndog",
    "Tue 03:30 Starstruck",
-   "Tue 04:00 Starstruck"
+   "Tue 04:00 Starstruck",
+   "Tue 04:30 The Ultimate Adventure Movies",
+   "Tue 05:30 Monkey Life",
+   "Tue 06:00 The Nation&apos;s Favourite Christmas Carols"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Mon 21:00 Our Scottish Hotel at Christmas",
-   "Mon 22:00 24 Hours in Police Custody",
-   "Mon 23:05 Sexy Beast",
-   "Tue 00:50 Skyclimber: Scaling the Eiffel...",
    "Tue 02:25 Alpine Train at Christmas",
-   "Tue 03:25 Gogglebox Festive Special"
+   "Tue 03:25 Gogglebox Festive Special",
+   "Tue 04:40 Find It, Fix It, Flog It",
+   "Tue 05:00 Teleshopping",
+   "Tue 06:00 Teleshopping",
+   "Tue 09:00 Find It, Fix It, Flog It"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1225,
+  "weakMatches": 1224,
   "sharedIds": 0,
-  "stale": 3,
+  "stale": 2,
   "gaps": 2,
   "overlaps": 0,
   "badTimes": 2,

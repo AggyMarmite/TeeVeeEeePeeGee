@@ -1,11 +1,11 @@
 {
- "built": "2026-12-21T21:15",
- "channels": 2433,
- "programmes": 174262,
+ "built": "2026-12-22T02:51",
+ "channels": 2432,
+ "programmes": 214920,
  "noListings": 24,
- "withLogo": 2063,
- "xmlMB": 86.5,
- "gzMB": 10.6,
+ "withLogo": 2062,
+ "xmlMB": 106.4,
+ "gzMB": 13,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   5,
+   4,
    0
   ],
   "dazn.com": [
@@ -79,34 +79,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "Iran Intl HD = Iran.Intl.HD.uk",
-     "Heart Sussex = Heart.Sussex.uk",
-     "Khushkhabri = Khushkhabri.uk",
-     "BBC Two Wal HD = BBC.Two.Wal.HD.uk",
-     "COLORS HD = COLORS.HD.uk",
-     "ComedyXtra = ComedyXtra.uk"
+     "Nat Geo Wild = Nat.Geo.Wild.uk",
+     "PTC PUNJABI = PTC.PUNJABI.uk",
+     "Really = Really.uk",
+     "TV One = TV.One.uk",
+     "Eman Channel = Eman.Channel.uk",
+     "TNT Sports 5 HD = TNT.Sports.5.HD.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "Movie Hub Action = Movie.Hub.Action.us2",
-     "Starz Comedy HD = Starz.Comedy.HD.us2",
-     "NASA Plus = NASA.Plus.us2",
-     "VGN TV = VGN.TV.us2",
-     "Telefe Internacional = Telefe.Internacional.us2",
-     "BET HD = BET.HD.us2"
+     "NASCAR Channel = NASCAR.Channel.us2",
+     "NBC Sports Bay Area Outer Market = NBC.Sports.Bay.Area.Outer.Market.us2",
+     "UniMas = UniMas.us2",
+     "Curiosity NOW = Curiosity.NOW.us2",
+     "UniMas HD (Pacific) = UniMas.HD.(Pacific).us2",
+     "EBS America = EBS.America.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "KFLU-LD = KFLU-LD.us_locals1",
-     "KRID-LD = KRID-LD.us_locals1",
-     "WVUX-LD = WVUX-LD.us_locals1",
-     "K42DJ-D = K42DJ-D.us_locals1",
-     "WPPT-DT = WPPT-DT.us_locals1",
-     "KNVN-DT = KNVN-DT.us_locals1"
+     "KSKN-DT = KSKN-DT.us_locals1",
+     "KSTP-DT = KSTP-DT.us_locals1",
+     "WRFB-DT = WRFB-DT.us_locals1",
+     "FOX (WCTI-TV2) New Bern, NC = FOX.(WCTI-TV2).New.Bern,.NC.us_locals1",
+     "KABY-DT = KABY-DT.us_locals1",
+     "KAMK-LD = KAMK-LD.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 406
+    "programmes": 404
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 106
+    "programmes": 99
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1036
+    "programmes": 1376
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 16409
+    "programmes": 20301
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 78202
+    "programmes": 97691
    },
    "US_SPORTS1": {
     "channels": 22,
