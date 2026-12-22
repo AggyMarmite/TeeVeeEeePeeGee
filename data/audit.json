@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T10:36",
+ "built": "2026-12-22T19:36",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -906,17 +906,17 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 14,
+   "hoursAhead": 5,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 8,
+   "hoursAhead": 10,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 8,
+   "hoursAhead": 10,
    "src": "i.mjh.nz"
   }
  ],
@@ -987,116 +987,116 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Tue 10:30 Animal Park",
-   "Tue 11:15 Homes Under the Hammer",
-   "Tue 12:15 Bargain Hunt",
-   "Tue 13:00 BBC News at One",
-   "Tue 14:00 The Repair Shop",
-   "Tue 14:55 Kung Fu Panda 2"
+   "Tue 19:30 EastEnders",
+   "Tue 20:00 The Secret Diary of Adrian Mole Aged 13 3/4",
+   "Tue 20:30 The Secret Diary of Adrian Mole Aged 13 3/4",
+   "Tue 21:00 The Cleaner",
+   "Tue 22:00 BBC News at Ten",
+   "Tue 22:35 BBC London"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Tue 10:00 This Morning",
-   "Tue 12:30 Loose Women",
-   "Tue 13:30 ITV Lunchtime News",
-   "Tue 13:35 ITV News London",
-   "Tue 13:45 It&apos;s a Wonderful Life",
-   "Tue 16:15 In for a Penny: Christmas Crackers"
+   "Tue 19:30 Emmerdale",
+   "Tue 20:00 Coronation Street",
+   "Tue 20:30 Midsomer Murders",
+   "Tue 22:30 ITV News at Ten",
+   "Tue 22:40 ITV News London",
+   "Tue 22:45 Inside M&S at Christmas (2026)"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Tue 08:10 Live BBL Sydney.S v Melbourne.R",
-   "Tue 11:45 My Icon: Ebony Rainford-Brent",
-   "Tue 12:00 Lunchtime Live",
-   "Tue 12:30 Live World Darts Championship",
-   "Tue 16:30 Live Women&apos;s 3rd ODI: SA v IND",
-   "Tue 19:00 Live World Darts Championship"
+   "Tue 19:00 Live World Darts Championship",
+   "Tue 23:00 Sky Sports News",
+   "Wed 00:00 Live NBA: Pistons @ Thunder",
+   "Wed 03:30 Live NBA: Mavericks @ Warriors",
+   "Wed 06:00 Live NBA: Mavericks @ Warriors",
+   "Wed 06:30 Sky Sports News"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Tue 10:30 World Darts Championship Hlts",
-   "Tue 11:30 World Darts Championship Hlts",
-   "Tue 12:30 Live World Darts Championship",
-   "Tue 16:30 Darts Gold: Taylor v Barneveld",
-   "Tue 16:45 Darts Gold: Van Gerwen v Barneveld",
-   "Tue 17:00 PDC Classics 2023"
+   "Tue 19:00 Live World Darts Championship",
+   "Tue 23:00 Darts Gold: Taylor v Barneveld",
+   "Tue 23:15 Darts Gold: Lewis v Anderson",
+   "Tue 23:30 PDC Classics 2023",
+   "Wed 00:00 30 Years of the PDC World Champs&apos;",
+   "Wed 00:30 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Tue 10:05 Today in New York",
-   "Tue 11:00 Today in New York @ 6AM",
-   "Tue 12:00 Today",
-   "Tue 14:00 Today 3rd Hour",
-   "Tue 15:00 Today With Jenna & Sheinelle",
-   "Tue 16:00 News 4 NY at 11AM"
+   "Tue 19:00 NBC News Daily",
+   "Tue 20:00 Live: News Zone",
+   "Tue 21:00 News 4 NY at 4",
+   "Tue 21:30 News 4 NY at 4:30",
+   "Tue 22:00 News 4 NY at 5",
+   "Tue 22:30 News 4 NY at 5:30"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Tue 10:00 College Football",
-   "Tue 12:00 Live: SportsCenter",
-   "Tue 13:00 Live: Get Up",
-   "Tue 15:00 Live: First Take",
-   "Tue 17:00 Live: The Pat McAfee Show",
-   "Tue 18:30 Live: College Football"
+   "Tue 18:30 Live: College Football",
+   "Tue 22:00 Live: College Football",
+   "Wed 01:30 Live: College Football",
+   "Wed 05:00 Live: SportsCenter",
+   "Wed 06:00 Live: SportsCenter",
+   "Wed 07:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Tue 10:00 Live: CNN Headline Express",
-   "Tue 11:00 Live: CNN This Morning",
-   "Tue 12:00 Live: CNN News Central",
-   "Tue 13:00 Live: CNN News Central",
-   "Tue 14:00 Live: CNN News Central",
-   "Tue 15:00 Live: The Situation Room"
+   "Tue 19:00 Live: CNN News Central",
+   "Tue 20:00 Live: CNN News Central",
+   "Tue 21:00 Live: The Arena With Kasie Hunt",
+   "Tue 22:00 Live: The Lead With Jake Tapper",
+   "Tue 23:00 Live: The Lead With Jake Tapper",
+   "Wed 00:00 Live: Erin Burnett OutFront"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Tue 10:35 Trivial Pursuit",
-   "Tue 11:05 Police 24/7",
-   "Tue 11:30 Judy Justice",
-   "Tue 12:00 KTLA 5 Morning News at 4",
-   "Tue 12:30 KTLA 5 Morning News at 4:30",
-   "Tue 13:00 KTLA 5 Morning News at 5"
+   "Tue 19:00 KTLA 5 Morning News at 11",
+   "Tue 20:00 KTLA 5 News at Noon",
+   "Tue 21:00 KTLA 5 News at 1",
+   "Tue 22:00 Off the Clock",
+   "Tue 23:00 KTLA 5 News at 3",
+   "Wed 00:00 KTLA 5 News at 4"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Tue 10:35 Everybody Loves Raymond",
-   "Tue 11:05 Frasier",
-   "Tue 11:35 Frasier",
-   "Tue 12:05 Frasier",
-   "Tue 12:35 Frasier",
-   "Tue 13:05 Channel 4 News Summary"
+   "Tue 19:30 Channel 4 News",
+   "Tue 20:00 New: Jimmy Doherty&apos;s Big Bear...",
+   "Tue 21:00 New: Prue and Sandi&apos;s South...",
+   "Tue 22:00 New: Austrian Train at Christmas",
+   "Tue 23:00 Gogglebox Festive Special",
+   "Wed 00:35 Finding Father Christmas"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Tue 09:45 Top Gear",
-   "Tue 10:45 Top Gear",
-   "Tue 11:50 Top Gear: Polar Challenge",
-   "Tue 12:55 Top Gear: Bolivia Special",
-   "Tue 14:35 Red Bull Soapbox Race",
-   "Tue 16:35 Gavin and Stacey"
+   "Tue 19:35 Gavin and Stacey",
+   "Tue 20:10 Would I Lie To You?",
+   "Tue 20:50 Would I Lie To You?",
+   "Tue 21:25 Would I Lie To You?",
+   "Tue 22:00 QI XL",
+   "Tue 23:00 Have I Got a Bit More News for You"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Tue 10:20 The Simpsons",
-   "Tue 10:45 The Simpsons Xmas",
-   "Tue 11:15 Pets On A Train",
-   "Tue 13:15 The Heist Before Christmas",
-   "Tue 14:45 Genie",
-   "Tue 16:45 This Is Christmas"
+   "Tue 18:45 Jumanji: Welcome To The Jungle",
+   "Tue 21:00 New: Dynamo Vs Houdini",
+   "Tue 22:00 The Hunger Games: Mockingjay Pt2",
+   "Wed 00:30 A Very Brassic Christmas",
+   "Wed 02:00 New: Never Mind The Xmas...",
+   "Wed 03:00 New: Grimsburg"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Tue 10:20 The Simpsons",
-   "Tue 10:45 The Simpsons Xmas",
-   "Tue 11:15 Pets On A Train",
-   "Tue 13:15 The Heist Before Christmas",
-   "Tue 14:45 Genie",
-   "Tue 16:45 This Is Christmas"
+   "Tue 18:45 Jumanji: Welcome To The Jungle",
+   "Tue 21:00 New: Dynamo Vs Houdini",
+   "Tue 22:00 The Hunger Games: Mockingjay Pt2",
+   "Wed 00:30 A Very Brassic Christmas",
+   "Wed 02:00 New: Never Mind The Xmas...",
+   "Wed 03:00 New: Grimsburg"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Tue 10:20 The Simpsons",
-   "Tue 10:45 The Simpsons Xmas",
-   "Tue 11:15 Pets On A Train",
-   "Tue 13:15 The Heist Before Christmas",
-   "Tue 14:45 Genie",
-   "Tue 16:45 This Is Christmas"
+   "Tue 18:45 Jumanji: Welcome To The Jungle",
+   "Tue 21:00 New: Dynamo Vs Houdini",
+   "Tue 22:00 The Hunger Games: Mockingjay Pt2",
+   "Wed 00:30 A Very Brassic Christmas",
+   "Wed 02:00 New: Never Mind The Xmas...",
+   "Wed 03:00 New: Grimsburg"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Tue 10:00 Kirstie&apos;s Handmade Christmas",
-   "Tue 11:00 Chateau DIY at Christmas",
-   "Tue 12:00 A Place in the Sun",
-   "Tue 13:00 A Place in the Sun",
-   "Tue 14:00 A Place in the Sun",
-   "Tue 15:00 Kirstie&apos;s Handmade Christmas"
+   "Tue 19:00 Aldi: The Next Big Seller at...",
+   "Tue 20:00 Inside Aunt Bessie&apos;s at Christmas",
+   "Tue 21:00 Inside Baileys at Christmas",
+   "Tue 22:00 The Great Christmas Bake Off",
+   "Tue 23:20 Bridge of Spies",
+   "Wed 02:05 Our Scottish Hotel at Christmas"
   ]
  },
  "doubleEscaped": 0,
