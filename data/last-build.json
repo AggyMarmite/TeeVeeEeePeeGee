@@ -1,11 +1,11 @@
 {
- "built": "2026-12-22T19:36",
- "channels": 2433,
- "programmes": 177509,
+ "built": "2026-12-23T01:34",
+ "channels": 2432,
+ "programmes": 212495,
  "noListings": 24,
- "withLogo": 2063,
- "xmlMB": 88.1,
- "gzMB": 10.8,
+ "withLogo": 2064,
+ "xmlMB": 105.3,
+ "gzMB": 13.1,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   5,
+   4,
    0
   ],
   "dazn.com": [
@@ -79,34 +79,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "Nat Geo Wild = Nat.Geo.Wild.uk",
-     "PTC PUNJABI = PTC.PUNJABI.uk",
-     "Really = Really.uk",
-     "TV One = TV.One.uk",
-     "Eman Channel = Eman.Channel.uk",
-     "TNT Sports 5 HD = TNT.Sports.5.HD.uk"
+     "GREAT! movies = GREAT!.movies.uk",
+     "Spotlight TV = Spotlight.TV.uk",
+     "HUM EUROPE = HUM.EUROPE.uk",
+     "Disc.Science = Disc.Science.uk",
+     "NHK World HD = NHK.World.HD.uk",
+     "GREAT! movies+1 = GREAT!.movies+1.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "NASCAR Channel = NASCAR.Channel.us2",
-     "NBC Sports Bay Area Outer Market = NBC.Sports.Bay.Area.Outer.Market.us2",
-     "UniMas = UniMas.us2",
-     "Curiosity NOW = Curiosity.NOW.us2",
-     "UniMas HD (Pacific) = UniMas.HD.(Pacific).us2",
-     "EBS America = EBS.America.us2"
+     "Fuse HD = Fuse.HD.us2",
+     "Daystar Television Network HD [CHARTER] = Daystar.Television.Network.HD.[CHARTER].us2",
+     "NBA League Pass 2 HD = NBA.League.Pass.2.HD.us2",
+     "Disney Junior HD = Disney.Junior.HD.us2",
+     "SBS TV Korea = SBS.TV.Korea.us2",
+     "The Travel Channel HD = The.Travel.Channel.HD.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "KSKN-DT = KSKN-DT.us_locals1",
-     "KSTP-DT = KSTP-DT.us_locals1",
-     "WRFB-DT = WRFB-DT.us_locals1",
-     "FOX (WCTI-TV2) New Bern, NC = FOX.(WCTI-TV2).New.Bern,.NC.us_locals1",
-     "KABY-DT = KABY-DT.us_locals1",
-     "KAMK-LD = KAMK-LD.us_locals1"
+     "WMAW-DT = WMAW-DT.us_locals1",
+     "CIVB-DT1 = CIVB-DT1.us_locals1",
+     "WICU-DT = WICU-DT.us_locals1",
+     "W35DQ-D = W35DQ-D.us_locals1",
+     "KFDY-LD = KFDY-LD.us_locals1",
+     "W14CX-D = W14CX-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 402
+    "programmes": 401
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 104
+    "programmes": 99
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1073
+    "programmes": 1368
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 16621
+    "programmes": 20121
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 79443
+    "programmes": 95798
    },
    "US_SPORTS1": {
     "channels": 22,
