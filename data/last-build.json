@@ -1,11 +1,11 @@
 {
- "built": "2026-12-23T01:34",
- "channels": 2432,
- "programmes": 212495,
+ "built": "2026-12-23T10:36",
+ "channels": 2433,
+ "programmes": 196065,
  "noListings": 24,
- "withLogo": 2064,
- "xmlMB": 105.3,
- "gzMB": 13.1,
+ "withLogo": 2065,
+ "xmlMB": 97.1,
+ "gzMB": 12.1,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   4,
+   5,
    0
   ],
   "dazn.com": [
@@ -57,12 +57,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "CTV Two - Atlantic = CTV.Two.-.Atlantic.ca2",
-     "RTV International = RTV.International.ca2",
-     "CKRY FM Radio = CKRY.FM.Radio.ca2",
-     "CBC Edmonton HD = CBC.Edmonton.HD.ca2",
-     "Citytv Winnipeg = Citytv.Winnipeg.ca2",
-     "Prime Monday Night Hockey = Prime.Monday.Night.Hockey.ca2"
+     "Stingray Country Classics = Stingray.Country.Classics.ca2",
+     "Stingray Popular Classical = Stingray.Popular.Classical.ca2",
+     "Phoenix Satellite TV = Phoenix.Satellite.TV.ca2",
+     "KING-DT = KING-DT.ca2",
+     "GAME 12 = GAME.12.ca2",
+     "CBC Winnipeg = CBC.Winnipeg.ca2"
     ]
    },
    "IE1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 401
+    "programmes": 398
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 99
+    "programmes": 105
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1368
+    "programmes": 1226
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 20121
+    "programmes": 18781
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 95798
+    "programmes": 87958
    },
    "US_SPORTS1": {
     "channels": 22,
