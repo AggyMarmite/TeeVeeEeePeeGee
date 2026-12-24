@@ -1,11 +1,11 @@
 {
- "built": "2026-12-23T19:17",
- "channels": 2433,
- "programmes": 174312,
+ "built": "2026-12-24T01:41",
+ "channels": 2432,
+ "programmes": 210698,
  "noListings": 24,
- "withLogo": 2065,
- "xmlMB": 86.6,
- "gzMB": 10.9,
+ "withLogo": 2064,
+ "xmlMB": 104.7,
+ "gzMB": 14.2,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   5,
+   4,
    0
   ],
   "dazn.com": [
@@ -79,34 +79,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "GREAT! movies = GREAT!.movies.uk",
-     "Spotlight TV = Spotlight.TV.uk",
-     "HUM EUROPE = HUM.EUROPE.uk",
-     "Disc.Science = Disc.Science.uk",
-     "NHK World HD = NHK.World.HD.uk",
-     "GREAT! movies+1 = GREAT!.movies+1.uk"
+     "Premier Sports 2 HD = Premier.Sports.2.HD.uk",
+     "5USA+1 = 5USA+1.uk",
+     "NDTV 24x7 = NDTV.24x7.uk",
+     "Sky Witness HD = Sky.Witness.HD.uk",
+     "POP Max = POP.Max.uk",
+     "Legend Xtra = Legend.Xtra.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "Fuse HD = Fuse.HD.us2",
-     "Daystar Television Network HD [CHARTER] = Daystar.Television.Network.HD.[CHARTER].us2",
-     "NBA League Pass 2 HD = NBA.League.Pass.2.HD.us2",
-     "Disney Junior HD = Disney.Junior.HD.us2",
-     "SBS TV Korea = SBS.TV.Korea.us2",
-     "The Travel Channel HD = The.Travel.Channel.HD.us2"
+     "LifeS = LifeS.us2",
+     "Tastemade Home = Tastemade.Home.us2",
+     "SBS Plus = SBS.Plus.us2",
+     "Vevo Hip-Hop = Vevo.Hip-Hop.us2",
+     "Cinemax Spanish HD = Cinemax.Spanish.HD.us2",
+     "Mexicanal = Mexicanal.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "WMAW-DT = WMAW-DT.us_locals1",
-     "CIVB-DT1 = CIVB-DT1.us_locals1",
-     "WICU-DT = WICU-DT.us_locals1",
-     "W35DQ-D = W35DQ-D.us_locals1",
-     "KFDY-LD = KFDY-LD.us_locals1",
-     "W14CX-D = W14CX-D.us_locals1"
+     "K33GE-D = K33GE-D.us_locals1",
+     "KRCR-DT2 = KRCR-DT2.us_locals1",
+     "WRLM-DT = WRLM-DT.us_locals1",
+     "K35HB-D = K35HB-D.us_locals1",
+     "KFFS-CD = KFFS-CD.us_locals1",
+     "WHNO-DT = WHNO-DT.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 407
+    "programmes": 401
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 109
+    "programmes": 103
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1060
+    "programmes": 1353
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 16395
+    "programmes": 19897
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 77060
+    "programmes": 95763
    },
    "US_SPORTS1": {
     "channels": 22,

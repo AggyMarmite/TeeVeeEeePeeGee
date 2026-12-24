@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T19:17",
+ "built": "2026-12-24T01:41",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -135,7 +135,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -537,7 +537,7 @@
   },
   {
    "ch": "US| ABC 18 BUTTE MT (KWYB)",
-   "src": "KWYB-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KWYB-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -657,7 +657,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
+   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -729,7 +729,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-CD · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -905,26 +905,21 @@
  "sharedIds": [],
  "stale": [
   {
-   "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 6,
-   "src": "i.mjh.nz"
-  },
-  {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 6,
+   "hoursAhead": 8,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 6,
+   "hoursAhead": 8,
    "src": "i.mjh.nz"
   }
  ],
  "gaps": [
   {
-   "ch": "TV| TLC ᴿᴬᵂ",
-   "hours": 4,
-   "src": "directv.com"
+   "ch": "UK| CRIME INVESTIGATION +1",
+   "hours": 11,
+   "src": "sky.com"
   },
   {
    "ch": "IR| RTE JUNIOR",
@@ -935,11 +930,6 @@
    "ch": "US| PBS HD",
    "hours": 7,
    "src": "tvinsider.com"
-  },
-  {
-   "ch": "US| TLC HD",
-   "hours": 4,
-   "src": "directv.com"
   }
  ],
  "overlaps": [],
@@ -964,8 +954,8 @@
  ],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1470,
-   "-0500": 32
+   "+0000": 1471,
+   "-0500": 31
   },
   "sky.com": {
    "+0000": 432
@@ -985,136 +975,136 @@
   "tvireland.ie": {
    "+0000": 4
   },
-  "i.mjh.nz": {
-   "+0000": 5
-  },
   "player.ee.co.uk": {
    "+0000": 6
   },
   "dazn.com": {
    "+0000": 9
+  },
+  "i.mjh.nz": {
+   "+0000": 4
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Wed 18:30 Celebrity Escape to the Country",
-   "Wed 19:30 EastEnders",
-   "Wed 20:00 The Secret Diary of Adrian Mole Aged 13 3/4",
-   "Wed 20:30 The Secret Diary of Adrian Mole Aged 13 3/4",
-   "Wed 21:00 Beyond Paradise",
-   "Wed 22:00 BBC News at Ten"
+   "Thu 00:45 Joins BBC News",
+   "Thu 06:00 Breakfast",
+   "Thu 09:00 CBeebies Panto: Treasure Island",
+   "Thu 10:00 Bluey",
+   "Thu 10:45 Stick Man",
+   "Thu 11:15 The Boss Baby"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Wed 17:20 Red One",
-   "Wed 19:30 Emmerdale",
-   "Wed 20:00 Coronation Street",
-   "Wed 20:30 Vera",
-   "Wed 22:30 ITV News at Ten",
-   "Wed 22:40 ITV News London"
+   "Thu 01:25 Shop on TV",
+   "Thu 03:00 Tonight",
+   "Thu 03:25 Unwind with ITV",
+   "Thu 04:20 Mistletoe Murders",
+   "Thu 05:10 Mistletoe Murders",
+   "Thu 06:00 Good Morning Britain"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Wed 19:00 Live World Darts Championship",
-   "Wed 23:00 Sky Sports News",
    "Thu 00:00 Live WTGL Finals",
    "Thu 02:00 Live WTGL Finals",
    "Thu 04:00 Sky Sports News",
-   "Thu 05:00 Sky Sports News"
+   "Thu 05:00 Sky Sports News",
+   "Thu 06:00 Sky Sports News",
+   "Thu 07:00 Sky Sports News"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Wed 19:00 Live World Darts Championship",
-   "Wed 23:00 Darts Gold: Van Gerwen v Lewis",
-   "Wed 23:15 Darts Gold: Part v Wade",
-   "Wed 23:30 PDC Classics 2023",
-   "Thu 00:00 The Taylor Years",
-   "Thu 00:30 World Darts Championship"
+   "Thu 00:30 World Darts Championship",
+   "Thu 04:30 Darts Gold: Part v Harrington",
+   "Thu 04:45 Darts Gold: Priestley v Deller",
+   "Thu 05:00 WDC Finals 00/01",
+   "Thu 05:30 Rob Cross: A Year To Remember 2018",
+   "Thu 06:00 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Wed 19:00 NBC News Daily",
-   "Wed 20:00 Live: News Zone",
-   "Wed 21:00 News 4 NY at 4",
-   "Wed 21:30 News 4 NY at 4:30",
-   "Wed 22:00 News 4 NY at 5",
-   "Wed 22:30 News 4 NY at 5:30"
+   "Thu 01:00 Chicago Med",
+   "Thu 02:00 Chicago Fire",
+   "Thu 03:00 Chicago P.D.",
+   "Thu 04:00 News 4 NY at 11",
+   "Thu 04:34 The Tonight Show Starring Jimmy Fallon",
+   "Thu 05:35 Late Night With Seth Meyers"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Wed 19:00 Live: College Football",
    "Wed 22:30 Live: College Football",
    "Thu 02:00 Live: College Football",
    "Thu 05:30 Live: SportsCenter",
    "Thu 06:30 Live: SportsCenter",
-   "Thu 07:30 SportsCenter"
+   "Thu 07:30 SportsCenter",
+   "Thu 08:00 College Football"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Wed 19:00 Live: CNN News Central",
-   "Wed 20:00 Live: CNN News Central",
-   "Wed 21:00 Live: The Arena With Kasie Hunt",
-   "Wed 22:00 Live: The Lead With Jake Tapper",
-   "Wed 23:00 Live: The Lead With Jake Tapper",
-   "Thu 00:00 Live: Erin Burnett OutFront"
+   "Thu 01:00 Live: Anderson Cooper 360",
+   "Thu 02:00 Live: CNN NewsNight With Abby Phillip",
+   "Thu 03:00 Live: CNN NewsNight With Abby Phillip",
+   "Thu 04:00 Live: The Story Is With Elex Michaelson",
+   "Thu 05:00 Live: The Story Is With Elex Michaelson",
+   "Thu 06:00 Live: The Story Is With Elex Michaelson"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Wed 19:00 KTLA 5 Morning News at 11",
-   "Wed 20:00 KTLA 5 News at Noon",
-   "Wed 21:00 KTLA 5 News at 1",
-   "Wed 22:00 Off the Clock",
-   "Wed 23:00 KTLA 5 News at 3",
-   "Thu 00:00 KTLA 5 News at 4"
+   "Thu 00:30 Live: College Football",
+   "Thu 04:00 Holiday Lights Spectacular USA",
+   "Thu 05:00 Celebration of Service to America Awards",
+   "Thu 06:00 KTLA 5 News at 10",
+   "Thu 06:45 KTLA 5 Sports Final",
+   "Thu 07:00 KTLA 5 News at 11"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Wed 19:00 A Place in the Sun",
-   "Wed 19:30 Channel 4 News",
-   "Wed 20:00 The Dog House at Christmas",
-   "Wed 21:00 New: Grand Designs: House of...",
-   "Wed 22:00 24 Hours in Police Custody",
-   "Wed 23:00 New: First Dates at Christmas"
+   "Thu 01:05 8 Out of 10 Cats Does Countdown...",
+   "Thu 02:00 Happiest Season",
+   "Thu 03:40 Ramsay&apos;s 24 Hours to Hell and Back",
+   "Thu 04:30 Sandi Toksvig&apos;s Tiny Christmas...",
+   "Thu 05:25 The Great Christmas Bake Off",
+   "Thu 06:35 The King of Queens"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Wed 18:45 Gavin and Stacey",
-   "Wed 19:25 Gavin and Stacey",
-   "Wed 20:00 Gavin and Stacey",
-   "Wed 20:35 Gavin and Stacey: The Christmas Announcement",
-   "Wed 22:00 Have I Got a Bit More News for You",
-   "Wed 23:00 QI XL"
+   "Thu 01:20 Mock the Week Christmas Special 2019",
+   "Thu 02:00 Mock the Week",
+   "Thu 02:40 Would I Lie To You?",
+   "Thu 03:25 QI",
+   "Thu 04:00 Eddie Eats Christmas",
+   "Thu 04:25 Comedians Giving Lectures"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Wed 18:45 Jumanji: The Next Level",
-   "Wed 21:00 New: Never Mind The Xmas...",
-   "Wed 22:00 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
-   "Wed 23:00 Bad Tidings",
    "Thu 00:30 Greg Davies: Firing Cheeseballs At A Dog",
-   "Thu 02:00 New: Jason Manford: A Manford..."
+   "Thu 02:00 New: Jason Manford: A Manford...",
+   "Thu 03:30 Starstruck",
+   "Thu 04:00 Starstruck",
+   "Thu 04:30 S.W.A.T. Exiles",
+   "Thu 05:30 Monkey Life"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Wed 18:45 Jumanji: The Next Level",
-   "Wed 21:00 New: Never Mind The Xmas...",
-   "Wed 22:00 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
-   "Wed 23:00 Bad Tidings",
    "Thu 00:30 Greg Davies: Firing Cheeseballs At A Dog",
-   "Thu 02:00 New: Jason Manford: A Manford..."
+   "Thu 02:00 New: Jason Manford: A Manford...",
+   "Thu 03:30 Starstruck",
+   "Thu 04:00 Starstruck",
+   "Thu 04:30 S.W.A.T. Exiles",
+   "Thu 05:30 Monkey Life"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Wed 18:45 Jumanji: The Next Level",
-   "Wed 21:00 New: Never Mind The Xmas...",
-   "Wed 22:00 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
-   "Wed 23:00 Bad Tidings",
    "Thu 00:30 Greg Davies: Firing Cheeseballs At A Dog",
-   "Thu 02:00 New: Jason Manford: A Manford..."
+   "Thu 02:00 New: Jason Manford: A Manford...",
+   "Thu 03:30 Starstruck",
+   "Thu 04:00 Starstruck",
+   "Thu 04:30 S.W.A.T. Exiles",
+   "Thu 05:30 Monkey Life"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Wed 19:00 Prue and Sandi&apos;s South African...",
-   "Wed 20:00 Alpine Train at Christmas",
-   "Wed 21:00 24 Hours in A&E",
-   "Wed 22:00 Top Guns: Inside the RAF",
-   "Wed 23:00 24 Hours in Police Custody",
-   "Thu 00:00 Boxing Day"
+   "Thu 00:00 Boxing Day",
+   "Thu 02:10 Hamleys: Top 100 Toys of All Time",
+   "Thu 03:40 Celebrity Gogglebox",
+   "Thu 04:35 Find It, Fix It, Flog It",
+   "Thu 04:50 Teleshopping",
+   "Thu 06:00 Teleshopping"
   ]
  },
  "doubleEscaped": 1,
  "counts": {
-  "weakMatches": 1225,
+  "weakMatches": 1224,
   "sharedIds": 0,
-  "stale": 3,
-  "gaps": 4,
+  "stale": 2,
+  "gaps": 3,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 1
