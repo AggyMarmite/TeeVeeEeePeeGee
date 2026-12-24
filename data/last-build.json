@@ -1,11 +1,11 @@
 {
- "built": "2026-12-24T10:49",
+ "built": "2026-12-24T19:05",
  "channels": 2433,
- "programmes": 193272,
+ "programmes": 192572,
  "noListings": 24,
  "withLogo": 2065,
- "xmlMB": 96.1,
- "gzMB": 13.1,
+ "xmlMB": 95.9,
+ "gzMB": 13.6,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -101,12 +101,12 @@
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "K33GE-D = K33GE-D.us_locals1",
-     "KRCR-DT2 = KRCR-DT2.us_locals1",
-     "WRLM-DT = WRLM-DT.us_locals1",
-     "K35HB-D = K35HB-D.us_locals1",
-     "KFFS-CD = KFFS-CD.us_locals1",
-     "WHNO-DT = WHNO-DT.us_locals1"
+     "KWDK-DT = KWDK-DT.us_locals1",
+     "K40MV-D = K40MV-D.us_locals1",
+     "K41IW-D = K41IW-D.us_locals1",
+     "WUSV-LD = WUSV-LD.us_locals1",
+     "WNPI-DT = WNPI-DT.us_locals1",
+     "K31GK-D = K31GK-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 393
+    "programmes": 396
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 99
+    "programmes": 104
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1213
+    "programmes": 1041
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 18533
+    "programmes": 16189
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 87275
+    "programmes": 93665
    },
    "US_SPORTS1": {
     "channels": 22,

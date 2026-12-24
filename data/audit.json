@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T10:49",
+ "built": "2026-12-24T19:05",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -135,7 +135,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -189,7 +189,7 @@
   },
   {
    "ch": "US| ABC 10 WICHITA KS (KAKE)",
-   "src": "KAKE-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KAKE-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -291,7 +291,7 @@
   },
   {
    "ch": "US| ABC 7 SAN FRANCISCO CA (KGO)",
-   "src": "KGO-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KGO-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -495,7 +495,7 @@
   },
   {
    "ch": "US| ABC 8 TULSA OK (KTUL)",
-   "src": "KTUL-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTUL-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -537,7 +537,7 @@
   },
   {
    "ch": "US| ABC 18 BUTTE MT (KWYB)",
-   "src": "KWYB-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KWYB-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -609,7 +609,7 @@
   },
   {
    "ch": "US| ABC 7 (KRCR) CHICO/REDDING",
-   "src": "KRCR-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KRCR-LD · epgshare01.online US_LOCALS1 US",
    "score": 85,
    "auto": true
   },
@@ -657,7 +657,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
+   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -711,7 +711,7 @@
   },
   {
    "ch": "US| ABC 9 ORLANDO FL (WFTV)",
-   "src": "WFTV-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WFTV-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -729,7 +729,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -855,7 +855,7 @@
   },
   {
    "ch": "US| ABC 8 PORTLAND ME (WMTW)",
-   "src": "WMTW-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WMTW-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -906,17 +906,17 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 14,
+   "hoursAhead": 6,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 8,
+   "hoursAhead": 6,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 8,
+   "hoursAhead": 6,
    "src": "i.mjh.nz"
   }
  ],
@@ -959,8 +959,8 @@
  ],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1471,
-   "-0500": 31
+   "+0000": 1470,
+   "-0500": 32
   },
   "sky.com": {
    "+0000": 432
@@ -992,119 +992,119 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Thu 10:45 Stick Man",
-   "Thu 11:15 The Boss Baby",
-   "Thu 12:45 Shaun the Sheep: The Flight Before Christmas",
-   "Thu 13:15 BBC News at One",
-   "Thu 13:40 Despicable Me 4",
-   "Thu 15:05 Nativity!"
+   "Thu 17:50 Paddington in Peru",
+   "Thu 19:30 EastEnders",
+   "Thu 20:00 Celebrity MasterChef",
+   "Thu 21:00 Would I Lie to You?",
+   "Thu 21:30 Celebrity Parlour Games",
+   "Thu 22:00 Miranda"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Thu 10:00 This Morning",
-   "Thu 12:30 Loose Women",
-   "Thu 13:30 ITV Lunchtime News",
-   "Thu 13:35 Ainsley&apos;s Festive Flavours 2026",
-   "Thu 14:35 Santa Claus - The Movie",
-   "Thu 16:40 The Polar Express"
+   "Thu 18:25 The Chase Celebrity Special",
+   "Thu 19:25 Royal Carols: Together at Christmas 2026",
+   "Thu 20:30 Emmerdale",
+   "Thu 21:00 Coronation Street",
+   "Thu 21:35 Love Actually",
+   "Fri 00:05 Accidental Tourist"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Thu 08:10 Live BBL Melbourne.R v Hobart.H",
-   "Thu 11:45 My Icon: Duke McKenzie",
-   "Thu 12:00 Lunchtime Live",
-   "Thu 13:00 Lunchtime Live",
-   "Thu 14:00 Sports Desk",
-   "Thu 15:00 Sports Desk"
+   "Thu 19:00 Sky Sports News",
+   "Thu 19:30 Christmas Fantasy Countdown",
+   "Thu 20:00 Sky Sports News",
+   "Thu 21:00 Sky Sports News",
+   "Thu 22:00 Sky Sports News",
+   "Thu 23:00 Sky Sports News"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Thu 10:30 World Darts Championship Hlts",
-   "Thu 11:30 World Darts Championship Hlts",
-   "Thu 12:30 WDC Final 2026: Littler v Van Veen",
-   "Thu 15:15 Darts Gold: Van Gerwen v Lewis",
-   "Thu 15:30 The Luke Littler Effect",
-   "Thu 16:00 World Darts Championship Hlts"
+   "Thu 19:00 Rob & Romesh Vs Darts",
+   "Thu 20:00 WDC Final 2026: Littler v Van Veen",
+   "Thu 21:00 Black Arrows: The Next Generation",
+   "Thu 22:00 The Power & The Glory",
+   "Fri 00:00 World Darts Championship Hlts",
+   "Fri 01:00 World Darts Championship Hlts"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Thu 10:05 Today in New York",
-   "Thu 11:00 Today in New York @ 6AM",
-   "Thu 12:00 Today",
-   "Thu 14:00 Today 3rd Hour",
-   "Thu 15:00 Today With Jenna & Sheinelle",
-   "Thu 16:00 George to the Rescue"
+   "Thu 19:00 NBC News Daily",
+   "Thu 20:00 1st Look",
+   "Thu 20:30 Open House NYC",
+   "Thu 21:00 New York Live",
+   "Thu 21:30 New York Live",
+   "Thu 22:00 News 4 NY at 5"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Thu 10:00 College Football",
-   "Thu 12:00 Live: SportsCenter",
-   "Thu 13:00 Live: Get Up",
-   "Thu 15:00 Live: First Take",
-   "Thu 17:00 2026 Best of SportsCenter Featured",
-   "Thu 18:00 Live: NBA Today"
+   "Thu 19:00 Live: Big Day With Peter Schrager",
+   "Thu 19:30 Live: College Football",
+   "Thu 23:00 Live: SportsCenter",
+   "Fri 00:00 Live: College Football",
+   "Fri 03:30 Live: SportsCenter",
+   "Fri 04:30 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Thu 10:00 Anderson Cooper 360",
-   "Thu 11:00 Live: CNN News Central",
-   "Thu 12:00 Live: CNN News Central",
-   "Thu 13:00 Live: CNN News Central",
-   "Thu 14:00 Live: The Situation Room",
-   "Thu 15:00 Live: The Situation Room"
+   "Thu 19:00 Live: CNN News Central",
+   "Thu 20:00 Inside Politics With Dana Bash",
+   "Thu 21:00 Live Aid: When Rock &apos;n&apos; Roll Took on the World",
+   "Thu 22:00 Live Aid: When Rock &apos;n&apos; Roll Took on the World",
+   "Thu 23:00 Live Aid: When Rock &apos;n&apos; Roll Took on the World",
+   "Fri 00:00 Luther: Never Too Much"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Thu 10:35 Trivial Pursuit",
-   "Thu 11:05 Police 24/7",
-   "Thu 11:30 Judy Justice",
-   "Thu 12:00 KTLA 5 Morning News at 4",
-   "Thu 12:30 KTLA 5 Morning News at 4:30",
-   "Thu 13:00 KTLA 5 Morning News at 5"
+   "Thu 19:00 KTLA 5 Morning News at 11",
+   "Thu 20:00 KTLA 5 News at Noon",
+   "Thu 21:00 KTLA 5 News at 1",
+   "Thu 22:00 Off the Clock",
+   "Thu 23:00 KTLA 5 News at 3",
+   "Fri 00:00 Worlds Funniest Animals: Christmas Special"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Thu 10:25 We&apos;re Going On a Bear Hunt",
-   "Thu 10:55 The Tiger Who Came to Tea",
-   "Thu 11:30 Mog&apos;s Christmas",
-   "Thu 11:55 The Snowman and the Snowdog",
-   "Thu 12:30 The Dog House at Christmas",
-   "Thu 13:30 The Great Christmas Bake Off 2024"
+   "Thu 18:45 Home Alone",
+   "Thu 20:45 New: Festive Pottery Throw Down...",
+   "Thu 22:00 New: 8 Out of 10 Cats Does...",
+   "Thu 23:00 New: The Last Leg of Christmas",
+   "Fri 00:00 Shaun of the Dead",
+   "Fri 01:45 Bill Bailey: Thoughtifier"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Thu 10:35 Gavin and Stacey",
-   "Thu 11:15 Gavin and Stacey",
-   "Thu 11:55 Gavin and Stacey",
-   "Thu 12:30 Gavin and Stacey",
-   "Thu 13:10 Gavin and Stacey",
-   "Thu 13:50 Red Bull Soapbox Race"
+   "Thu 19:00 Gavin and Stacey",
+   "Thu 19:40 Gavin and Stacey",
+   "Thu 20:20 Gavin and Stacey",
+   "Thu 21:00 Gavin and Stacey: A Special Christmas",
+   "Thu 22:25 QI",
+   "Thu 23:00 Have I Got a Bit More News for You"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Thu 09:15 Agatha Raisin",
-   "Thu 11:15 Chicken Run",
-   "Thu 13:00 Paddington",
-   "Thu 15:00 Paddington 2",
-   "Thu 17:00 The Wizard Of Oz",
-   "Thu 19:00 National Lampoon&apos;s Christmas Vacation"
+   "Thu 19:00 National Lampoon&apos;s Christmas Vacation",
+   "Thu 21:00 New: Jason Manford: A Manford...",
+   "Thu 22:30 Olympus Has Fallen",
+   "Fri 00:45 Never Mind The Xmas...",
+   "Fri 01:45 Micky Flanagan: If Ever We Needed It",
+   "Fri 03:00 Rob & Romesh Vs Lapland"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Thu 09:15 Agatha Raisin",
-   "Thu 11:15 Chicken Run",
-   "Thu 13:00 Paddington",
-   "Thu 15:00 Paddington 2",
-   "Thu 17:00 The Wizard Of Oz",
-   "Thu 19:00 National Lampoon&apos;s Christmas Vacation"
+   "Thu 19:00 National Lampoon&apos;s Christmas Vacation",
+   "Thu 21:00 New: Jason Manford: A Manford...",
+   "Thu 22:30 Olympus Has Fallen",
+   "Fri 00:45 Never Mind The Xmas...",
+   "Fri 01:45 Micky Flanagan: If Ever We Needed It",
+   "Fri 03:00 Rob & Romesh Vs Lapland"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Thu 09:15 Agatha Raisin",
-   "Thu 11:15 Chicken Run",
-   "Thu 13:00 Paddington",
-   "Thu 15:00 Paddington 2",
-   "Thu 17:00 The Wizard Of Oz",
-   "Thu 19:00 National Lampoon&apos;s Christmas Vacation"
+   "Thu 19:00 National Lampoon&apos;s Christmas Vacation",
+   "Thu 21:00 New: Jason Manford: A Manford...",
+   "Thu 22:30 Olympus Has Fallen",
+   "Fri 00:45 Never Mind The Xmas...",
+   "Fri 01:45 Micky Flanagan: If Ever We Needed It",
+   "Fri 03:00 Rob & Romesh Vs Lapland"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Thu 10:00 Kirstie&apos;s Handmade Christmas",
-   "Thu 11:00 Chateau DIY at Christmas",
-   "Thu 12:00 A Place in the Sun",
-   "Thu 13:00 A Place in the Sun",
-   "Thu 14:00 A Place in the Sun",
-   "Thu 14:30 A Christmas Carol"
+   "Thu 19:00 Grand Designs: House of the Year",
+   "Thu 20:00 Austrian Train at Christmas",
+   "Thu 21:00 Die Hard",
+   "Thu 23:35 Gogglebox Festive Special",
+   "Fri 01:05 8 Out of 10 Cats Does Countdown...",
+   "Fri 02:05 First Dates at Christmas"
   ]
  },
- "doubleEscaped": 1,
+ "doubleEscaped": 0,
  "counts": {
   "weakMatches": 1225,
   "sharedIds": 0,
