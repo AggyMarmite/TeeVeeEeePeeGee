@@ -1,14 +1,14 @@
 {
- "built": "2026-12-24T19:05",
- "channels": 2433,
- "programmes": 192572,
+ "built": "2026-12-25T01:34",
+ "channels": 2432,
+ "programmes": 207060,
  "noListings": 24,
  "withLogo": 2065,
- "xmlMB": 95.9,
- "gzMB": 13.6,
+ "xmlMB": 102.8,
+ "gzMB": 14.9,
  "bySite": {
   "epgshare01.online": [
-   1514,
+   1515,
    5
   ],
   "sky.com": [
@@ -20,7 +20,7 @@
    0
   ],
   "directv.com": [
-   261,
+   260,
    0
   ],
   "freeview.co.uk": [
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   5,
+   4,
    0
   ],
   "dazn.com": [
@@ -79,23 +79,23 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "Premier Sports 2 HD = Premier.Sports.2.HD.uk",
-     "5USA+1 = 5USA+1.uk",
-     "NDTV 24x7 = NDTV.24x7.uk",
-     "Sky Witness HD = Sky.Witness.HD.uk",
-     "POP Max = POP.Max.uk",
-     "Legend Xtra = Legend.Xtra.uk"
+     "ARY Digital = ARY.Digital.uk",
+     "More Radio Mid Sussex = More.Radio.Mid.Sussex.uk",
+     "PBS America = PBS.America.uk",
+     "Noor TV = Noor.TV.uk",
+     "Disney Jr HD = Disney.Jr.HD.uk",
+     "EWTN Catholic = EWTN.Catholic.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "LifeS = LifeS.us2",
-     "Tastemade Home = Tastemade.Home.us2",
-     "SBS Plus = SBS.Plus.us2",
-     "Vevo Hip-Hop = Vevo.Hip-Hop.us2",
-     "Cinemax Spanish HD = Cinemax.Spanish.HD.us2",
-     "Mexicanal = Mexicanal.us2"
+     "NTN24 = NTN24.us2",
+     "Love Kills = Love.Kills.us2",
+     "NHK 1 HD = NHK.1.HD.us2",
+     "CBS Streaming SD East feed = CBS.Streaming.SD.East.feed.us2",
+     "CHARGE! = CHARGE!.us2",
+     "NBA League Pass 3 HD = NBA.League.Pass.3.HD.us2"
     ]
    },
    "US_LOCALS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 396
+    "programmes": 390
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 104
+    "programmes": 101
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1041
+    "programmes": 1323
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 16189
+    "programmes": 19882
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 93665
+    "programmes": 92827
    },
    "US_SPORTS1": {
     "channels": 22,

@@ -446,7 +446,7 @@
    "src": "virgintvgo.virginmedia.com|en|1496",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#Channel.5.uk"
+    "src": "epgshare01.online|en|UK1#Channel.5.HD.uk"
    }
   },
   "ChargeTV.us": {
@@ -3870,7 +3870,10 @@
   },
   "loc.NBC (WEAU) Eau Claire, WI": {
    "src": "epgshare01.online|en|US_LOCALS1#WEAU-DT.us_locals1",
-   "auto": true
+   "auto": true,
+   "backup": {
+    "src": "epgshare01.online|en|US_LOCALS1#WEAU-LD.us_locals1"
+   }
   },
   "loc.NBC (WECT) Wilmington, NC": {
    "src": "epgshare01.online|en|US_LOCALS1#WECT-DT.us_locals1",
@@ -4391,10 +4394,6 @@
   },
   "name:4K| SKY SPORTS UHD [EVENT]": {
    "src": "sky.com|en|GB#1701"
-  },
-  "name:4K| STINGRAY AMBIANCE CA UHD/4K": {
-   "src": "i.mjh.nz|en|Plex/gb#64305451fc3be5947773c339-62fbf36c1567211fdb82e920",
-   "auto": true
   },
   "name:4K| TNT SPORTS UHD [EVENT]": {
    "src": "tv24.co.uk|en|bt-sport-uhd-4k",
@@ -5168,10 +5167,10 @@
    "auto": true
   },
   "name:TV| ALTITUDE SPORTS ALTERNATE ᴿᴬᵂ": {
-   "src": "directv.com|en|2723937d-fe56-4ebb-bdb2-047118a55418",
+   "src": "directv.com|en|1ae636b8-db56-4dc4-84fa-580443bc9bce",
    "auto": true,
    "backup": {
-    "src": "directv.com|en|abe39072-98ac-490b-92c7-724c21ed66ad"
+    "src": "directv.com|en|2723937d-fe56-4ebb-bdb2-047118a55418"
    }
   },
   "name:TV| ALTITUDE SPORTS ᴿᴬᵂ": {
@@ -5937,10 +5936,11 @@
    }
   },
   "name:TV| ESPN+ 2 ᴿᴬᵂ": {
-   "src": "directv.com|en|20be2ce7-2069-47a6-9965-e45e302e142e",
+   "src": "epgshare01.online|en|US2#ESPN.HD.us2",
+   "offset": 2,
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US2#ESPN.HD.us2",
+    "src": "directv.com|en|2c66bc77-c723-46fb-a602-50730b111b39",
     "offset": 2
    }
   },
@@ -8404,14 +8404,14 @@
    }
   },
   "name:UK-NOWTV| SKY ACTION FHD": {
-   "src": "epgshare01.online|en|UK1#Sky.Action.HD.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Action.uk",
    "auto": true,
    "backup": {
     "src": "sky.com|en|GB#4014"
    }
   },
   "name:UK-NOWTV| SKY ACTION HD": {
-   "src": "epgshare01.online|en|UK1#Sky.Action.HD.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Action.uk",
    "auto": true,
    "backup": {
     "src": "sky.com|en|GB#4014"
@@ -8617,14 +8617,14 @@
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
    }
   },
   "name:UK-NOWTV| SKY SPORTS ACTION HD": {
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
    }
   },
   "name:UK-NOWTV| SKY SPORTS CRICKET FHD": {
@@ -8810,17 +8810,17 @@
    }
   },
   "name:UK-NOWTV| SKYADVENTURE FHD": {
-   "src": "epgshare01.online|en|UK1#Sky.Adventure.uk",
+   "src": "epgshare01.online|en|UK1#SkyAdventureHD.uk",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkyAdventureHD.uk"
+    "src": "epgshare01.online|en|UK1#Sky.Adventure.uk"
    }
   },
   "name:UK-NOWTV| SKYADVENTURE HD": {
-   "src": "epgshare01.online|en|UK1#Sky.Adventure.uk",
+   "src": "epgshare01.online|en|UK1#SkyAdventureHD.uk",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkyAdventureHD.uk"
+    "src": "epgshare01.online|en|UK1#Sky.Adventure.uk"
    }
   },
   "name:UK-NOWTV| SKYANIMATION FHD": {
@@ -10033,7 +10033,7 @@
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
    }
   },
   "name:UK| SKY SPORTS BOX OFFICE HD": {
@@ -11521,7 +11521,7 @@
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
    }
   },
   "SkySportsArena.uk": {
@@ -11914,7 +11914,7 @@
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
    }
   },
   "uk.868 BT Sport 2 HD": {

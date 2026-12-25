@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T19:05",
+ "built": "2026-12-25T01:34",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -905,11 +905,6 @@
  "sharedIds": [],
  "stale": [
   {
-   "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 6,
-   "src": "i.mjh.nz"
-  },
-  {
    "ch": "UK| TALK TV FHD",
    "hoursAhead": 6,
    "src": "i.mjh.nz"
@@ -922,6 +917,11 @@
  ],
  "gaps": [
   {
+   "ch": "US| CBS HD",
+   "hours": 7,
+   "src": "tvinsider.com"
+  },
+  {
    "ch": "UK| CRIME INVESTIGATION +1",
    "hours": 11,
    "src": "sky.com"
@@ -933,7 +933,7 @@
   },
   {
    "ch": "US| PBS HD",
-   "hours": 7,
+   "hours": 8,
    "src": "tvinsider.com"
   }
  ],
@@ -959,14 +959,14 @@
  ],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1470,
+   "+0000": 1471,
    "-0500": 32
   },
   "sky.com": {
    "+0000": 432
   },
   "directv.com": {
-   "+0000": 261
+   "+0000": 260
   },
   "tvinsider.com": {
    "+0000": 29
@@ -980,136 +980,136 @@
   "tvireland.ie": {
    "+0000": 4
   },
-  "i.mjh.nz": {
-   "+0000": 5
-  },
   "player.ee.co.uk": {
    "+0000": 6
   },
   "dazn.com": {
    "+0000": 9
+  },
+  "i.mjh.nz": {
+   "+0000": 4
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Thu 17:50 Paddington in Peru",
-   "Thu 19:30 EastEnders",
-   "Thu 20:00 Celebrity MasterChef",
-   "Thu 21:00 Would I Lie to You?",
-   "Thu 21:30 Celebrity Parlour Games",
-   "Thu 22:00 Miranda"
+   "Fri 01:10 Joins BBC News",
+   "Fri 06:00 Breakfast",
+   "Fri 09:05 Shaun the Sheep",
+   "Fri 09:20 The Gruffalo",
+   "Fri 09:50 Tiddler",
+   "Fri 10:15 Christmas Morning"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Thu 18:25 The Chase Celebrity Special",
-   "Thu 19:25 Royal Carols: Together at Christmas 2026",
-   "Thu 20:30 Emmerdale",
-   "Thu 21:00 Coronation Street",
-   "Thu 21:35 Love Actually",
-   "Fri 00:05 Accidental Tourist"
+   "Fri 01:00 Fred Claus",
+   "Fri 02:50 Unwind with ITV",
+   "Fri 03:40 Chitty Chitty Bang Bang",
+   "Fri 06:00 Royal Carols: Together at Christmas 2026",
+   "Fri 07:00 Good Morning Britain",
+   "Fri 09:00 This Morning"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Thu 19:00 Sky Sports News",
-   "Thu 19:30 Christmas Fantasy Countdown",
-   "Thu 20:00 Sky Sports News",
-   "Thu 21:00 Sky Sports News",
-   "Thu 22:00 Sky Sports News",
-   "Thu 23:00 Sky Sports News"
+   "Fri 00:00 Live: NFL Texans @ Eagles",
+   "Fri 05:15 Sky Sports News",
+   "Fri 06:00 Sky Sports News",
+   "Fri 07:00 Transfer 360: Paul Merson",
+   "Fri 07:30 PL 360: Rafael Benitez&apos;s Facts",
+   "Fri 08:00 Sky Sports Breakfast"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Thu 19:00 Rob & Romesh Vs Darts",
-   "Thu 20:00 WDC Final 2026: Littler v Van Veen",
-   "Thu 21:00 Black Arrows: The Next Generation",
-   "Thu 22:00 The Power & The Glory",
-   "Fri 00:00 World Darts Championship Hlts",
-   "Fri 01:00 World Darts Championship Hlts"
+   "Fri 01:00 World Darts Championship Hlts",
+   "Fri 02:00 World Darts Championship Hlts",
+   "Fri 03:00 World Darts Championship Hlts",
+   "Fri 04:00 World Darts Championship Hlts",
+   "Fri 05:00 World Darts Championship Hlts",
+   "Fri 06:00 World Darts Championship Hlts"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Thu 19:00 NBC News Daily",
-   "Thu 20:00 1st Look",
-   "Thu 20:30 Open House NYC",
-   "Thu 21:00 New York Live",
-   "Thu 21:30 New York Live",
-   "Thu 22:00 News 4 NY at 5"
+   "Fri 01:00 It&apos;s a Wonderful Life",
+   "Fri 04:00 News 4 NY at 11",
+   "Fri 04:34 Christmas Eve Mass",
+   "Fri 06:00 Joy -- Christmas With the Tabernacle Choir",
+   "Fri 06:30 News 4 NY at 11",
+   "Fri 07:05 NBC Nightly News With Tom Llamas"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Thu 19:00 Live: Big Day With Peter Schrager",
-   "Thu 19:30 Live: College Football",
-   "Thu 23:00 Live: SportsCenter",
    "Fri 00:00 Live: College Football",
    "Fri 03:30 Live: SportsCenter",
-   "Fri 04:30 Live: SportsCenter"
+   "Fri 04:30 Live: SportsCenter",
+   "Fri 05:30 Live: SportsCenter Special",
+   "Fri 06:30 SportsCenter",
+   "Fri 07:30 SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Thu 19:00 Live: CNN News Central",
-   "Thu 20:00 Inside Politics With Dana Bash",
-   "Thu 21:00 Live Aid: When Rock &apos;n&apos; Roll Took on the World",
-   "Thu 22:00 Live Aid: When Rock &apos;n&apos; Roll Took on the World",
-   "Thu 23:00 Live Aid: When Rock &apos;n&apos; Roll Took on the World",
-   "Fri 00:00 Luther: Never Too Much"
+   "Fri 00:00 Luther: Never Too Much",
+   "Fri 02:00 The Eighties",
+   "Fri 03:00 The Eighties",
+   "Fri 05:00 Decades In Sports",
+   "Fri 06:00 The Movies",
+   "Fri 08:00 The Story of Late Night"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Thu 19:00 KTLA 5 Morning News at 11",
-   "Thu 20:00 KTLA 5 News at Noon",
-   "Thu 21:00 KTLA 5 News at 1",
-   "Thu 22:00 Off the Clock",
-   "Thu 23:00 KTLA 5 News at 3",
-   "Fri 00:00 Worlds Funniest Animals: Christmas Special"
+   "Fri 01:00 The Top 12 Greatest Christmas Movies of All Time",
+   "Fri 02:00 The KTLA Yule Log",
+   "Fri 04:00 The 94th Annual Hollywood Christmas Parade",
+   "Fri 06:00 KTLA 5 News at 10",
+   "Fri 06:45 KTLA 5 Sports Final",
+   "Fri 07:00 KTLA 5 News at 11"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Thu 18:45 Home Alone",
-   "Thu 20:45 New: Festive Pottery Throw Down...",
-   "Thu 22:00 New: 8 Out of 10 Cats Does...",
-   "Thu 23:00 New: The Last Leg of Christmas",
    "Fri 00:00 Shaun of the Dead",
-   "Fri 01:45 Bill Bailey: Thoughtifier"
+   "Fri 01:45 Bill Bailey: Thoughtifier",
+   "Fri 02:40 Celebrity Gogglebox",
+   "Fri 03:35 Ramsay&apos;s 24 Hours to Hell and Back",
+   "Fri 04:25 Alpine Hotel at Christmas",
+   "Fri 05:15 A Very British Hotel at Christmas"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Thu 19:00 Gavin and Stacey",
-   "Thu 19:40 Gavin and Stacey",
-   "Thu 20:20 Gavin and Stacey",
-   "Thu 21:00 Gavin and Stacey: A Special Christmas",
-   "Thu 22:25 QI",
-   "Thu 23:00 Have I Got a Bit More News for You"
+   "Fri 01:20 Mock the Week Christmas Special 2020",
+   "Fri 02:00 Mock the Week",
+   "Fri 02:40 Would I Lie To You?",
+   "Fri 03:30 Gavin and Stacey: A Special Christmas",
+   "Fri 05:00 Teleshopping",
+   "Fri 07:00 Teleshopping"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Thu 19:00 National Lampoon&apos;s Christmas Vacation",
-   "Thu 21:00 New: Jason Manford: A Manford...",
-   "Thu 22:30 Olympus Has Fallen",
    "Fri 00:45 Never Mind The Xmas...",
    "Fri 01:45 Micky Flanagan: If Ever We Needed It",
-   "Fri 03:00 Rob & Romesh Vs Lapland"
+   "Fri 03:00 Rob & Romesh Vs Lapland",
+   "Fri 04:00 Starstruck",
+   "Fri 04:30 Starstruck",
+   "Fri 05:00 Christmas At The Movies"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Thu 19:00 National Lampoon&apos;s Christmas Vacation",
-   "Thu 21:00 New: Jason Manford: A Manford...",
-   "Thu 22:30 Olympus Has Fallen",
    "Fri 00:45 Never Mind The Xmas...",
    "Fri 01:45 Micky Flanagan: If Ever We Needed It",
-   "Fri 03:00 Rob & Romesh Vs Lapland"
+   "Fri 03:00 Rob & Romesh Vs Lapland",
+   "Fri 04:00 Starstruck",
+   "Fri 04:30 Starstruck",
+   "Fri 05:00 Christmas At The Movies"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Thu 19:00 National Lampoon&apos;s Christmas Vacation",
-   "Thu 21:00 New: Jason Manford: A Manford...",
-   "Thu 22:30 Olympus Has Fallen",
    "Fri 00:45 Never Mind The Xmas...",
    "Fri 01:45 Micky Flanagan: If Ever We Needed It",
-   "Fri 03:00 Rob & Romesh Vs Lapland"
+   "Fri 03:00 Rob & Romesh Vs Lapland",
+   "Fri 04:00 Starstruck",
+   "Fri 04:30 Starstruck",
+   "Fri 05:00 Christmas At The Movies"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Thu 19:00 Grand Designs: House of the Year",
-   "Thu 20:00 Austrian Train at Christmas",
-   "Thu 21:00 Die Hard",
-   "Thu 23:35 Gogglebox Festive Special",
    "Fri 01:05 8 Out of 10 Cats Does Countdown...",
-   "Fri 02:05 First Dates at Christmas"
+   "Fri 02:05 First Dates at Christmas",
+   "Fri 03:05 Celebrity Gogglebox",
+   "Fri 04:05 The Dog House at Christmas",
+   "Fri 05:00 Teleshopping",
+   "Fri 06:00 Teleshopping"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1225,
+  "weakMatches": 1224,
   "sharedIds": 0,
-  "stale": 3,
-  "gaps": 3,
+  "stale": 2,
+  "gaps": 4,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 1
