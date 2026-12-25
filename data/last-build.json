@@ -1,10 +1,10 @@
 {
- "built": "2026-12-25T10:59",
+ "built": "2026-12-25T18:57",
  "channels": 2433,
- "programmes": 191396,
+ "programmes": 189780,
  "noListings": 24,
  "withLogo": 2065,
- "xmlMB": 95.1,
+ "xmlMB": 94.7,
  "gzMB": 13.8,
  "bySite": {
   "epgshare01.online": [
@@ -101,12 +101,12 @@
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "KWDK-DT = KWDK-DT.us_locals1",
-     "K40MV-D = K40MV-D.us_locals1",
-     "K41IW-D = K41IW-D.us_locals1",
-     "WUSV-LD = WUSV-LD.us_locals1",
-     "WNPI-DT = WNPI-DT.us_locals1",
-     "K31GK-D = K31GK-D.us_locals1"
+     "Beach TV (WDES-CD) Destin, FL = Beach.TV.(WDES-CD).Destin,.FL.us_locals1",
+     "WMTJ-DT = WMTJ-DT.us_locals1",
+     "K10KR-D = K10KR-D.us_locals1",
+     "K14MUD-2 = K14MUD-2.us_locals1",
+     "WXCW-DT = WXCW-DT.us_locals1",
+     "K26EM-D = K26EM-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 384
+    "programmes": 391
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 103
+    "programmes": 109
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1175
+    "programmes": 1030
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 18639
+    "programmes": 16512
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 85295
+    "programmes": 90402
    },
    "US_SPORTS1": {
     "channels": 22,

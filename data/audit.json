@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T10:59",
+ "built": "2026-12-25T18:57",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -135,7 +135,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -189,7 +189,7 @@
   },
   {
    "ch": "US| ABC 10 WICHITA KS (KAKE)",
-   "src": "KAKE-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KAKE-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -477,7 +477,7 @@
   },
   {
    "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -537,7 +537,7 @@
   },
   {
    "ch": "US| ABC 18 BUTTE MT (KWYB)",
-   "src": "KWYB-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KWYB-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -609,7 +609,7 @@
   },
   {
    "ch": "US| ABC 7 (KRCR) CHICO/REDDING",
-   "src": "KRCR-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KRCR-DT · epgshare01.online US_LOCALS1 US",
    "score": 85,
    "auto": true
   },
@@ -657,7 +657,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
+   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -906,17 +906,17 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 14,
+   "hoursAhead": 6,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 6,
+   "hoursAhead": 5,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 6,
+   "hoursAhead": 5,
    "src": "i.mjh.nz"
   }
  ],
@@ -969,8 +969,8 @@
  ],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1470,
-   "-0500": 32
+   "+0000": 1471,
+   "-0500": 31
   },
   "sky.com": {
    "+0000": 432
@@ -1002,116 +1002,116 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Fri 10:15 Christmas Morning",
-   "Fri 11:15 Robin Robin",
-   "Fri 11:45 The Wild Robot",
-   "Fri 13:20 Kung Fu Panda 4",
-   "Fri 14:45 BBC News at One",
-   "Fri 15:00 The King"
+   "Fri 18:40 Michael McIntyre&apos;s The Wheel",
+   "Fri 19:40 EastEnders",
+   "Fri 20:10 Call the Midwife: Sisters in Arms",
+   "Fri 21:10 Amandaland",
+   "Fri 22:10 EastEnders",
+   "Fri 22:50 BBC News at Ten"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Fri 09:00 This Morning",
-   "Fri 11:00 Loose Women",
-   "Fri 12:00 James Martin&apos;s Saturday Morning",
-   "Fri 14:00 Ainsley&apos;s Festive Flavours 2026",
-   "Fri 15:00 HM The King (2026)",
-   "Fri 15:10 Harry Potter and the Philosopher&apos;s Stone"
+   "Fri 18:10 Bullseye",
+   "Fri 19:10 Emmerdale",
+   "Fri 19:40 Coronation Street",
+   "Fri 20:10 The 1% Club",
+   "Fri 21:10 Romesh Ranganathan&apos;s Parents&apos; Evening",
+   "Fri 22:10 It&apos;ll Be Alright on the Night"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Fri 10:30 Transfer 360: Paul Merson",
-   "Fri 11:00 Sky Sports News",
-   "Fri 11:30 PL 360: Rafael Benitez&apos;s Facts",
-   "Fri 12:00 Sunday Supplement Xmas Special",
-   "Fri 13:00 Sky Sports News",
-   "Fri 13:30 PL 360: Rafael Benitez&apos;s Facts"
+   "Fri 17:00 Live NBA: Spurs @ Knicks",
+   "Fri 19:30 Live NBA: Heat @ Celtics",
+   "Fri 22:00 Live NBA: 76ers @ Lakers",
+   "Sat 00:30 Sky Sports News",
+   "Sat 01:00 49 Hours 2026",
+   "Sat 01:15 Live NFL Rams @ Seahawks"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Fri 10:00 World Darts Championship Hlts",
-   "Fri 11:00 World Darts Championship Hlts",
-   "Fri 12:00 World Darts Championship Hlts",
-   "Fri 13:00 World Darts Championship Hlts",
-   "Fri 14:00 World Darts Championship Hlts",
-   "Fri 15:00 World Darts Championship Hlts"
+   "Fri 18:00 The Power & The Glory",
+   "Fri 20:00 Game Of Throws: Inside Darts",
+   "Fri 21:00 Game Of Throws: Inside Darts",
+   "Fri 22:00 Game Of Throws: Inside Darts",
+   "Fri 23:00 A Little Bit of Fry and Waddell",
+   "Sat 00:00 World Darts Championship Hlts"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Fri 10:00 What an Incredible Life",
-   "Fri 11:00 New York Live",
-   "Fri 11:30 New York Live",
-   "Fri 12:00 Today",
-   "Fri 14:00 Today 3rd Hour",
-   "Fri 15:00 Today With Jenna & Sheinelle"
+   "Fri 18:00 Dateline",
+   "Fri 19:00 NBC News Daily",
+   "Fri 20:00 George to the Rescue",
+   "Fri 20:30 George to the Rescue",
+   "Fri 21:00 George to the Rescue",
+   "Fri 21:30 Open House NYC"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Fri 10:00 College Football",
-   "Fri 12:00 SportsCenter",
-   "Fri 13:00 Live: Get Up",
-   "Fri 15:00 Live: First Take",
-   "Fri 16:00 Live: NBA Tip-Off",
-   "Fri 17:00 Live: NBA Basketball"
+   "Fri 17:00 Live: NBA Basketball",
+   "Fri 19:30 Live: NBA Basketball",
+   "Fri 22:00 Live: NBA Basketball",
+   "Sat 00:30 Live: Inside the NBA",
+   "Sat 01:00 Live: NBA Basketball",
+   "Sat 03:30 Live: NBA Basketball"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Fri 10:00 10 Years of New Year&apos;s Eve Live",
-   "Fri 11:00 Live: CNN News Central",
-   "Fri 12:00 Live: CNN News Central",
-   "Fri 13:00 Live: CNN News Central",
-   "Fri 14:00 Live: The Situation Room",
-   "Fri 15:00 Live: The Situation Room"
+   "Fri 18:00 Live: CNN News Central",
+   "Fri 19:00 Live: CNN News Central",
+   "Fri 20:00 Inside Politics With Dana Bash",
+   "Fri 21:00 Dolly Parton: The Songs That Shaped Us",
+   "Fri 22:00 History of the Sitcom",
+   "Fri 23:00 History of the Sitcom"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Fri 10:35 Trivial Pursuit",
-   "Fri 11:05 Police 24/7",
-   "Fri 11:30 Judy Justice",
-   "Fri 12:00 The KTLA Yule Log",
    "Fri 14:00 The KTLA Yule Log",
-   "Fri 20:00 Holiday Lights Spectacular"
+   "Fri 20:00 Holiday Lights Spectacular",
+   "Fri 21:00 Cooking With Jessica Holmes",
+   "Fri 21:30 Cooking With Jessica Holmes",
+   "Fri 22:00 Off the Clock",
+   "Fri 23:00 The 94th Annual Hollywood Christmas Parade"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Fri 10:00 The Simpsons Movie",
-   "Fri 11:45 Arthur Christmas",
-   "Fri 13:40 The Lion King",
-   "Fri 15:55 Channel 4&apos;s Alternative...",
-   "Fri 16:05 Channel 4 News",
-   "Fri 16:10 Miracle on 34th Street"
+   "Fri 18:25 Home Alone 2: Lost in New York",
+   "Fri 20:40 New: Mog&apos;s Bad Thing",
+   "Fri 21:10 New: The Great Christmas Bake...",
+   "Fri 22:25 New: Gogglebox 2026",
+   "Sat 00:25 Hot Fuzz",
+   "Sat 02:40 Brassed Off"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Fri 10:20 Top Gear",
-   "Fri 12:00 Top Gear: Burma Special",
-   "Fri 14:40 Mortimer & Whitehouse: Gone Christmas Fishing",
-   "Fri 16:00 Mortimer & Whitehouse: Gone Christmas Fishing",
    "Fri 17:20 Top Gear: Bolivia Special",
-   "Fri 19:00 Top Gear"
+   "Fri 19:00 Top Gear",
+   "Fri 20:40 Mortimer & Whitehouse: Gone Fishing",
+   "Fri 22:00 QI XL",
+   "Fri 23:00 Have I Got a Bit More News for You",
+   "Sat 00:00 Would I Lie To You?"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Fri 09:15 Babe",
-   "Fri 11:05 Pip and Posy&apos;s Christmas...",
-   "Fri 11:30 Bad Tidings",
-   "Fri 13:00 A Boy Called Christmas",
-   "Fri 15:00 The King&apos;s Christmas Broadcast",
-   "Fri 15:15 The Simpsons Xmas"
+   "Fri 18:10 Jumanji",
+   "Fri 20:10 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
+   "Fri 21:10 Notting Hill",
+   "Fri 23:40 Planes, Trains and Automobiles",
+   "Sat 01:40 Rob Beckett: Giraffe",
+   "Sat 03:25 Never Mind The Xmas..."
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Fri 09:15 Babe",
-   "Fri 11:05 Pip and Posy&apos;s Christmas...",
-   "Fri 11:30 Bad Tidings",
-   "Fri 13:00 A Boy Called Christmas",
-   "Fri 15:00 The King&apos;s Christmas Broadcast",
-   "Fri 15:15 The Simpsons Xmas"
+   "Fri 18:10 Jumanji",
+   "Fri 20:10 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
+   "Fri 21:10 Notting Hill",
+   "Fri 23:40 Planes, Trains and Automobiles",
+   "Sat 01:40 Rob Beckett: Giraffe",
+   "Sat 03:25 Never Mind The Xmas..."
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Fri 09:15 Babe",
-   "Fri 11:05 Pip and Posy&apos;s Christmas...",
-   "Fri 11:30 Bad Tidings",
-   "Fri 13:00 A Boy Called Christmas",
-   "Fri 15:00 The King&apos;s Christmas Broadcast",
-   "Fri 15:15 The Simpsons Xmas"
+   "Fri 18:10 Jumanji",
+   "Fri 20:10 The Dyers&apos; Caravan Park: A Merry Elfin&apos; Christmas",
+   "Fri 21:10 Notting Hill",
+   "Fri 23:40 Planes, Trains and Automobiles",
+   "Sat 01:40 Rob Beckett: Giraffe",
+   "Sat 03:25 Never Mind The Xmas..."
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Fri 10:20 Jimmy Doherty&apos;s Big Bear Christmas",
-   "Fri 11:20 A Place in the Sun",
-   "Fri 12:20 A Place in the Sun",
-   "Fri 13:20 A Place in the Sun",
-   "Fri 14:20 A Place in the Sun",
-   "Fri 15:20 Home Alone"
+   "Fri 17:15 How the Grinch Stole Christmas",
+   "Fri 19:15 Deck the Halls",
+   "Fri 21:00 Die Hard 2",
+   "Fri 23:30 8 Out of 10 Cats Does Countdown...",
+   "Sat 00:30 Gogglebox 2026",
+   "Sat 02:30 Happiest Season"
   ]
  },
  "doubleEscaped": 0,
