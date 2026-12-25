@@ -4395,6 +4395,10 @@
   "name:4K| SKY SPORTS UHD [EVENT]": {
    "src": "sky.com|en|GB#1701"
   },
+  "name:4K| STINGRAY AMBIANCE CA UHD/4K": {
+   "src": "i.mjh.nz|en|Plex/gb#64305451fc3be5947773c339-62fbf36c1567211fdb82e920",
+   "auto": true
+  },
   "name:4K| TNT SPORTS UHD [EVENT]": {
    "src": "tv24.co.uk|en|bt-sport-uhd-4k",
    "backup": {
@@ -5936,11 +5940,10 @@
    }
   },
   "name:TV| ESPN+ 2 ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US2#ESPN.HD.us2",
-   "offset": 2,
+   "src": "directv.com|en|20be2ce7-2069-47a6-9965-e45e302e142e",
    "auto": true,
    "backup": {
-    "src": "directv.com|en|2c66bc77-c723-46fb-a602-50730b111b39",
+    "src": "epgshare01.online|en|US2#ESPN.HD.us2",
     "offset": 2
    }
   },

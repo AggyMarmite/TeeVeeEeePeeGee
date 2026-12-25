@@ -1,14 +1,14 @@
 {
- "built": "2026-12-25T01:34",
- "channels": 2432,
- "programmes": 207060,
+ "built": "2026-12-25T10:59",
+ "channels": 2433,
+ "programmes": 191396,
  "noListings": 24,
  "withLogo": 2065,
- "xmlMB": 102.8,
- "gzMB": 14.9,
+ "xmlMB": 95.1,
+ "gzMB": 13.8,
  "bySite": {
   "epgshare01.online": [
-   1515,
+   1514,
    5
   ],
   "sky.com": [
@@ -20,7 +20,7 @@
    0
   ],
   "directv.com": [
-   260,
+   261,
    0
   ],
   "freeview.co.uk": [
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   4,
+   5,
    0
   ],
   "dazn.com": [
@@ -57,12 +57,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "Citytv Calgary HD = Citytv.Calgary.HD.ca2",
-     "CBC St. John’s = CBC.St..John’s.ca2",
-     "NBA TV Canada HD = NBA.TV.Canada.HD.ca2",
-     "Cable News Network = Cable.News.Network.ca2",
-     "EMCI TV = emcitv.fr.ca2",
-     "Cottage Life = Cottage.Life.ca2"
+     "CBFT Montréal = CBFT.Montréal.ca2",
+     "NHLVU (Static) = NHLVU.(Static).ca2",
+     "NFL Sunday Ticket NFL18 (HDTV) = NFL.Sunday.Ticket.NFL18.(HDTV).ca2",
+     "Stingray Flashback ’70s = Stingray.Flashback.’70s.ca2",
+     "Stingray Kids’ Stuff = Stingray.Kids’.Stuff.ca2",
+     "History = History.ca2"
     ]
    },
    "IE1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 390
+    "programmes": 384
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 101
+    "programmes": 103
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1323
+    "programmes": 1175
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 19882
+    "programmes": 18639
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 92827
+    "programmes": 85295
    },
    "US_SPORTS1": {
     "channels": 22,
