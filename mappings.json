@@ -4395,10 +4395,6 @@
   "name:4K| SKY SPORTS UHD [EVENT]": {
    "src": "sky.com|en|GB#1701"
   },
-  "name:4K| STINGRAY AMBIANCE CA UHD/4K": {
-   "src": "i.mjh.nz|en|Plex/gb#64305451fc3be5947773c339-62fbf36c1567211fdb82e920",
-   "auto": true
-  },
   "name:4K| TNT SPORTS UHD [EVENT]": {
    "src": "tv24.co.uk|en|bt-sport-uhd-4k",
    "backup": {
@@ -7800,7 +7796,7 @@
    }
   },
   "name:TV| VICE ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US2#Vice.HD.us2",
+   "src": "epgshare01.online|en|US2#Vice.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|01a62748-de51-4c3d-b4ad-1167e6983492"
@@ -8407,14 +8403,14 @@
    }
   },
   "name:UK-NOWTV| SKY ACTION FHD": {
-   "src": "epgshare01.online|en|UK1#Sky.Action.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Action.HD.uk",
    "auto": true,
    "backup": {
     "src": "sky.com|en|GB#4014"
    }
   },
   "name:UK-NOWTV| SKY ACTION HD": {
-   "src": "epgshare01.online|en|UK1#Sky.Action.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Action.HD.uk",
    "auto": true,
    "backup": {
     "src": "sky.com|en|GB#4014"
@@ -9984,7 +9980,7 @@
    }
   },
   "name:UK| SKY PREMIERE +1": {
-   "src": "epgshare01.online|en|UK1#Sky.Premiere.uk",
+   "src": "epgshare01.online|en|UK1#SkyPremiereHD.uk",
    "offset": 1,
    "auto": true,
    "backup": {
@@ -11804,7 +11800,7 @@
    "src": "sky.com|en|GB#5237",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#TRT.World.uk"
+    "src": "epgshare01.online|en|UK1#TRT.World.HD.uk"
    }
   },
   "TrueCrime.uk": {
@@ -12532,7 +12528,7 @@
    }
   },
   "ViceOnTV.us": {
-   "src": "epgshare01.online|en|US2#Vice.HD.us2",
+   "src": "epgshare01.online|en|US2#Vice.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|01a62748-de51-4c3d-b4ad-1167e6983492"

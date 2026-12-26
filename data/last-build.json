@@ -1,11 +1,11 @@
 {
- "built": "2026-12-25T18:57",
- "channels": 2433,
- "programmes": 189780,
+ "built": "2026-12-26T01:30",
+ "channels": 2432,
+ "programmes": 209404,
  "noListings": 24,
- "withLogo": 2065,
- "xmlMB": 94.7,
- "gzMB": 13.8,
+ "withLogo": 2062,
+ "xmlMB": 104,
+ "gzMB": 15.2,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   5,
+   4,
    0
   ],
   "dazn.com": [
@@ -79,23 +79,23 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "ARY Digital = ARY.Digital.uk",
-     "More Radio Mid Sussex = More.Radio.Mid.Sussex.uk",
-     "PBS America = PBS.America.uk",
-     "Noor TV = Noor.TV.uk",
-     "Disney Jr HD = Disney.Jr.HD.uk",
-     "EWTN Catholic = EWTN.Catholic.uk"
+     "BBCScotlandHD = BBCScotlandHD.uk",
+     "Cartoonito = Cartoonito.uk",
+     "GINXeSportsTV = GINXeSportsTV.uk",
+     "ITV3 HD = ITV3.HD.uk",
+     "Gems TV = Gems.TV.uk",
+     "B4U Music = B4U.Music.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "NTN24 = NTN24.us2",
-     "Love Kills = Love.Kills.us2",
-     "NHK 1 HD = NHK.1.HD.us2",
-     "CBS Streaming SD East feed = CBS.Streaming.SD.East.feed.us2",
-     "CHARGE! = CHARGE!.us2",
-     "NBA League Pass 3 HD = NBA.League.Pass.3.HD.us2"
+     "Cinevault Classics = Cinevault.Classics.us2",
+     "Hallmark Channel HD = Hallmark.Channel.HD.us2",
+     "88 Films = 88.Films.us2",
+     "Baby TV US = Baby.TV.US.us2",
+     "GEMS = GEMS.us2",
+     "Bloomberg Business Television = Bloomberg.Business.Television.us2"
     ]
    },
    "US_LOCALS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 391
+    "programmes": 392
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 109
+    "programmes": 106
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1030
+    "programmes": 1310
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 16512
+    "programmes": 20122
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 90402
+    "programmes": 92964
    },
    "US_SPORTS1": {
     "channels": 22,
