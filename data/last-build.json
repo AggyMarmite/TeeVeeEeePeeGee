@@ -1,11 +1,11 @@
 {
- "built": "2026-12-26T01:30",
- "channels": 2432,
- "programmes": 209404,
+ "built": "2026-12-26T10:29",
+ "channels": 2433,
+ "programmes": 195491,
  "noListings": 24,
- "withLogo": 2062,
- "xmlMB": 104,
- "gzMB": 15.2,
+ "withLogo": 2063,
+ "xmlMB": 97,
+ "gzMB": 14.1,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   4,
+   5,
    0
   ],
   "dazn.com": [
@@ -57,12 +57,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "CBFT Montréal = CBFT.Montréal.ca2",
-     "NHLVU (Static) = NHLVU.(Static).ca2",
-     "NFL Sunday Ticket NFL18 (HDTV) = NFL.Sunday.Ticket.NFL18.(HDTV).ca2",
-     "Stingray Flashback ’70s = Stingray.Flashback.’70s.ca2",
-     "Stingray Kids’ Stuff = Stingray.Kids’.Stuff.ca2",
-     "History = History.ca2"
+     "CNN International = CNN.International.ca2",
+     "TV5 (La Télévision Internationale) = TV5.(La.Télévision.Internationale).ca2",
+     "GAME 14 = GAME.14.ca2",
+     "CTV Vancouver HD = CTV.Vancouver.HD.ca2",
+     "MLB Extra Innings HD 12 = MLB.Extra.Innings.HD.12.ca2",
+     "TSN 2 HD = TSN.2.HD.ca2"
     ]
    },
    "IE1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 392
+    "programmes": 391
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 106
+    "programmes": 107
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1310
+    "programmes": 1183
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 20122
+    "programmes": 19150
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 92964
+    "programmes": 87568
    },
    "US_SPORTS1": {
     "channels": 22,

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T01:30",
+ "built": "2026-12-26T10:29",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -905,13 +905,18 @@
  "sharedIds": [],
  "stale": [
   {
+   "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
+   "hoursAhead": 15,
+   "src": "i.mjh.nz"
+  },
+  {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 8,
+   "hoursAhead": 6,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 8,
+   "hoursAhead": 6,
    "src": "i.mjh.nz"
   }
  ],
@@ -920,11 +925,6 @@
    "ch": "US| CBS HD",
    "hours": 7,
    "src": "tvinsider.com"
-  },
-  {
-   "ch": "UK| CRIME INVESTIGATION +1",
-   "hours": 11,
-   "src": "sky.com"
   },
   {
    "ch": "UK| UFC HD",
@@ -985,136 +985,136 @@
   "tvireland.ie": {
    "+0000": 4
   },
+  "i.mjh.nz": {
+   "+0000": 5
+  },
   "player.ee.co.uk": {
    "+0000": 6
   },
   "dazn.com": {
    "+0000": 9
-  },
-  "i.mjh.nz": {
-   "+0000": 4
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sat 01:30 Weather for the Week Ahead",
-   "Sat 01:35 Joins BBC News",
-   "Sat 06:00 Breakfast",
-   "Sat 09:40 The Farmer&apos;s Llamas",
    "Sat 10:10 The Gruffalo&apos;s Child",
-   "Sat 10:35 Paddington 2"
+   "Sat 10:35 Paddington 2",
+   "Sat 12:15 Celebrity MasterChef",
+   "Sat 13:15 BBC Weekend News",
+   "Sat 13:25 The Scarecrows&apos; Wedding",
+   "Sat 13:55 Puss in Boots: The Last Wish"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sat 00:05 Red One",
-   "Sat 02:10 The Royal Variety Performance 2026",
-   "Sat 04:25 The Polar Express",
-   "Sat 06:00 James Martin&apos;s French Adventure",
-   "Sat 06:30 Harry Potter and the Philosopher&apos;s Stone",
-   "Sat 09:25 ITV News"
+   "Sat 09:30 ITV Racing: The Opening Show",
+   "Sat 10:30 James Martin&apos;s Saturday Morning",
+   "Sat 12:30 ITV News",
+   "Sat 12:45 ITV Racing: Live from Kempton",
+   "Sat 15:30 ITV News",
+   "Sat 15:35 Harry Potter and the Chamber of Secrets"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sat 01:15 Live NFL Rams @ Seahawks",
-   "Sat 05:15 Sky Sports News",
-   "Sat 06:00 Sky Sports News",
    "Sat 07:00 Live 2nd Test Day1: SA v ENG",
    "Sat 12:00 Live EFL:Sheff Utd v Middlesbrough",
-   "Sat 14:45 WHOOP Soccer Saturday Build Up"
+   "Sat 14:45 WHOOP Soccer Saturday Build Up",
+   "Sat 15:00 WHOOP Soccer Saturday Live Scores",
+   "Sat 17:00 Live SNF: Hull City v Liverpool",
+   "Sat 19:45 Live SNF: Newcastle v Man City"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sat 01:00 World Darts Championship Hlts",
-   "Sat 02:00 World Darts Championship Hlts",
-   "Sat 03:00 World Darts Championship Hlts",
-   "Sat 04:00 World Darts Championship Hlts",
-   "Sat 05:00 World Darts Championship Hlts",
-   "Sat 06:00 World Darts Championship Hlts"
+   "Sat 10:00 World Darts Championship Hlts",
+   "Sat 11:00 World Darts Championship Hlts",
+   "Sat 12:00 World Darts Championship Hlts",
+   "Sat 13:00 World Darts Championship Hlts",
+   "Sat 14:00 World Darts Championship Hlts",
+   "Sat 15:00 World Darts Championship Hlts"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sat 01:30 How the Grinch Stole Christmas",
-   "Sat 04:00 News 4 NY at 11",
-   "Sat 04:34 The Tonight Show Starring Jimmy Fallon",
-   "Sat 05:35 Late Night With Seth Meyers",
-   "Sat 06:34 News 4 NY at 11",
-   "Sat 07:09 NBC Nightly News With Tom Llamas"
+   "Sat 10:00 1st Look",
+   "Sat 10:30 Open House Outrageous",
+   "Sat 11:00 Saturday Today in New York",
+   "Sat 12:00 Saturday Today",
+   "Sat 13:30 Saturday Today in New York",
+   "Sat 14:00 Saturday Today in New York"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sat 01:00 Live: NBA Basketball",
-   "Sat 03:30 Live: NBA Basketball",
-   "Sat 06:00 Live: SportsCenter",
-   "Sat 07:00 Live: SportsCenter",
-   "Sat 08:00 SportsCenter",
-   "Sat 09:00 NBA Basketball"
+   "Sat 09:00 NBA Basketball",
+   "Sat 11:00 SportsCenter",
+   "Sat 12:00 Live: SportsCenter",
+   "Sat 13:00 Live: SportsCenter",
+   "Sat 14:00 Live: SportsCenter",
+   "Sat 15:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sat 01:00 I&apos;m Chevy Chase and You&apos;re Not",
-   "Sat 03:00 Anthony Bourdain: Parts Unknown",
-   "Sat 04:00 Anthony Bourdain: Parts Unknown",
-   "Sat 05:00 Anthony Bourdain: Parts Unknown",
-   "Sat 06:00 Anthony Bourdain: Parts Unknown",
-   "Sat 07:00 Anthony Bourdain: Parts Unknown"
+   "Sat 10:00 CNN Newsroom Live",
+   "Sat 11:00 CNN This Morning Weekend",
+   "Sat 12:00 CNN This Morning Weekend",
+   "Sat 13:00 First of All With Victor Blackwell",
+   "Sat 14:00 Live: Smerconish",
+   "Sat 15:00 CNN Table for Five"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sat 01:30 Friends",
-   "Sat 02:00 Friends",
-   "Sat 02:30 Friends",
-   "Sat 03:00 Friends",
-   "Sat 03:30 L.A. Unscripted",
-   "Sat 04:00 Best Christmas Movies Ever!"
+   "Sat 10:05 Scrabble",
+   "Sat 10:35 Trivial Pursuit",
+   "Sat 11:01 The Aging Brain",
+   "Sat 11:31 Paid Programming",
+   "Sat 12:00 American Trends & Lifestyle",
+   "Sat 12:30 Popstar! Today"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sat 00:25 Hot Fuzz",
-   "Sat 02:40 Brassed Off",
-   "Sat 04:30 The Last Leg of Christmas",
-   "Sat 05:25 Channel 4&apos;s Alternative...",
-   "Sat 05:35 Mog&apos;s Bad Thing",
-   "Sat 06:00 Father Christmas"
+   "Sat 10:00 The Snowman",
+   "Sat 10:35 Flow",
+   "Sat 12:20 Mog&apos;s Bad Thing",
+   "Sat 12:55 Hook",
+   "Sat 15:40 Home Alone 3",
+   "Sat 17:40 Channel 4 News"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Sat 01:20 Mock the Week Christmas Special 2021",
-   "Sat 02:00 Mock the Week",
-   "Sat 02:40 Would I Lie To You?",
-   "Sat 03:30 QI XL",
-   "Sat 04:20 Eddie Eats Christmas",
-   "Sat 05:00 Teleshopping"
+   "Sat 09:00 Top Gear: Bolivia Special",
+   "Sat 10:45 Top Gear",
+   "Sat 12:25 Top Gear: Africa Special",
+   "Sat 15:00 Mortimer & Whitehouse: Gone Fishing",
+   "Sat 16:20 Mortimer & Whitehouse: Gone Fishing",
+   "Sat 17:00 Mortimer & Whitehouse: Gone Fishing"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Fri 23:40 Planes, Trains and Automobiles",
-   "Sat 01:40 Rob Beckett: Giraffe",
-   "Sat 03:25 Never Mind The Xmas...",
-   "Sat 04:25 Christmas At The Movies",
-   "Sat 05:25 Monkey Life",
-   "Sat 06:00 David Attenborough&apos;s Bachelor King"
+   "Sat 10:10 The Simpsons",
+   "Sat 10:35 The Simpsons Xmas",
+   "Sat 11:00 Paddington",
+   "Sat 13:00 Paddington 2",
+   "Sat 15:00 WHOOP Soccer Saturday Live Scores",
+   "Sat 17:00 Shrek"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Fri 23:40 Planes, Trains and Automobiles",
-   "Sat 01:40 Rob Beckett: Giraffe",
-   "Sat 03:25 Never Mind The Xmas...",
-   "Sat 04:25 Christmas At The Movies",
-   "Sat 05:25 Monkey Life",
-   "Sat 06:00 David Attenborough&apos;s Bachelor King"
+   "Sat 10:10 The Simpsons",
+   "Sat 10:35 The Simpsons Xmas",
+   "Sat 11:00 Paddington",
+   "Sat 13:00 Paddington 2",
+   "Sat 15:00 WHOOP Soccer Saturday Live Scores",
+   "Sat 17:00 Shrek"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Fri 23:40 Planes, Trains and Automobiles",
-   "Sat 01:40 Rob Beckett: Giraffe",
-   "Sat 03:25 Never Mind The Xmas...",
-   "Sat 04:25 Christmas At The Movies",
-   "Sat 05:25 Monkey Life",
-   "Sat 06:00 David Attenborough&apos;s Bachelor King"
+   "Sat 10:10 The Simpsons",
+   "Sat 10:35 The Simpsons Xmas",
+   "Sat 11:00 Paddington",
+   "Sat 13:00 Paddington 2",
+   "Sat 15:00 WHOOP Soccer Saturday Live Scores",
+   "Sat 17:00 Shrek"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Sat 00:30 Gogglebox 2026",
-   "Sat 02:30 Happiest Season",
-   "Sat 04:25 The Snowman",
-   "Sat 04:55 Teleshopping",
-   "Sat 06:00 Teleshopping",
-   "Sat 09:00 A Place in the Sun"
+   "Sat 10:00 A Place in the Sun",
+   "Sat 10:55 Come Dine with Me",
+   "Sat 11:25 Come Dine with Me",
+   "Sat 11:55 Come Dine with Me",
+   "Sat 12:25 Come Dine with Me",
+   "Sat 12:55 Come Dine with Me"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1224,
+  "weakMatches": 1225,
   "sharedIds": 0,
-  "stale": 2,
-  "gaps": 5,
+  "stale": 3,
+  "gaps": 4,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 1
