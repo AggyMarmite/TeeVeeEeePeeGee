@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T13:48",
+ "built": "2026-12-27T19:59",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -906,22 +906,22 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 11,
+   "hoursAhead": 5,
    "src": "i.mjh.nz"
   },
   {
    "ch": "TV| ALTITUDE SPORTS ALTERNATE ᴿᴬᵂ",
-   "hoursAhead": 14,
+   "hoursAhead": 8,
    "src": "directv.com"
   },
   {
    "ch": "UK| TALK TV FHD",
-   "hoursAhead": 6,
+   "hoursAhead": 10,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 6,
+   "hoursAhead": 10,
    "src": "i.mjh.nz"
   }
  ],
@@ -992,116 +992,116 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sun 13:15 The Repair Shop",
-   "Sun 14:15 Cracking Job Gromit: Aardman at 50",
-   "Sun 15:15 Wallace & Gromit: The Curse of the Were-Rabbit",
-   "Sun 16:35 Love Naturally",
-   "Sun 17:35 BBC Weekend News",
-   "Sun 17:50 BBC London"
+   "Sun 19:00 Antiques Roadshow",
+   "Sun 20:00 Call the Midwife: Sisters in Arms",
+   "Sun 21:00 A Tale of Two Cities",
+   "Sun 21:55 A Tale of Two Cities",
+   "Sun 22:55 BBC Weekend News",
+   "Sun 23:15 BBC London"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sun 13:35 Migration",
-   "Sun 15:05 Bullseye",
-   "Sun 16:10 Ant & Dec&apos;s Limitless Win",
-   "Sun 17:15 ITV Evening News",
    "Sun 17:30 Harry Potter and the Prisoner of Azkaban",
-   "Sun 20:00 Emmerdale"
+   "Sun 20:00 Emmerdale",
+   "Sun 20:30 Coronation Street",
+   "Sun 21:00 The 1% Club",
+   "Sun 22:00 Playing Gracie Darling",
+   "Sun 22:50 ITV News"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sun 11:30 Live SPFL: Hearts v Hibernian",
-   "Sun 14:00 Live PL: Coventry City v Chelsea",
-   "Sun 16:00 Live PL: Man Utd v Nott&apos;m Forest",
    "Sun 18:45 Live PL: Crystal Palace v Arsenal",
    "Sun 21:00 Live World Darts Championship",
-   "Sun 23:00 Live NFL 49ers @ Chiefs"
+   "Sun 23:00 Live NFL 49ers @ Chiefs",
+   "Mon 00:30 Live Football Night In America",
+   "Mon 01:10 Live: NFL Jaguars @ Cowboys",
+   "Mon 04:45 NFL Sunday Plus Game1 Highlights"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sun 12:30 Live World Darts Championship",
-   "Sun 16:30 Darts Gold: Lewis v Barneveld",
-   "Sun 16:45 Darts Gold: Mardle v Thornton",
-   "Sun 17:00 WDC Finals 94/95",
-   "Sun 17:30 The Greatest Final 07:Taylor v RVB",
-   "Sun 18:00 World Darts Championship Hlts"
+   "Sun 19:00 Live World Darts Championship",
+   "Sun 23:00 Darts Gold: Lewis v Barneveld",
+   "Sun 23:15 Darts Gold: Mardle v Thornton",
+   "Sun 23:30 WDC Finals 94/95",
+   "Mon 00:00 The Greatest Final 07:Taylor v RVB",
+   "Mon 00:30 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sun 13:00 Sunday Today With Willie Geist",
-   "Sun 14:00 Open House Outrageous",
-   "Sun 14:30 Sunday Today in New York",
-   "Sun 15:30 Meet the Press",
-   "Sun 16:30 Joel Osteen",
-   "Sun 17:00 FIS Alpine Ski World Cup"
+   "Sun 19:00 Live: Premier League Soccer",
+   "Sun 21:00 ISU World Cup Speed Skating",
+   "Sun 22:00 Supermotocross Preview Show",
+   "Sun 23:00 News 4 New York at 6 Weekend",
+   "Sun 23:30 NBC Nightly News With Tom Llamas",
+   "Mon 00:00 Live: Football Night in America"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sun 13:00 Live: SportsCenter",
-   "Sun 14:00 Live: SportsCenter",
-   "Sun 15:00 Live: Sunday NFL Countdown",
    "Sun 18:00 Live: TGL Golf",
    "Sun 20:00 Can You Hide... Shaq?",
-   "Sun 21:00 Can You Hide... Shaq?"
+   "Sun 21:00 Can You Hide... Shaq?",
+   "Sun 22:00 Can You Hide... Shaq?",
+   "Sun 23:00 Can You Hide... Shaq?",
+   "Mon 00:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sun 13:00 Inside Politics With Manu Raju",
-   "Sun 14:00 State of the Union With Jake Tapper and Dana Bash",
-   "Sun 15:00 Iran and the Bomb: A Fareed Zakaria Special",
-   "Sun 16:00 Inside Politics With Manu Raju",
-   "Sun 17:00 State of the Union With Jake Tapper and Dana Bash",
-   "Sun 18:00 Iran and the Bomb: A Fareed Zakaria Special"
+   "Sun 19:00 CNN Newsroom With Fredricka Whitfield",
+   "Sun 20:00 CNN Newsroom With Fredricka Whitfield",
+   "Sun 21:00 CNN Newsroom With Fredricka Whitfield",
+   "Sun 22:00 CNN Newsroom",
+   "Sun 23:00 CNN Newsroom",
+   "Mon 00:00 CNN Newsroom"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sun 13:30 Inside California Politics",
-   "Sun 14:00 California Cooking With Jessica Holmes",
-   "Sun 14:30 California Cooking With Jessica Holmes",
-   "Sun 15:00 KTLA 5 Morning News at 7",
-   "Sun 17:00 Countdown to the Countdown 2027",
-   "Sun 17:30 Rich on Tech"
+   "Sun 19:00 In Touch With Dr. Charles Stanley",
+   "Sun 20:00 Jack Hibbs Real Life",
+   "Sun 21:00 Bathroom Makeover",
+   "Sun 21:30 Natural Blood Pressure Management",
+   "Sun 22:00 Jack Hanna&apos;s Into the Wild",
+   "Sun 22:30 Jack Hanna&apos;s Into the Wild"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sun 13:30 The Simpsons",
-   "Sun 13:55 Twister",
-   "Sun 16:10 Channel 4 News",
-   "Sun 16:20 Festive Pottery Throw Down 2026",
-   "Sun 17:35 The Great Christmas Bake Off 2026",
-   "Sun 18:55 Uncharted"
+   "Sun 18:55 Uncharted",
+   "Sun 21:00 Kingdom of the Planet of the Apes",
+   "Sun 23:45 The Adjustment Bureau",
+   "Mon 01:50 First Dates at Christmas",
+   "Mon 02:45 Bill Bailey: Larks in Transit",
+   "Mon 03:50 Ramsay&apos;s Kitchen Nightmares USA"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Sun 13:30 Top Gear",
-   "Sun 15:00 Mortimer & Whitehouse: Gone Christmas Fishing (2022)",
-   "Sun 16:20 Mortimer & Whitehouse: Gone Fishing",
-   "Sun 17:00 Mortimer & Whitehouse: Gone Fishing",
-   "Sun 17:40 Top Gear: Polar Challenge",
-   "Sun 18:40 Top Gear"
+   "Sun 19:40 Top Gear: Winter Olympics Special",
+   "Sun 20:40 Would I Lie To You?",
+   "Sun 21:20 Would I Lie To You?",
+   "Sun 22:00 QI XL",
+   "Sun 23:00 Have I Got a Bit More News for You",
+   "Mon 00:00 Would I Lie To You?"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Sun 12:30 Live World Darts Championship",
-   "Sun 16:30 The Simpsons",
-   "Sun 17:00 Chicken Run",
    "Sun 18:45 Jumanji: The Next Level",
    "Sun 21:00 New: S.W.A.T. Exiles",
-   "Sun 22:00 New: S.W.A.T. Exiles"
+   "Sun 22:00 New: S.W.A.T. Exiles",
+   "Sun 23:00 Cantona: Flower Of Evil",
+   "Mon 01:00 Never Mind The Xmas...",
+   "Mon 02:00 New: Ted Animated"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Sun 12:30 Live World Darts Championship",
-   "Sun 16:30 The Simpsons",
-   "Sun 17:00 Chicken Run",
    "Sun 18:45 Jumanji: The Next Level",
    "Sun 21:00 New: S.W.A.T. Exiles",
-   "Sun 22:00 New: S.W.A.T. Exiles"
+   "Sun 22:00 New: S.W.A.T. Exiles",
+   "Sun 23:00 Cantona: Flower Of Evil",
+   "Mon 01:00 Never Mind The Xmas...",
+   "Mon 02:00 New: Ted Animated"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Sun 12:30 Live World Darts Championship",
-   "Sun 16:30 The Simpsons",
-   "Sun 17:00 Chicken Run",
    "Sun 18:45 Jumanji: The Next Level",
    "Sun 21:00 New: S.W.A.T. Exiles",
-   "Sun 22:00 New: S.W.A.T. Exiles"
+   "Sun 22:00 New: S.W.A.T. Exiles",
+   "Sun 23:00 Cantona: Flower Of Evil",
+   "Mon 01:00 Never Mind The Xmas...",
+   "Mon 02:00 New: Ted Animated"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Sun 13:30 Four in a Bed",
-   "Sun 14:00 Home Alone 3",
-   "Sun 16:00 A Place in the Sun",
-   "Sun 17:00 A Place in the Sun",
-   "Sun 18:00 A Place in the Sun",
-   "Sun 19:00 The Greatest Showman"
+   "Sun 19:00 The Greatest Showman",
+   "Sun 21:00 Big Fat Quiz of the Year 2026",
+   "Sun 23:00 Gogglebox Festive Special",
+   "Mon 00:30 Brassed Off",
+   "Mon 02:40 Flow",
+   "Mon 04:25 Teleshopping"
   ]
  },
  "doubleEscaped": 1,
