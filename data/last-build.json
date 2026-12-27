@@ -1,11 +1,11 @@
 {
- "built": "2026-12-27T06:13",
- "channels": 2433,
- "programmes": 207204,
+ "built": "2026-12-27T13:48",
+ "channels": 2434,
+ "programmes": 186760,
  "noListings": 24,
- "withLogo": 2064,
- "xmlMB": 102.6,
- "gzMB": 13.9,
+ "withLogo": 2065,
+ "xmlMB": 92.7,
+ "gzMB": 12.4,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   4,
+   5,
    0
   ],
   "dazn.com": [
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 380
+    "programmes": 410
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 108
+    "programmes": 118
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1251
+    "programmes": 1136
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 20238
+    "programmes": 18449
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 90865
+    "programmes": 83097
    },
    "US_SPORTS1": {
     "channels": 22,
