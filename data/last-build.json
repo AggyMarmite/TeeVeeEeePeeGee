@@ -1,11 +1,11 @@
 {
- "built": "2026-12-26T22:15",
+ "built": "2026-12-27T06:13",
  "channels": 2433,
- "programmes": 162687,
+ "programmes": 207204,
  "noListings": 24,
- "withLogo": 2063,
- "xmlMB": 80.6,
- "gzMB": 11.3,
+ "withLogo": 2064,
+ "xmlMB": 102.6,
+ "gzMB": 13.9,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -20,7 +20,7 @@
    0
   ],
   "directv.com": [
-   261,
+   262,
    0
   ],
   "freeview.co.uk": [
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   5,
+   4,
    0
   ],
   "dazn.com": [
@@ -57,12 +57,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "CNN International = CNN.International.ca2",
-     "TV5 (La Télévision Internationale) = TV5.(La.Télévision.Internationale).ca2",
-     "GAME 14 = GAME.14.ca2",
-     "CTV Vancouver HD = CTV.Vancouver.HD.ca2",
-     "MLB Extra Innings HD 12 = MLB.Extra.Innings.HD.12.ca2",
-     "TSN 2 HD = TSN.2.HD.ca2"
+     "CBC Ottawa = CBC.Ottawa.ca2",
+     "CityTv = CityTv.ca2",
+     "Bravo Canada HD = Bravo.Canada.HD.ca2",
+     "CKCW = CKCW.ca2",
+     "Crave2 = Crave2.ca2",
+     "CBC Vancouver HD = CBC.Vancouver.HD.ca2"
     ]
    },
    "IE1": {
@@ -79,34 +79,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "BBCScotlandHD = BBCScotlandHD.uk",
-     "Cartoonito = Cartoonito.uk",
-     "GINXeSportsTV = GINXeSportsTV.uk",
-     "ITV3 HD = ITV3.HD.uk",
-     "Gems TV = Gems.TV.uk",
-     "B4U Music = B4U.Music.uk"
+     "SkySpCricket HD = SkySpCricket.HD.uk",
+     "Sky Sports Football HD = Sky.Sports.Football.HD.uk",
+     "Greatest Hits Radio (West Sussex) = Greatest.Hits.Radio.(West.Sussex).uk",
+     "Sky Greats = Sky.Greats.uk",
+     "Virgin Media One HD = Virgin.Media.One.HD.uk",
+     "Box Hits = Box.Hits.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "Cinevault Classics = Cinevault.Classics.us2",
-     "Hallmark Channel HD = Hallmark.Channel.HD.us2",
-     "88 Films = 88.Films.us2",
-     "Baby TV US = Baby.TV.US.us2",
-     "GEMS = GEMS.us2",
-     "Bloomberg Business Television = Bloomberg.Business.Television.us2"
+     "Shorts TV = Shorts.TV.us2",
+     "AMC HD = AMC.HD.us2",
+     "NBA League Pass 4 HD = NBA.League.Pass.4.HD.us2",
+     "Hustler TV = Hustler.TV.us2",
+     "Lifetime Real Women = Lifetime.Real.Women.us2",
+     "WWE Network = WWE.Network.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "Beach TV (WDES-CD) Destin, FL = Beach.TV.(WDES-CD).Destin,.FL.us_locals1",
-     "WMTJ-DT = WMTJ-DT.us_locals1",
-     "K10KR-D = K10KR-D.us_locals1",
-     "K14MUD-2 = K14MUD-2.us_locals1",
-     "WXCW-DT = WXCW-DT.us_locals1",
-     "K26EM-D = K26EM-D.us_locals1"
+     "K42HS-D = K42HS-D.us_locals1",
+     "K48IF-D = K48IF-D.us_locals1",
+     "WCWW-LD = WCWW-LD.us_locals1",
+     "KGMC-DT = KGMC-DT.us_locals1",
+     "WPTA-DT = WPTA-DT.us_locals1",
+     "KTFV-CD = KTFV-CD.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 402
+    "programmes": 380
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 118
+    "programmes": 108
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 964
+    "programmes": 1251
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 15978
+    "programmes": 20238
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 70504
+    "programmes": 90865
    },
    "US_SPORTS1": {
     "channels": 22,

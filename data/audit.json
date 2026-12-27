@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T22:15",
+ "built": "2026-12-27T06:13",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -135,7 +135,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -189,7 +189,7 @@
   },
   {
    "ch": "US| ABC 10 WICHITA KS (KAKE)",
-   "src": "KAKE-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KAKE-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -477,7 +477,7 @@
   },
   {
    "ch": "US| ABC 23 MISSOULA MT (KTMF)",
-   "src": "KTMF-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTMF-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -657,7 +657,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
+   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -855,7 +855,7 @@
   },
   {
    "ch": "US| ABC 8 PORTLAND ME (WMTW)",
-   "src": "WMTW-DT · epgshare01.online US_LOCALS1 US",
+   "src": "WMTW-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -905,27 +905,27 @@
  "sharedIds": [],
  "stale": [
   {
-   "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 3,
+   "ch": "UK| TALK TV FHD",
+   "hoursAhead": 7,
    "src": "i.mjh.nz"
   },
   {
-   "ch": "UK| TALK TV FHD",
-   "hoursAhead": 8,
+   "ch": "UK| UFC HD",
+   "hoursAhead": 15,
    "src": "i.mjh.nz"
   },
   {
    "ch": "UK| TALK TV HD",
-   "hoursAhead": 8,
+   "hoursAhead": 7,
+   "src": "i.mjh.nz"
+  },
+  {
+   "ch": "UK| EUROVISION SPORT",
+   "hoursAhead": 17,
    "src": "i.mjh.nz"
   }
  ],
  "gaps": [
-  {
-   "ch": "US| CBS HD",
-   "hours": 7,
-   "src": "tvinsider.com"
-  },
   {
    "ch": "IR| RTE JUNIOR",
    "hours": 5,
@@ -933,7 +933,7 @@
   },
   {
    "ch": "US| PBS HD",
-   "hours": 8,
+   "hours": 7,
    "src": "tvinsider.com"
   }
  ],
@@ -959,14 +959,14 @@
  ],
  "zones": {
   "epgshare01.online": {
-   "+0000": 1471,
-   "-0500": 31
+   "+0000": 1470,
+   "-0500": 32
   },
   "sky.com": {
    "+0000": 432
   },
   "directv.com": {
-   "+0000": 261
+   "+0000": 262
   },
   "tvinsider.com": {
    "+0000": 29
@@ -980,136 +980,136 @@
   "tvireland.ie": {
    "+0000": 4
   },
-  "i.mjh.nz": {
-   "+0000": 5
-  },
   "player.ee.co.uk": {
    "+0000": 6
   },
   "dazn.com": {
    "+0000": 9
+  },
+  "i.mjh.nz": {
+   "+0000": 4
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Sat 22:00 Ghosts",
-   "Sat 22:30 BBC Weekend News",
-   "Sat 22:45 Match of the Day",
-   "Sun 00:10 Mrs Brown&apos;s Boys D&apos;Movie",
-   "Sun 01:45 Weather for the Week Ahead",
-   "Sun 01:50 Joins BBC News"
+   "Sun 06:00 BBC News",
+   "Sun 08:25 Match of the Day",
+   "Sun 09:50 Dog Man",
+   "Sun 11:10 Homes Under the Hammer",
+   "Sun 11:40 Bargain Hunt",
+   "Sun 12:25 Songs of Praise"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Sat 22:10 Romesh Ranganathan&apos;s Parents&apos; Evening",
-   "Sat 23:05 English Football League Highlights",
-   "Sun 00:30 Shop on TV",
-   "Sun 03:00 Grantchester",
-   "Sun 03:50 Unwind with ITV",
-   "Sun 05:00 Fletchers&apos; Family Farm"
+   "Sun 06:00 Harry Potter and the Chamber of Secrets",
+   "Sun 08:50 ITV News",
+   "Sun 09:00 Love Your Weekend with Alan Titchmarsh",
+   "Sun 10:55 Fletchers&apos; Family Farm",
+   "Sun 11:55 ITV News",
+   "Sun 12:05 The Masked Singer"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Sat 19:45 Live SNF: Newcastle v Man City",
-   "Sat 22:30 Live NFL Bengals @ Colts",
-   "Sun 00:45 NFL Sunday Plus Game1 Highlights",
-   "Sun 01:00 Sky Sports Catch-Up",
-   "Sun 02:00 Sky Sports Catch-Up",
-   "Sun 03:00 Sky Sports Catch-Up"
+   "Sun 06:00 Sky Sports Catch-Up",
+   "Sun 07:00 Sky Sports Breakfast",
+   "Sun 07:30 Live 2nd Test Day2: SA v ENG",
+   "Sun 11:30 Live SPFL: Hearts v Hibernian",
+   "Sun 14:00 Live PL: Coventry City v Chelsea",
+   "Sun 16:00 Live PL: Man Utd v Nott&apos;m Forest"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Sat 22:00 WDC Final 2026: Littler v Van Veen",
-   "Sat 23:00 Rob & Romesh Vs Darts",
-   "Sun 00:00 World Darts Championship Hlts",
-   "Sun 01:00 World Darts Championship Hlts",
-   "Sun 02:00 World Darts Championship Hlts",
-   "Sun 03:00 World Darts Championship Hlts"
+   "Sun 06:00 World Darts Championship Hlts",
+   "Sun 07:00 World Darts Championship Hlts",
+   "Sun 08:00 World Darts Championship Hlts",
+   "Sun 09:00 World Darts Championship Hlts",
+   "Sun 10:00 Darts Gold: Lewis v Barneveld",
+   "Sun 10:15 Darts Gold: Mardle v Thornton"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Sat 22:00 Live: Premier League Goal Zone",
-   "Sat 22:30 The Men in Blazers Show",
-   "Sat 23:00 News 4 New York at 6 Weekend",
-   "Sat 23:30 NBC Nightly News With Tom Llamas",
-   "Sun 00:00 Operation Smile",
-   "Sun 00:30 1st Look"
+   "Sun 06:03 1st Look",
+   "Sun 06:32 George to the Rescue",
+   "Sun 07:02 1st Look",
+   "Sun 07:31 Open House NYC",
+   "Sun 07:32 Open House NYC",
+   "Sun 08:02 Open House NYC"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Sat 19:00 Live: College Football",
-   "Sat 22:30 Live: College Football",
-   "Sun 02:00 SportsCenter Special",
-   "Sun 03:00 2026 Best of SportsCenter Featured",
-   "Sun 04:00 Live: SportsCenter",
-   "Sun 05:00 Live: SportsCenter"
+   "Sun 06:00 SportsCenter",
+   "Sun 07:00 SportsCenter",
+   "Sun 08:00 College Football",
+   "Sun 10:00 College Football",
+   "Sun 12:00 Live: SportsCenter",
+   "Sun 13:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Sat 22:00 CNN Newsroom",
-   "Sat 23:00 CNN Newsroom",
-   "Sun 00:00 The Whole Story With Anderson Cooper",
-   "Sun 01:00 Disaster: The Chernobyl Meltdown",
-   "Sun 02:00 Disaster: The Chernobyl Meltdown",
-   "Sun 03:00 Disaster: The Chernobyl Meltdown"
+   "Sun 06:00 Violent Earth",
+   "Sun 07:00 Violent Earth",
+   "Sun 08:00 Violent Earth",
+   "Sun 09:00 CNN Newsroom Live",
+   "Sun 10:00 CNN Newsroom Live",
+   "Sun 11:00 CNN This Morning Weekend"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Sat 22:00 Paid Programming",
-   "Sat 22:30 Bathroom Makeover",
-   "Sat 23:00 California Cooking With Jessica Holmes",
-   "Sat 23:30 California Cooking With Jessica Holmes",
-   "Sun 00:00 Friends",
-   "Sun 00:30 L.A. Unscripted"
+   "Sun 06:00 KTLA 5 News at 10",
+   "Sun 06:45 KTLA 5 Sports Final",
+   "Sun 07:00 KTLA 5 News at 11",
+   "Sun 07:35 KTLA 5 Sports Final",
+   "Sun 08:05 The Silver and Black Show",
+   "Sun 08:35 The Big Bang Theory"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Sat 22:00 New: Big Fat Quiz of the Year 2026",
-   "Sun 00:00 The World&apos;s End",
-   "Sun 02:05 8 Out of 10 Cats Does Countdown...",
-   "Sun 03:00 The Great Christmas Bake Off 2026",
-   "Sun 04:00 Ramsay&apos;s 24 Hours to Hell and Back",
-   "Sun 04:45 The Simpsons"
+   "Sun 06:00 The Simpsons",
+   "Sun 06:25 The Simpsons",
+   "Sun 06:50 The Simpsons",
+   "Sun 07:15 The Simpsons",
+   "Sun 07:40 The Simpsons",
+   "Sun 08:05 Everybody Loves Raymond"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Sat 22:00 QI XL",
-   "Sat 23:00 Have I Got a Bit More News for You",
-   "Sun 00:00 Would I Lie To You?",
-   "Sun 00:40 Would I Lie To You?",
-   "Sun 01:20 Mock the Week",
-   "Sun 02:00 Mock the Week"
+   "Sun 05:00 Teleshopping",
+   "Sun 07:00 Teleshopping",
+   "Sun 08:05 Mortimer & Whitehouse: Gone Fishing",
+   "Sun 08:50 Top Gear: India Special",
+   "Sun 10:50 Top Gear: Patagonia Special",
+   "Sun 13:30 Top Gear"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Sat 21:00 Mission: Impossible - Fallout",
-   "Sat 23:45 London Has Fallen",
-   "Sun 01:45 New: The Office Movers",
-   "Sun 02:15 New: The Office Movers",
-   "Sun 02:45 New: S.W.A.T. Exiles",
-   "Sun 03:45 New: S.W.A.T. Exiles"
+   "Sun 06:00 Attenborough&apos;s Journey",
+   "Sun 07:00 Terry Pratchett&apos;s Going Postal",
+   "Sun 08:45 Terry Pratchett&apos;s Going Postal",
+   "Sun 10:30 Sports Funniest Moments 2026",
+   "Sun 12:30 Live World Darts Championship",
+   "Sun 16:30 The Simpsons"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Sat 21:00 Mission: Impossible - Fallout",
-   "Sat 23:45 London Has Fallen",
-   "Sun 01:45 New: The Office Movers",
-   "Sun 02:15 New: The Office Movers",
-   "Sun 02:45 New: S.W.A.T. Exiles",
-   "Sun 03:45 New: S.W.A.T. Exiles"
+   "Sun 06:00 Attenborough&apos;s Journey",
+   "Sun 07:00 Terry Pratchett&apos;s Going Postal",
+   "Sun 08:45 Terry Pratchett&apos;s Going Postal",
+   "Sun 10:30 Sports Funniest Moments 2026",
+   "Sun 12:30 Live World Darts Championship",
+   "Sun 16:30 The Simpsons"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Sat 21:00 Mission: Impossible - Fallout",
-   "Sat 23:45 London Has Fallen",
-   "Sun 01:45 New: The Office Movers",
-   "Sun 02:15 New: The Office Movers",
-   "Sun 02:45 New: S.W.A.T. Exiles",
-   "Sun 03:45 New: S.W.A.T. Exiles"
+   "Sun 06:00 Attenborough&apos;s Journey",
+   "Sun 07:00 Terry Pratchett&apos;s Going Postal",
+   "Sun 08:45 Terry Pratchett&apos;s Going Postal",
+   "Sun 10:30 Sports Funniest Moments 2026",
+   "Sun 12:30 Live World Darts Championship",
+   "Sun 16:30 The Simpsons"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Sat 21:00 Gogglebox 2026",
-   "Sat 23:00 Gogglebox Festive Special",
-   "Sun 00:30 Celebrity Gogglebox",
-   "Sun 01:35 Bill Bailey: Thoughtifier",
-   "Sun 02:35 24 Hours in A&E",
-   "Sun 03:40 24 Hours in Police Custody"
+   "Sun 06:00 Teleshopping",
+   "Sun 09:00 Four in a Bed",
+   "Sun 09:35 Four in a Bed",
+   "Sun 10:00 Four in a Bed",
+   "Sun 10:35 Four in a Bed",
+   "Sun 11:00 Four in a Bed"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
-  "weakMatches": 1225,
+  "weakMatches": 1224,
   "sharedIds": 0,
-  "stale": 3,
-  "gaps": 3,
+  "stale": 4,
+  "gaps": 2,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 1

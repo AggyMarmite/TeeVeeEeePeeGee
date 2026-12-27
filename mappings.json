@@ -1148,10 +1148,10 @@
    "auto": true
   },
   "KOPB.us": {
-   "src": "epgshare01.online|en|US_LOCALS1#KOPB-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KOPB-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KOPB-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KOPB-DT.us_locals1"
    }
   },
   "KRDO.us": {
@@ -1215,10 +1215,10 @@
    "auto": true
   },
   "loc.ABC (KAKE) Wichita, KS": {
-   "src": "epgshare01.online|en|US_LOCALS1#KAKE-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KAKE-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KAKE-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KAKE-LD.us_locals1"
    }
   },
   "loc.ABC (KATC) Lafayette, LA": {
@@ -1416,10 +1416,10 @@
    "auto": true
   },
   "loc.ABC (KTMF) Missoula, MT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KTMF-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KTMF-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KTMF-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KTMF-LD.us_locals1"
    }
   },
   "loc.ABC (KTNV) Las Vegas, NV": {
@@ -1548,10 +1548,10 @@
    "auto": true
   },
   "loc.ABC (WCTI) New Bern, NC": {
-   "src": "epgshare01.online|en|US_LOCALS1#WCTI-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#FOX.(WCTI-TV2).New.Bern,.NC.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#FOX.(WCTI-TV2).New.Bern,.NC.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WCTI-DT.us_locals1"
    }
   },
   "loc.ABC (WCVB) Boston, MA": {
@@ -1689,10 +1689,10 @@
    "auto": true
   },
   "loc.ABC (WMTW) Auburn, ME": {
-   "src": "epgshare01.online|en|US_LOCALS1#WMTW-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WMTW-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WMTW-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WMTW-DT.us_locals1"
    }
   },
   "loc.ABC (WMUR) Manchester, NH": {
@@ -2631,10 +2631,10 @@
    "auto": true
   },
   "loc.CW (WNLO) Buffalo, NY": {
-   "src": "epgshare01.online|en|US_LOCALS1#WNLO-CD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WNLO-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WNLO-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WNLO-CD.us_locals1"
    }
   },
   "loc.CW (WNNE-DT2) Plattsburg, NY": {
@@ -2714,10 +2714,10 @@
    "auto": true
   },
   "loc.FOX (KCPQ) Tacoma, WA": {
-   "src": "epgshare01.online|en|US_LOCALS1#KCPQ-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KCPQ-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KCPQ-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KCPQ-LD.us_locals1"
    }
   },
   "loc.FOX (KCYU) Tri-Cities, WA": {
@@ -2773,10 +2773,10 @@
    "auto": true
   },
   "loc.FOX (KFXL) Lincoln, NE": {
-   "src": "epgshare01.online|en|US_LOCALS1#KFXL-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KFXL-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KFXL-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KFXL-DT.us_locals1"
    }
   },
   "loc.FOX (KFXO) Bend, OR": {
@@ -2902,10 +2902,10 @@
    "auto": true
   },
   "loc.FOX (KRXI) Reno, NV": {
-   "src": "epgshare01.online|en|US_LOCALS1#KRXI-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KRXI-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KRXI-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KRXI-LD.us_locals1"
    }
   },
   "loc.FOX (KSAS-TV) Wichita, KS": {
@@ -2933,10 +2933,10 @@
    "auto": true
   },
   "loc.FOX (KTMF-DT2) Missoula, MT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KTMF-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KTMF-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KTMF-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KTMF-LD.us_locals1"
    }
   },
   "loc.FOX (KTMJ) Topeka, KS": {
@@ -2952,10 +2952,10 @@
    "auto": true
   },
   "loc.FOX (KTVU) San Francisco, CA": {
-   "src": "epgshare01.online|en|US_LOCALS1#KTVU-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KTVU-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KTVU-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KTVU-DT.us_locals1"
    }
   },
   "loc.FOX (KTXL) Sacramento, CA": {
@@ -3309,10 +3309,10 @@
    "auto": true
   },
   "loc.FOX (WTXF) Philadelphia, PA": {
-   "src": "epgshare01.online|en|US_LOCALS1#WTXF-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WTXF-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WTXF-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WTXF-LD.us_locals1"
    }
   },
   "loc.FOX (WUHF) Rochester, NY": {
@@ -3846,10 +3846,10 @@
    "auto": true
   },
   "loc.NBC (WCYB) Bristol, VA": {
-   "src": "epgshare01.online|en|US_LOCALS1#WCYB-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WCYB-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WCYB-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WCYB-LD.us_locals1"
    }
   },
   "loc.NBC (WDAM) Laurel, MS": {
@@ -3870,20 +3870,17 @@
   },
   "loc.NBC (WEAU) Eau Claire, WI": {
    "src": "epgshare01.online|en|US_LOCALS1#WEAU-DT.us_locals1",
-   "auto": true,
-   "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WEAU-LD.us_locals1"
-   }
+   "auto": true
   },
   "loc.NBC (WECT) Wilmington, NC": {
    "src": "epgshare01.online|en|US_LOCALS1#WECT-DT.us_locals1",
    "auto": true
   },
   "loc.NBC (WESH) Winter Park, FL": {
-   "src": "epgshare01.online|en|US_LOCALS1#WESH-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WESH-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WESH-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WESH-LD.us_locals1"
    }
   },
   "loc.NBC (WEYI) Flint, MI": {
@@ -4035,10 +4032,10 @@
    "auto": true
   },
   "loc.NBC (WNYT) Albany, NY": {
-   "src": "epgshare01.online|en|US_LOCALS1#WNYT-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WNYT-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WNYT-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WNYT-LD.us_locals1"
    }
   },
   "loc.NBC (WOAI) San Antonio, TX": {
@@ -4395,10 +4392,6 @@
   "name:4K| SKY SPORTS UHD [EVENT]": {
    "src": "sky.com|en|GB#1701"
   },
-  "name:4K| STINGRAY AMBIANCE CA UHD/4K": {
-   "src": "i.mjh.nz|en|Plex/gb#64305451fc3be5947773c339-62fbf36c1567211fdb82e920",
-   "auto": true
-  },
   "name:4K| TNT SPORTS UHD [EVENT]": {
    "src": "tv24.co.uk|en|bt-sport-uhd-4k",
    "backup": {
@@ -4417,24 +4410,24 @@
    }
   },
   "name:AZ| PHOENIX| UNIVISION 33 KTVW-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KTVW-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KTVW-CD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KTVW-CD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KTVW-DT.us_locals1"
    }
   },
   "name:AZ| TUCSON-DOUGLAS| UNIMÁS 3 KFTU-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KFTU-CD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KFTU-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KFTU-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KFTU-CD.us_locals1"
    }
   },
   "name:AZ| TUCSON| UNIVISION 46 KUVE-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KUVE-CD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KUVE-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KUVE-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KUVE-CD.us_locals1"
    }
   },
   "name:AZ| YUMA-EL CENTRO| UNIMÁS 54 KAJB": {
@@ -4475,7 +4468,7 @@
    "auto": true
   },
   "name:CL| GOLF CHANNEL": {
-   "src": "epgshare01.online|en|CA2#Golf.Channel.ca2",
+   "src": "epgshare01.online|en|CA2#Golf.Channel.HD.ca2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|198f2a0b-7546-4986-8444-fb1a8b029e82"
@@ -4692,24 +4685,24 @@
    }
   },
   "name:FR| GOLF CHANNEL HD": {
-   "src": "epgshare01.online|en|CA2#Golf.Channel.ca2",
+   "src": "epgshare01.online|en|CA2#Golf.Channel.HD.ca2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|198f2a0b-7546-4986-8444-fb1a8b029e82"
    }
   },
   "name:GA| ATLANTA| UNIMÁS 34.2 WUVG-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#WUVG-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WUVG-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WUVG-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WUVG-LD.us_locals1"
    }
   },
   "name:GA| ATLANTA| UNIVISION 34 WUVG": {
-   "src": "epgshare01.online|en|US_LOCALS1#WUVG-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WUVG-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WUVG-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WUVG-LD.us_locals1"
    }
   },
   "name:GR| EUROSPORT 1": {
@@ -5491,6 +5484,13 @@
   "name:TV| CHEDDAR NEWS ᴿᴬᵂ": {
    "src": "directv.com|en|95622e62-7b62-4eea-bf32-691abc764c77",
    "auto": true
+  },
+  "name:TV| CHICAGO SPORTS NETWORK PLUS ᴿᴬᵂ": {
+   "src": "directv.com|en|2fa52b7a-1118-4922-9e38-662df44f5225",
+   "auto": true,
+   "backup": {
+    "src": "directv.com|en|4428ff9c-a80a-409f-8fa4-f5ed43a11891"
+   }
   },
   "name:TV| CHICAGO SPORTS NETWORK ᴿᴬᵂ": {
    "src": "directv.com|en|1a6be6ca-c05f-4780-b4bc-4a2610291dc6",
@@ -7167,10 +7167,10 @@
    "auto": true
   },
   "name:TV| SAN FRANCISCO, CA KTVU FOX 2 A3 HD SAN FRANCISCO ᶜᶦᵗʸ ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US_LOCALS1#KTVU-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KTVU-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KTVU-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KTVU-DT.us_locals1"
    }
   },
   "name:TV| SAY YES TO THE DRESS ᴿᴬᵂ": {
@@ -7203,10 +7203,10 @@
    }
   },
   "name:TV| SEATTLE, WA KCPQ FOX 13 A3 HD SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US_LOCALS1#KCPQ-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KCPQ-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KCPQ-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KCPQ-LD.us_locals1"
    }
   },
   "name:TV| SEATTLE, WA KCTS PBS 9 A3 HD SEATTLE ᶜᶦᵗʸ ᴿᴬᵂ": {
@@ -7800,7 +7800,7 @@
    }
   },
   "name:TV| VICE ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US2#Vice.us2",
+   "src": "epgshare01.online|en|US2#Vice.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|01a62748-de51-4c3d-b4ad-1167e6983492"
@@ -7889,10 +7889,10 @@
    "auto": true
   },
   "name:TX| DALLAS-FORT WORTH| UNIVISION 23 KUVN-DT": {
-   "src": "epgshare01.online|en|US_LOCALS1#KUVN-CD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KUVN-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KUVN-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KUVN-CD.us_locals1"
    }
   },
   "name:TX| EL PASO| UNIMÁS 65 KTFN": {
@@ -8505,14 +8505,14 @@
    }
   },
   "name:UK-NOWTV| SKY GREATS FHD": {
-   "src": "epgshare01.online|en|UK1#Sky.Greats.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Greats.HD.uk",
    "auto": true,
    "backup": {
     "src": "sky.com|en|GB#4015"
    }
   },
   "name:UK-NOWTV| SKY GREATS HD": {
-   "src": "epgshare01.online|en|UK1#Sky.Greats.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Greats.HD.uk",
    "auto": true,
    "backup": {
     "src": "sky.com|en|GB#4015"
@@ -8620,14 +8620,14 @@
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
    }
   },
   "name:UK-NOWTV| SKY SPORTS ACTION HD": {
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
    }
   },
   "name:UK-NOWTV| SKY SPORTS CRICKET FHD": {
@@ -8813,17 +8813,17 @@
    }
   },
   "name:UK-NOWTV| SKYADVENTURE FHD": {
-   "src": "epgshare01.online|en|UK1#SkyAdventureHD.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Adventure.uk",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#Sky.Adventure.uk"
+    "src": "epgshare01.online|en|UK1#SkyAdventureHD.uk"
    }
   },
   "name:UK-NOWTV| SKYADVENTURE HD": {
-   "src": "epgshare01.online|en|UK1#SkyAdventureHD.uk",
+   "src": "epgshare01.online|en|UK1#Sky.Adventure.uk",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#Sky.Adventure.uk"
+    "src": "epgshare01.online|en|UK1#SkyAdventureHD.uk"
    }
   },
   "name:UK-NOWTV| SKYANIMATION FHD": {
@@ -10036,7 +10036,7 @@
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
    }
   },
   "name:UK| SKY SPORTS BOX OFFICE HD": {
@@ -10756,17 +10756,17 @@
    "auto": true
   },
   "name:US| TELEMUNDO (KTLM) MISSION": {
-   "src": "epgshare01.online|en|US_LOCALS1#KTLM-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KTLM-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KTLM-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KTLM-DT.us_locals1"
    }
   },
   "name:US| TELEMUNDO (KTLM) RIO GRANDE CITY": {
-   "src": "epgshare01.online|en|US_LOCALS1#KTLM-DT.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#KTLM-LD.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#KTLM-LD.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#KTLM-DT.us_locals1"
    }
   },
   "name:US| TELEMUNDO (KTMD) HOUSTON": {
@@ -11524,7 +11524,7 @@
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
    }
   },
   "SkySportsArena.uk": {
@@ -11804,7 +11804,7 @@
    "src": "sky.com|en|GB#5237",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#TRT.World.HD.uk"
+    "src": "epgshare01.online|en|UK1#TRT.World.uk"
    }
   },
   "TrueCrime.uk": {
@@ -11917,7 +11917,7 @@
    "src": "sky.com|en|GB#1703",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|UK1#SkySp.ActionHD.uk"
+    "src": "epgshare01.online|en|UK1#SkySp.Action.uk"
    }
   },
   "uk.868 BT Sport 2 HD": {
@@ -12532,7 +12532,7 @@
    }
   },
   "ViceOnTV.us": {
-   "src": "epgshare01.online|en|US2#Vice.us2",
+   "src": "epgshare01.online|en|US2#Vice.HD.us2",
    "auto": true,
    "backup": {
     "src": "directv.com|en|01a62748-de51-4c3d-b4ad-1167e6983492"
@@ -12597,10 +12597,10 @@
    "auto": true
   },
   "WGAL.us": {
-   "src": "epgshare01.online|en|US_LOCALS1#WGAL-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WGAL-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WGAL-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WGAL-LD.us_locals1"
    }
   },
   "WGBH.us": {
@@ -12620,10 +12620,10 @@
    "auto": true
   },
   "WJAC.us": {
-   "src": "epgshare01.online|en|US_LOCALS1#WJAC-LD.us_locals1",
+   "src": "epgshare01.online|en|US_LOCALS1#WJAC-DT.us_locals1",
    "auto": true,
    "backup": {
-    "src": "epgshare01.online|en|US_LOCALS1#WJAC-DT.us_locals1"
+    "src": "epgshare01.online|en|US_LOCALS1#WJAC-LD.us_locals1"
    }
   },
   "WKMGDT2.us": {
