@@ -1,11 +1,11 @@
 {
- "built": "2026-12-28T01:28",
- "channels": 2433,
- "programmes": 213887,
+ "built": "2026-12-28T12:02",
+ "channels": 2434,
+ "programmes": 195514,
  "noListings": 24,
- "withLogo": 2064,
- "xmlMB": 106.2,
- "gzMB": 13.3,
+ "withLogo": 2065,
+ "xmlMB": 97.2,
+ "gzMB": 11.8,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   4,
+   5,
    0
   ],
   "dazn.com": [
@@ -57,12 +57,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "CBC Ottawa = CBC.Ottawa.ca2",
-     "CityTv = CityTv.ca2",
-     "Bravo Canada HD = Bravo.Canada.HD.ca2",
-     "CKCW = CKCW.ca2",
-     "Crave2 = Crave2.ca2",
-     "CBC Vancouver HD = CBC.Vancouver.HD.ca2"
+     "EPG Local Origination = EPG.Local.Origination.ca2",
+     "WGBH = WGBH.ca2",
+     "Stingray Le Palmarès = Stingray.Le.Palmarès.ca2",
+     "CBC Ottawa HD = CBC.Ottawa.HD.ca2",
+     "DW HD = DW.HD.ca2",
+     "Super Channel Fuse HD = Super.Channel.Fuse.HD.ca2"
     ]
    },
    "IE1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 417
+    "programmes": 423
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 122
+    "programmes": 121
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1353
+    "programmes": 1195
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 20543
+    "programmes": 18981
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 93201
+    "programmes": 87934
    },
    "US_SPORTS1": {
     "channels": 22,

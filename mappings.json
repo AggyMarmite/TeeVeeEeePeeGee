@@ -4392,6 +4392,10 @@
   "name:4K| SKY SPORTS UHD [EVENT]": {
    "src": "sky.com|en|GB#1701"
   },
+  "name:4K| STINGRAY AMBIANCE CA UHD/4K": {
+   "src": "i.mjh.nz|en|Plex/gb#64305451fc3be5947773c339-62fbf36c1567211fdb82e920",
+   "auto": true
+  },
   "name:4K| TNT SPORTS UHD [EVENT]": {
    "src": "tv24.co.uk|en|bt-sport-uhd-4k",
    "backup": {
@@ -5164,10 +5168,10 @@
    "auto": true
   },
   "name:TV| ALTITUDE SPORTS ALTERNATE ᴿᴬᵂ": {
-   "src": "directv.com|en|1ae636b8-db56-4dc4-84fa-580443bc9bce",
+   "src": "directv.com|en|2723937d-fe56-4ebb-bdb2-047118a55418",
    "auto": true,
    "backup": {
-    "src": "directv.com|en|2723937d-fe56-4ebb-bdb2-047118a55418"
+    "src": "directv.com|en|abe39072-98ac-490b-92c7-724c21ed66ad"
    }
   },
   "name:TV| ALTITUDE SPORTS ᴿᴬᵂ": {
