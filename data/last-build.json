@@ -1,11 +1,11 @@
 {
- "built": "2026-12-27T19:59",
- "channels": 2434,
- "programmes": 170681,
+ "built": "2026-12-28T01:28",
+ "channels": 2433,
+ "programmes": 213887,
  "noListings": 24,
- "withLogo": 2065,
- "xmlMB": 85.1,
- "gzMB": 11.2,
+ "withLogo": 2064,
+ "xmlMB": 106.2,
+ "gzMB": 13.3,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   5,
+   4,
    0
   ],
   "dazn.com": [
@@ -79,34 +79,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
+     "KICC TV = KICC.TV.uk",
+     "BBC R1 = BBC.R1.uk",
+     "PCNE Chinese HD = PCNE.Chinese.HD.uk",
+     "GREAT! tv = GREAT!.tv.uk",
      "SkySpCricket HD = SkySpCricket.HD.uk",
-     "Sky Sports Football HD = Sky.Sports.Football.HD.uk",
-     "Greatest Hits Radio (West Sussex) = Greatest.Hits.Radio.(West.Sussex).uk",
-     "Sky Greats = Sky.Greats.uk",
-     "Virgin Media One HD = Virgin.Media.One.HD.uk",
-     "Box Hits = Box.Hits.uk"
+     "BBC One S West HD = BBC.One.S.West.HD.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "Shorts TV = Shorts.TV.us2",
-     "AMC HD = AMC.HD.us2",
-     "NBA League Pass 4 HD = NBA.League.Pass.4.HD.us2",
-     "Hustler TV = Hustler.TV.us2",
-     "Lifetime Real Women = Lifetime.Real.Women.us2",
-     "WWE Network = WWE.Network.us2"
+     "Cheddar = Cheddar.us2",
+     "OPM TV = OPM.TV.us2",
+     "DirecTV VALU = DirecTV.VALU.us2",
+     "CHARGE! = CHARGE!.us2",
+     "NESN+ New England Sports Network Plus = NESN+.New.England.Sports.Network.Plus.us2",
+     "EarthX = EarthX.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "K42HS-D = K42HS-D.us_locals1",
-     "K48IF-D = K48IF-D.us_locals1",
-     "WCWW-LD = WCWW-LD.us_locals1",
-     "KGMC-DT = KGMC-DT.us_locals1",
-     "WPTA-DT = WPTA-DT.us_locals1",
-     "KTFV-CD = KTFV-CD.us_locals1"
+     "WFSB-DT = WFSB-DT.us_locals1",
+     "KGKC-LD = KGKC-LD.us_locals1",
+     "WOHL-CD2 = WOHL-CD2.us_locals1",
+     "KEHO-LD = KEHO-LD.us_locals1",
+     "XHTAM-TDT = XHTAM-TDT.us_locals1",
+     "KYNM-CD = KYNM-CD.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,7 +125,7 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 413
+    "programmes": 417
    },
    "IE1": {
     "channels": 2,
@@ -135,17 +135,17 @@
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1019
+    "programmes": 1353
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 16737
+    "programmes": 20543
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 74326
+    "programmes": 93201
    },
    "US_SPORTS1": {
     "channels": 22,
