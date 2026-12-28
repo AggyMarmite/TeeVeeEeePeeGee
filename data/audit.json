@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T12:02",
+ "built": "2026-12-28T22:52",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -906,21 +906,16 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 13,
-   "src": "i.mjh.nz"
-  },
-  {
-   "ch": "UK| TALK TV FHD",
-   "hoursAhead": 7,
-   "src": "i.mjh.nz"
-  },
-  {
-   "ch": "UK| TALK TV HD",
-   "hoursAhead": 7,
+   "hoursAhead": 2,
    "src": "i.mjh.nz"
   }
  ],
  "gaps": [
+  {
+   "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
+   "hours": 14,
+   "src": "directv.com"
+  },
   {
    "ch": "IR| RTE JUNIOR",
    "hours": 5,
@@ -987,124 +982,124 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Mon 11:15 Homes Under the Hammer",
-   "Mon 12:15 Bargain Hunt",
-   "Mon 13:00 BBC News at One",
-   "Mon 13:30 Wallace & Gromit: A Grand Day Out",
-   "Mon 13:55 Miss Potter",
-   "Mon 15:25 Roald Dahl&apos;s Matilda the Musical"
+   "Mon 22:00 A Tale of Two Cities",
+   "Mon 23:00 BBC News at Ten",
+   "Mon 23:20 BBC London",
+   "Mon 23:30 Would I Lie to You?",
+   "Tue 00:00 Alan Partridge: Alpha Papa",
+   "Tue 01:25 The Weakest Link"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Mon 10:00 This Morning",
-   "Mon 12:30 James Martin&apos;s French Adventure",
-   "Mon 13:00 ITV Lunchtime News",
-   "Mon 13:05 ITV News London",
-   "Mon 13:15 ITV Racing Live: Chepstow",
-   "Mon 15:50 ITV Evening News"
+   "Mon 22:05 Parkinson: Sir Patrick Stewart",
+   "Mon 23:10 ITV News at Ten",
+   "Mon 23:25 Love Actually",
+   "Tue 01:50 Shop on TV",
+   "Tue 03:00 Accidental Tourist",
+   "Tue 03:50 Unwind with ITV"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Mon 07:30 Live 2nd Test Day3: SA v ENG",
-   "Mon 15:30 Live World Darts Championship",
-   "Mon 16:30 Lost Grounds",
-   "Mon 17:00 Live: The Premier League Show",
-   "Mon 18:00 Live: The Premier League Show",
-   "Mon 19:00 Live World Darts Championship"
+   "Mon 19:00 Live World Darts Championship",
+   "Mon 23:00 Sky Sports News",
+   "Tue 00:00 Sky Sports News",
+   "Tue 01:00 Live: NFL Giants @ Lions",
+   "Tue 04:30 Live NBA: Timberwolves @ Nuggets",
+   "Tue 06:00 Sky Sports News"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Mon 11:30 World Darts Championship Hlts",
-   "Mon 12:30 Live World Darts Championship",
-   "Mon 16:30 Darts Gold: Barneveld v Bunting",
-   "Mon 16:45 Darts Gold: Barneveld v Baxter",
-   "Mon 17:00 WDC Finals 96/97",
-   "Mon 17:30 John Part&apos;s Journey 2001-08"
+   "Mon 19:00 Live World Darts Championship",
+   "Mon 23:00 Darts Gold: Barneveld v Bunting",
+   "Mon 23:15 Darts Gold: Barneveld v Baxter",
+   "Mon 23:30 WDC Finals 96/97",
+   "Tue 00:00 John Part&apos;s Journey 2001-08",
+   "Tue 00:30 World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Mon 12:00 Today",
-   "Mon 14:00 Today 3rd Hour",
-   "Mon 15:00 Today With Jenna & Sheinelle",
-   "Mon 16:00 Live: News 4 NY at 11AM",
-   "Mon 16:30 New York Live",
-   "Mon 17:00 NBC News Daily"
+   "Mon 22:30 News 4 NY at 5:30",
+   "Mon 23:00 News 4 NY at 6",
+   "Mon 23:30 NBC Nightly News With Tom Llamas",
+   "Tue 00:00 News 4 NY at 7",
+   "Tue 00:30 New York Live Tonight",
+   "Tue 01:00 Live: NBA Basketball"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Mon 12:00 Live: SportsCenter",
-   "Mon 13:00 Live: Get Up",
-   "Mon 15:00 Live: First Take",
-   "Mon 17:00 Live: The Pat McAfee Show",
-   "Mon 19:00 Live: College Football",
-   "Mon 22:30 Live: SportsCenter"
+   "Mon 22:30 Live: SportsCenter",
+   "Mon 23:00 Live: Monday Night Countdown",
+   "Tue 01:00 Live: Monday Night Kickoff",
+   "Tue 01:15 Live: NFL Football",
+   "Tue 04:15 Live: Monday Night Postgame",
+   "Tue 04:30 Live: SportsCenter With Scott Van Pelt"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Mon 12:00 Live: CNN News Central",
-   "Mon 13:00 Live: CNN News Central",
-   "Mon 14:00 Live: CNN News Central",
-   "Mon 15:00 Live: The Situation Room",
-   "Mon 16:00 Live: The Situation Room",
-   "Mon 17:00 Live: Inside Politics With Dana Bash"
+   "Mon 22:00 Live: The Lead With Jake Tapper",
+   "Mon 23:00 Live: The Lead With Jake Tapper",
+   "Tue 00:00 Live: Erin Burnett OutFront",
+   "Tue 01:00 Live: Anderson Cooper 360",
+   "Tue 02:00 Live: The Source With Kaitlan Collins",
+   "Tue 03:00 Live: CNN NewsNight With Abby Phillip"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Mon 12:00 KTLA 5 Morning News at 4",
-   "Mon 12:30 KTLA 5 Morning News at 4:30",
-   "Mon 13:00 KTLA 5 Morning News at 5",
-   "Mon 14:00 KTLA 5 Morning News at 6",
-   "Mon 15:00 KTLA 5 Morning News at 7",
-   "Mon 17:00 KTLA 5 Morning News at 9"
+   "Mon 22:00 Live: College Football",
+   "Tue 01:30 KTLA 5 News at 5",
+   "Tue 02:00 KTLA 5 News at 6",
+   "Tue 02:30 KTLA 5 News at 6:30",
+   "Tue 03:00 KTLA 5 News at 7",
+   "Tue 03:30 L.A. Unscripted"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Mon 11:25 Junior Bake Off",
-   "Mon 12:55 Steel Magnolias",
-   "Mon 15:20 Four in a Bed",
-   "Mon 15:50 Four in a Bed",
-   "Mon 16:25 Four in a Bed",
-   "Mon 16:55 Four in a Bed"
+   "Mon 22:00 Captain Phillips",
+   "Tue 00:35 Anna",
+   "Tue 02:40 24 Hours in A&E",
+   "Tue 03:35 On the Come Up",
+   "Tue 05:30 A Place in the Sun",
+   "Tue 05:55 Hollyoaks Omnibus"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Mon 12:00 Red Bull Soapbox Race",
-   "Mon 13:00 Red Bull Soapbox Race",
-   "Mon 14:00 Mortimer & Whitehouse: Gone Fishing",
-   "Mon 14:40 Mortimer & Whitehouse: Gone Fishing",
-   "Mon 15:20 Mortimer & Whitehouse: Gone Fishing",
-   "Mon 16:00 Top Gear: Nepal Special"
+   "Mon 22:00 QI XL",
+   "Mon 23:00 Have I Got a Bit More News for You",
+   "Tue 00:00 Mock the Week",
+   "Tue 00:40 Mock the Week",
+   "Tue 01:20 Would I Lie To You?",
+   "Tue 02:00 Would I Lie To You?"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Mon 11:15 David Attenborough&apos;s Galapagos",
-   "Mon 12:15 Pets On A Train",
-   "Mon 14:15 Roald And Beatrix: The Tail...",
-   "Mon 15:45 The Hunger Games",
-   "Mon 18:15 The Hunger Games: Catching Fire",
-   "Mon 21:00 New: Ted Animated"
+   "Mon 22:00 Boyzone: One For The Road",
+   "Mon 23:00 Boyzone: The Final Concert",
+   "Tue 00:30 Greg Davies: Back Of My Mum&apos;s Head",
+   "Tue 02:00 New: Never Mind The Buzzcocks...",
+   "Tue 03:00 New: Ted Animated",
+   "Tue 03:30 New: Ted Animated"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Mon 11:15 David Attenborough&apos;s Galapagos",
-   "Mon 12:15 Pets On A Train",
-   "Mon 14:15 Roald And Beatrix: The Tail...",
-   "Mon 15:45 The Hunger Games",
-   "Mon 18:15 The Hunger Games: Catching Fire",
-   "Mon 21:00 New: Ted Animated"
+   "Mon 22:00 Boyzone: One For The Road",
+   "Mon 23:00 Boyzone: The Final Concert",
+   "Tue 00:30 Greg Davies: Back Of My Mum&apos;s Head",
+   "Tue 02:00 New: Never Mind The Buzzcocks...",
+   "Tue 03:00 New: Ted Animated",
+   "Tue 03:30 New: Ted Animated"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Mon 11:15 David Attenborough&apos;s Galapagos",
-   "Mon 12:15 Pets On A Train",
-   "Mon 14:15 Roald And Beatrix: The Tail...",
-   "Mon 15:45 The Hunger Games",
-   "Mon 18:15 The Hunger Games: Catching Fire",
-   "Mon 21:00 New: Ted Animated"
+   "Mon 22:00 Boyzone: One For The Road",
+   "Mon 23:00 Boyzone: The Final Concert",
+   "Tue 00:30 Greg Davies: Back Of My Mum&apos;s Head",
+   "Tue 02:00 New: Never Mind The Buzzcocks...",
+   "Tue 03:00 New: Ted Animated",
+   "Tue 03:30 New: Ted Animated"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Mon 12:00 A Place in the Sun",
-   "Mon 13:00 A Place in the Sun",
-   "Mon 14:05 Twister",
-   "Mon 16:25 Come Dine with Me",
-   "Mon 16:55 Come Dine with Me",
-   "Mon 17:25 Come Dine with Me"
+   "Mon 21:00 Shaun of the Dead",
+   "Mon 23:00 Hot Fuzz",
+   "Tue 01:25 The Simpsons Movie",
+   "Tue 03:05 Gogglebox 2026",
+   "Tue 05:00 Teleshopping",
+   "Tue 06:00 Teleshopping"
   ]
  },
- "doubleEscaped": 0,
+ "doubleEscaped": 26,
  "counts": {
   "weakMatches": 1225,
   "sharedIds": 0,
-  "stale": 3,
-  "gaps": 2,
+  "stale": 1,
+  "gaps": 3,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 1

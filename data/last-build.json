@@ -1,11 +1,11 @@
 {
- "built": "2026-12-28T12:02",
+ "built": "2026-12-28T22:52",
  "channels": 2434,
- "programmes": 195514,
+ "programmes": 169570,
  "noListings": 24,
  "withLogo": 2065,
- "xmlMB": 97.2,
- "gzMB": 11.8,
+ "xmlMB": 84.5,
+ "gzMB": 10.3,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 423
+    "programmes": 414
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 121
+    "programmes": 125
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1195
+    "programmes": 1004
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 18981
+    "programmes": 16165
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 87934
+    "programmes": 76006
    },
    "US_SPORTS1": {
     "channels": 22,
