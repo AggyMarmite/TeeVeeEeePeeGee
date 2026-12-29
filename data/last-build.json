@@ -1,11 +1,11 @@
 {
- "built": "2026-12-28T22:52",
- "channels": 2434,
- "programmes": 169570,
+ "built": "2026-12-29T07:33",
+ "channels": 2433,
+ "programmes": 206945,
  "noListings": 24,
- "withLogo": 2065,
- "xmlMB": 84.5,
- "gzMB": 10.3,
+ "withLogo": 2064,
+ "xmlMB": 102.5,
+ "gzMB": 12.3,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -44,7 +44,7 @@
    0
   ],
   "i.mjh.nz": [
-   5,
+   4,
    0
   ],
   "dazn.com": [
@@ -57,12 +57,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
+     "Cable 14 = Cable.14.ca2",
+     "NBA League Pass HD 2 = NBA.League.Pass.HD.2.ca2",
+     "Aquarium Channel HD = Aquarium.Channel.HD.ca2",
+     "STARZ 1 West = STARZ.1.West.ca2",
      "EPG Local Origination = EPG.Local.Origination.ca2",
-     "WGBH = WGBH.ca2",
-     "Stingray Le Palmarès = Stingray.Le.Palmarès.ca2",
-     "CBC Ottawa HD = CBC.Ottawa.HD.ca2",
-     "DW HD = DW.HD.ca2",
-     "Super Channel Fuse HD = Super.Channel.Fuse.HD.ca2"
+     "Super Écran 3 = Super.Écran.3.ca2"
     ]
    },
    "IE1": {
@@ -79,34 +79,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "KICC TV = KICC.TV.uk",
-     "BBC R1 = BBC.R1.uk",
-     "PCNE Chinese HD = PCNE.Chinese.HD.uk",
-     "GREAT! tv = GREAT!.tv.uk",
-     "SkySpCricket HD = SkySpCricket.HD.uk",
-     "BBC One S West HD = BBC.One.S.West.HD.uk"
+     "GREAT! movies = GREAT!.movies.uk",
+     "WildEarth = WildEarth.uk",
+     "BBC One WM HD = BBC.One.WM.HD.uk",
+     "Bloomberg HD = Bloomberg.HD.uk",
+     "GEO News = GEO.News.uk",
+     "ITV4 HD = ITV4.HD.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "Cheddar = Cheddar.us2",
-     "OPM TV = OPM.TV.us2",
-     "DirecTV VALU = DirecTV.VALU.us2",
-     "CHARGE! = CHARGE!.us2",
-     "NESN+ New England Sports Network Plus = NESN+.New.England.Sports.Network.Plus.us2",
-     "EarthX = EarthX.us2"
+     "NBC Sports California Plus 3 = NBC.Sports.California.Plus.3.us2",
+     "AFN movie = AFN.movie.us2",
+     "Freeform Pacific = Freeform.Pacific.us2",
+     "TV Land HD = TV.Land.HD.us2",
+     "Telefe international = Telefe.international.us2",
+     "ReelzChannel HD = ReelzChannel.HD.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "WFSB-DT = WFSB-DT.us_locals1",
-     "KGKC-LD = KGKC-LD.us_locals1",
-     "WOHL-CD2 = WOHL-CD2.us_locals1",
-     "KEHO-LD = KEHO-LD.us_locals1",
-     "XHTAM-TDT = XHTAM-TDT.us_locals1",
-     "KYNM-CD = KYNM-CD.us_locals1"
+     "K39HS-D = K39HS-D.us_locals1",
+     "WELU-DT = WELU-DT.us_locals1",
+     "CHNM-DT1 = CHNM-DT1.us_locals1",
+     "K42FI-D = K42FI-D.us_locals1",
+     "K23KP-D = K23KP-D.us_locals1",
+     "K47NQ-D = K47NQ-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 414
+    "programmes": 388
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 125
+    "programmes": 118
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1004
+    "programmes": 1277
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 16165
+    "programmes": 19934
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 76006
+    "programmes": 91491
    },
    "US_SPORTS1": {
     "channels": 22,

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T22:52",
+ "built": "2026-12-29T07:33",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -135,7 +135,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -189,7 +189,7 @@
   },
   {
    "ch": "US| ABC 10 WICHITA KS (KAKE)",
-   "src": "KAKE-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KAKE-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -291,7 +291,7 @@
   },
   {
    "ch": "US| ABC 7 SAN FRANCISCO CA (KGO)",
-   "src": "KGO-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KGO-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -345,7 +345,7 @@
   },
   {
    "ch": "US| ABC 8 LINCOLN NE (KLKN)",
-   "src": "KLKN-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KLKN-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -495,7 +495,7 @@
   },
   {
    "ch": "US| ABC 8 TULSA OK (KTUL)",
-   "src": "KTUL-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTUL-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -609,7 +609,7 @@
   },
   {
    "ch": "US| ABC 7 (KRCR) CHICO/REDDING",
-   "src": "KRCR-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KRCR-LD · epgshare01.online US_LOCALS1 US",
    "score": 85,
    "auto": true
   },
@@ -729,7 +729,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-CD · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -855,7 +855,7 @@
   },
   {
    "ch": "US| ABC 8 PORTLAND ME (WMTW)",
-   "src": "WMTW-DT · epgshare01.online US_LOCALS1 US",
+   "src": "WMTW-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -905,8 +905,13 @@
  "sharedIds": [],
  "stale": [
   {
-   "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 2,
+   "ch": "UK| UFC HD",
+   "hoursAhead": 14,
+   "src": "i.mjh.nz"
+  },
+  {
+   "ch": "UK| EUROVISION SPORT",
+   "hoursAhead": 16,
    "src": "i.mjh.nz"
   }
  ],
@@ -915,6 +920,11 @@
    "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
    "hours": 14,
    "src": "directv.com"
+  },
+  {
+   "ch": "UK| TIMES RADIO",
+   "hours": 5,
+   "src": "sky.com"
   },
   {
    "ch": "IR| RTE JUNIOR",
@@ -970,136 +980,136 @@
   "tvireland.ie": {
    "+0000": 4
   },
-  "i.mjh.nz": {
-   "+0000": 5
-  },
   "player.ee.co.uk": {
    "+0000": 6
   },
   "dazn.com": {
    "+0000": 9
+  },
+  "i.mjh.nz": {
+   "+0000": 4
   }
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Mon 22:00 A Tale of Two Cities",
-   "Mon 23:00 BBC News at Ten",
-   "Mon 23:20 BBC London",
-   "Mon 23:30 Would I Lie to You?",
-   "Tue 00:00 Alan Partridge: Alpha Papa",
-   "Tue 01:25 The Weakest Link"
+   "Tue 06:00 Breakfast",
+   "Tue 09:05 Zog and the Flying Doctors",
+   "Tue 09:30 The Smeds and the Smoos",
+   "Tue 09:55 Lyle, Lyle, Crocodile",
+   "Tue 11:35 Homes Under the Hammer",
+   "Tue 12:35 Bargain Hunt"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Mon 22:05 Parkinson: Sir Patrick Stewart",
-   "Mon 23:10 ITV News at Ten",
-   "Mon 23:25 Love Actually",
-   "Tue 01:50 Shop on TV",
-   "Tue 03:00 Accidental Tourist",
-   "Tue 03:50 Unwind with ITV"
+   "Tue 06:00 Good Morning Britain",
+   "Tue 10:00 This Morning",
+   "Tue 12:30 ITV Lunchtime News",
+   "Tue 12:35 ITV News London",
+   "Tue 12:40 Dickinson&apos;s Real Deal",
+   "Tue 13:35 Lingo"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Mon 19:00 Live World Darts Championship",
-   "Mon 23:00 Sky Sports News",
-   "Tue 00:00 Sky Sports News",
-   "Tue 01:00 Live: NFL Giants @ Lions",
-   "Tue 04:30 Live NBA: Timberwolves @ Nuggets",
-   "Tue 06:00 Sky Sports News"
+   "Tue 07:30 Live 2nd Test Day 4: SA v ENG",
+   "Tue 15:30 Live World Darts Championship",
+   "Tue 16:30 Sports Desk",
+   "Tue 17:00 Live: The Premier League Show",
+   "Tue 17:30 Live EFL: Wrexham v Blackburn",
+   "Tue 19:00 Live PL: Spurs v Brighton"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Mon 19:00 Live World Darts Championship",
-   "Mon 23:00 Darts Gold: Barneveld v Bunting",
-   "Mon 23:15 Darts Gold: Barneveld v Baxter",
-   "Mon 23:30 WDC Finals 96/97",
-   "Tue 00:00 John Part&apos;s Journey 2001-08",
-   "Tue 00:30 World Darts Championship"
+   "Tue 06:00 World Darts Championship",
+   "Tue 10:00 Darts Gold: Priestley v Wilson",
+   "Tue 10:15 Darts Gold: Taylor v Mardle",
+   "Tue 10:30 World Darts Championship Hlts",
+   "Tue 11:30 World Darts Championship Hlts",
+   "Tue 12:30 Live World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Mon 22:30 News 4 NY at 5:30",
-   "Mon 23:00 News 4 NY at 6",
-   "Mon 23:30 NBC Nightly News With Tom Llamas",
-   "Tue 00:00 News 4 NY at 7",
-   "Tue 00:30 New York Live Tonight",
-   "Tue 01:00 Live: NBA Basketball"
+   "Tue 06:35 The Tonight Show Starring Jimmy Fallon",
+   "Tue 07:36 Late Night With Seth Meyers",
+   "Tue 08:35 NBC Nightly News With Tom Llamas",
+   "Tue 09:05 1st Look",
+   "Tue 09:30 Today in New York",
+   "Tue 10:00 Today in New York"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Mon 22:30 Live: SportsCenter",
-   "Mon 23:00 Live: Monday Night Countdown",
-   "Tue 01:00 Live: Monday Night Kickoff",
-   "Tue 01:15 Live: NFL Football",
-   "Tue 04:15 Live: Monday Night Postgame",
-   "Tue 04:30 Live: SportsCenter With Scott Van Pelt"
+   "Tue 07:30 SportsCenter",
+   "Tue 08:30 SportsCenter",
+   "Tue 09:00 College Football",
+   "Tue 11:00 SportsCenter",
+   "Tue 12:00 Live: SportsCenter",
+   "Tue 13:00 Live: Get Up"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Mon 22:00 Live: The Lead With Jake Tapper",
-   "Mon 23:00 Live: The Lead With Jake Tapper",
-   "Tue 00:00 Live: Erin Burnett OutFront",
-   "Tue 01:00 Live: Anderson Cooper 360",
-   "Tue 02:00 Live: The Source With Kaitlan Collins",
-   "Tue 03:00 Live: CNN NewsNight With Abby Phillip"
+   "Tue 07:00 Anderson Cooper 360",
+   "Tue 08:00 CNN NewsNight With Abby Phillip",
+   "Tue 09:00 Anderson Cooper 360",
+   "Tue 10:00 Live: CNN Headline Express",
+   "Tue 11:00 Live: CNN This Morning",
+   "Tue 12:00 Live: CNN News Central"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Mon 22:00 Live: College Football",
-   "Tue 01:30 KTLA 5 News at 5",
-   "Tue 02:00 KTLA 5 News at 6",
-   "Tue 02:30 KTLA 5 News at 6:30",
-   "Tue 03:00 KTLA 5 News at 7",
-   "Tue 03:30 L.A. Unscripted"
+   "Tue 07:00 KTLA 5 News at 11",
+   "Tue 07:35 Friends",
+   "Tue 08:05 Friends",
+   "Tue 08:35 The Big Bang Theory",
+   "Tue 09:05 The Big Bang Theory",
+   "Tue 09:35 Two and a Half Men"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Mon 22:00 Captain Phillips",
-   "Tue 00:35 Anna",
-   "Tue 02:40 24 Hours in A&E",
-   "Tue 03:35 On the Come Up",
-   "Tue 05:30 A Place in the Sun",
-   "Tue 05:55 Hollyoaks Omnibus"
+   "Tue 07:30 Cheers",
+   "Tue 07:55 Everybody Loves Raymond",
+   "Tue 08:20 Everybody Loves Raymond",
+   "Tue 08:45 Frasier",
+   "Tue 09:10 Frasier",
+   "Tue 09:40 Junior Bake Off"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Mon 22:00 QI XL",
-   "Mon 23:00 Have I Got a Bit More News for You",
-   "Tue 00:00 Mock the Week",
-   "Tue 00:40 Mock the Week",
-   "Tue 01:20 Would I Lie To You?",
-   "Tue 02:00 Would I Lie To You?"
+   "Tue 07:00 Teleshopping",
+   "Tue 08:30 Top Gear: Nepal Special",
+   "Tue 10:00 Top Gear",
+   "Tue 11:00 Guy Martin: Proper Jobs",
+   "Tue 12:00 Red Bull Soapbox Race",
+   "Tue 13:00 Red Bull Soapbox Race"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Mon 22:00 Boyzone: One For The Road",
-   "Mon 23:00 Boyzone: The Final Concert",
-   "Tue 00:30 Greg Davies: Back Of My Mum&apos;s Head",
-   "Tue 02:00 New: Never Mind The Buzzcocks...",
-   "Tue 03:00 New: Ted Animated",
-   "Tue 03:30 New: Ted Animated"
+   "Tue 07:00 Alvin And The Chipmunks: The...",
+   "Tue 08:45 The Simpsons",
+   "Tue 09:10 The Simpsons",
+   "Tue 09:35 The Simpsons Xmas",
+   "Tue 10:00 The Simpsons",
+   "Tue 10:30 Agatha Raisin"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Mon 22:00 Boyzone: One For The Road",
-   "Mon 23:00 Boyzone: The Final Concert",
-   "Tue 00:30 Greg Davies: Back Of My Mum&apos;s Head",
-   "Tue 02:00 New: Never Mind The Buzzcocks...",
-   "Tue 03:00 New: Ted Animated",
-   "Tue 03:30 New: Ted Animated"
+   "Tue 07:00 Alvin And The Chipmunks: The...",
+   "Tue 08:45 The Simpsons",
+   "Tue 09:10 The Simpsons",
+   "Tue 09:35 The Simpsons Xmas",
+   "Tue 10:00 The Simpsons",
+   "Tue 10:30 Agatha Raisin"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Mon 22:00 Boyzone: One For The Road",
-   "Mon 23:00 Boyzone: The Final Concert",
-   "Tue 00:30 Greg Davies: Back Of My Mum&apos;s Head",
-   "Tue 02:00 New: Never Mind The Buzzcocks...",
-   "Tue 03:00 New: Ted Animated",
-   "Tue 03:30 New: Ted Animated"
+   "Tue 07:00 Alvin And The Chipmunks: The...",
+   "Tue 08:45 The Simpsons",
+   "Tue 09:10 The Simpsons",
+   "Tue 09:35 The Simpsons Xmas",
+   "Tue 10:00 The Simpsons",
+   "Tue 10:30 Agatha Raisin"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Mon 21:00 Shaun of the Dead",
-   "Mon 23:00 Hot Fuzz",
-   "Tue 01:25 The Simpsons Movie",
-   "Tue 03:05 Gogglebox 2026",
-   "Tue 05:00 Teleshopping",
-   "Tue 06:00 Teleshopping"
+   "Tue 06:00 Teleshopping",
+   "Tue 09:00 The Dog House at Christmas",
+   "Tue 10:00 The Dog House at Christmas",
+   "Tue 11:00 A Place in the Sun",
+   "Tue 12:00 A Place in the Sun",
+   "Tue 13:00 A Place in the Sun"
   ]
  },
- "doubleEscaped": 26,
+ "doubleEscaped": 30,
  "counts": {
-  "weakMatches": 1225,
+  "weakMatches": 1224,
   "sharedIds": 0,
-  "stale": 1,
-  "gaps": 3,
+  "stale": 2,
+  "gaps": 4,
   "overlaps": 0,
   "badTimes": 2,
   "offsets": 1
