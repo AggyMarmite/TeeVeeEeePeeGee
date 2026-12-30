@@ -1,11 +1,11 @@
 {
- "built": "2026-12-30T17:17",
+ "built": "2026-12-30T23:56",
  "channels": 2433,
- "programmes": 178885,
+ "programmes": 195708,
  "noListings": 24,
  "withLogo": 2063,
- "xmlMB": 88.9,
- "gzMB": 11.3,
+ "xmlMB": 97.8,
+ "gzMB": 12.8,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -79,34 +79,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "Sky Greats HD = Sky.Greats.HD.uk",
-     "SkySp F1 HD = SkySp.F1.HD.uk",
-     "XXX College = XXX.College.uk",
-     "SkyPremiereHD = SkyPremiereHD.uk",
-     "TBN UK = TBN.UK.uk",
-     "Sky Family HD = Sky.Family.HD.uk"
+     "LFCTV HD = LFCTV.HD.uk",
+     "Virgin Media Four HD = Virgin.Media.Four.HD.uk",
+     "Premier Sports 1 HD = Premier.Sports.1.HD.uk",
+     "GREAT! movies = GREAT!.movies.uk",
+     "5USA+1 = 5USA+1.uk",
+     "Tiny Pop = Tiny.Pop.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "The Hope Channel = The.Hope.Channel.us2",
-     "KBS World 24 = KBS.World.24.us2",
-     "Antena 3 Internacional = Antena.3.Internacional.us2",
-     "AMC HD = AMC.HD.us2",
-     "RACER Network HD = RACER.Network.HD.us2",
-     "Spectrum News 1 - El Paso Texas STVA = Spectrum.News.1.-.El.Paso.Texas.STVA.us2"
+     "FX HD = FX.HD.us2",
+     "AAPKA Colors US = AAPKA.Colors.US.us2",
+     "Fox Deportes HD = Fox.Deportes.HD.us2",
+     "Movie Hub Romance = Movie.Hub.Romance.us2",
+     "BET Jams = BET.Jams.us2",
+     "History Channel En Español = History.Channel.En.Español.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "CIVM-DT = CIVM-DT.us_locals1",
-     "K30KJ-D = K30KJ-D.us_locals1",
-     "KSBI-DT = KSBI-DT.us_locals1",
-     "WNKY-DT = WNKY-DT.us_locals1",
-     "WVVC-LD = WVVC-LD.us_locals1",
-     "WPIX-DT = WPIX-DT.us_locals1"
+     "WGPX-DT = WGPX-DT.us_locals1",
+     "WCCV-DT = WCCV-DT.us_locals1",
+     "WSHM-LD = WSHM-LD.us_locals1",
+     "WTMJ-DT = WTMJ-DT.us_locals1",
+     "WATN-DT = WATN-DT.us_locals1",
+     "KUMY-LD = KUMY-LD.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -130,22 +130,22 @@
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 122
+    "programmes": 124
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1076
+    "programmes": 1332
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 17233
+    "programmes": 20333
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 78620
+    "programmes": 93282
    },
    "US_SPORTS1": {
     "channels": 22,
