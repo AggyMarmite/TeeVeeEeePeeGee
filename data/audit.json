@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T23:53",
+ "built": "2026-12-30T07:00",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -906,13 +906,8 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 1,
+   "hoursAhead": 18,
    "src": "i.mjh.nz"
-  },
-  {
-   "ch": "TV| CHICAGO SPORTS NETWORK PLUS ᴿᴬᵂ",
-   "hoursAhead": 4,
-   "src": "directv.com"
   }
  ],
  "gaps": [
@@ -966,7 +961,7 @@
    "+0000": 432
   },
   "directv.com": {
-   "+0000": 262
+   "+0000": 261
   },
   "tvinsider.com": {
    "+0000": 29
@@ -992,123 +987,123 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Tue 23:20 Michael McIntyre&apos;s The Wheel",
-   "Wed 00:20 Celebrity Parlour Games",
-   "Wed 00:50 Weather for the Week Ahead",
-   "Wed 00:55 Joins BBC News",
    "Wed 06:00 Breakfast",
-   "Wed 09:00 Dexter Procter: The 10-Year-Old Doctor"
+   "Wed 09:00 Dexter Procter: The 10-Year-Old Doctor",
+   "Wed 10:00 The Boss Baby: Family Business",
+   "Wed 11:40 Homes Under the Hammer",
+   "Wed 12:40 Bargain Hunt",
+   "Wed 13:25 BBC News at One"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Tue 22:45 The 7 Up Collection",
-   "Wed 00:10 Shop on TV",
-   "Wed 03:00 Romesh Ranganathan&apos;s Parents&apos; Evening",
-   "Wed 03:50 Unwind with ITV",
-   "Wed 05:05 Inside M&S at Christmas",
-   "Wed 06:00 Good Morning Britain"
+   "Wed 06:00 Good Morning Britain",
+   "Wed 10:00 This Morning",
+   "Wed 12:30 ITV Lunchtime News",
+   "Wed 12:35 ITV News London",
+   "Wed 12:40 Dickinson&apos;s Real Deal",
+   "Wed 13:40 Lingo"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Tue 23:00 Sky Sports News",
-   "Wed 00:00 Live NBA: Heat @ Mavericks",
-   "Wed 03:30 Live NBA: Rockets @ LA Lakers",
-   "Wed 06:00 Live Rockets @ L.A. Lakers",
-   "Wed 06:30 Sky Sports News",
-   "Wed 07:00 Sky Sports Breakfast"
+   "Wed 07:00 Sky Sports Breakfast",
+   "Wed 07:30 Sky Sports Breakfast",
+   "Wed 08:00 Big Bash Archive",
+   "Wed 08:05 Big Bash Archive",
+   "Wed 08:10 Live BBL Perth.S v Sydney.T",
+   "Wed 11:45 The Best of ICC Men&apos;s WC"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Tue 23:30 WDC Finals 98/99",
-   "Wed 00:00 The Rise Of MVG (2013)",
-   "Wed 00:30 World Darts Championship",
-   "Wed 04:30 Darts Gold: Priestley v Wilson",
-   "Wed 04:45 Darts Gold: Taylor v Mardle",
-   "Wed 05:00 WDC Finals 98/99"
+   "Wed 06:00 World Darts Championship",
+   "Wed 10:00 Darts Gold: Anderson v Baxter",
+   "Wed 10:15 Darts Gold: Anderson v Harvey",
+   "Wed 10:30 World Darts Championship Hlts",
+   "Wed 11:30 World Darts Championship Hlts",
+   "Wed 12:30 Live World Darts Championship"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Tue 23:30 NBC Nightly News With Tom Llamas",
-   "Wed 00:00 News 4 NY at 7",
-   "Wed 00:30 New York Live Tonight",
-   "Wed 01:00 Live: NBA Basketball",
-   "Wed 03:30 Live: NBA Basketball",
-   "Wed 06:00 News 4 NY at 11"
+   "Wed 06:35 The Tonight Show Starring Jimmy Fallon",
+   "Wed 07:36 Late Night With Seth Meyers",
+   "Wed 08:35 NBC Nightly News With Tom Llamas",
+   "Wed 09:00 1st Look",
+   "Wed 09:30 Today in New York",
+   "Wed 10:00 Today in New York"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Tue 22:30 Live: College Football",
-   "Wed 02:00 Live: College Football",
-   "Wed 05:30 Live: SportsCenter",
    "Wed 06:30 Live: SportsCenter",
    "Wed 07:30 SportsCenter",
-   "Wed 08:00 College Football"
+   "Wed 08:00 College Football",
+   "Wed 10:00 College Football",
+   "Wed 12:00 Live: SportsCenter",
+   "Wed 13:00 Live: Get Up"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Tue 23:00 Live: The Lead With Jake Tapper",
-   "Wed 00:00 Live: Erin Burnett OutFront",
-   "Wed 01:00 Live: Anderson Cooper 360",
-   "Wed 02:00 Live: The Source With Kaitlan Collins",
-   "Wed 03:00 Live: CNN NewsNight With Abby Phillip",
-   "Wed 04:00 Live: The Story Is With Elex Michaelson"
+   "Wed 07:00 Anderson Cooper 360",
+   "Wed 08:00 CNN NewsNight With Abby Phillip",
+   "Wed 09:00 Anderson Cooper 360",
+   "Wed 10:00 Live: CNN Headline Express",
+   "Wed 11:00 Live: CNN This Morning",
+   "Wed 12:00 Live: CNN News Central"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Tue 23:00 KTLA 5 News at 3",
-   "Wed 00:00 KTLA 5 News at 4",
-   "Wed 01:00 KTLA 5 News at 5",
-   "Wed 02:00 KTLA 5 News at 6",
-   "Wed 02:30 KTLA 5 News at 6:30",
-   "Wed 03:00 KTLA 5 News at 7"
+   "Wed 07:00 KTLA 5 News at 11",
+   "Wed 07:35 Friends",
+   "Wed 08:05 Friends",
+   "Wed 08:35 The Big Bang Theory",
+   "Wed 09:05 The Big Bang Theory",
+   "Wed 09:35 Two and a Half Men"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Tue 22:00 A Man Called Otto",
-   "Wed 00:25 The Holdovers",
-   "Wed 02:50 Festive Pottery Throw Down 2026",
-   "Wed 03:55 The Dog House",
-   "Wed 04:50 Kirstie and Phil&apos;s Love It or...",
-   "Wed 05:45 Location, Location, Location"
+   "Wed 06:40 A Place in the Sun",
+   "Wed 07:10 Cheers",
+   "Wed 07:35 Cheers",
+   "Wed 08:00 Cheers",
+   "Wed 08:25 Frasier",
+   "Wed 08:50 Frasier"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Tue 23:00 Have I Got a Bit More News for You",
-   "Wed 00:00 Would I Lie To You?",
-   "Wed 00:40 Would I Lie To You?",
-   "Wed 01:20 Mock the Week",
-   "Wed 02:00 Mock the Week",
-   "Wed 02:40 Would I Lie To You?"
+   "Wed 07:00 Teleshopping",
+   "Wed 08:30 Top Gear: Burma Special",
+   "Wed 11:00 Guy Martin: Proper Jobs",
+   "Wed 12:00 Red Bull Soapbox Race",
+   "Wed 14:00 Mortimer & Whitehouse: Gone Fishing",
+   "Wed 14:40 Mortimer & Whitehouse: Gone Fishing"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Tue 23:00 Dynamo Vs Houdini",
-   "Wed 00:00 Dynamo Vs Houdini",
-   "Wed 01:00 New: Ted Animated",
-   "Wed 01:30 New: Ted Animated",
-   "Wed 02:00 New: Grimsburg",
-   "Wed 02:30 Micky Flanagan: An Another Fing"
+   "Wed 07:00 Alvin And The Chipmunks:...",
+   "Wed 08:45 Great Barrier Reef With David Attenborough",
+   "Wed 09:45 Great Barrier Reef With David Attenborough",
+   "Wed 10:45 Great Barrier Reef With David Attenborough",
+   "Wed 11:45 David Attenborough&apos;s...",
+   "Wed 13:15 The Simpsons"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Tue 23:00 Dynamo Vs Houdini",
-   "Wed 00:00 Dynamo Vs Houdini",
-   "Wed 01:00 New: Ted Animated",
-   "Wed 01:30 New: Ted Animated",
-   "Wed 02:00 New: Grimsburg",
-   "Wed 02:30 Micky Flanagan: An Another Fing"
+   "Wed 07:00 Alvin And The Chipmunks:...",
+   "Wed 08:45 Great Barrier Reef With David Attenborough",
+   "Wed 09:45 Great Barrier Reef With David Attenborough",
+   "Wed 10:45 Great Barrier Reef With David Attenborough",
+   "Wed 11:45 David Attenborough&apos;s...",
+   "Wed 13:15 The Simpsons"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Tue 23:00 Dynamo Vs Houdini",
-   "Wed 00:00 Dynamo Vs Houdini",
-   "Wed 01:00 New: Ted Animated",
-   "Wed 01:30 New: Ted Animated",
-   "Wed 02:00 New: Grimsburg",
-   "Wed 02:30 Micky Flanagan: An Another Fing"
+   "Wed 07:00 Alvin And The Chipmunks:...",
+   "Wed 08:45 Great Barrier Reef With David Attenborough",
+   "Wed 09:45 Great Barrier Reef With David Attenborough",
+   "Wed 10:45 Great Barrier Reef With David Attenborough",
+   "Wed 11:45 David Attenborough&apos;s...",
+   "Wed 13:15 The Simpsons"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Tue 22:00 The World&apos;s End",
-   "Wed 00:05 Gogglebox 2026",
-   "Wed 02:05 Bill Bailey: Larks in Transit",
-   "Wed 03:20 First Dates at Christmas",
-   "Wed 04:20 Mog&apos;s Bad Thing",
-   "Wed 04:50 Teleshopping"
+   "Wed 06:00 Teleshopping",
+   "Wed 09:00 Countdown: Champion of Champions",
+   "Wed 09:55 The Dog House at Christmas",
+   "Wed 11:00 A Place in the Sun",
+   "Wed 12:00 A Place in the Sun",
+   "Wed 13:00 A Place in the Sun"
   ]
  },
- "doubleEscaped": 28,
+ "doubleEscaped": 36,
  "counts": {
   "weakMatches": 1225,
   "sharedIds": 0,
-  "stale": 2,
+  "stale": 1,
   "gaps": 4,
   "overlaps": 0,
   "badTimes": 2,
