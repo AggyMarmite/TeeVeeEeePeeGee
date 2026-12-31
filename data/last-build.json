@@ -1,11 +1,11 @@
 {
- "built": "2026-12-31T17:28",
+ "built": "2026-12-31T23:50",
  "channels": 2434,
- "programmes": 174468,
+ "programmes": 192126,
  "noListings": 24,
  "withLogo": 2063,
- "xmlMB": 86.8,
- "gzMB": 12,
+ "xmlMB": 95.9,
+ "gzMB": 13.5,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -79,34 +79,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "LFCTV HD = LFCTV.HD.uk",
-     "Virgin Media Four HD = Virgin.Media.Four.HD.uk",
-     "Premier Sports 1 HD = Premier.Sports.1.HD.uk",
-     "GREAT! movies = GREAT!.movies.uk",
-     "5USA+1 = 5USA+1.uk",
-     "Tiny Pop = Tiny.Pop.uk"
+     "BBC Asian = BBC.Asian.uk",
+     "Sky Crime+1 = Sky.Crime+1.uk",
+     "4seven = 4seven.uk",
+     "5STAR+1 = 5STAR+1.uk",
+     "Now Rock = Now.Rock.uk",
+     "SportyStuff HD = SportyStuff.HD.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "FX HD = FX.HD.us2",
-     "AAPKA Colors US = AAPKA.Colors.US.us2",
-     "Fox Deportes HD = Fox.Deportes.HD.us2",
-     "Movie Hub Romance = Movie.Hub.Romance.us2",
-     "BET Jams = BET.Jams.us2",
-     "History Channel En Español = History.Channel.En.Español.us2"
+     "Movie Hub Action = Movie.Hub.Action.us2",
+     "GOL TV = GOL.TV.us2",
+     "AMG TV = AMG.TV.us2",
+     "History Channel En Español = History.Channel.En.Español.us2",
+     "The Movie Channel Extra HD = The.Movie.Channel.Extra.HD.us2",
+     "Oprah Winfrey Network HD = Oprah.Winfrey.Network.HD.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "WGPX-DT = WGPX-DT.us_locals1",
-     "WCCV-DT = WCCV-DT.us_locals1",
-     "WSHM-LD = WSHM-LD.us_locals1",
-     "WTMJ-DT = WTMJ-DT.us_locals1",
-     "WATN-DT = WATN-DT.us_locals1",
-     "KUMY-LD = KUMY-LD.us_locals1"
+     "W18EP-D = W18EP-D.us_locals1",
+     "KVMD-DT = KVMD-DT.us_locals1",
+     "KUEW-DT = KUEW-DT.us_locals1",
+     "WYBU-CD = WYBU-CD.us_locals1",
+     "K34KE-D = K34KE-D.us_locals1",
+     "K39IU-D = K39IU-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 382
+    "programmes": 383
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 121
+    "programmes": 125
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1038
+    "programmes": 1298
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 17137
+    "programmes": 20242
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 75686
+    "programmes": 90520
    },
    "US_SPORTS1": {
     "channels": 22,
