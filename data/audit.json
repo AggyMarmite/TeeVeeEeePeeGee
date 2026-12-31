@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T07:01",
+ "built": "2026-12-31T17:28",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -906,17 +906,17 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 18,
+   "hoursAhead": 8,
    "src": "i.mjh.nz"
   },
   {
    "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
-   "hoursAhead": 13,
+   "hoursAhead": 3,
    "src": "directv.com"
   },
   {
    "ch": "TV| TASTEMADE HOME ᴿᴬᵂ",
-   "hoursAhead": 17,
+   "hoursAhead": 7,
    "src": "epgshare01.online"
   }
  ],
@@ -992,116 +992,116 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Thu 06:00 Breakfast",
-   "Thu 09:05 Tabby McTat",
-   "Thu 09:30 Superworm",
-   "Thu 09:55 Peter Rabbit",
-   "Thu 11:20 Homes Under the Hammer",
-   "Thu 12:20 Bargain Hunt"
+   "Thu 17:15 Pointless Celebrities",
+   "Thu 18:00 BBC News at Six",
+   "Thu 18:20 BBC London",
+   "Thu 18:30 Celebrity Escape to the Country",
+   "Thu 19:15 Here We Go",
+   "Thu 19:45 EastEnders"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Thu 06:00 Good Morning Britain",
-   "Thu 10:00 Harry Potter and the Prisoner of Azkaban",
-   "Thu 12:35 ITV Lunchtime News",
-   "Thu 12:40 ITV News London",
-   "Thu 12:45 Lingo",
-   "Thu 13:50 Tipping Point: Lucky Stars"
+   "Thu 16:25 Harry Potter and the Deathly Hallows: Part One",
+   "Thu 19:00 Emmerdale",
+   "Thu 20:00 Coronation Street",
+   "Thu 21:00 The Full Monty",
+   "Thu 22:45 The 1% Club",
+   "Thu 23:50 ITV News Inc New Year Bongs"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Thu 07:00 Sky Sports News",
-   "Thu 08:00 My Icon: Natasha Jonas",
-   "Thu 08:10 Live BBL Adelaide.S v Melbourne.S",
-   "Thu 11:45 My Icon: Henni Goya",
-   "Thu 12:00 Lunchtime Live",
-   "Thu 13:00 Lunchtime Live"
+   "Thu 17:00 Sky Sports News",
+   "Thu 18:00 Sky Sports News",
+   "Thu 19:00 Sky Sports News",
+   "Thu 20:00 Live: Ref Watch",
+   "Thu 21:00 Sky Sports News",
+   "Thu 22:00 Sky Sports News"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Thu 06:00 World Darts Championship",
-   "Thu 10:00 Darts Gold: Part v Harrington",
-   "Thu 10:15 Darts Gold: Priestley v Deller",
-   "Thu 10:30 World Darts Championship Hlts",
-   "Thu 11:30 World Darts Championship Hlts",
-   "Thu 12:30 World Darts Championship Hlts"
+   "Thu 17:00 World Darts Championship Hlts",
+   "Thu 18:00 World Darts Championship Hlts",
+   "Thu 19:00 World Darts Championship Hlts",
+   "Thu 20:00 World Darts Championship Hlts",
+   "Thu 21:00 World Darts Championship Hlts",
+   "Thu 22:00 World Darts Championship Hlts"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Thu 06:34 News 4 NY at 11",
-   "Thu 07:09 NBC Nightly News With Tom Llamas",
-   "Thu 07:39 Top Story With Tom Llamas",
-   "Thu 08:30 New York Live Tonight",
-   "Thu 09:00 Early Today",
-   "Thu 09:30 Today in New York"
+   "Thu 17:00 NBC News Daily",
+   "Thu 18:00 Dateline",
+   "Thu 19:00 NBC News Daily",
+   "Thu 20:00 Live: News Zone",
+   "Thu 21:00 Live: News 4 NY at 4",
+   "Thu 21:30 Live: News 4 NY at 4:30"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Thu 06:30 SportsCenter",
-   "Thu 07:30 SportsCenter",
-   "Thu 08:00 College Football",
-   "Thu 10:00 College Football",
-   "Thu 12:00 Live: SportsCenter",
-   "Thu 13:00 Live: Get Up"
+   "Thu 17:00 Live: College Football",
+   "Thu 20:30 Live: College Football Scoreboard",
+   "Thu 20:45 Live: College Football",
+   "Fri 00:15 Live: College Football Scoreboard",
+   "Fri 00:30 Live: College Football",
+   "Fri 04:00 Live: SportsCenter With Scott Van Pelt"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Thu 07:00 10 Years of New Year&apos;s Eve Live",
-   "Thu 08:00 CNN NewsNight With Abby Phillip",
-   "Thu 09:00 CNN NewsNight With Abby Phillip",
-   "Thu 10:00 All The Best, All The Worst 2026",
-   "Thu 11:00 Live: CNN This Morning",
-   "Thu 12:00 CNN New Year&apos;s Eve Live Around the World"
+   "Thu 12:00 CNN New Year&apos;s Eve Live Around the World",
+   "Thu 22:00 CNN New Year&apos;s Eve Live Around the World",
+   "Fri 01:00 CNN New Year&apos;s Eve Live with Anderson Cooper and Andy Cohen",
+   "Fri 05:30 CNN New Year&apos;s Eve Live",
+   "Fri 07:05 CNN New Year&apos;s Eve Live with Anderson Cooper and Andy Cohen",
+   "Fri 08:30 CNN New Year&apos;s Eve Live"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Thu 07:00 KTLA 5 News at 11",
-   "Thu 07:35 Friends",
-   "Thu 08:05 Friends",
-   "Thu 08:35 The Big Bang Theory",
-   "Thu 09:05 The Big Bang Theory",
-   "Thu 09:35 Two and a Half Men"
+   "Thu 17:00 KTLA 5 Morning News at 9",
+   "Thu 18:00 KTLA 5 Morning News at 10",
+   "Thu 19:00 KTLA 5 Morning News at 11",
+   "Thu 20:00 KTLA 5 News at Noon",
+   "Thu 21:00 KTLA 5 News at 1",
+   "Thu 22:00 Off the Clock New Year&apos;s Eve Countdown Preview"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Thu 06:15 Kirstie and Phil&apos;s Love It or...",
-   "Thu 07:10 Cheers",
-   "Thu 07:35 Cheers",
-   "Thu 08:05 Everybody Loves Raymond",
-   "Thu 08:30 Everybody Loves Raymond",
-   "Thu 08:55 Frasier"
+   "Thu 12:45 Cleopatra",
+   "Thu 17:30 Channel 4 News",
+   "Thu 17:45 Sleepless in Seattle",
+   "Thu 19:45 The Theory of Everything",
+   "Thu 22:00 New: The Last Leg of the Year",
+   "Fri 00:00 Gogglebox 2026"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Thu 07:00 Teleshopping",
-   "Thu 08:00 Eddie Eats America",
-   "Thu 08:35 Top Gear: From A-Z",
-   "Thu 11:00 Guy Martin: Proper Jobs",
-   "Thu 12:00 Red Bull Soapbox Race",
-   "Thu 13:00 Red Bull Soapbox Race"
+   "Thu 16:00 Top Gear: Patagonia Special",
+   "Thu 18:40 Mortimer & Whitehouse: Gone Hogmanay Fishing",
+   "Thu 20:00 Would I Lie To You?",
+   "Thu 20:40 Would I Lie To You?",
+   "Thu 21:20 Would I Lie To You?",
+   "Thu 22:00 QI XL"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Thu 07:00 Alvin And The Chipmunks: The Road",
-   "Thu 08:45 The Simpsons",
-   "Thu 09:15 The Simpsons",
-   "Thu 09:45 The Hobbit: An Unexpected Journey",
-   "Thu 12:45 The Hobbit: The Desolation of Smaug",
-   "Thu 15:45 Hobbit: The Battle Of The..."
+   "Thu 15:45 Hobbit: The Battle Of The...",
+   "Thu 18:45 Sherlock Holmes: A Game Of...",
+   "Thu 21:00 New: Nick Mohammed: Mr Swallow Show Pony",
+   "Thu 22:30 Queen: Live In Rio 1985",
+   "Thu 23:45 Happy New Year",
+   "Fri 00:15 Queen: Live At Wembley Stadium"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Thu 07:00 Alvin And The Chipmunks: The Road",
-   "Thu 08:45 The Simpsons",
-   "Thu 09:15 The Simpsons",
-   "Thu 09:45 The Hobbit: An Unexpected Journey",
-   "Thu 12:45 The Hobbit: The Desolation of Smaug",
-   "Thu 15:45 Hobbit: The Battle Of The..."
+   "Thu 15:45 Hobbit: The Battle Of The...",
+   "Thu 18:45 Sherlock Holmes: A Game Of...",
+   "Thu 21:00 New: Nick Mohammed: Mr Swallow Show Pony",
+   "Thu 22:30 Queen: Live In Rio 1985",
+   "Thu 23:45 Happy New Year",
+   "Fri 00:15 Queen: Live At Wembley Stadium"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Thu 07:00 Alvin And The Chipmunks: The Road",
-   "Thu 08:45 The Simpsons",
-   "Thu 09:15 The Simpsons",
-   "Thu 09:45 The Hobbit: An Unexpected Journey",
-   "Thu 12:45 The Hobbit: The Desolation of Smaug",
-   "Thu 15:45 Hobbit: The Battle Of The..."
+   "Thu 15:45 Hobbit: The Battle Of The...",
+   "Thu 18:45 Sherlock Holmes: A Game Of...",
+   "Thu 21:00 New: Nick Mohammed: Mr Swallow Show Pony",
+   "Thu 22:30 Queen: Live In Rio 1985",
+   "Thu 23:45 Happy New Year",
+   "Fri 00:15 Queen: Live At Wembley Stadium"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Thu 06:00 Teleshopping",
-   "Thu 09:00 Countdown: Champion of Champions",
-   "Thu 09:50 The Dog House at Christmas",
-   "Thu 10:50 A Place in the Sun",
-   "Thu 11:30 A Place in the Sun",
-   "Thu 12:30 A Place in the Sun"
+   "Thu 17:20 Come Dine with Me",
+   "Thu 17:50 Come Dine with Me",
+   "Thu 18:20 The Martian",
+   "Thu 21:00 Gogglebox 2026",
+   "Thu 23:00 Hidden Figures",
+   "Fri 01:30 The Holdovers"
   ]
  },
  "doubleEscaped": 0,
