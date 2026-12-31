@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T23:56",
+ "built": "2026-12-31T07:01",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -906,20 +906,30 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 1,
+   "hoursAhead": 18,
    "src": "i.mjh.nz"
+  },
+  {
+   "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
+   "hoursAhead": 13,
+   "src": "directv.com"
+  },
+  {
+   "ch": "TV| TASTEMADE HOME ᴿᴬᵂ",
+   "hoursAhead": 17,
+   "src": "epgshare01.online"
   }
  ],
  "gaps": [
   {
-   "ch": "TV| MONUMENTAL SPORTS NETWORK ALTERNATE ᴿᴬᵂ",
-   "hours": 14,
-   "src": "directv.com"
+   "ch": "UK| CRIME INVESTIGATION +1",
+   "hours": 11,
+   "src": "sky.com"
   },
   {
-   "ch": "UK| TIMES RADIO",
+   "ch": "UK| UFC HD",
    "hours": 5,
-   "src": "sky.com"
+   "src": "i.mjh.nz"
   },
   {
    "ch": "IR| RTE JUNIOR",
@@ -928,7 +938,7 @@
   },
   {
    "ch": "US| PBS HD",
-   "hours": 7,
+   "hours": 6,
    "src": "tvinsider.com"
   }
  ],
@@ -956,7 +966,7 @@
    "+0000": 432
   },
   "directv.com": {
-   "+0000": 261
+   "+0000": 262
   },
   "tvinsider.com": {
    "+0000": 29
@@ -982,123 +992,123 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Wed 22:30 Match of the Day",
-   "Thu 00:05 The Royal Hotel",
-   "Thu 01:30 Weather for the Week Ahead",
-   "Thu 01:35 Joins BBC News",
    "Thu 06:00 Breakfast",
-   "Thu 09:05 Tabby McTat"
+   "Thu 09:05 Tabby McTat",
+   "Thu 09:30 Superworm",
+   "Thu 09:55 Peter Rabbit",
+   "Thu 11:20 Homes Under the Hammer",
+   "Thu 12:20 Bargain Hunt"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Wed 23:00 The 7 Up Collection",
-   "Thu 00:20 Shop on TV",
-   "Thu 03:00 Bullseye",
-   "Thu 03:50 Unwind with ITV",
-   "Thu 05:05 Fletchers&apos; Family Farm",
-   "Thu 06:00 Good Morning Britain"
+   "Thu 06:00 Good Morning Britain",
+   "Thu 10:00 Harry Potter and the Prisoner of Azkaban",
+   "Thu 12:35 ITV Lunchtime News",
+   "Thu 12:40 ITV News London",
+   "Thu 12:45 Lingo",
+   "Thu 13:50 Tipping Point: Lucky Stars"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Wed 23:15 Sky Sports News",
-   "Thu 00:00 Sky Sports News",
-   "Thu 01:00 Sky Sports News",
-   "Thu 02:00 Sky Sports News",
-   "Thu 03:00 Sky Sports News",
-   "Thu 04:00 Sky Sports News"
+   "Thu 07:00 Sky Sports News",
+   "Thu 08:00 My Icon: Natasha Jonas",
+   "Thu 08:10 Live BBL Adelaide.S v Melbourne.S",
+   "Thu 11:45 My Icon: Henni Goya",
+   "Thu 12:00 Lunchtime Live",
+   "Thu 13:00 Lunchtime Live"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Wed 23:30 WDC Finals 00/01",
-   "Thu 00:00 Gary Anderson: Back2Back Champion",
-   "Thu 00:30 World Darts Championship",
-   "Thu 04:30 Darts Gold: Anderson v Baxter",
-   "Thu 04:45 Darts Gold: Anderson v Harvey",
-   "Thu 05:00 WDC Finals 00/01"
+   "Thu 06:00 World Darts Championship",
+   "Thu 10:00 Darts Gold: Part v Harrington",
+   "Thu 10:15 Darts Gold: Priestley v Deller",
+   "Thu 10:30 World Darts Championship Hlts",
+   "Thu 11:30 World Darts Championship Hlts",
+   "Thu 12:30 World Darts Championship Hlts"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Wed 23:30 NBC Nightly News With Tom Llamas",
-   "Thu 00:00 News 4 NY at 7",
-   "Thu 00:30 New York Live Tonight",
-   "Thu 01:00 Chicago Fire",
-   "Thu 02:00 Chicago Med",
-   "Thu 03:00 Chicago P.D."
+   "Thu 06:34 News 4 NY at 11",
+   "Thu 07:09 NBC Nightly News With Tom Llamas",
+   "Thu 07:39 Top Story With Tom Llamas",
+   "Thu 08:30 New York Live Tonight",
+   "Thu 09:00 Early Today",
+   "Thu 09:30 Today in New York"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Wed 23:30 Live: SportsCenter",
-   "Thu 00:30 Live: College Basketball",
-   "Thu 02:30 Live: College Basketball",
-   "Thu 04:30 Live: SportsCenter With Scott Van Pelt",
-   "Thu 05:30 Live: SportsCenter",
-   "Thu 06:30 SportsCenter"
+   "Thu 06:30 SportsCenter",
+   "Thu 07:30 SportsCenter",
+   "Thu 08:00 College Football",
+   "Thu 10:00 College Football",
+   "Thu 12:00 Live: SportsCenter",
+   "Thu 13:00 Live: Get Up"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Wed 23:00 Live: The Lead With Jake Tapper",
-   "Thu 00:00 Live: Erin Burnett OutFront",
-   "Thu 01:00 10 Years of New Year&apos;s Eve Live",
-   "Thu 02:00 Live: CNN NewsNight With Abby Phillip",
-   "Thu 03:00 Live: CNN NewsNight With Abby Phillip",
-   "Thu 04:00 Live: The Story Is With Elex Michaelson"
+   "Thu 07:00 10 Years of New Year&apos;s Eve Live",
+   "Thu 08:00 CNN NewsNight With Abby Phillip",
+   "Thu 09:00 CNN NewsNight With Abby Phillip",
+   "Thu 10:00 All The Best, All The Worst 2026",
+   "Thu 11:00 Live: CNN This Morning",
+   "Thu 12:00 CNN New Year&apos;s Eve Live Around the World"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Wed 23:00 KTLA 5 News at 3",
-   "Thu 00:00 KTLA 5 News at 4",
-   "Thu 01:00 Live: College Basketball",
-   "Thu 03:00 KTLA 5 News at 7",
-   "Thu 03:30 L.A. Unscripted",
-   "Thu 04:00 Countdown to the Countdown"
+   "Thu 07:00 KTLA 5 News at 11",
+   "Thu 07:35 Friends",
+   "Thu 08:05 Friends",
+   "Thu 08:35 The Big Bang Theory",
+   "Thu 09:05 The Big Bang Theory",
+   "Thu 09:35 Two and a Half Men"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Wed 23:05 The Green Mile",
-   "Thu 02:35 Ramsay&apos;s Kitchen Nightmares USA",
-   "Thu 03:25 Social Workers on the Frontline",
-   "Thu 04:25 Breastfeeding Beyond 2 Years...",
-   "Thu 05:20 George Clarke&apos;s Homes in the Wild",
-   "Thu 06:15 Kirstie and Phil&apos;s Love It or..."
+   "Thu 06:15 Kirstie and Phil&apos;s Love It or...",
+   "Thu 07:10 Cheers",
+   "Thu 07:35 Cheers",
+   "Thu 08:05 Everybody Loves Raymond",
+   "Thu 08:30 Everybody Loves Raymond",
+   "Thu 08:55 Frasier"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Wed 23:00 Have I Got a Bit More News for You",
-   "Thu 00:00 Would I Lie To You?",
-   "Thu 00:40 Would I Lie To You?",
-   "Thu 01:20 Mock the Week",
-   "Thu 02:00 Mock the Week",
-   "Thu 02:40 Would I Lie To You?"
+   "Thu 07:00 Teleshopping",
+   "Thu 08:00 Eddie Eats America",
+   "Thu 08:35 Top Gear: From A-Z",
+   "Thu 11:00 Guy Martin: Proper Jobs",
+   "Thu 12:00 Red Bull Soapbox Race",
+   "Thu 13:00 Red Bull Soapbox Race"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Wed 23:30 Jason Manford: A Manford...",
-   "Thu 01:00 New: Ted Animated",
-   "Thu 01:30 New: Ted Animated",
-   "Thu 02:00 New: Nick Mohammed: Mr Swallow Show Pony",
-   "Thu 03:30 S.W.A.T. Exiles",
-   "Thu 04:30 S.W.A.T. Exiles"
+   "Thu 07:00 Alvin And The Chipmunks: The Road",
+   "Thu 08:45 The Simpsons",
+   "Thu 09:15 The Simpsons",
+   "Thu 09:45 The Hobbit: An Unexpected Journey",
+   "Thu 12:45 The Hobbit: The Desolation of Smaug",
+   "Thu 15:45 Hobbit: The Battle Of The..."
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Wed 23:30 Jason Manford: A Manford...",
-   "Thu 01:00 New: Ted Animated",
-   "Thu 01:30 New: Ted Animated",
-   "Thu 02:00 New: Nick Mohammed: Mr Swallow Show Pony",
-   "Thu 03:30 S.W.A.T. Exiles",
-   "Thu 04:30 S.W.A.T. Exiles"
+   "Thu 07:00 Alvin And The Chipmunks: The Road",
+   "Thu 08:45 The Simpsons",
+   "Thu 09:15 The Simpsons",
+   "Thu 09:45 The Hobbit: An Unexpected Journey",
+   "Thu 12:45 The Hobbit: The Desolation of Smaug",
+   "Thu 15:45 Hobbit: The Battle Of The..."
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Wed 23:30 Jason Manford: A Manford...",
-   "Thu 01:00 New: Ted Animated",
-   "Thu 01:30 New: Ted Animated",
-   "Thu 02:00 New: Nick Mohammed: Mr Swallow Show Pony",
-   "Thu 03:30 S.W.A.T. Exiles",
-   "Thu 04:30 S.W.A.T. Exiles"
+   "Thu 07:00 Alvin And The Chipmunks: The Road",
+   "Thu 08:45 The Simpsons",
+   "Thu 09:15 The Simpsons",
+   "Thu 09:45 The Hobbit: An Unexpected Journey",
+   "Thu 12:45 The Hobbit: The Desolation of Smaug",
+   "Thu 15:45 Hobbit: The Battle Of The..."
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Wed 23:35 Big Fat Quiz of the Year 2026",
-   "Thu 01:35 Gogglebox 2026",
-   "Thu 03:35 24 Hours in A&E",
-   "Thu 04:35 Teleshopping",
    "Thu 06:00 Teleshopping",
-   "Thu 09:00 Countdown: Champion of Champions"
+   "Thu 09:00 Countdown: Champion of Champions",
+   "Thu 09:50 The Dog House at Christmas",
+   "Thu 10:50 A Place in the Sun",
+   "Thu 11:30 A Place in the Sun",
+   "Thu 12:30 A Place in the Sun"
   ]
  },
- "doubleEscaped": 36,
+ "doubleEscaped": 0,
  "counts": {
   "weakMatches": 1225,
   "sharedIds": 0,
-  "stale": 1,
+  "stale": 3,
   "gaps": 4,
   "overlaps": 0,
   "badTimes": 1,

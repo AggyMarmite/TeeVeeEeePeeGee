@@ -1,11 +1,11 @@
 {
- "built": "2026-12-30T23:56",
- "channels": 2433,
- "programmes": 195708,
+ "built": "2026-12-31T07:01",
+ "channels": 2434,
+ "programmes": 201153,
  "noListings": 24,
  "withLogo": 2063,
- "xmlMB": 97.8,
- "gzMB": 12.8,
+ "xmlMB": 99.8,
+ "gzMB": 13.6,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -20,7 +20,7 @@
    0
   ],
   "directv.com": [
-   261,
+   262,
    0
   ],
   "freeview.co.uk": [
@@ -57,12 +57,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "Global Toronto HD = Global.Toronto.HD.ca2",
-     "HLN HD = HLN.HD.ca2",
-     "NHL Centre Ice 2 HD = NHL.Centre.Ice.2.HD.ca2",
-     "Sportsnet (Pacific) HD = Sportsnet.(Pacific).HD.ca2",
-     "STARZ 1 West = STARZ.1.West.ca2",
-     "Disney Channel Canada = Disney.Channel.Canada.ca2"
+     "Zee TV Canada = Zee.TV.Canada.ca2",
+     "MovieTime = MovieTime.ca2",
+     "TSN 3 HD = TSN.3.HD.ca2",
+     "Global Thunder Bay = Global.Thunder.Bay.ca2",
+     "CFJP = CFJP.ca2",
+     "FXX Canada = FXX.Canada.ca2"
     ]
    },
    "IE1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 396
+    "programmes": 363
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 124
+    "programmes": 113
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1332
+    "programmes": 1215
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 20333
+    "programmes": 19798
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 93282
+    "programmes": 88530
    },
    "US_SPORTS1": {
     "channels": 22,
