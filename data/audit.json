@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T07:25",
+ "built": "2027-01-01T17:42",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -906,8 +906,13 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 18,
+   "hoursAhead": 7,
    "src": "i.mjh.nz"
+  },
+  {
+   "ch": "TV| TASTEMADE TRAVEL ᴿᴬᵂ",
+   "hoursAhead": 17,
+   "src": "epgshare01.online"
   }
  ],
  "gaps": [
@@ -917,24 +922,9 @@
    "src": "tvinsider.com"
   },
   {
-   "ch": "UK-BBCI| BBC FOUR",
-   "hours": 6,
-   "src": "sky.com"
-  },
-  {
-   "ch": "UK| BBC 4",
-   "hours": 6,
-   "src": "sky.com"
-  },
-  {
    "ch": "UK| CRIME INVESTIGATION +1",
    "hours": 11,
    "src": "sky.com"
-  },
-  {
-   "ch": "UK| UFC HD",
-   "hours": 5,
-   "src": "i.mjh.nz"
   },
   {
    "ch": "IR| RTE JUNIOR",
@@ -997,124 +987,124 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Fri 06:00 Breakfast",
-   "Fri 09:00 The Snail and the Whale",
-   "Fri 09:25 The Highway Rat",
-   "Fri 09:50 Peter Rabbit 2: The Runaway",
-   "Fri 11:15 The Boy, the Mole, the Fox and the Horse",
-   "Fri 11:50 The Baddies"
+   "Fri 16:40 Wallace & Gromit: Vengeance Most Fowl",
+   "Fri 18:00 BBC News at Six",
+   "Fri 18:20 BBC London",
+   "Fri 18:30 Gladiators",
+   "Fri 19:30 EastEnders",
+   "Fri 20:00 The Traitors"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Fri 07:10 Harry Potter and the Goblet of Fire",
-   "Fri 10:00 James Martin&apos;s New Year&apos;s Day (2027)",
-   "Fri 11:30 Eat, Cook, Move with Davina",
-   "Fri 12:00 ITV Lunchtime News",
-   "Fri 12:15 ITV Racing: Live from Cheltenham",
-   "Fri 15:00 Celebrity Lingo"
+   "Fri 16:45 The Chase",
+   "Fri 17:45 Wonka",
+   "Fri 20:00 Emmerdale",
+   "Fri 20:30 Coronation Street",
+   "Fri 21:05 The 1% Club",
+   "Fri 22:00 Romesh Ranganathan&apos;s Parents&apos; Evening"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Fri 06:00 Live United Cup Tennis: CRO v KAZ",
-   "Fri 09:00 Live United Cup Tennis: POL V SUI",
-   "Fri 12:30 Live World Darts Championship",
-   "Fri 16:30 WHOOP Soccer Special",
    "Fri 17:15 Live EFL: Burnley v Sheff Utd",
-   "Fri 19:30 Live FNF: Leeds United v Everton"
+   "Fri 19:30 Live FNF: Leeds United v Everton",
+   "Fri 22:00 Live World Darts Championship",
+   "Fri 23:00 Live United Cup Tennis: FRA v GBR",
+   "Sat 05:00 Live United Cup Tennis: ITA v DEN",
+   "Sat 06:00 Live United Cup Tennis: ITA v DEN"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Fri 06:30 WDC Final 2025: Littler v Van Gerwen",
-   "Fri 07:30 WDC Final 2026: Littler v Van Veen",
-   "Fri 08:30 World Darts Championship Hlts",
-   "Fri 09:30 World Darts Championship Hlts",
-   "Fri 10:30 World Darts Championship Hlts",
-   "Fri 11:30 World Darts Championship Hlts"
+   "Fri 17:00 World Darts Championship Hlts",
+   "Fri 18:00 World Darts Championship Hlts",
+   "Fri 19:00 Live World Darts Championship",
+   "Fri 23:00 Darts Gold: Lewis v Barneveld",
+   "Fri 23:15 Darts Gold: Mardle v Thornton",
+   "Fri 23:30 WDC Finals 94/95"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Fri 07:01 New Year&apos;s Eve Fireworks Around the World 2027",
-   "Fri 08:00 NBC Nightly News With Tom Llamas",
-   "Fri 08:35 New York Live Tonight",
-   "Fri 09:00 Early Today",
-   "Fri 09:30 George to the Rescue",
-   "Fri 10:00 Today in New York"
+   "Fri 16:00 Live: 138th Rose Parade",
+   "Fri 18:00 Dateline",
+   "Fri 19:00 NBC News Daily",
+   "Fri 20:00 Live: News Zone",
+   "Fri 21:00 Live: News 4 NY at 4",
+   "Fri 21:30 Live: News 4 NY at 4:30"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Fri 07:00 SportsCenter With Scott Van Pelt",
-   "Fri 08:00 College Football",
-   "Fri 10:00 College Football",
-   "Fri 12:00 Live: SportsCenter",
-   "Fri 13:00 Live: Get Up",
-   "Fri 14:00 Live: College GameDay"
+   "Fri 17:30 Bad Beats",
+   "Fri 18:00 2026 Best of SportsCenter Featured",
+   "Fri 19:00 2027 Pro Bowl Selection Show",
+   "Fri 20:00 Live: SportsCenter",
+   "Fri 21:00 Live: College Football Playoff Kickoff",
+   "Fri 21:10 Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Fri 07:05 CNN New Year&apos;s Eve Live with Anderson Cooper and Andy Cohen",
-   "Fri 08:30 CNN New Year&apos;s Eve Live",
-   "Fri 10:05 In Case You Missed It: ICYMI 2026",
-   "Fri 11:00 Live: CNN News Central",
-   "Fri 12:00 Live: CNN News Central",
-   "Fri 13:00 Live: CNN News Central"
+   "Fri 16:00 Live: 138th Rose Parade Presented By Honda",
+   "Fri 18:00 Live: CNN News Central",
+   "Fri 19:00 Live: CNN News Central",
+   "Fri 20:00 Live: CNN News Central",
+   "Fri 21:00 Live: The Lead With Jake Tapper",
+   "Fri 22:00 Live: The Lead With Jake Tapper"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Fri 03:00 Coast to Coast Countdown to 2027",
-   "Fri 08:35 The Big Bang Theory",
-   "Fri 09:05 The Big Bang Theory",
-   "Fri 09:35 Two and a Half Men",
-   "Fri 10:05 Scrabble",
-   "Fri 10:35 Trivial Pursuit"
+   "Fri 16:00 The Rose Parade Presented by Honda",
+   "Fri 18:00 The Rose Parade Presented by Honda",
+   "Fri 20:30 The Rose Parade Presented by Honda",
+   "Fri 23:00 The Rose Parade Presented by Honda",
+   "Sat 01:30 KTLA 5 News at 5",
+   "Sat 02:00 KTLA 5 News at 6"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Fri 07:20 Cheers",
-   "Fri 07:50 Everybody Loves Raymond",
-   "Fri 08:15 Everybody Loves Raymond",
-   "Fri 08:35 Everybody Loves Raymond",
-   "Fri 09:05 Frasier",
-   "Fri 09:35 Frasier"
+   "Fri 17:15 Cruella",
+   "Fri 19:40 New: The Great New Year Bake Off",
+   "Fri 21:00 Austrian Train at Christmas",
+   "Fri 22:05 New: Gogglebox Festive Special",
+   "Fri 23:35 Big Fat Quiz of the Year 2026",
+   "Sat 01:35 Taskmaster: Champion of..."
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Fri 07:00 Teleshopping",
-   "Fri 08:05 Mortimer & Whitehouse: Gone Fishing",
-   "Fri 08:50 Top Gear: Patagonia Special",
-   "Fri 11:25 World&apos;s Most Dangerous Roads",
-   "Fri 12:25 Red Bull Soapbox Race",
-   "Fri 13:25 Red Bull Soapbox Race"
+   "Fri 17:25 Gavin and Stacey",
+   "Fri 18:00 Top Gear",
+   "Fri 19:40 Mortimer & Whitehouse: Gone Fishing",
+   "Fri 20:20 Mortimer & Whitehouse: Gone Fishing",
+   "Fri 21:00 Mortimer & Whitehouse: Gone Fishing",
+   "Fri 21:40 Would I Lie To You?"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Fri 06:00 David Attenborough&apos;s Bachelor King",
-   "Fri 07:30 The Simpsons",
-   "Fri 08:00 The Simpsons",
-   "Fri 08:30 The Simpsons",
-   "Fri 09:00 Les Miserables: The Staged Concert",
-   "Fri 12:00 Sports Funniest Moments 2026"
+   "Fri 17:30 The Simpsons",
+   "Fri 18:00 Paddington 2",
+   "Fri 20:00 Attenborough & the Giant Elephant",
+   "Fri 21:05 Mission: Impossible - Fallout",
+   "Fri 23:45 Dynamo Vs Houdini",
+   "Sat 00:40 Dynamo Vs Houdini"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Fri 06:00 David Attenborough&apos;s Bachelor King",
-   "Fri 07:30 The Simpsons",
-   "Fri 08:00 The Simpsons",
-   "Fri 08:30 The Simpsons",
-   "Fri 09:00 Les Miserables: The Staged Concert",
-   "Fri 12:00 Sports Funniest Moments 2026"
+   "Fri 17:30 The Simpsons",
+   "Fri 18:00 Paddington 2",
+   "Fri 20:00 Attenborough & the Giant Elephant",
+   "Fri 21:05 Mission: Impossible - Fallout",
+   "Fri 23:45 Dynamo Vs Houdini",
+   "Sat 00:40 Dynamo Vs Houdini"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Fri 06:00 David Attenborough&apos;s Bachelor King",
-   "Fri 07:30 The Simpsons",
-   "Fri 08:00 The Simpsons",
-   "Fri 08:30 The Simpsons",
-   "Fri 09:00 Les Miserables: The Staged Concert",
-   "Fri 12:00 Sports Funniest Moments 2026"
+   "Fri 17:30 The Simpsons",
+   "Fri 18:00 Paddington 2",
+   "Fri 20:00 Attenborough & the Giant Elephant",
+   "Fri 21:05 Mission: Impossible - Fallout",
+   "Fri 23:45 Dynamo Vs Houdini",
+   "Sat 00:40 Dynamo Vs Houdini"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Fri 06:00 Teleshopping",
-   "Fri 09:00 Find It, Fix It, Flog It",
-   "Fri 09:15 The Dog House",
-   "Fri 10:15 A Place in the Sun",
-   "Fri 11:15 A Place in the Sun",
-   "Fri 12:15 A Place in the Sun"
+   "Fri 17:30 Come Dine with Me",
+   "Fri 18:00 Uncharted",
+   "Fri 20:15 Kingdom of the Planet of the Apes",
+   "Fri 23:05 The Adjustment Bureau",
+   "Sat 01:10 Sleepless in Seattle",
+   "Sat 03:15 Gogglebox Festive Special"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
   "weakMatches": 1225,
   "sharedIds": 0,
-  "stale": 1,
-  "gaps": 7,
+  "stale": 2,
+  "gaps": 4,
   "overlaps": 0,
   "badTimes": 1,
   "offsets": 1
