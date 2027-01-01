@@ -1,14 +1,14 @@
 {
- "built": "2027-01-01T17:42",
+ "built": "2027-01-01T23:58",
  "channels": 2434,
- "programmes": 175690,
+ "programmes": 194834,
  "noListings": 24,
  "withLogo": 2063,
- "xmlMB": 87.7,
- "gzMB": 12.7,
+ "xmlMB": 97.5,
+ "gzMB": 14,
  "bySite": {
   "epgshare01.online": [
-   1513,
+   1514,
    5
   ],
   "sky.com": [
@@ -20,7 +20,7 @@
    0
   ],
   "directv.com": [
-   263,
+   262,
    0
   ],
   "freeview.co.uk": [
@@ -79,34 +79,34 @@
    "UK1": {
     "channels": 487,
     "sample": [
-     "BBC Asian = BBC.Asian.uk",
-     "Sky Crime+1 = Sky.Crime+1.uk",
-     "4seven = 4seven.uk",
-     "5STAR+1 = 5STAR+1.uk",
-     "Now Rock = Now.Rock.uk",
-     "SportyStuff HD = SportyStuff.HD.uk"
+     "mta-muslim tv = mta-muslim.tv.uk",
+     "IQRA BANGLA = IQRA.BANGLA.uk",
+     "QUEST+1 = QUEST+1.uk",
+     "Sky One HD = Sky.One.HD.uk",
+     "Zee TV HD = Zee.TV.HD.uk",
+     "Sky Sports Ultra HD 2 = Sky.Sports.Ultra.HD.2.uk"
     ]
    },
    "US2": {
     "channels": 793,
     "sample": [
-     "Movie Hub Action = Movie.Hub.Action.us2",
-     "GOL TV = GOL.TV.us2",
-     "AMG TV = AMG.TV.us2",
-     "History Channel En Español = History.Channel.En.Español.us2",
-     "The Movie Channel Extra HD = The.Movie.Channel.Extra.HD.us2",
-     "Oprah Winfrey Network HD = Oprah.Winfrey.Network.HD.us2"
+     "ACE TV = ACE.TV.us2",
+     "AdultSwim com Cartoon Network = AdultSwim.com.Cartoon.Network.us2",
+     "NBC Sports California Outer Market = NBC.Sports.California.Outer.Market.us2",
+     "Turner Classic Movies HD = Turner.Classic.Movies.HD.us2",
+     "Phoenix Info News = Phoenix.Info.News.us2",
+     "ESPN8 The Ocho = ESPN8.The.Ocho.us2"
     ]
    },
    "US_LOCALS1": {
     "channels": 4471,
     "sample": [
-     "W18EP-D = W18EP-D.us_locals1",
-     "KVMD-DT = KVMD-DT.us_locals1",
-     "KUEW-DT = KUEW-DT.us_locals1",
-     "WYBU-CD = WYBU-CD.us_locals1",
-     "K34KE-D = K34KE-D.us_locals1",
-     "K39IU-D = K39IU-D.us_locals1"
+     "KUNS-DT = KUNS-DT.us_locals1",
+     "K48KS-D = K48KS-D.us_locals1",
+     "K48LW-D = K48LW-D.us_locals1",
+     "WBMA-LD = WBMA-LD.us_locals1",
+     "KAMR-DT = KAMR-DT.us_locals1",
+     "K38KA-D = K38KA-D.us_locals1"
     ]
    },
    "US_SPORTS1": {
@@ -130,22 +130,22 @@
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 129
+    "programmes": 134
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1021
+    "programmes": 1312
    },
    "US2": {
-    "channels": 234,
-    "withListings": 234,
-    "programmes": 17147
+    "channels": 235,
+    "withListings": 235,
+    "programmes": 20582
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 76828
+    "programmes": 92739
    },
    "US_SPORTS1": {
     "channels": 22,

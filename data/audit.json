@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T17:42",
+ "built": "2027-01-01T23:58",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -135,7 +135,7 @@
   },
   {
    "ch": "US| PBS PORTLAND (KOPB) OR",
-   "src": "KOPB-DT · epgshare01.online US_LOCALS1 US",
+   "src": "KOPB-LD · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -291,7 +291,7 @@
   },
   {
    "ch": "US| ABC 7 SAN FRANCISCO CA (KGO)",
-   "src": "KGO-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KGO-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -495,7 +495,7 @@
   },
   {
    "ch": "US| ABC 8 TULSA OK (KTUL)",
-   "src": "KTUL-LD · epgshare01.online US_LOCALS1 US",
+   "src": "KTUL-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -657,7 +657,7 @@
   },
   {
    "ch": "US| ABC 12 NEW BERN NC (WCTI)",
-   "src": "WCTI-DT · epgshare01.online US_LOCALS1 US",
+   "src": "FOX (WCTI-TV2) New Bern, NC · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -711,7 +711,7 @@
   },
   {
    "ch": "US| ABC 9 ORLANDO FL (WFTV)",
-   "src": "WFTV-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WFTV-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -729,7 +729,7 @@
   },
   {
    "ch": "US| ABC 13 HARRISONBURG VA (WHSV)",
-   "src": "WHSV-CD · epgshare01.online US_LOCALS1 US",
+   "src": "WHSV-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -855,7 +855,7 @@
   },
   {
    "ch": "US| ABC 8 PORTLAND ME (WMTW)",
-   "src": "WMTW-LD · epgshare01.online US_LOCALS1 US",
+   "src": "WMTW-DT · epgshare01.online US_LOCALS1 US",
    "score": 88,
    "auto": true
   },
@@ -906,13 +906,8 @@
  "stale": [
   {
    "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 7,
+   "hoursAhead": 1,
    "src": "i.mjh.nz"
-  },
-  {
-   "ch": "TV| TASTEMADE TRAVEL ᴿᴬᵂ",
-   "hoursAhead": 17,
-   "src": "epgshare01.online"
   }
  ],
  "gaps": [
@@ -940,6 +935,11 @@
  "overlaps": [],
  "badTimes": [
   {
+   "ch": "TV| TASTEMADE HOME ᴿᴬᵂ",
+   "bad": 1,
+   "src": "epgshare01.online"
+  },
+  {
    "ch": "TV| TASTEMADE TRAVEL ᴿᴬᵂ",
    "bad": 1,
    "src": "epgshare01.online"
@@ -955,13 +955,13 @@
  "zones": {
   "epgshare01.online": {
    "+0000": 1470,
-   "-0500": 31
+   "-0500": 32
   },
   "sky.com": {
    "+0000": 432
   },
   "directv.com": {
-   "+0000": 263
+   "+0000": 262
   },
   "tvinsider.com": {
    "+0000": 29
@@ -987,126 +987,126 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Fri 16:40 Wallace & Gromit: Vengeance Most Fowl",
-   "Fri 18:00 BBC News at Six",
-   "Fri 18:20 BBC London",
-   "Fri 18:30 Gladiators",
-   "Fri 19:30 EastEnders",
-   "Fri 20:00 The Traitors"
+   "Fri 23:25 U2: Live on the BBC at Tate Modern",
+   "Sat 00:25 You&apos;re Cordially Invited",
+   "Sat 02:10 Weather for the Week Ahead",
+   "Sat 02:15 Joins BBC News",
+   "Sat 06:00 Breakfast",
+   "Sat 10:00 Saturday Kitchen"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Fri 16:45 The Chase",
-   "Fri 17:45 Wonka",
-   "Fri 20:00 Emmerdale",
-   "Fri 20:30 Coronation Street",
-   "Fri 21:05 The 1% Club",
-   "Fri 22:00 Romesh Ranganathan&apos;s Parents&apos; Evening"
+   "Fri 23:15 The Chase: The Bloopers (2026)",
+   "Sat 00:15 Shop on TV",
+   "Sat 03:00 70 Up",
+   "Sat 04:20 Unwind with ITV",
+   "Sat 05:05 Ant & Dec&apos;s Limitless Win...",
+   "Sat 06:00 The Chase: The Bloopers (2026)"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Fri 17:15 Live EFL: Burnley v Sheff Utd",
-   "Fri 19:30 Live FNF: Leeds United v Everton",
-   "Fri 22:00 Live World Darts Championship",
    "Fri 23:00 Live United Cup Tennis: FRA v GBR",
    "Sat 05:00 Live United Cup Tennis: ITA v DEN",
-   "Sat 06:00 Live United Cup Tennis: ITA v DEN"
+   "Sat 06:00 Live United Cup Tennis: ITA v DEN",
+   "Sat 06:30 Live United Cup Tennis: CZE v GRE",
+   "Sat 08:30 Live United Cup Tennis: USA v KAZ",
+   "Sat 11:30 Live SPFL: Dundee v Dundee Utd"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Fri 17:00 World Darts Championship Hlts",
-   "Fri 18:00 World Darts Championship Hlts",
-   "Fri 19:00 Live World Darts Championship",
-   "Fri 23:00 Darts Gold: Lewis v Barneveld",
-   "Fri 23:15 Darts Gold: Mardle v Thornton",
-   "Fri 23:30 WDC Finals 94/95"
+   "Fri 23:30 WDC Finals 94/95",
+   "Sat 00:00 The Greatest Final 07:Taylor v RVB",
+   "Sat 00:30 World Darts Championship",
+   "Sat 04:30 Darts Gold: Lewis v Barneveld",
+   "Sat 04:45 Darts Gold: Mardle v Thornton",
+   "Sat 05:00 WDC Finals 94/95"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Fri 16:00 Live: 138th Rose Parade",
-   "Fri 18:00 Dateline",
-   "Fri 19:00 NBC News Daily",
-   "Fri 20:00 Live: News Zone",
-   "Fri 21:00 Live: News 4 NY at 4",
-   "Fri 21:30 Live: News 4 NY at 4:30"
+   "Fri 23:30 NBC Nightly News With Tom Llamas",
+   "Sat 00:00 News 4 NY at 7",
+   "Sat 00:15 Good Seats",
+   "Sat 00:30 New York Live Tonight",
+   "Sat 01:00 Happy&apos;s Place",
+   "Sat 01:30 Newlyweds"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Fri 17:30 Bad Beats",
-   "Fri 18:00 2026 Best of SportsCenter Featured",
-   "Fri 19:00 2027 Pro Bowl Selection Show",
-   "Fri 20:00 Live: SportsCenter",
-   "Fri 21:00 Live: College Football Playoff Kickoff",
-   "Fri 21:10 Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl"
+   "Fri 21:10 Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
+   "Sat 00:40 Live: College Football Playoff Postgame",
+   "Sat 00:50 Live: College Football Scoreboard",
+   "Sat 01:00 Live: College Football Playoff Kickoff",
+   "Sat 01:10 Live: CFP Quarterfinal at the Rose Bowl",
+   "Sat 04:40 Live: College Football Playoff Postgame"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Fri 16:00 Live: 138th Rose Parade Presented By Honda",
-   "Fri 18:00 Live: CNN News Central",
-   "Fri 19:00 Live: CNN News Central",
-   "Fri 20:00 Live: CNN News Central",
-   "Fri 21:00 Live: The Lead With Jake Tapper",
-   "Fri 22:00 Live: The Lead With Jake Tapper"
+   "Fri 23:00 Live: The Lead With Jake Tapper",
+   "Sat 00:00 The Seventies",
+   "Sat 01:00 Bernie Taupin: Life, Music, Elton & Me",
+   "Sat 03:00 Bernie Taupin: Life, Music, Elton & Me",
+   "Sat 05:00 Live: The Story Is With Elex Michaelson",
+   "Sat 06:00 Live: The Story Is With Elex Michaelson"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Fri 16:00 The Rose Parade Presented by Honda",
-   "Fri 18:00 The Rose Parade Presented by Honda",
-   "Fri 20:30 The Rose Parade Presented by Honda",
    "Fri 23:00 The Rose Parade Presented by Honda",
    "Sat 01:30 KTLA 5 News at 5",
-   "Sat 02:00 KTLA 5 News at 6"
+   "Sat 02:00 KTLA 5 News at 6",
+   "Sat 02:30 KTLA 5 News at 6:30",
+   "Sat 03:00 KTLA 5 News at 7",
+   "Sat 03:30 The Rose Parade Presented by Honda"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Fri 17:15 Cruella",
-   "Fri 19:40 New: The Great New Year Bake Off",
-   "Fri 21:00 Austrian Train at Christmas",
-   "Fri 22:05 New: Gogglebox Festive Special",
    "Fri 23:35 Big Fat Quiz of the Year 2026",
-   "Sat 01:35 Taskmaster: Champion of..."
+   "Sat 01:35 Taskmaster: Champion of...",
+   "Sat 02:25 Apocalypse Now",
+   "Sat 05:25 Kirstie and Phil&apos;s Love It or...",
+   "Sat 06:20 Grand Designs",
+   "Sat 07:10 Cheers"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Fri 17:25 Gavin and Stacey",
-   "Fri 18:00 Top Gear",
-   "Fri 19:40 Mortimer & Whitehouse: Gone Fishing",
-   "Fri 20:20 Mortimer & Whitehouse: Gone Fishing",
-   "Fri 21:00 Mortimer & Whitehouse: Gone Fishing",
-   "Fri 21:40 Would I Lie To You?"
+   "Fri 23:00 Have I Got a Bit More News for You",
+   "Sat 00:00 Would I Lie To You?",
+   "Sat 00:40 Would I Lie To You?",
+   "Sat 01:20 Would I Lie To You?",
+   "Sat 02:00 Mock the Week",
+   "Sat 02:40 Mock the Week"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Fri 17:30 The Simpsons",
-   "Fri 18:00 Paddington 2",
-   "Fri 20:00 Attenborough & the Giant Elephant",
-   "Fri 21:05 Mission: Impossible - Fallout",
    "Fri 23:45 Dynamo Vs Houdini",
-   "Sat 00:40 Dynamo Vs Houdini"
+   "Sat 00:40 Dynamo Vs Houdini",
+   "Sat 01:35 Dynamo Vs Houdini",
+   "Sat 02:30 Never Mind The Buzzcocks...",
+   "Sat 03:30 Alan Carr: Regional Trinket",
+   "Sat 04:40 Rob & Romesh Vs..."
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Fri 17:30 The Simpsons",
-   "Fri 18:00 Paddington 2",
-   "Fri 20:00 Attenborough & the Giant Elephant",
-   "Fri 21:05 Mission: Impossible - Fallout",
    "Fri 23:45 Dynamo Vs Houdini",
-   "Sat 00:40 Dynamo Vs Houdini"
+   "Sat 00:40 Dynamo Vs Houdini",
+   "Sat 01:35 Dynamo Vs Houdini",
+   "Sat 02:30 Never Mind The Buzzcocks...",
+   "Sat 03:30 Alan Carr: Regional Trinket",
+   "Sat 04:40 Rob & Romesh Vs..."
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Fri 17:30 The Simpsons",
-   "Fri 18:00 Paddington 2",
-   "Fri 20:00 Attenborough & the Giant Elephant",
-   "Fri 21:05 Mission: Impossible - Fallout",
    "Fri 23:45 Dynamo Vs Houdini",
-   "Sat 00:40 Dynamo Vs Houdini"
+   "Sat 00:40 Dynamo Vs Houdini",
+   "Sat 01:35 Dynamo Vs Houdini",
+   "Sat 02:30 Never Mind The Buzzcocks...",
+   "Sat 03:30 Alan Carr: Regional Trinket",
+   "Sat 04:40 Rob & Romesh Vs..."
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Fri 17:30 Come Dine with Me",
-   "Fri 18:00 Uncharted",
-   "Fri 20:15 Kingdom of the Planet of the Apes",
    "Fri 23:05 The Adjustment Bureau",
    "Sat 01:10 Sleepless in Seattle",
-   "Sat 03:15 Gogglebox Festive Special"
+   "Sat 03:15 Gogglebox Festive Special",
+   "Sat 04:35 Teleshopping",
+   "Sat 06:00 Teleshopping",
+   "Sat 09:00 Find It, Fix It, Flog It"
   ]
  },
  "doubleEscaped": 0,
  "counts": {
   "weakMatches": 1225,
   "sharedIds": 0,
-  "stale": 2,
+  "stale": 1,
   "gaps": 4,
   "overlaps": 0,
-  "badTimes": 1,
+  "badTimes": 2,
   "offsets": 1
  }
 }
