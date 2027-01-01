@@ -1,14 +1,14 @@
 {
- "built": "2026-12-31T23:50",
+ "built": "2027-01-01T07:25",
  "channels": 2434,
- "programmes": 192126,
+ "programmes": 200807,
  "noListings": 24,
  "withLogo": 2063,
- "xmlMB": 95.9,
- "gzMB": 13.5,
+ "xmlMB": 100,
+ "gzMB": 14.4,
  "bySite": {
   "epgshare01.online": [
-   1514,
+   1513,
    5
   ],
   "sky.com": [
@@ -20,7 +20,7 @@
    0
   ],
   "directv.com": [
-   262,
+   263,
    0
   ],
   "freeview.co.uk": [
@@ -57,12 +57,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "Zee TV Canada = Zee.TV.Canada.ca2",
-     "MovieTime = MovieTime.ca2",
-     "TSN 3 HD = TSN.3.HD.ca2",
-     "Global Thunder Bay = Global.Thunder.Bay.ca2",
-     "CFJP = CFJP.ca2",
-     "FXX Canada = FXX.Canada.ca2"
+     "CinéPop HD = CinéPop.HD.ca2",
+     "GAME 10 = GAME.10.ca2",
+     "Fairchild (Vancouver) VCHILD = Fairchild.(Vancouver).VCHILD.ca2",
+     "CTV Toronto HD = CTV.Toronto.HD.ca2",
+     "Much Music HD = Much.Music.HD.ca2",
+     "Vision TV HD = Vision.TV.HD.ca2"
     ]
    },
    "IE1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 383
+    "programmes": 361
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 125
+    "programmes": 119
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1298
+    "programmes": 1193
    },
    "US2": {
-    "channels": 235,
-    "withListings": 235,
-    "programmes": 20242
+    "channels": 234,
+    "withListings": 234,
+    "programmes": 19800
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 90520
+    "programmes": 87026
    },
    "US_SPORTS1": {
     "channels": 22,

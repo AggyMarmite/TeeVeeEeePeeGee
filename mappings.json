@@ -7546,11 +7546,8 @@
    }
   },
   "name:TV| TASTEMADE HOME ᴿᴬᵂ": {
-   "src": "epgshare01.online|en|US2#Tastemade.Home.us2",
-   "auto": true,
-   "backup": {
-    "src": "directv.com|en|91732881-6d5e-48c9-bde5-6ae4496e2598"
-   }
+   "src": "directv.com|en|91732881-6d5e-48c9-bde5-6ae4496e2598",
+   "auto": true
   },
   "name:TV| TASTEMADE ᴿᴬᵂ": {
    "src": "epgshare01.online|en|US2#Tastemade.us2",
