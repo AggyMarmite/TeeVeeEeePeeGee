@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T23:58",
+ "built": "2027-01-02T06:57",
  "weakMatches": [
   {
    "ch": "US| AL JAZEERA ENGLISH",
@@ -903,13 +903,7 @@
   }
  ],
  "sharedIds": [],
- "stale": [
-  {
-   "ch": "4K| STINGRAY AMBIANCE CA UHD/4K",
-   "hoursAhead": 1,
-   "src": "i.mjh.nz"
-  }
- ],
+ "stale": [],
  "gaps": [
   {
    "ch": "US| CBS HD",
@@ -987,123 +981,123 @@
  },
  "samples": {
   "UK| BBC ONE LONDON <- BBC ONE Lon · freeview.co.uk": [
-   "Fri 23:25 U2: Live on the BBC at Tate Modern",
-   "Sat 00:25 You&apos;re Cordially Invited",
-   "Sat 02:10 Weather for the Week Ahead",
-   "Sat 02:15 Joins BBC News",
    "Sat 06:00 Breakfast",
-   "Sat 10:00 Saturday Kitchen"
+   "Sat 10:00 Saturday Kitchen",
+   "Sat 11:30 Celebrity MasterChef",
+   "Sat 12:30 The Football Interview",
+   "Sat 12:45 BBC Weekend News",
+   "Sat 12:55 Bargain Hunt"
   ],
   "UK| ITV 1 <- ITV1 HD · freeview.co.uk": [
-   "Fri 23:15 The Chase: The Bloopers (2026)",
-   "Sat 00:15 Shop on TV",
-   "Sat 03:00 70 Up",
-   "Sat 04:20 Unwind with ITV",
-   "Sat 05:05 Ant & Dec&apos;s Limitless Win...",
-   "Sat 06:00 The Chase: The Bloopers (2026)"
+   "Sat 06:00 The Chase: The Bloopers (2026)",
+   "Sat 07:00 Harry Potter and the Order of the Phoenix",
+   "Sat 09:25 ITV News",
+   "Sat 09:30 James Martin&apos;s Saturday Morning",
+   "Sat 12:00 James Martin&apos;s French Adventure",
+   "Sat 12:30 ITV News"
   ],
   "UK| SKY SPORTS MAIN EVENTS HEVC FHD <- SkySpMainEvHD · sky.com": [
-   "Fri 23:00 Live United Cup Tennis: FRA v GBR",
-   "Sat 05:00 Live United Cup Tennis: ITA v DEN",
-   "Sat 06:00 Live United Cup Tennis: ITA v DEN",
    "Sat 06:30 Live United Cup Tennis: CZE v GRE",
    "Sat 08:30 Live United Cup Tennis: USA v KAZ",
-   "Sat 11:30 Live SPFL: Dundee v Dundee Utd"
+   "Sat 11:30 Live SPFL: Dundee v Dundee Utd",
+   "Sat 15:00 WHOOP Soccer Saturday Live Scores",
+   "Sat 17:00 Live SNF: Bournemouth v A. Villa",
+   "Sat 19:30 Live World Darts Championship"
   ],
   "F1| SKY SPORTS F1 <- SkySp F1 HD · sky.com": [
-   "Fri 23:30 WDC Finals 94/95",
-   "Sat 00:00 The Greatest Final 07:Taylor v RVB",
-   "Sat 00:30 World Darts Championship",
-   "Sat 04:30 Darts Gold: Lewis v Barneveld",
-   "Sat 04:45 Darts Gold: Mardle v Thornton",
-   "Sat 05:00 WDC Finals 94/95"
+   "Sat 06:00 World Darts Championship",
+   "Sat 10:00 Darts Gold: Barneveld v Bunting",
+   "Sat 10:15 Darts Gold: Barneveld v Baxter",
+   "Sat 10:30 World Darts Championship Hlts",
+   "Sat 11:30 World Darts Championship Hlts",
+   "Sat 12:30 Beyond The Oche"
   ],
   "US| NBC 4 NEW YORK NY (WNBC) <- WNBC-DT · epgshare01.online": [
-   "Fri 23:30 NBC Nightly News With Tom Llamas",
-   "Sat 00:00 News 4 NY at 7",
-   "Sat 00:15 Good Seats",
-   "Sat 00:30 New York Live Tonight",
-   "Sat 01:00 Happy&apos;s Place",
-   "Sat 01:30 Newlyweds"
+   "Sat 06:34 News 4 NY at 11",
+   "Sat 07:09 NBC Nightly News With Tom Llamas",
+   "Sat 07:39 NBC Nightly News: Great Americans",
+   "Sat 08:30 New York Live Tonight",
+   "Sat 09:00 1st Look",
+   "Sat 09:30 Natural Blood Pressure Management"
   ],
   "4K| ESPN UHD <- ESPN HD · epgshare01.online": [
-   "Fri 21:10 Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
-   "Sat 00:40 Live: College Football Playoff Postgame",
-   "Sat 00:50 Live: College Football Scoreboard",
-   "Sat 01:00 Live: College Football Playoff Kickoff",
-   "Sat 01:10 Live: CFP Quarterfinal at the Rose Bowl",
-   "Sat 04:40 Live: College Football Playoff Postgame"
+   "Sat 06:00 SportsCenter With Scott Van Pelt",
+   "Sat 07:00 CFP Quarterfinal at the Chick-fil-A Peach Bowl",
+   "Sat 09:00 CFP Quarterfinal at the Rose Bowl",
+   "Sat 11:00 SportsCenter With Scott Van Pelt",
+   "Sat 12:00 Live: SportsCenter",
+   "Sat 13:00 Live: SportsCenter"
   ],
   "US| CNN FHD <- CNN HD · epgshare01.online": [
-   "Fri 23:00 Live: The Lead With Jake Tapper",
-   "Sat 00:00 The Seventies",
-   "Sat 01:00 Bernie Taupin: Life, Music, Elton & Me",
-   "Sat 03:00 Bernie Taupin: Life, Music, Elton & Me",
-   "Sat 05:00 Live: The Story Is With Elex Michaelson",
-   "Sat 06:00 Live: The Story Is With Elex Michaelson"
+   "Sat 06:00 Live: The Story Is With Elex Michaelson",
+   "Sat 07:00 The Lead With Jake Tapper",
+   "Sat 08:00 The Lead With Jake Tapper",
+   "Sat 09:00 CNN Newsroom Live",
+   "Sat 10:00 CNN Newsroom Live",
+   "Sat 11:00 CNN This Morning Weekend"
   ],
   "US| KTLA LOS ANGELES HD <- KTLA-DT · epgshare01.online": [
-   "Fri 23:00 The Rose Parade Presented by Honda",
-   "Sat 01:30 KTLA 5 News at 5",
-   "Sat 02:00 KTLA 5 News at 6",
-   "Sat 02:30 KTLA 5 News at 6:30",
-   "Sat 03:00 KTLA 5 News at 7",
-   "Sat 03:30 The Rose Parade Presented by Honda"
+   "Sat 06:45 KTLA 5 Sports Final",
+   "Sat 07:00 KTLA 5 News at 11",
+   "Sat 07:35 Friends",
+   "Sat 08:05 Friends",
+   "Sat 08:35 Penn & Teller: Fool Us",
+   "Sat 09:35 Masters of Illusion"
   ],
   "UK| CHANNEL 4 +1 <- Channel 4+1 · sky.com": [
-   "Fri 23:35 Big Fat Quiz of the Year 2026",
-   "Sat 01:35 Taskmaster: Champion of...",
-   "Sat 02:25 Apocalypse Now",
-   "Sat 05:25 Kirstie and Phil&apos;s Love It or...",
    "Sat 06:20 Grand Designs",
-   "Sat 07:10 Cheers"
+   "Sat 07:10 Cheers",
+   "Sat 07:35 Cheers",
+   "Sat 08:00 Cheers",
+   "Sat 08:25 Everybody Loves Raymond",
+   "Sat 08:50 Everybody Loves Raymond"
   ],
   "UK| DAVE JA VU <- U&DaveJaVu · sky.com": [
-   "Fri 23:00 Have I Got a Bit More News for You",
-   "Sat 00:00 Would I Lie To You?",
-   "Sat 00:40 Would I Lie To You?",
-   "Sat 01:20 Would I Lie To You?",
-   "Sat 02:00 Mock the Week",
-   "Sat 02:40 Mock the Week"
+   "Sat 05:00 Teleshopping",
+   "Sat 07:00 Teleshopping",
+   "Sat 08:35 Top Gear",
+   "Sat 09:25 Top Gear",
+   "Sat 11:05 World&apos;s Most Dangerous Roads",
+   "Sat 12:05 Red Bull Soapbox Race"
   ],
   "UK| SKY SHOWCASE <- Sky One HD · sky.com": [
-   "Fri 23:45 Dynamo Vs Houdini",
-   "Sat 00:40 Dynamo Vs Houdini",
-   "Sat 01:35 Dynamo Vs Houdini",
-   "Sat 02:30 Never Mind The Buzzcocks...",
-   "Sat 03:30 Alan Carr: Regional Trinket",
-   "Sat 04:40 Rob & Romesh Vs..."
+   "Sat 06:30 David Attenborough&apos;s Galapagos",
+   "Sat 07:30 David Attenborough&apos;s Galapagos",
+   "Sat 08:30 David Attenborough&apos;s Galapagos",
+   "Sat 09:30 David Attenborough&apos;s...",
+   "Sat 11:00 Terry Pratchett&apos;s Going Postal",
+   "Sat 13:00 Best Medicine"
   ],
   "UK| SKY MAX <- Sky One HD · sky.com": [
-   "Fri 23:45 Dynamo Vs Houdini",
-   "Sat 00:40 Dynamo Vs Houdini",
-   "Sat 01:35 Dynamo Vs Houdini",
-   "Sat 02:30 Never Mind The Buzzcocks...",
-   "Sat 03:30 Alan Carr: Regional Trinket",
-   "Sat 04:40 Rob & Romesh Vs..."
+   "Sat 06:30 David Attenborough&apos;s Galapagos",
+   "Sat 07:30 David Attenborough&apos;s Galapagos",
+   "Sat 08:30 David Attenborough&apos;s Galapagos",
+   "Sat 09:30 David Attenborough&apos;s...",
+   "Sat 11:00 Terry Pratchett&apos;s Going Postal",
+   "Sat 13:00 Best Medicine"
   ],
   "UK-NOWTV| SKY SHOWCASE HD <- Sky One HD · sky.com": [
-   "Fri 23:45 Dynamo Vs Houdini",
-   "Sat 00:40 Dynamo Vs Houdini",
-   "Sat 01:35 Dynamo Vs Houdini",
-   "Sat 02:30 Never Mind The Buzzcocks...",
-   "Sat 03:30 Alan Carr: Regional Trinket",
-   "Sat 04:40 Rob & Romesh Vs..."
+   "Sat 06:30 David Attenborough&apos;s Galapagos",
+   "Sat 07:30 David Attenborough&apos;s Galapagos",
+   "Sat 08:30 David Attenborough&apos;s Galapagos",
+   "Sat 09:30 David Attenborough&apos;s...",
+   "Sat 11:00 Terry Pratchett&apos;s Going Postal",
+   "Sat 13:00 Best Medicine"
   ],
   "UK| CHANNEL 4SEVEN <- 4seven · sky.com": [
-   "Fri 23:05 The Adjustment Bureau",
-   "Sat 01:10 Sleepless in Seattle",
-   "Sat 03:15 Gogglebox Festive Special",
-   "Sat 04:35 Teleshopping",
    "Sat 06:00 Teleshopping",
-   "Sat 09:00 Find It, Fix It, Flog It"
+   "Sat 09:00 Find It, Fix It, Flog It",
+   "Sat 09:10 A Place in the Sun",
+   "Sat 10:10 A Place in the Sun",
+   "Sat 11:10 Come Dine with Me",
+   "Sat 11:40 Come Dine with Me"
   ]
  },
- "doubleEscaped": 0,
+ "doubleEscaped": 1,
  "counts": {
   "weakMatches": 1225,
   "sharedIds": 0,
-  "stale": 1,
+  "stale": 0,
   "gaps": 4,
   "overlaps": 0,
   "badTimes": 2,

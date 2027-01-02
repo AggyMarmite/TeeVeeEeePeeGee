@@ -1,11 +1,11 @@
 {
- "built": "2027-01-01T23:58",
+ "built": "2027-01-02T06:57",
  "channels": 2434,
- "programmes": 194834,
+ "programmes": 206200,
  "noListings": 24,
  "withLogo": 2063,
- "xmlMB": 97.5,
- "gzMB": 14,
+ "xmlMB": 102.8,
+ "gzMB": 15,
  "bySite": {
   "epgshare01.online": [
    1514,
@@ -57,12 +57,12 @@
    "CA2": {
     "channels": 696,
     "sample": [
-     "CinéPop HD = CinéPop.HD.ca2",
-     "GAME 10 = GAME.10.ca2",
-     "Fairchild (Vancouver) VCHILD = Fairchild.(Vancouver).VCHILD.ca2",
-     "CTV Toronto HD = CTV.Toronto.HD.ca2",
-     "Much Music HD = Much.Music.HD.ca2",
-     "Vision TV HD = Vision.TV.HD.ca2"
+     "OMNI Pacific = OMNI.Pacific.ca2",
+     "YTV HD = YTV.HD.ca2",
+     "CHOT-DT = CHOT-DT.ca2",
+     "HLN HD = HLN.HD.ca2",
+     "CIVM = CIVM.ca2",
+     "WGN (Chicago) = WGN.(Chicago).ca2"
     ]
    },
    "IE1": {
@@ -125,27 +125,27 @@
    "CA2": {
     "channels": 5,
     "withListings": 5,
-    "programmes": 389
+    "programmes": 365
    },
    "IE1": {
     "channels": 2,
     "withListings": 2,
-    "programmes": 134
+    "programmes": 141
    },
    "UK1": {
     "channels": 27,
     "withListings": 22,
-    "programmes": 1312
+    "programmes": 1218
    },
    "US2": {
     "channels": 235,
     "withListings": 235,
-    "programmes": 20582
+    "programmes": 20297
    },
    "US_LOCALS1": {
     "channels": 927,
     "withListings": 927,
-    "programmes": 92739
+    "programmes": 91564
    },
    "US_SPORTS1": {
     "channels": 22,
